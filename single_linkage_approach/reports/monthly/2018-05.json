@@ -1,0 +1,280 @@
+{
+ "type": "monthly",
+ "period": "2018-05",
+ "previous_period": "2018-04",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:48",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 12,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 12,
+   "red_flags": 1,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.5,
+   "max": 8
+  },
+  "severity": {
+   "low": 3,
+   "medium": 3,
+   "high": 5,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 12
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 12
+   }
+  ],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   },
+   {
+    "method": "A28 Guilt by Association",
+    "n": 2
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 7,
+   "Misrepresentation of RSS": 5,
+   "Dehumanization or Hate Speech": 3,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 12
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Let's not be deluded on RSS",
+    "url": "https://indianexpress.com/article/opinion/columns/rss-hindu-mahasabha-ram-sena-hindu-militia-hindu-rashtra-sena-5167226/",
+    "source_type": "Media",
+    "claims": 12,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 4,
+   "red_flags": 0,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 7
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 12,
+    "prev": 4,
+    "diff": 8,
+    "pct": 200.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 12,
+    "prev": 4,
+    "diff": 8,
+    "pct": 200.0
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 5.5,
+   "prev": 5.0,
+   "diff": 0.5,
+   "pct": 10.0
+  },
+  "severity": {
+   "high": {
+    "cur": 5,
+    "prev": 2,
+    "diff": 3,
+    "pct": 150.0
+   },
+   "low": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 12,
+    "prev": 4,
+    "diff": 8,
+    "pct": 200.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 7,
+    "prev": 2,
+    "diff": 5,
+    "pct": 250.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 5,
+    "prev": 2,
+    "diff": 3,
+    "pct": 150.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 12,
+    "prev": 4,
+    "diff": 8,
+    "pct": 200.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2017-06",
+   "claims": 0
+  },
+  {
+   "period": "2017-07",
+   "claims": 65
+  },
+  {
+   "period": "2017-08",
+   "claims": 9
+  },
+  {
+   "period": "2017-09",
+   "claims": 4
+  },
+  {
+   "period": "2017-10",
+   "claims": 1
+  },
+  {
+   "period": "2017-11",
+   "claims": 0
+  },
+  {
+   "period": "2017-12",
+   "claims": 7
+  },
+  {
+   "period": "2018-01",
+   "claims": 12
+  },
+  {
+   "period": "2018-02",
+   "claims": 4
+  },
+  {
+   "period": "2018-03",
+   "claims": 22
+  },
+  {
+   "period": "2018-04",
+   "claims": 4
+  },
+  {
+   "period": "2018-05",
+   "claims": 12
+  }
+ ],
+ "narrative": null
+}

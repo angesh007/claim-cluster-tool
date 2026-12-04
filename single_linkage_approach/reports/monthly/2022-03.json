@@ -1,0 +1,279 @@
+{
+ "type": "monthly",
+ "period": "2022-03",
+ "previous_period": "2022-02",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 13,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 13,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.38,
+   "max": 8
+  },
+  "severity": {
+   "low": 4,
+   "medium": 3,
+   "high": 4,
+   "severe": 2
+  },
+  "source_types": {
+   "Academia": 13
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 4
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 4
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 9,
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Dehumanization or Hate Speech": 3,
+   "Misrepresentation of RSS": 2
+  },
+  "themes": {
+   "unclustered": 13
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Islamophobia Studies in India- Problems and Prospects",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 13,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.67,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 13,
+    "prev": 3,
+    "diff": 10,
+    "pct": 333.3
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 13,
+    "prev": 1,
+    "diff": 12,
+    "pct": 1200.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.38,
+   "prev": 6.67,
+   "diff": -1.29,
+   "pct": -19.3
+  },
+  "severity": {
+   "high": {
+    "cur": 4,
+    "prev": 1,
+    "diff": 3,
+    "pct": 300.0
+   },
+   "low": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 13,
+    "prev": 0,
+    "diff": 13,
+    "pct": null
+   },
+   "Media": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 9,
+    "prev": 2,
+    "diff": 7,
+    "pct": 350.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 3,
+    "diff": -1,
+    "pct": -33.3
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 13,
+    "prev": 1,
+    "diff": 12,
+    "pct": 1200.0
+   },
+   "islamist-comparison": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "islamist-comparison",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2021-04",
+   "claims": 11
+  },
+  {
+   "period": "2021-05",
+   "claims": 0
+  },
+  {
+   "period": "2021-06",
+   "claims": 21
+  },
+  {
+   "period": "2021-07",
+   "claims": 53
+  },
+  {
+   "period": "2021-08",
+   "claims": 4
+  },
+  {
+   "period": "2021-09",
+   "claims": 31
+  },
+  {
+   "period": "2021-10",
+   "claims": 21
+  },
+  {
+   "period": "2021-11",
+   "claims": 0
+  },
+  {
+   "period": "2021-12",
+   "claims": 14
+  },
+  {
+   "period": "2022-01",
+   "claims": 5
+  },
+  {
+   "period": "2022-02",
+   "claims": 3
+  },
+  {
+   "period": "2022-03",
+   "claims": 13
+  }
+ ],
+ "narrative": null
+}

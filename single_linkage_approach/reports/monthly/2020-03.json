@@ -1,0 +1,289 @@
+{
+ "type": "monthly",
+ "period": "2020-03",
+ "previous_period": "2020-02",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 11,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 11,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.55,
+   "max": 7
+  },
+  "severity": {
+   "low": 2,
+   "medium": 3,
+   "high": 6,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 11
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "C21 Collective Guilt and Punishment",
+    "n": 1
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "C31 Attribution of All Societal Ills",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 5,
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Misrepresentation of RSS": 3,
+   "Dehumanization or Hate Speech": 1,
+   "Justification of Harm/Discrimination": 1,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 11
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "In Backing Kapil Mishra, RSS Shows Riot Hand",
+    "url": "https://m.thewire.in/article/media/kapil-mishra-rss-interview-delhi-riots",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 9.5
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.67,
+   "max": 5
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 11,
+    "prev": 3,
+    "diff": 8,
+    "pct": 266.7
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 11,
+    "prev": 3,
+    "diff": 8,
+    "pct": 266.7
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.55,
+   "prev": 4.67,
+   "diff": 0.88,
+   "pct": 18.8
+  },
+  "severity": {
+   "high": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   },
+   "low": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 11,
+    "prev": 3,
+    "diff": 8,
+    "pct": 266.7
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 2,
+    "diff": 3,
+    "pct": 150.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 1,
+    "diff": 3,
+    "pct": 300.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 11,
+    "prev": 3,
+    "diff": 8,
+    "pct": 266.7
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2019-04",
+   "claims": 16
+  },
+  {
+   "period": "2019-05",
+   "claims": 20
+  },
+  {
+   "period": "2019-06",
+   "claims": 32
+  },
+  {
+   "period": "2019-07",
+   "claims": 41
+  },
+  {
+   "period": "2019-08",
+   "claims": 111
+  },
+  {
+   "period": "2019-09",
+   "claims": 13
+  },
+  {
+   "period": "2019-10",
+   "claims": 13
+  },
+  {
+   "period": "2019-11",
+   "claims": 0
+  },
+  {
+   "period": "2019-12",
+   "claims": 15
+  },
+  {
+   "period": "2020-01",
+   "claims": 55
+  },
+  {
+   "period": "2020-02",
+   "claims": 3
+  },
+  {
+   "period": "2020-03",
+   "claims": 11
+  }
+ ],
+ "narrative": null
+}

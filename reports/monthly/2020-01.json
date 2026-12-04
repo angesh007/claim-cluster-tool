@@ -1,0 +1,500 @@
+{
+ "type": "monthly",
+ "period": "2020-01",
+ "previous_period": "2019-12",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 55,
+   "documents": 5,
+   "clusters": 9,
+   "unclustered_claims": 38,
+   "red_flags": 2,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.25,
+   "max": 8
+  },
+  "severity": {
+   "low": 19,
+   "medium": 13,
+   "high": 18,
+   "severe": 5
+  },
+  "source_types": {
+   "Media": 55
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 9
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 7
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 6
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 4
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 4
+   },
+   {
+    "method": "A29 Catastrophizing and Alarmism",
+    "n": 3
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 3
+   },
+   {
+    "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+    "n": 2
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 2
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 28,
+   "Dehumanization or Hate Speech": 17,
+   "Misrepresentation of RSS": 16,
+   "Blaming RSS for Societal Problems": 6,
+   "Fear-Mongering (\"hindutva\")": 6,
+   "Justification of Harm/Discrimination": 2
+  },
+  "themes": {
+   "unclustered": 38,
+   "media-trolls": 7,
+   "golwalkar-savarkar": 2,
+   "nazi-fascist-comparison": 2,
+   "cow-protection": 2,
+   "vigilantes-militias": 2,
+   "extremist-label": 2,
+   "hindu-rashtra": 2,
+   "institutions-capture": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00066",
+    "name": "RSS troll regiment",
+    "n": 3,
+    "avg_score": 3.0
+   },
+   {
+    "id": "C00286",
+    "name": "Savarkar urged rape of minority women",
+    "n": 2,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00244",
+    "name": "Jobless youths join Bajrang Dal",
+    "n": 2,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00200",
+    "name": "Hindu nationalism unchanged in 100 years",
+    "n": 2,
+    "avg_score": 4.5
+   },
+   {
+    "id": "C00089",
+    "name": "Hindu Rashtra with unequal Indians",
+    "n": 2,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00122",
+    "name": "Big business, holograms and troll armies",
+    "n": 2,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00263",
+    "name": "Media owners can't antagonise government",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00185",
+    "name": "RSS inspired by fascism",
+    "n": 1,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "'India Has The Longest Running Fascist Movement in the ...",
+    "url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+    "source_type": "Media",
+    "claims": 25,
+    "doc_score": 10.0
+   },
+   {
+    "title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+    "url": "",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 8.25
+   },
+   {
+    "title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+    "url": "",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 8.25
+   },
+   {
+    "title": "Congress Sevadal in MP Stirs Row With Explosive Claim ...",
+    "url": "https://www.news18.com/news/india/veer-savarkar-and-nathuram-godse-had-a-homosexual-relationship-congress-sevadal-in-mp-stokes-controversy-2443629.html",
+    "source_type": "Media",
+    "claims": 7,
+    "doc_score": 9.5
+   },
+   {
+    "title": "RSS trolls would've reacted differently if Davinder Singh ...",
+    "url": "https://www.firstpost.com/politics/rss-trolls-wouldve-reacted-differently-if-davinder-singh-was-a-khan-says-congress-adhir-ranjan-chowdhury-demands-fresh-look-into-pulwama-incident-7904411.html",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 3.5
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 15,
+   "documents": 4,
+   "clusters": 1,
+   "unclustered_claims": 14,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.47,
+   "max": 7
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 55,
+    "prev": 15,
+    "diff": 40,
+    "pct": 266.7
+   },
+   "documents": {
+    "cur": 5,
+    "prev": 4,
+    "diff": 1,
+    "pct": 25.0
+   },
+   "clusters": {
+    "cur": 9,
+    "prev": 1,
+    "diff": 8,
+    "pct": 800.0
+   },
+   "unclustered_claims": {
+    "cur": 38,
+    "prev": 14,
+    "diff": 24,
+    "pct": 171.4
+   },
+   "red_flags": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.25,
+   "prev": 5.47,
+   "diff": -0.22,
+   "pct": -4.0
+  },
+  "severity": {
+   "low": {
+    "cur": 19,
+    "prev": 2,
+    "diff": 17,
+    "pct": 850.0
+   },
+   "high": {
+    "cur": 18,
+    "prev": 7,
+    "diff": 11,
+    "pct": 157.1
+   },
+   "medium": {
+    "cur": 13,
+    "prev": 6,
+    "diff": 7,
+    "pct": 116.7
+   },
+   "severe": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 55,
+    "prev": 15,
+    "diff": 40,
+    "pct": 266.7
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 28,
+    "prev": 10,
+    "diff": 18,
+    "pct": 180.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 17,
+    "prev": 0,
+    "diff": 17,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 16,
+    "prev": 6,
+    "diff": 10,
+    "pct": 166.7
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 6,
+    "prev": 2,
+    "diff": 4,
+    "pct": 200.0
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 38,
+    "prev": 14,
+    "diff": 24,
+    "pct": 171.4
+   },
+   "media-trolls": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "cow-protection": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "vigilantes-militias": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "citizenship-caa": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "majoritarianism-ethnic-democracy": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "media-trolls",
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   {
+    "theme": "vigilantes-militias",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "hindu-rashtra",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "citizenship-caa",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "majoritarianism-ethnic-democracy",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2019-02",
+   "claims": 2
+  },
+  {
+   "period": "2019-03",
+   "claims": 1
+  },
+  {
+   "period": "2019-04",
+   "claims": 16
+  },
+  {
+   "period": "2019-05",
+   "claims": 20
+  },
+  {
+   "period": "2019-06",
+   "claims": 32
+  },
+  {
+   "period": "2019-07",
+   "claims": 41
+  },
+  {
+   "period": "2019-08",
+   "claims": 111
+  },
+  {
+   "period": "2019-09",
+   "claims": 13
+  },
+  {
+   "period": "2019-10",
+   "claims": 13
+  },
+  {
+   "period": "2019-11",
+   "claims": 0
+  },
+  {
+   "period": "2019-12",
+   "claims": 15
+  },
+  {
+   "period": "2020-01",
+   "claims": 55
+  }
+ ],
+ "narrative": null
+}

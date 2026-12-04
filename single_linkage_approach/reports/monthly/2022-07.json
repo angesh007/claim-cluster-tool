@@ -1,0 +1,287 @@
+{
+ "type": "monthly",
+ "period": "2022-07",
+ "previous_period": "2022-06",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 12,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 12,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.92,
+   "max": 8
+  },
+  "severity": {
+   "low": 5,
+   "medium": 3,
+   "high": 3,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 12
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 12
+   }
+  ],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "A29 Catastrophizing and Alarmism",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Negative Stereotyping of RSS": 4,
+   "Misrepresentation of RSS": 3,
+   "Blaming RSS for Societal Problems": 2,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 12
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "RSS Working Hard to Wipe Out True Religions of India",
+    "url": "https://thewire.in/books/book-extract-rss-working-hard-to-wipe-out-true-religions-of-india",
+    "source_type": "Media",
+    "claims": 12,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 0,
+   "documents": 0,
+   "clusters": 0,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": null,
+   "max": null
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.92,
+   "prev": 0,
+   "diff": 4.92,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "high": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2021-08",
+   "claims": 4
+  },
+  {
+   "period": "2021-09",
+   "claims": 31
+  },
+  {
+   "period": "2021-10",
+   "claims": 21
+  },
+  {
+   "period": "2021-11",
+   "claims": 0
+  },
+  {
+   "period": "2021-12",
+   "claims": 14
+  },
+  {
+   "period": "2022-01",
+   "claims": 5
+  },
+  {
+   "period": "2022-02",
+   "claims": 3
+  },
+  {
+   "period": "2022-03",
+   "claims": 13
+  },
+  {
+   "period": "2022-04",
+   "claims": 23
+  },
+  {
+   "period": "2022-05",
+   "claims": 180
+  },
+  {
+   "period": "2022-06",
+   "claims": 0
+  },
+  {
+   "period": "2022-07",
+   "claims": 12
+  }
+ ],
+ "narrative": null
+}

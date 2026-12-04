@@ -1,0 +1,336 @@
+{
+ "type": "monthly",
+ "period": "2021-10",
+ "previous_period": "2021-09",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 21,
+   "documents": 2,
+   "clusters": 0,
+   "unclustered_claims": 21,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.86,
+   "max": 7
+  },
+  "severity": {
+   "low": 8,
+   "medium": 7,
+   "high": 6,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 21
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 4
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 4
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 3
+   },
+   {
+    "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+    "n": 2
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "C18 Denial of Phobia's Existence as a Phobic Act",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "B8 Misappropriation of Symbols and Practices",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 10,
+   "Misrepresentation of RSS": 7,
+   "Fear-Mongering (\"hindutva\")": 5,
+   "Dehumanization or Hate Speech": 5
+  },
+  "themes": {
+   "unclustered": 21
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+    "url": "",
+    "source_type": "Media",
+    "claims": 20,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Explained: Haryana lifts decades-old ban on govt ...",
+    "url": "https://indianexpress.com/article/explained/haryana-lifts-ban-on-govt-employees-joining-rss-7568181/",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 3.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 31,
+   "documents": 7,
+   "clusters": 3,
+   "unclustered_claims": 28,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.32,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 21,
+    "prev": 31,
+    "diff": -10,
+    "pct": -32.3
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 7,
+    "diff": -5,
+    "pct": -71.4
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 21,
+    "prev": 28,
+    "diff": -7,
+    "pct": -25.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.86,
+   "prev": 5.32,
+   "diff": -0.46,
+   "pct": -8.6
+  },
+  "severity": {
+   "low": {
+    "cur": 8,
+    "prev": 7,
+    "diff": 1,
+    "pct": 14.3
+   },
+   "medium": {
+    "cur": 7,
+    "prev": 12,
+    "diff": -5,
+    "pct": -41.7
+   },
+   "high": {
+    "cur": 6,
+    "prev": 11,
+    "diff": -5,
+    "pct": -45.5
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 21,
+    "prev": 24,
+    "diff": -3,
+    "pct": -12.5
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 10,
+    "prev": 11,
+    "diff": -1,
+    "pct": -9.1
+   },
+   "Misrepresentation of RSS": {
+    "cur": 7,
+    "prev": 12,
+    "diff": -5,
+    "pct": -41.7
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 5,
+    "prev": 3,
+    "diff": 2,
+    "pct": 66.7
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 5,
+    "prev": 6,
+    "diff": -1,
+    "pct": -16.7
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 21,
+    "prev": 28,
+    "diff": -7,
+    "pct": -25.0
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "extremist-label": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "gandhi-assassination": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2020-11",
+   "claims": 3
+  },
+  {
+   "period": "2020-12",
+   "claims": 0
+  },
+  {
+   "period": "2021-01",
+   "claims": 1
+  },
+  {
+   "period": "2021-02",
+   "claims": 19
+  },
+  {
+   "period": "2021-03",
+   "claims": 0
+  },
+  {
+   "period": "2021-04",
+   "claims": 11
+  },
+  {
+   "period": "2021-05",
+   "claims": 0
+  },
+  {
+   "period": "2021-06",
+   "claims": 21
+  },
+  {
+   "period": "2021-07",
+   "claims": 53
+  },
+  {
+   "period": "2021-08",
+   "claims": 4
+  },
+  {
+   "period": "2021-09",
+   "claims": 31
+  },
+  {
+   "period": "2021-10",
+   "claims": 21
+  }
+ ],
+ "narrative": null
+}

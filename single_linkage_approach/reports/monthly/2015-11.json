@@ -1,0 +1,243 @@
+{
+ "type": "monthly",
+ "period": "2015-11",
+ "previous_period": "2015-10",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:48",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 4
+  },
+  "severity": {
+   "low": 1,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "extremist-label": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00002",
+    "name": "RSS is extremist / militant",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "thewire.in-How Tamashas Like Wembley are Part of Modis Strategy for the Next Election",
+    "url": "",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 4.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 0,
+   "documents": 0,
+   "clusters": 0,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": null,
+   "max": null
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.0,
+   "prev": 0,
+   "diff": 4.0,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "extremist-label": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "extremist-label",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2014-12",
+   "claims": 0
+  },
+  {
+   "period": "2015-01",
+   "claims": 0
+  },
+  {
+   "period": "2015-02",
+   "claims": 0
+  },
+  {
+   "period": "2015-03",
+   "claims": 0
+  },
+  {
+   "period": "2015-04",
+   "claims": 0
+  },
+  {
+   "period": "2015-05",
+   "claims": 0
+  },
+  {
+   "period": "2015-06",
+   "claims": 0
+  },
+  {
+   "period": "2015-07",
+   "claims": 0
+  },
+  {
+   "period": "2015-08",
+   "claims": 0
+  },
+  {
+   "period": "2015-09",
+   "claims": 0
+  },
+  {
+   "period": "2015-10",
+   "claims": 0
+  },
+  {
+   "period": "2015-11",
+   "claims": 1
+  }
+ ],
+ "narrative": {
+  "skipped": "fewer than 3 dated claims"
+ }
+}

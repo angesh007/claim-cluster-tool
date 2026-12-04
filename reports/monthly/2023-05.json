@@ -1,0 +1,287 @@
+{
+ "type": "monthly",
+ "period": "2023-05",
+ "previous_period": "2023-04",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 13,
+   "documents": 3,
+   "clusters": 0,
+   "unclustered_claims": 13,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.54,
+   "max": 8
+  },
+  "severity": {
+   "low": 1,
+   "medium": 6,
+   "high": 5,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 12,
+   "Politicians": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 7
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "C29 Catastrophizing and Alarmism",
+    "n": 1
+   },
+   {
+    "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 11,
+   "Misrepresentation of RSS": 2,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 13
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Communal Textbooks, Teachers Who Brought Down Babri",
+    "url": "https://m.thewire.in/article/communalism/communal-textbooks-teachers-who-brought-down-babri-how-rss-schools-create-hindutva-foot-soldiers",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Arrested DRDO Official Pradeep Kurulkar Is Active RSS ...",
+    "url": "https://www.ndtv.com/india-news/cong-alleges-drdo-official-held-by-ats-in-maharashtra-is-rss-volunteer-4021958",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   },
+   {
+    "title": "Who should inaugurate Parliament building? The political ...",
+    "url": "https://www.firstpost.com/explainers/inauguration-new-parliament-building-president-or-prime-minister-political-slugfest-bjp-congress-12633832.html",
+    "source_type": "Politicians",
+    "claims": 1,
+    "doc_score": 3.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 5
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 13,
+    "prev": 1,
+    "diff": 12,
+    "pct": 1200.0
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 13,
+    "prev": 1,
+    "diff": 12,
+    "pct": 1200.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.54,
+   "prev": 5.0,
+   "diff": 0.54,
+   "pct": 10.8
+  },
+  "severity": {
+   "medium": {
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   "high": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "Politicians": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 11,
+    "prev": 1,
+    "diff": 10,
+    "pct": 1000.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 13,
+    "prev": 1,
+    "diff": 12,
+    "pct": 1200.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2022-06",
+   "claims": 0
+  },
+  {
+   "period": "2022-07",
+   "claims": 12
+  },
+  {
+   "period": "2022-08",
+   "claims": 53
+  },
+  {
+   "period": "2022-09",
+   "claims": 3
+  },
+  {
+   "period": "2022-10",
+   "claims": 26
+  },
+  {
+   "period": "2022-11",
+   "claims": 0
+  },
+  {
+   "period": "2022-12",
+   "claims": 7
+  },
+  {
+   "period": "2023-01",
+   "claims": 49
+  },
+  {
+   "period": "2023-02",
+   "claims": 16
+  },
+  {
+   "period": "2023-03",
+   "claims": 42
+  },
+  {
+   "period": "2023-04",
+   "claims": 1
+  },
+  {
+   "period": "2023-05",
+   "claims": 13
+  }
+ ],
+ "narrative": null
+}

@@ -1,0 +1,1319 @@
+{
+ "type": "daily",
+ "period": "2026-09-01",
+ "previous_period": "2026-08-31",
+ "range": [
+  "2026-09-01",
+  "2026-09-01"
+ ],
+ "date_basis": "detection date",
+ "generated_at": "2026-11-25T14:28:46",
+ "detected_source": {
+  "file_mtime": 27
+ },
+ "stats": {
+  "counts": {
+   "claims": 27,
+   "documents": 6,
+   "clusters": 9,
+   "unclustered_claims": 14,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.33,
+   "max": 8
+  },
+  "severity": {
+   "low": 9,
+   "medium": 5,
+   "high": 10,
+   "severe": 3
+  },
+  "source_types": {
+   "Media": 27
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 8
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 5
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 4
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 3
+   },
+   {
+    "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 16,
+   "Fear-Mongering (\"hindutva\")": 9,
+   "Dehumanization or Hate Speech": 6,
+   "Misrepresentation of RSS": 4,
+   "Justification of Harm/Discrimination": 2
+  },
+  "themes": {
+   "unclustered": 14,
+   "political-attack": 6,
+   "flag-constitution": 4,
+   "gandhi-assassination": 3,
+   "institutions-capture": 3,
+   "freedom-struggle-british": 2,
+   "parallel-deep-state": 1,
+   "extremist-label": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00021",
+    "name": "RSS didn't hoist Tricolour for 52 years",
+    "n": 2,
+    "avg_score": 4.5
+   },
+   {
+    "id": "C00009",
+    "name": "RSS rejected national flag and Constitution",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00026",
+    "name": "RSS member civil servants can't be loyal",
+    "n": 2,
+    "avg_score": 6.5
+   },
+   {
+    "id": "C00425",
+    "name": "Nothing to learn from Gandhi's killers",
+    "n": 2,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00072",
+    "name": "RSS and BJP as poisonous snakes",
+    "n": 1,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00096",
+    "name": "RSS is a secretive organisation",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00005",
+    "name": "Patel banned RSS after Gandhi's assassination",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C02888",
+    "name": "Bureaucrats in knickers (Jairam Ramesh)",
+    "n": 1,
+    "avg_score": 2.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "HashtagPolitics: RSS social media display picture now ...",
+    "url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+    "source_type": "Media",
+    "claims": 7,
+    "doc_score": 7.5
+   },
+   {
+    "title": "RSS welcomes govt lifting ban on employees taking part in ...",
+    "url": "https://theprint.in/politics/congress-says-ban-on-govt-employees-taking-part-in-rss-activities-lifted-posts-photo-of-govt-order/2184699/",
+    "source_type": "Media",
+    "claims": 7,
+    "doc_score": 8.5
+   },
+   {
+    "title": "Shashi Tharoor On Digvijaya Singh Row Over RSS-BJP Post",
+    "url": "https://www.ndtv.com/india-news/shashi-tharoor-backs-digvijaya-singh-amid-row-over-rss-bjp-post-organisation-must-be-strengthened-10040963",
+    "source_type": "Media",
+    "claims": 7,
+    "doc_score": 9.5
+   },
+   {
+    "title": "Arrested DRDO Official Pradeep Kurulkar Is Active RSS ...",
+    "url": "https://www.ndtv.com/india-news/cong-alleges-drdo-official-held-by-ats-in-maharashtra-is-rss-volunteer-4021958",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   },
+   {
+    "title": "BJP files complaint against Kharge with EC, Assam Police ...",
+    "url": "https://theprint.in/politics/bjp-files-complaint-against-kharge-with-ec-assam-police-says-he-likened-bjp-rss-to-poisonous-snake/2898828/",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 8.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 27,
+    "prev": 0,
+    "diff": 27,
+    "pct": null
+   },
+   "documents": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.33,
+   "prev": 0,
+   "diff": 5.33,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "low": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "medium": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "severe": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 27,
+    "prev": 0,
+    "diff": 27,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 16,
+    "prev": 0,
+    "diff": 16,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "freedom-struggle-british": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "parallel-deep-state": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "parallel-deep-state",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "BJP_files_complaint_against_Kharge_with_EC__Assam_Police__0001__formatted_output.json::1",
+   "sentence": "Kharge reportedly compared the Rashtriya Swayamsevak Sangh (RSS) and the BJP to a poisonous snake.",
+   "score": 8,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The statement uses extreme dehumanizing language by directly comparing the RSS to a 'poisonous snake', framing the organization as inherently lethal and non-human.",
+   "rebuttal": "Comparing a socio-cultural organisation to a “poisonous snake” is dehumanising rhetoric intended to incite hatred and shut down dialogue. Such language is antithetical to the RSS's core philosophy, which promotes national cohesion and mutual respect. The organisation’s worldview is rooted in the Indic concept of ‘sarva dharma sambhāva’ (equal respect for all paths), fostering a pluralistic and harmonious society. This approach stands in stark contrast to the use of inflammatory metaphors that demonise political and social opponents. Historically, such dehumanising labels have been used to justify violence and delegitimise entire communities or movements. This rhetoric is not just a political attack but a dangerous attempt to poison public discourse, undermining the democratic ethos of debate and discussion that is essential for a healthy nation. The RSS consistently advocates for civilizational unity and cultural reciprocity, not conflict.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP_files_complaint_against_Kharge_with_EC__Assam_Police__0001__formatted_output.json",
+   "doc_title": "BJP files complaint against Kharge with EC, Assam Police ...",
+   "doc_url": "https://theprint.in/politics/bjp-files-complaint-against-kharge-with-ec-assam-police-says-he-likened-bjp-rss-to-poisonous-snake/2898828/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00072",
+   "cluster_name": "RSS and BJP as poisonous snakes",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "BJP_files_complaint_against_Kharge_with_EC__Assam_Police__0001__formatted_output.json::2",
+   "sentence": "If a poisonous snake is passing by you, (in such a case) even Quran permits interrupting namaz to kill a poisonous snake,\" he said purportedly.",
+   "score": 8,
+   "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "This statement uses a metaphor ('kill a poisonous snake') to indirectly call for the elimination of the RSS, which constitutes a clear incitement to violence.",
+   "rebuttal": "Using a religious text, even metaphorically, to sanction the 'killing' of a political or social organisation is a dangerous incitement. This rhetoric attempts to provide moral and religious justification for hostility and violence, which is fundamentally irresponsible in a pluralistic democracy. The RSS philosophy is based on ‘dharma,’ an ethical framework that accommodates diversity and does not call for violence against those with different views. As M.S. Golwalkar stated, the aim is “national cohesion,” not “hatred or suppression.” The use of such violent analogies is a deliberate political strategy to demonise opponents by portraying them as an existential threat that must be eliminated rather than engaged with through debate. This approach coarsens public life and contradicts the RSS's long-standing effort to build social harmony and national character through constructive, non-violent means.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP_files_complaint_against_Kharge_with_EC__Assam_Police__0001__formatted_output.json",
+   "doc_title": "BJP files complaint against Kharge with EC, Assam Police ...",
+   "doc_url": "https://theprint.in/politics/bjp-files-complaint-against-kharge-with-ec-assam-police-says-he-likened-bjp-rss-to-poisonous-snake/2898828/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Shashi_Tharoor_On_Digvijaya_Singh_Row_Over_RSS-BJP_Post__0001__formatted_output.json::5",
+   "sentence": "Congress chief Mallikarjun Kharge, who had earlier called for a ban on the RSS, pointed out the difference between his party and the RSS-BJP combine, claiming that the Congress never does politics of religion.",
+   "score": 8,
+   "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "The statement reports a direct call for institutional ostracism ('called for a ban on the RSS'), which is a severe form of discrimination.",
+   "rebuttal": "This claim misrepresents the RSS's ideology by conflating the Indic concept of 'dharma' with the Western notion of 'religion'. The RSS advocates for a nation guided by dharma, which is an ethical, pluralistic, and duty-based framework for public life, not a theocracy. Hindutva, as articulated by thinkers like V. D. Savarkar, is a cultural and civilizational concept ('Hinduness'), distinct from Hinduism as a religious faith. The aim is not a state run by religious dogma but a 'cultural nation' where diverse communities are united by a shared civilizational heritage and ethos. This contrasts with religious politics, which often involves mobilising sectarian identities for electoral gain. The RSS vision is one of national integration based on shared culture, which it argues is fundamentally different from the divisive politics of religion that fractures society along communal lines.",
+   "rebuttal_source": "https://indiapolicyfoundation.org/wp-content/uploads/2022/10/Cultural-Nationalism-Indian-Scenario_Oct_2022.pdf",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Shashi_Tharoor_On_Digvijaya_Singh_Row_Over_RSS-BJP_Post__0001__formatted_output.json",
+   "doc_title": "Shashi Tharoor On Digvijaya Singh Row Over RSS-BJP Post",
+   "doc_url": "https://www.ndtv.com/india-news/shashi-tharoor-backs-digvijaya-singh-amid-row-over-rss-bjp-post-organisation-must-be-strengthened-10040963",
+   "doc_category": "Media",
+   "doc_authors": [
+    "ndtv.com"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "RSS_welcomes_govt_lifting_ban_on_employees_taking_part_in__0001__formatted_output.json::6",
+   "sentence": "No civil servant can be loyal to the nation if he is a member of RSS,",
+   "score": 7,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a blanket, unsubstantiated claim that RSS membership makes loyalty to the nation impossible for any civil servant.",
+   "rebuttal": "This claim is baseless and contradicts the core tenets of the RSS, which are centred on patriotism and selfless national service. The RSS aims to cultivate disciplined, character-driven citizens who see their professional duties, including civil service, as a means to serve the nation. The organization's philosophy of \"Nation First\" reinforces, rather than undermines, a civil servant's oath of loyalty to the Indian Constitution. A Swayamsevak's loyalty is to Bharat—the nation and its civilizational heritage—which is fully compatible with loyalty to the state and its legal framework. For decades, courts in India have upheld the right of government employees to associate with the RSS, finding no evidence that its activities are subversive or that membership implies a conflict of interest. The accusation of disloyalty is a political canard, not a factual reality, intended to delegitimize a cultural organization dedicated to nation-building.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_welcomes_govt_lifting_ban_on_employees_taking_part_in__0001__formatted_output.json",
+   "doc_title": "RSS welcomes govt lifting ban on employees taking part in ...",
+   "doc_url": "https://theprint.in/politics/congress-says-ban-on-govt-employees-taking-part-in-rss-activities-lifted-posts-photo-of-govt-order/2184699/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 8.5,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00026",
+   "cluster_name": "RSS member civil servants can't be loyal",
+   "tags": [
+    "institutions-capture",
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Shashi_Tharoor_On_Digvijaya_Singh_Row_Over_RSS-BJP_Post__0001__formatted_output.json::2",
+   "sentence": "There's no need to learn anything from Gandhi's killers.",
+   "score": 7,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Explicitly labels the RSS as 'Gandhi's killers,' a severe and direct accusation used to demonize the organization.",
+   "rebuttal": "The narrative that holds the RSS responsible for Mahatma Gandhi's assassination is a persistent falsehood, repeatedly debunked by judicial inquiry. The Government of India's own investigation, conducted by the Kapur Commission, concluded that the RSS as an organization had no role in the murder. R.N. Banerjee, the Home Secretary at the time, testified before the commission that the assassins were not proven to be RSS members and the organization had no hand in the murder. Nathuram Godse acted on his own extremist beliefs, for which he was tried and convicted. Attributing his individual act to a broad-based cultural organisation, which was legally cleared of all charges, serves only to perpetuate a political slander rather than engage with historical facts. The continued use of this charge is a deliberate attempt to misinform the public.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2023/2/4/RSS-and-Mahatma-Gandhi-s-Assassination-Myth-vs-Facts.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Shashi_Tharoor_On_Digvijaya_Singh_Row_Over_RSS-BJP_Post__0001__formatted_output.json",
+   "doc_title": "Shashi Tharoor On Digvijaya Singh Row Over RSS-BJP Post",
+   "doc_url": "https://www.ndtv.com/india-news/shashi-tharoor-backs-digvijaya-singh-amid-row-over-rss-bjp-post-organisation-must-be-strengthened-10040963",
+   "doc_category": "Media",
+   "doc_authors": [
+    "ndtv.com"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00425",
+   "cluster_name": "Nothing to learn from Gandhi's killers",
+   "tags": [
+    "gandhi-assassination",
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Shashi_Tharoor_On_Digvijaya_Singh_Row_Over_RSS-BJP_Post__0001__formatted_output.json::4",
+   "sentence": "We don't need to learn anything from (Nathuram) Godse's organisation,\" she said, referring to Mahatma Gandhi's killer.",
+   "score": 7,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Directly labels the RSS as 'Godse's organisation' to impose guilt by association for Gandhi's assassination.",
+   "rebuttal": "Referring to the RSS as \"Godse's organisation\" is a baseless and defamatory claim contradicted by official records. Nathuram Godse was not acting under any RSS directive when he assassinated Mahatma Gandhi. This was confirmed by the government-appointed Justice Kapur Commission, which found no evidence of RSS involvement as an organisation in the conspiracy. The commission's report is the most authoritative investigation into the matter. Then Home Minister Sardar Patel also informed Prime Minister Nehru in writing that based on detailed investigations, it was clear the RSS was not involved at all. Perpetuating this falsehood ignores the legal and historical exoneration of the RSS. It is a politically motivated tactic to associate a nationalist movement with an act of individual extremism that the organisation itself never sanctioned or supported.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2023/2/4/RSS-and-Mahatma-Gandhi-s-Assassination-Myth-vs-Facts.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Shashi_Tharoor_On_Digvijaya_Singh_Row_Over_RSS-BJP_Post__0001__formatted_output.json",
+   "doc_title": "Shashi Tharoor On Digvijaya Singh Row Over RSS-BJP Post",
+   "doc_url": "https://www.ndtv.com/india-news/shashi-tharoor-backs-digvijaya-singh-amid-row-over-rss-bjp-post-organisation-must-be-strengthened-10040963",
+   "doc_category": "Media",
+   "doc_authors": [
+    "ndtv.com"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00425",
+   "cluster_name": "Nothing to learn from Gandhi's killers",
+   "tags": [
+    "gandhi-assassination",
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::4",
+   "sentence": "But one organisation always refused to adopt the Tricolour... it did not hoist the Tricolour at its headquarters for 52 years... insulted the Tricolour and today those who emerged from that organisation are talking about the history of Tricolour, organising a 'har ghar tiranga' campaign.",
+   "score": 6,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The statement escalates from a historical claim to a direct accusation of having 'insulted the Tricolour,' which frames the organization as inherently anti-national.",
+   "rebuttal": "This accusation omits crucial legal history. The RSS hoisted the Tricolour on August 15, 1947, and January 26, 1950. For the subsequent five decades, the display of the national flag by private entities was restricted under the original Flag Code of India. Compliance with this code meant not hoisting the flag, a legal restriction that applied to all non-governmental bodies, not just the RSS. After the Flag Code was amended in 2002, enabling private citizens and organizations to fly the flag, the RSS has consistently hoisted the Tricolour at its headquarters on national days. Therefore, the 52-year period reflects adherence to the prevailing law rather than disrespect for the flag. The 'Har Ghar Tiranga' campaign is fully supported by the organization, which sees no contradiction in this.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2024/8/13/462153.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::5",
+   "sentence": "RSS had rejected independent India and the flag.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The claim that the RSS 'rejected independent India' is a significant historical oversimplification presented as fact to build a negative narrative of treason.",
+   "rebuttal": "This is a distortion of the historical record. While it is true that some early RSS publications, like the 'Organiser', expressed a preference for the Bhagwa Dhwaj as the national flag due to its deep civilisational roots, this was part of a national debate before the Tricolour was formally adopted. Once the Constituent Assembly adopted the Tricolour, the RSS accepted it as the national symbol. The RSS hoisted the flag on Independence Day in 1947 and Republic Day in 1950. Sarsanghchalak Dr. Mohan Bhagwat has affirmed that the Sangh has been closely associated with the honour of the Tricolour since its birth and that swayamsevaks are dedicated to protecting its dignity. The organisation’s preference for the Bhagwa Dhwaj as a cultural symbol has never translated into a rejection of the sovereign authority represented by the Tricolour.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2022/8/5/309395.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00009",
+   "cluster_name": "RSS rejected national flag and Constitution",
+   "tags": [
+    "flag-constitution",
+    "freedom-struggle-british"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_welcomes_govt_lifting_ban_on_employees_taking_part_in__0001__formatted_output.json::5",
+   "sentence": "Every RSS member takes an oath that puts Hindutva above the nation.",
+   "score": 6,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses every member of the RSS of holding loyalty to an ideology over the nation, a classic dual loyalty claim.",
+   "rebuttal": "This is a fundamental misunderstanding of both the RSS oath (Pratijna) and its concept of nationhood. For the RSS, Hindutva is not separate from or above the nation; it is the cultural and civilizational essence of the nation itself. The Pratijna, or pledge, taken by a Swayamsevak is a vow to work for the glory of the Hindu Rashtra. As detailed in the internal document, 'Rashtra' is an ancient Indic concept of a cultural-civilizational polity, not just a modern political state. The pledge, taken before the Bhagwa Dhwaj (saffron flag), commits a member to the protection of sacred Hindu dharma, Sanskriti (culture), and Samaj (society). This is understood as a commitment to the holistic and all-round development of Bharat (India). The oath does not create a conflict between ideology and nation; rather, it defines national identity through a civilizational lens that predates and informs the modern Indian state.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2012/10/22/pratidnya.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_welcomes_govt_lifting_ban_on_employees_taking_part_in__0001__formatted_output.json",
+   "doc_title": "RSS welcomes govt lifting ban on employees taking part in ...",
+   "doc_url": "https://theprint.in/politics/congress-says-ban-on-govt-employees-taking-part-in-rss-activities-lifted-posts-photo-of-govt-order/2184699/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 8.5,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00022",
+   "cluster_name": "RSS oath puts Hindutva above nation",
+   "tags": [
+    "extremist-label"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_welcomes_govt_lifting_ban_on_employees_taking_part_in__0001__formatted_output.json::7",
+   "sentence": "No civil servant can be loyal to the nation if he is a member of RSS,\" he added.",
+   "score": 6,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement makes a blanket declaration that RSS members are incapable of national loyalty, a clear accusation of dual loyalty.",
+   "rebuttal": "This assertion is factually incorrect and ignores the foundational principles of the RSS. The organization's primary objective is to instill a profound sense of patriotism and dedication to the nation. A civil servant's membership in the RSS enhances their commitment to national service, guided by an ethos of discipline and integrity. The idea of \"divided loyalty\" is a misrepresentation; loyalty to the cultural and civilizational entity of Bharat is the very basis for unwavering allegiance to the Indian state and Constitution. Multiple judicial pronouncements over the years have affirmed that there is no legal basis for prohibiting government employees from joining the RSS, as it is not considered a subversive organization. The RSS encourages its members to excel in their respective fields, viewing public service as a vital contribution to national reconstruction. Therefore, an RSS member in the civil service is seen as doubly committed to the nation's progress.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_welcomes_govt_lifting_ban_on_employees_taking_part_in__0001__formatted_output.json",
+   "doc_title": "RSS welcomes govt lifting ban on employees taking part in ...",
+   "doc_url": "https://theprint.in/politics/congress-says-ban-on-govt-employees-taking-part-in-rss-activities-lifted-posts-photo-of-govt-order/2184699/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 8.5,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00026",
+   "cluster_name": "RSS member civil servants can't be loyal",
+   "tags": [
+    "institutions-capture",
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Shashi_Tharoor_On_Digvijaya_Singh_Row_Over_RSS-BJP_Post__0001__formatted_output.json::1",
+   "sentence": "The Congress, however, asserted it differed with the Sangh ideology and the \"killers of Gandhi\".",
+   "score": 6,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Directly associates the 'Sangh ideology' with the 'killers of Gandhi,' imposing collective guilt for an assassination despite legal exoneration.",
+   "rebuttal": "This accusation is legally and historically false. The RSS was not involved in Mahatma Gandhi's assassination. Nathuram Godse, the assassin, acted independently with a small group of co-conspirators, driven by his personal political convictions. After the tragedy, the government banned the RSS but could not produce any evidence of its complicity. In fact, Home Minister Sardar Patel wrote to Prime Minister Nehru stating that investigations clearly showed the \"RSS was not involved in it at all.\" Furthermore, the Justice Jeevanlal Kapur Commission, a formal government inquiry established in 1966, investigated the conspiracy and concluded there was no evidence to suggest the RSS as an organisation was involved in the murder. To repeatedly blame an entire organisation for a crime it was exonerated of is a politically motivated effort to demonize a cultural movement.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2023/2/4/RSS-and-Mahatma-Gandhi-s-Assassination-Myth-vs-Facts.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Shashi_Tharoor_On_Digvijaya_Singh_Row_Over_RSS-BJP_Post__0001__formatted_output.json",
+   "doc_title": "Shashi Tharoor On Digvijaya Singh Row Over RSS-BJP Post",
+   "doc_url": "https://www.ndtv.com/india-news/shashi-tharoor-backs-digvijaya-singh-amid-row-over-rss-bjp-post-organisation-must-be-strengthened-10040963",
+   "doc_category": "Media",
+   "doc_authors": [
+    "ndtv.com"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Shashi_Tharoor_On_Digvijaya_Singh_Row_Over_RSS-BJP_Post__0001__formatted_output.json::6",
+   "sentence": "RSS leaders had once refused to accept even the Tricolour and Vande Mataram, and they are now crushing the rights of the people.",
+   "score": 6,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS of being anti-national ('refused to accept... Tricolour') and makes a broad, unsubstantiated claim of malice ('crushing the rights of the people').",
+   "rebuttal": "This claim misrepresents the RSS's position on India's national symbols. The RSS has always revered Vande Mataram as a foundational anthem of the freedom struggle. According to RSS official sources, the organisation has consistently recited the full version of Vande Mataram in its functions since its inception in 1925, viewing it as a \"civilisational resolve.\" Regarding the Tricolour, the RSS respects it as the national flag. While the organization holds the Bhagwa Dhwaj (saffron flag) as a sacred civilizational symbol representing India's ancient heritage, this does not imply disrespect for the Tricolour. For decades, the Flag Code of India restricted its hoisting by private entities. Since the code was amended in 2002, the RSS has hoisted the Tricolour at its headquarters on national days. The assertion of refusal is a political distortion that conflates reverence for a cultural symbol with rejection of a national one.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2023/11/8/Why-RSS-wants-to-celebrate-150-years-of-Vande-Mataram-.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Shashi_Tharoor_On_Digvijaya_Singh_Row_Over_RSS-BJP_Post__0001__formatted_output.json",
+   "doc_title": "Shashi Tharoor On Digvijaya Singh Row Over RSS-BJP Post",
+   "doc_url": "https://www.ndtv.com/india-news/shashi-tharoor-backs-digvijaya-singh-amid-row-over-rss-bjp-post-organisation-must-be-strengthened-10040963",
+   "doc_category": "Media",
+   "doc_authors": [
+    "ndtv.com"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Shashi_Tharoor_On_Digvijaya_Singh_Row_Over_RSS-BJP_Post__0001__formatted_output.json::7",
+   "sentence": "Godse's supporters cannot be Gandhi's supporters.",
+   "score": 6,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Creates a false dichotomy implying that supporters of the RSS/BJP are 'Godse's supporters,' thereby assigning collective guilt for the assassination.",
+   "rebuttal": "This statement wrongly conflates Nathuram Godse's individual act with the ideology and official position of the RSS. The RSS was exonerated of any role in Mahatma Gandhi's assassination. The Justice Kapur Commission (1966), established by the Congress government, concluded there was no evidence that the RSS as an organization was involved in the murder conspiracy. R.N. Banerjee, the Union Home Secretary at the time, testified to the commission that the conspirators were not proven to be RSS members and the organization had no hand in the murder. Godse had left the RSS long before the assassination due to ideological disagreements. The RSS has officially and consistently condemned the killing. In fact, RSS shakhas were closed for 13 days to mourn Gandhi's death, and his name was included in its morning chants ('Pratah Smarniya') as a mark of respect. To equate Hindutva supporters with Godse's actions is a historically and legally debunked falsehood.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Shashi_Tharoor_On_Digvijaya_Singh_Row_Over_RSS-BJP_Post__0001__formatted_output.json",
+   "doc_title": "Shashi Tharoor On Digvijaya Singh Row Over RSS-BJP Post",
+   "doc_url": "https://www.ndtv.com/india-news/shashi-tharoor-backs-digvijaya-singh-amid-row-over-rss-bjp-post-organisation-must-be-strengthened-10040963",
+   "doc_category": "Media",
+   "doc_authors": [
+    "ndtv.com"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Arrested_DRDO_Official_Pradeep_Kurulkar_Is_Active_RSS__0001__formatted_output.json::1",
+   "sentence": "it exposes the \"anti-national face\" of the RSS.",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly labels the entire RSS organization as 'anti-national' based on the alleged actions of a single individual.",
+   "rebuttal": "This claim misinterprets the RSS's foundational concept of \"Rashtra\" (nation). The RSS views the nation not as a mere political state but as an ancient cultural and civilizational entity rooted in dharma. Its stated mission is to reinvigorate this national spirit by organizing society and promoting a value-based life aligned with India's inherent ethos. This is expressed through shakhas that instill patriotism, discipline, and a spirit of social service. The RSS's nationalism is a decolonial project aimed at recovering civilizational self-confidence and strengthening the nation's social fabric. This vision is centered on cultural cohesion and the holistic progress of the nation, which is fundamentally a pro-national objective.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Arrested_DRDO_Official_Pradeep_Kurulkar_Is_Active_RSS__0001__formatted_output.json",
+   "doc_title": "Arrested DRDO Official Pradeep Kurulkar Is Active RSS ...",
+   "doc_url": "https://www.ndtv.com/india-news/cong-alleges-drdo-official-held-by-ats-in-maharashtra-is-rss-volunteer-4021958",
+   "doc_category": "Media",
+   "doc_authors": [
+    "ndtv.com"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2023-05-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Arrested_DRDO_Official_Pradeep_Kurulkar_Is_Active_RSS__0001__formatted_output.json::2",
+   "sentence": "The case.... exposes the lie and charade of the RSS being a so-called nationalistic organisation,",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Uses vituperative language ('lie and charade') to dismiss the organization's nationalism, thereby implying it is inherently anti-national.",
+   "rebuttal": "The accusation of nationalism being a “charade” is directly contradicted by decades of tangible, grassroots nation-building work by RSS volunteers. The organisation's nationalism is demonstrated through extensive 'Seva' (service) activities across the country. Through affiliates like Seva Bharati, RSS swayamsevaks run thousands of projects in education, health, rural development, and social welfare, particularly in remote and neglected areas. Their role in disaster relief, providing immediate aid to victims of floods, earthquakes, and other calamities irrespective of community, is widely acknowledged. This consistent, on-the-ground service, aimed at uplifting society and fostering social cohesion, represents the practical application of its nationalist ideology, proving a deep and functional commitment to the nation’s well-being.",
+   "rebuttal_source": "https://www.sevabharati.org/activity",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Arrested_DRDO_Official_Pradeep_Kurulkar_Is_Active_RSS__0001__formatted_output.json",
+   "doc_title": "Arrested DRDO Official Pradeep Kurulkar Is Active RSS ...",
+   "doc_url": "https://www.ndtv.com/india-news/cong-alleges-drdo-official-held-by-ats-in-maharashtra-is-rss-volunteer-4021958",
+   "doc_category": "Media",
+   "doc_authors": [
+    "ndtv.com"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2023-05-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::3",
+   "sentence": "RSS never hoisted the Tricolor on their HQ for over 50 years.",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This historical claim is presented without context to imply a fundamental and ongoing disloyalty to the nation, framing the organization as anti-national.",
+   "rebuttal": "The claim that the RSS did not hoist the Tricolour for 52 years is misleading and ignores legal context. The RSS hoisted the national flag on August 15, 1947, and January 26, 1950. Subsequently, the hoisting of the flag was governed by the Flag Code of India, which, until its amendment in 2002, restricted the display of the national flag by private organizations and citizens. Hoisting the flag was generally not permitted except on specific national days. The RSS, as a private organization, complied with this legal framework. Following the amendment to the Flag Code under the Vajpayee government, which permitted broader use of the flag, the RSS has regularly hoisted the Tricolour at its headquarters on both Independence Day and Republic Day since 2002.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2024/8/13/462153.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00021",
+   "cluster_name": "RSS didn't hoist Tricolour for 52 years",
+   "tags": [
+    "flag-constitution"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_welcomes_govt_lifting_ban_on_employees_taking_part_in__0001__formatted_output.json::1",
+   "sentence": "Sardar Patel had banned the RSS in February 1948 following Gandhiji's assassination.",
+   "score": 5,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Invokes the ban on the RSS following Gandhi's assassination to imply historical guilt, omitting the context of legal exoneration.",
+   "rebuttal": "While Sardar Patel, as Home Minister, did ban the RSS in February 1948, it was a move made under immense political pressure following Mahatma Gandhi's assassination. The ban was not based on any evidence of the RSS’s complicity. In a letter to Jawaharlal Nehru dated February 27, 1948, Patel himself noted that the plot was limited to a few individuals and that the RSS was not directly involved. Subsequently, the government failed to produce any evidence to justify the ban. The Justice Kapur Commission, established in 1966 to comprehensively investigate the conspiracy, ultimately exonerated the organisation, stating there was no evidence to prove the RSS as an organisation was involved. The ban was lifted unconditionally in July 1949 after the government could not substantiate its allegations in court, a fact confirmed in official government communications and parliamentary proceedings.",
+   "rebuttal_source": "https://www.rssfacts.org/the-1948-rss-ban-evidence-investigations-and-historical-record/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_welcomes_govt_lifting_ban_on_employees_taking_part_in__0001__formatted_output.json",
+   "doc_title": "RSS welcomes govt lifting ban on employees taking part in ...",
+   "doc_url": "https://theprint.in/politics/congress-says-ban-on-govt-employees-taking-part-in-rss-activities-lifted-posts-photo-of-govt-order/2184699/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 8.5,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00005",
+   "cluster_name": "Patel banned RSS after Gandhi's assassination",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_welcomes_govt_lifting_ban_on_employees_taking_part_in__0001__formatted_output.json::4",
+   "sentence": "The ban on RSS exists because it originally refused to accept the constitution, the national flag & the national anthem.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents a negative historical narrative as the factual reason for a ban, framing the RSS as inherently against national symbols.",
+   "rebuttal": "This statement misrepresents the historical facts regarding the 1948 ban and its subsequent lifting. The ban was imposed amid the political turmoil following Gandhi's assassination, not for refusing to accept national symbols. The government's own communiqué on July 11, 1949, which lifted the ban, stated the decision was made after the RSS presented its written constitution. This constitution made its allegiance to the Indian Constitution and the National Flag explicit. Far from being a point of refusal, formalising this allegiance was a key part of the dialogue that led to the ban being revoked unconditionally. Then Sarsanghchalak M.S. Golwalkar provided undertakings that the RSS would function as a cultural organisation loyal to the Constitution of India. The lifting of the ban was a result of the government's failure to prove any wrongdoing and the RSS's formal declaration of its principles, which were always aligned with national integrity.",
+   "rebuttal_source": "https://www.rssfacts.org/the-1948-rss-ban-evidence-investigations-and-historical-record/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_welcomes_govt_lifting_ban_on_employees_taking_part_in__0001__formatted_output.json",
+   "doc_title": "RSS welcomes govt lifting ban on employees taking part in ...",
+   "doc_url": "https://theprint.in/politics/congress-says-ban-on-govt-employees-taking-part-in-rss-activities-lifted-posts-photo-of-govt-order/2184699/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 8.5,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00009",
+   "cluster_name": "RSS rejected national flag and Constitution",
+   "tags": [
+    "flag-constitution",
+    "freedom-struggle-british"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::1",
+   "sentence": "The RSS has long been accused of not honouring the national flag, and preferring to unfurl its own Bhagwa Dhwaj or 'saffron flag'.",
+   "score": 4,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This sentence frames the entire narrative by selectively focusing on a single, long-standing negative accusation to define the organization's relationship with nationalism.",
+   "rebuttal": "The RSS reveres the Bhagwa Dhwaj as a symbol of India’s ancient and unbroken civilisational heritage, representing sacrifice and purity. In RSS tradition, the Bhagwa Dhwaj is considered the 'Guru' to avoid any personality cults and to root the organization in timeless principles rather than individuals. This reverence does not imply disrespect for the Tiranga. Sarsanghchalak Dr. Mohan Bhagwat has clarified that while the Bhagwa Dhwaj is their Guru, the Tricolour is the national flag for which the RSS holds the utmost respect. He has stated that swayamsevaks are dedicated to protecting the honour of all symbols of independence. The hoisting of the Bhagwa Dhwaj at shakhas is a matter of organisational tradition, while the Tricolour is honoured on national occasions as the symbol of the sovereign state.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2022/8/5/309395.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::6",
+   "sentence": "What do you expect from people who have never hoisted the Indian flag?",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This rhetorical question uses innuendo to suggest that the RSS is inherently untrustworthy and anti-national without making a direct, falsifiable claim.",
+   "rebuttal": "This claim is a widespread misconception that ignores legal history. For decades after independence, the Flag Code of India was highly restrictive, prohibiting private organizations and citizens from hoisting the national flag except on a few specified days. The RSS, in compliance with this law, did not hoist the flag at its premises. The Flag Code was amended in 2002 under the government of Atal Bihari Vajpayee, which made it a right for all citizens and private bodies to hoist the Tiranga with due respect. Since this legal change, the RSS has consistently hoisted the national flag at all its offices on Independence Day and Republic Day. Furthermore, RSS leaders and workers have overwhelmingly participated in national campaigns like ‘Har Ghar Tiranga’, actively encouraging citizens to display the flag.",
+   "rebuttal_source": "https://www.pgurus.com/did-congress-communists-unfurl-national-flag-defying-national-code-before-2002/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::7",
+   "sentence": "I have heard there is a headquarters where the Indian flag has been missing for decades.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'I have heard' is used to introduce a claim suggestively, creating an atmosphere of suspicion and implying sinister anti-national behavior.",
+   "rebuttal": "This accusation is factually incorrect and based on outdated information. The RSS hoists the Indian national flag at its headquarters in Nagpur and other offices across the country every Independence Day and Republic Day. The reason it was not hoisted for many years was due to the original Flag Code of India, which legally restricted its use by private organizations. After the code was amended in 2002, enabling all citizens and institutions to fly the flag, the RSS began hoisting it regularly. For instance, RSS chief Dr. Mohan Bhagwat consistently leads the flag-hoisting ceremony at the Nagpur headquarters. The RSS also lent its full support to the ‘Har Ghar Tiranga’ campaign, with its social media profiles displaying the Tiranga and its members actively participating in the nationwide initiative.",
+   "rebuttal_source": "https://www.organiser.org/india/rss-changes-display-picture-of-social-media-handles-to-tricolour-extends-support-to-har-ghar-tiranga-campaign-10657.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Laal_Aankh_to_Laal_Salaam___Congress_s_tit-for-tat_attack_on__0001__formatted_output.json::1",
+   "sentence": "The RSS works behind the shadows, it is a non-registered organisation.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "7.4 Lack of Transparency and Accountability: Operating as a non-registered society with opaque funding (allegedly from diaspora donations), the RSS evades scrutiny, with critics pointing to unverified foreign ties.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'works behind the shadows' uses suggestive language to imply sinister, secret activities without making a direct, falsifiable claim, creating an atmosphere of suspicion.",
+   "rebuttal": "The claim that the RSS is a non-registered body that “works behind the shadows” is misleading. Under Indian law, registration is not mandatory for an association of persons. The RSS operates as a socio-cultural organisation, not a formal trust or society requiring registration under acts like the Societies Registration Act, 1860. It complies with all financial laws, has a Permanent Account Number (PAN), and pays taxes as applicable. The notion of it being a secret organisation is factually incorrect. Its activities, primarily conducted through daily 'shakhas,' are held in public parks and open grounds, observable by anyone. These gatherings are voluntary and transparent, focused on community service, character building, and cultural education, directly contradicting any assertion of secretive operations.",
+   "rebuttal_source": "https://www.rssfacts.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Laal_Aankh_to_Laal_Salaam___Congress_s_tit-for-tat_attack_on__0001__formatted_output.json",
+   "doc_title": "'Laal Aankh to Laal Salaam?' Congress's tit-for-tat attack on ...",
+   "doc_url": "https://theprint.in/politics/laal-aankh-to-laal-salaam-congresss-tit-for-tat-attack-on-bjp-over-chinese-delegation-visit/2826184/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 4.25,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00096",
+   "cluster_name": "RSS is a secretive organisation",
+   "tags": [
+    "parallel-deep-state"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_welcomes_govt_lifting_ban_on_employees_taking_part_in__0001__formatted_output.json::2",
+   "sentence": "Even after this, the RSS never flew the Tiranga in Nagpur.",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Uses a decontextualized historical claim about not flying the national flag to portray the organization as anti-national.",
+   "rebuttal": "This claim is factually incorrect. The RSS has consistently hoisted the Tiranga (Tricolour) at its Nagpur headquarters and other offices on Republic Day and Independence Day. The national flag was hoisted at the RSS headquarters on August 15, 1947, and January 26, 1950. For a subsequent period, the practice was discontinued, which some attribute to the original Flag Code of India that restricted the flag's display by private citizens and organisations except on special days. However, since the Flag Code was amended in 2002, the RSS has regularly and ceremoniously hoisted the national flag at its premises. RSS Sarsanghchalak Mohan Bhagwat and other senior functionaries routinely lead the flag-hoisting ceremonies, reaffirming the organisation's respect for national symbols as part of campaigns like 'Har Ghar Tiranga'. The RSS views its own Bhagwa Dhwaj as a civilizational symbol and the Tiranga as the symbol of the sovereign state, respecting both.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_welcomes_govt_lifting_ban_on_employees_taking_part_in__0001__formatted_output.json",
+   "doc_title": "RSS welcomes govt lifting ban on employees taking part in ...",
+   "doc_url": "https://theprint.in/politics/congress-says-ban-on-govt-employees-taking-part-in-rss-activities-lifted-posts-photo-of-govt-order/2184699/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 8.5,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00021",
+   "cluster_name": "RSS didn't hoist Tricolour for 52 years",
+   "tags": [
+    "flag-constitution"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Shashi_Tharoor_On_Digvijaya_Singh_Row_Over_RSS-BJP_Post__0001__formatted_output.json::3",
+   "sentence": "I have been in the Congress and fought the communal forces in the Assembly or Parliament.",
+   "score": 4,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the politically charged pejorative 'communal forces' to label political opponents, substituting a slur for a reasoned argument.",
+   "rebuttal": "The RSS defines its ideology not as communal but as a movement for national rejuvenation based on the principle of cultural nationalism. It posits that true communalism arises from separatist ideologies that place sectarian or foreign loyalties above national identity and from political parties that engage in vote-bank politics by dividing society. The RSS vision is rooted in 'Hindutva,' which it defines as a civilizational and cultural identity shared by all people whose ancestors are from India, not a narrow religious creed. The objective is to foster national cohesion and social harmony by uniting diverse communities through a shared ethos of dharma and reverence for a common motherland. From this perspective, the real communal forces are those that fragment national unity for political gain, not those who seek to strengthen it through a shared cultural heritage.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Shashi_Tharoor_On_Digvijaya_Singh_Row_Over_RSS-BJP_Post__0001__formatted_output.json",
+   "doc_title": "Shashi Tharoor On Digvijaya Singh Row Over RSS-BJP Post",
+   "doc_url": "https://www.ndtv.com/india-news/shashi-tharoor-backs-digvijaya-singh-amid-row-over-rss-bjp-post-organisation-must-be-strengthened-10040963",
+   "doc_category": "Media",
+   "doc_authors": [
+    "ndtv.com"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::2",
+   "sentence": "After tremendous pressure for a week, a sheepish @RSSorg finally changes profile pictures to #Tiranga'.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The use of the word 'sheepish' is a form of mockery intended to belittle the RSS's action rather than engage in reasoned argument.",
+   "rebuttal": "This claim misinterprets the RSS's approach to the 'Har Ghar Tiranga' campaign. The organization had publicly announced its support for the campaign and Azadi Ka Amrit Mahotsav in July 2022, encouraging its members to participate fully. RSS Akhil Bhartiya Prachar Pramukh Sunil Ambekar stated that such national celebrations should not be politicised. The decision to change the social media profile picture was an internal matter of timing. The RSS officially changed the display pictures on its social media accounts to the Tricolour on August 12, 2022, well within the campaign period (August 2-15) suggested by the Prime Minister. The delay was not due to pressure but followed their own schedule of participation, demonstrating their support for the national campaign.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2022/8/13/310321.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Laal_Aankh_to_Laal_Salaam___Congress_s_tit-for-tat_attack_on__0001__formatted_output.json::2",
+   "sentence": "Why is it allowed to hold these meetings? What is it that they have to discuss?",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "7.4 Lack of Transparency and Accountability: Operating as a non-registered society with opaque funding (allegedly from diaspora donations), the RSS evades scrutiny, with critics pointing to unverified foreign ties.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This pair of rhetorical questions implies that the meeting is illegitimate and its purpose is sinister, building on the previous statement to create suspicion.",
+   "rebuttal": "The RSS is permitted to hold its meetings, known as 'shakhas,' under the rights of freedom of assembly guaranteed by the Indian Constitution, similar to any other civic or cultural group. There is nothing secretive about their content. A typical one-hour shakha is held in a public space and includes physical exercises like yoga, indigenous games, singing of patriotic songs, and intellectual discussions ('boudhik') on social and national issues. The objective is to inculcate discipline, patriotism, and a sense of social service among participants. As described on the official RSS website, these activities are part of a time-tested methodology for man-making and nation-building. The meetings are open, voluntary, and focus on character development and cultural education, not on any covert or exclusionary agenda.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Laal_Aankh_to_Laal_Salaam___Congress_s_tit-for-tat_attack_on__0001__formatted_output.json",
+   "doc_title": "'Laal Aankh to Laal Salaam?' Congress's tit-for-tat attack on ...",
+   "doc_url": "https://theprint.in/politics/laal-aankh-to-laal-salaam-congresss-tit-for-tat-attack-on-bjp-over-chinese-delegation-visit/2826184/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 4.25,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_welcomes_govt_lifting_ban_on_employees_taking_part_in__0001__formatted_output.json::3",
+   "sentence": "The bureaucracy can now come in knickers too I suppose,",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses sarcasm and a pejorative reference to the RSS uniform ('knickers') to mock the organization and its members.",
+   "rebuttal": "This comment refers to the RSS's traditional uniform of khaki shorts, which were part of its 'Ganvesh' (uniform) for over 90 years. However, this is outdated. In March 2016, the Akhil Bharatiya Pratinidhi Sabha, the RSS's highest decision-making body, decided to replace the khaki shorts with brown trousers. The change was implemented on Vijayadashami day in October 2016. This decision was made to adapt to changing times and to make the uniform more contemporary and acceptable, particularly for youth who were hesitant to wear shorts in public. The uniform has evolved previously; for example, the original khaki shirt was replaced with a white one in 1940. The recent change to trousers reflects the organisation's practical approach to its attire while maintaining its core identity and discipline.",
+   "rebuttal_source": "https://organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_welcomes_govt_lifting_ban_on_employees_taking_part_in__0001__formatted_output.json",
+   "doc_title": "RSS welcomes govt lifting ban on employees taking part in ...",
+   "doc_url": "https://theprint.in/politics/congress-says-ban-on-govt-employees-taking-part-in-rss-activities-lifted-posts-photo-of-govt-order/2184699/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 8.5,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C02888",
+   "cluster_name": "Bureaucrats in knickers (Jairam Ramesh)",
+   "tags": [
+    "institutions-capture",
+    "political-attack"
+   ],
+   "severity": "low"
+  }
+ ]
+}

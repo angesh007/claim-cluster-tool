@@ -1,0 +1,492 @@
+{
+ "type": "monthly",
+ "period": "2024-01",
+ "previous_period": "2023-12",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 19,
+   "documents": 3,
+   "clusters": 8,
+   "unclustered_claims": 11,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.37,
+   "max": 8
+  },
+  "severity": {
+   "low": 5,
+   "medium": 5,
+   "high": 7,
+   "severe": 2
+  },
+  "source_types": {
+   "Academia": 15,
+   "Media": 4
+  },
+  "sites": [
+   {
+    "site": "ndtv.com",
+    "n": 3
+   }
+  ],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 4
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 3
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 2
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "K62 Judicial Delegitimization via Capture Claims",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "A7 Appeal to Inappropriate Authority or Consensus",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 9,
+   "Negative Stereotyping of RSS": 5,
+   "Blaming RSS for Societal Problems": 4,
+   "Misrepresentation of RSS": 3,
+   "Dehumanization or Hate Speech": 2,
+   "Contextual Tone": 1
+  },
+  "themes": {
+   "unclustered": 11,
+   "ayodhya-mosques": 3,
+   "hindu-supremacy": 3,
+   "anti-muslim-minorities": 1,
+   "electoral-polarisation": 1,
+   "communal-violence": 1,
+   "hindu-rashtra": 1,
+   "institutions-capture": 1,
+   "citizenship-caa": 1,
+   "majoritarianism-ethnic-democracy": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00321",
+    "name": "BJP and RSS spread hatred",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00127",
+    "name": "Ayodhya as testament to Hindu supremacy",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00006",
+    "name": "RSS demolished Babri Masjid in 1992",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00322",
+    "name": "BJP remaking India as supremacist state",
+    "n": 1,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00179",
+    "name": "Modi undercut Supreme Court autonomy",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00069",
+    "name": "Hindu tradition reduced to hateful ideology",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00016",
+    "name": "NRC-CAA makes Muslims second-class",
+    "n": 1,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00128",
+    "name": "Ayodhya starts war on mosques",
+    "n": 1,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 15,
+    "doc_score": 10.0
+   },
+   {
+    "title": "\"Assam Government, Chief Minister Most Corrupt\" In India",
+    "url": "https://www.ndtv.com/india-news/rahul-gandhi-says-assam-government-chief-minister-most-corrupt-in-india-4888410",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   },
+   {
+    "title": "Ram temple event: Who has been invited? Who's giving it a ...",
+    "url": "https://www.firstpost.com/explainers/ram-temple-event-who-has-been-invited-whos-giving-it-a-miss-13546682.html",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 3.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 5
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 19,
+    "prev": 2,
+    "diff": 17,
+    "pct": 850.0
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "clusters": {
+    "cur": 8,
+    "prev": 1,
+    "diff": 7,
+    "pct": 700.0
+   },
+   "unclustered_claims": {
+    "cur": 11,
+    "prev": 1,
+    "diff": 10,
+    "pct": 1000.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.37,
+   "prev": 4.0,
+   "diff": 1.37,
+   "pct": 34.2
+  },
+  "severity": {
+   "high": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "low": {
+    "cur": 5,
+    "prev": 1,
+    "diff": 4,
+    "pct": 400.0
+   },
+   "medium": {
+    "cur": 5,
+    "prev": 1,
+    "diff": 4,
+    "pct": 400.0
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   },
+   "Media": {
+    "cur": 4,
+    "prev": 2,
+    "diff": 2,
+    "pct": 100.0
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 2,
+    "diff": 3,
+    "pct": 150.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 11,
+    "prev": 1,
+    "diff": 10,
+    "pct": 1000.0
+   },
+   "ayodhya-mosques": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "citizenship-caa": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "majoritarianism-ethnic-democracy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "caste-brahminism": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "hindu-supremacy",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "ayodhya-mosques",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "majoritarianism-ethnic-democracy",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "hindu-rashtra",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "caste-brahminism",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2023-02",
+   "claims": 16
+  },
+  {
+   "period": "2023-03",
+   "claims": 42
+  },
+  {
+   "period": "2023-04",
+   "claims": 1
+  },
+  {
+   "period": "2023-05",
+   "claims": 13
+  },
+  {
+   "period": "2023-06",
+   "claims": 3
+  },
+  {
+   "period": "2023-07",
+   "claims": 0
+  },
+  {
+   "period": "2023-08",
+   "claims": 92
+  },
+  {
+   "period": "2023-09",
+   "claims": 3
+  },
+  {
+   "period": "2023-10",
+   "claims": 50
+  },
+  {
+   "period": "2023-11",
+   "claims": 12
+  },
+  {
+   "period": "2023-12",
+   "claims": 2
+  },
+  {
+   "period": "2024-01",
+   "claims": 19
+  }
+ ],
+ "narrative": null
+}

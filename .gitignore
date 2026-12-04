@@ -1,0 +1,19 @@
+# secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Python / OS / editor
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+*.tmp
+
+# explorer: dependencies are installed locally; the built app (explorer/dist) IS committed
+explorer/node_modules/
+
+# rolling backups written by review_server.py — keep only the pre-review baseline
+# (experiment/ compares against it)
+clusters.json.backups/*
+!clusters.json.backups/clusters-before-review-20261029.json

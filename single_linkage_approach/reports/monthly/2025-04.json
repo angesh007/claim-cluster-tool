@@ -1,0 +1,246 @@
+{
+ "type": "monthly",
+ "period": "2025-04",
+ "previous_period": "2025-03",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 0,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Academia": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "hindutvas food allergy",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 1,
+    "doc_score": 5.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 7,
+   "documents": 2,
+   "clusters": 0,
+   "unclustered_claims": 7,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.29,
+   "max": 7
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 7,
+    "diff": -6,
+    "pct": -85.7
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 7,
+    "diff": -6,
+    "pct": -85.7
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 5.29,
+   "diff": -0.29,
+   "pct": -5.5
+  },
+  "severity": {
+   "medium": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "high": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "low": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Media": {
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 7,
+    "diff": -6,
+    "pct": -85.7
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2024-05",
+   "claims": 6
+  },
+  {
+   "period": "2024-06",
+   "claims": 40
+  },
+  {
+   "period": "2024-07",
+   "claims": 51
+  },
+  {
+   "period": "2024-08",
+   "claims": 24
+  },
+  {
+   "period": "2024-09",
+   "claims": 17
+  },
+  {
+   "period": "2024-10",
+   "claims": 15
+  },
+  {
+   "period": "2024-11",
+   "claims": 38
+  },
+  {
+   "period": "2024-12",
+   "claims": 9
+  },
+  {
+   "period": "2025-01",
+   "claims": 37
+  },
+  {
+   "period": "2025-02",
+   "claims": 3
+  },
+  {
+   "period": "2025-03",
+   "claims": 7
+  },
+  {
+   "period": "2025-04",
+   "claims": 1
+  }
+ ],
+ "narrative": {
+  "skipped": "fewer than 3 dated claims"
+ }
+}

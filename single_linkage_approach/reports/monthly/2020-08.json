@@ -1,0 +1,267 @@
+{
+ "type": "monthly",
+ "period": "2020-08",
+ "previous_period": "2020-07",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 8,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 8,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.25,
+   "max": 7
+  },
+  "severity": {
+   "low": 2,
+   "medium": 2,
+   "high": 4,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 8
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 4,
+   "Dehumanization or Hate Speech": 4,
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Misrepresentation of RSS": 2
+  },
+  "themes": {
+   "unclustered": 8
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Temple of the King",
+    "url": "https://m.thewire.in/article/politics/ayodhya-modi-ram-temple",
+    "source_type": "Media",
+    "claims": 8,
+    "doc_score": 8.75
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 0,
+   "documents": 0,
+   "clusters": 0,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": null,
+   "max": null
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.25,
+   "prev": 0,
+   "diff": 5.25,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2019-09",
+   "claims": 13
+  },
+  {
+   "period": "2019-10",
+   "claims": 13
+  },
+  {
+   "period": "2019-11",
+   "claims": 0
+  },
+  {
+   "period": "2019-12",
+   "claims": 15
+  },
+  {
+   "period": "2020-01",
+   "claims": 55
+  },
+  {
+   "period": "2020-02",
+   "claims": 3
+  },
+  {
+   "period": "2020-03",
+   "claims": 11
+  },
+  {
+   "period": "2020-04",
+   "claims": 0
+  },
+  {
+   "period": "2020-05",
+   "claims": 10
+  },
+  {
+   "period": "2020-06",
+   "claims": 1
+  },
+  {
+   "period": "2020-07",
+   "claims": 0
+  },
+  {
+   "period": "2020-08",
+   "claims": 8
+  }
+ ],
+ "narrative": null
+}

@@ -1,0 +1,408 @@
+{
+ "type": "monthly",
+ "period": "2018-09",
+ "previous_period": "2018-08",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 22,
+   "documents": 4,
+   "clusters": 2,
+   "unclustered_claims": 20,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.32,
+   "max": 8
+  },
+  "severity": {
+   "low": 5,
+   "medium": 8,
+   "high": 8,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 22
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 5
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 4
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 2
+   },
+   {
+    "method": "A19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 1
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   },
+   {
+    "method": "C24 Denial of Agency and Self-Interpretation",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 12,
+   "Dehumanization or Hate Speech": 6,
+   "Misrepresentation of RSS": 5,
+   "Blaming RSS for Societal Problems": 2,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 20,
+   "flag-constitution": 1,
+   "freedom-struggle-british": 1,
+   "anti-muslim-minorities": 1,
+   "communal-violence": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00009",
+    "name": "RSS rejected national flag and Constitution",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00073",
+    "name": "Muslims are under continuous attack",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "A nationalism that's anti-national",
+    "url": "https://www.thehindu.com/opinion/lead/a-nationalism-thats-anti-national/article25041762.ece",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Can the RSS change?",
+    "url": "https://indianexpress.com/article/opinion/columns/can-the-rss-change-hindutva-meaning-muslims-5370036/",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 7.0
+   },
+   {
+    "title": "The Plight of Mohan Bhagwat's Lonesome Lion",
+    "url": "https://thewire.in/politics/the-plight-of-mohan-bhagwats-lonesome-lion",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 6.75
+   },
+   {
+    "title": "What The RSS Chief Didn't Say",
+    "url": "https://indianexpress.com/article/opinion/columns/what-the-rss-chief-didnt-say-mohan-bhagwat-5370946/",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 3,
+   "documents": 2,
+   "clusters": 1,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 7.33,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 22,
+    "prev": 3,
+    "diff": 19,
+    "pct": 633.3
+   },
+   "documents": {
+    "cur": 4,
+    "prev": 2,
+    "diff": 2,
+    "pct": 100.0
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "unclustered_claims": {
+    "cur": 20,
+    "prev": 1,
+    "diff": 19,
+    "pct": 1900.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.32,
+   "prev": 7.33,
+   "diff": -2.01,
+   "pct": -27.4
+  },
+  "severity": {
+   "high": {
+    "cur": 8,
+    "prev": 2,
+    "diff": 6,
+    "pct": 300.0
+   },
+   "medium": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "low": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 22,
+    "prev": 3,
+    "diff": 19,
+    "pct": 633.3
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 12,
+    "prev": 3,
+    "diff": 9,
+    "pct": 300.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 6,
+    "prev": 2,
+    "diff": 4,
+    "pct": 200.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 5,
+    "prev": 1,
+    "diff": 4,
+    "pct": 400.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 20,
+    "prev": 1,
+    "diff": 19,
+    "pct": 1900.0
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "freedom-struggle-british": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "caste-brahminism": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "political-attack": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "caste-brahminism",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "political-attack",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2017-10",
+   "claims": 1
+  },
+  {
+   "period": "2017-11",
+   "claims": 0
+  },
+  {
+   "period": "2017-12",
+   "claims": 7
+  },
+  {
+   "period": "2018-01",
+   "claims": 12
+  },
+  {
+   "period": "2018-02",
+   "claims": 4
+  },
+  {
+   "period": "2018-03",
+   "claims": 22
+  },
+  {
+   "period": "2018-04",
+   "claims": 4
+  },
+  {
+   "period": "2018-05",
+   "claims": 12
+  },
+  {
+   "period": "2018-06",
+   "claims": 15
+  },
+  {
+   "period": "2018-07",
+   "claims": 21
+  },
+  {
+   "period": "2018-08",
+   "claims": 3
+  },
+  {
+   "period": "2018-09",
+   "claims": 22
+  }
+ ],
+ "narrative": null
+}

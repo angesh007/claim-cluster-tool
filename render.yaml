@@ -1,0 +1,32 @@
+# Render blueprint: deploys the read-only claim-cluster explorer.
+# "/" redirects to /explorer/ (clusters by theme + monthly / weekly / daily reports).
+services:
+  - type: web
+    name: claim-cluster-explorer
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python review_server.py --host 0.0.0.0 --no-open
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      # read-only: only the explorer is served; the review tool and saving are off
+      - key: EXPLORER_ONLY
+        value: "1"
+      # local = serve clusters_meta.json + reports/ from this repo (no database needed).
+      # Set to "live" and fill the DB_* values below to read from PostgreSQL instead.
+      - key: database_root
+        value: local
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        value: "5432"
+      - key: DB_NAME
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: DB_SCHEMA
+        value: dev_db

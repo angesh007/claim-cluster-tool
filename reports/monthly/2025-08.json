@@ -1,0 +1,474 @@
+{
+ "type": "monthly",
+ "period": "2025-08",
+ "previous_period": "2025-07",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:26:18",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 27,
+   "documents": 4,
+   "clusters": 8,
+   "unclustered_claims": 10,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 7
+  },
+  "severity": {
+   "low": 7,
+   "medium": 11,
+   "high": 9,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 27
+  },
+  "sites": [
+   {
+    "site": "ndtv.com",
+    "n": 14
+   },
+   {
+    "site": "thewire.in",
+    "n": 10
+   },
+   {
+    "site": "indiatoday.in",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 12
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 4
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 3
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 2
+   },
+   {
+    "method": "D34 Imposing a Singular, Negative Definition on \"Hindutva\"",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "D28 Guilt by Association",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 13,
+   "Negative Stereotyping of RSS": 9,
+   "Fear-Mongering (\"hindutva\")": 5,
+   "Dehumanization or Hate Speech": 1,
+   "Blaming RSS for Societal Problems": 1,
+   "Guilt by Association": 1
+  },
+  "themes": {
+   "freedom-struggle-british": 10,
+   "unclustered": 10,
+   "flag-constitution": 4,
+   "political-attack": 2,
+   "gandhi-assassination": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00020",
+    "name": "RSS had no role in freedom struggle",
+    "n": 5,
+    "avg_score": 5.2
+   },
+   {
+    "id": "C00019",
+    "name": "RSS sided with the British",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00088",
+    "name": "Hindutva against the Constitution",
+    "n": 2,
+    "avg_score": 4.5
+   },
+   {
+    "id": "C00121",
+    "name": "RSS undermined national unity",
+    "n": 2,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00021",
+    "name": "RSS didn't hoist Tricolour for 52 years",
+    "n": 2,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00168",
+    "name": "Modi named RSS in Red Fort speech",
+    "n": 2,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00005",
+    "name": "Patel banned RSS after Gandhi's assassination",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00092",
+    "name": "RSS didn't support Quit India",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Opposition's Jab At PM Over RSS Praise",
+    "url": "https://www.ndtv.com/india-news/pm-modi-independence-day-speech-rss-worlds-biggest-ngo-congres-asaduddin-owaisi-reacts-9091811",
+    "source_type": "Media",
+    "claims": 14,
+    "doc_score": 9.25
+   },
+   {
+    "title": "'Insult to Freedom Struggle', Says Opposition as Modi ...",
+    "url": "https://m.thewire.in/article/politics/modi-rss-independence-day-speech-opposition-criticism",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 9.25
+   },
+   {
+    "title": "What Modi's praise for RSS as world's biggest NGO signifies",
+    "url": "https://www.indiatoday.in/india/story/independence-day-speech-narendra-modi-praise-rss-biggest-ngo-volunteers-service-100-years-explained-2771748-2025-08-15",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 4.25
+   },
+   {
+    "title": "What Modi's praise for RSS as world's biggest NGO signifies",
+    "url": "https://www.indiatoday.in/india/story/independence-day-speech-narendra-modi-praise-rss-biggest-ngo-volunteers-service-100-years-explained-2771748-2025-08-15",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 4.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 0,
+   "documents": 0,
+   "clusters": 0,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": null,
+   "max": null
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 27,
+    "prev": 0,
+    "diff": 27,
+    "pct": null
+   },
+   "documents": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "high": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "low": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 27,
+    "prev": 0,
+    "diff": 27,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 13,
+    "prev": 0,
+    "diff": 13,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "freedom-struggle-british": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "political-attack",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2024-09",
+   "claims": 17
+  },
+  {
+   "period": "2024-10",
+   "claims": 15
+  },
+  {
+   "period": "2024-11",
+   "claims": 38
+  },
+  {
+   "period": "2024-12",
+   "claims": 9
+  },
+  {
+   "period": "2025-01",
+   "claims": 37
+  },
+  {
+   "period": "2025-02",
+   "claims": 3
+  },
+  {
+   "period": "2025-03",
+   "claims": 7
+  },
+  {
+   "period": "2025-04",
+   "claims": 1
+  },
+  {
+   "period": "2025-05",
+   "claims": 0
+  },
+  {
+   "period": "2025-06",
+   "claims": 12
+  },
+  {
+   "period": "2025-07",
+   "claims": 0
+  },
+  {
+   "period": "2025-08",
+   "claims": 27
+  }
+ ],
+ "narrative": {
+  "headline": "August narratives focused on challenging the RSS's historical legitimacy, particularly regarding its role in India's freedom struggle.",
+  "summary": "August 2025 saw the emergence of 27 claims critical of the RSS across 4 documents, a significant increase from zero claims in July. The narrative was entirely carried by media sources, with ndtv.com and thewire.in being the most prominent. The dominant theme centered on the RSS's role during the British colonial period, with 10 claims alleging a lack of participation in or opposition to the freedom struggle. Other significant themes included the organization's relationship with the national flag and constitution (4 claims) and its alleged connection to Mahatma Gandhi's assassination (1 claim). The severity of claims was mixed, with 9 rated high, 11 medium, and 7 low, resulting in an average severity score of 5.0. The primary harm categories identified were 'Misrepresentation of RSS' (13 claims) and 'Negative Stereotyping of RSS' (9 claims). Rhetorically, the claims relied heavily on historical arguments to frame the organization as antithetical to the Indian nation-state, a pattern underscored by the frequent use of the 'Historical Falsification and Myth-Making' method.",
+  "key_movements": [
+   {
+    "label": "Emergence of Narrative Activity",
+    "detail": "A total of 27 claims were recorded in August, a sharp increase from zero in the preceding month, indicating a new wave of critical discourse."
+   },
+   {
+    "label": "Dominance of Historical Themes",
+    "detail": "The 'freedom-struggle-british' theme was the most prominent with 10 claims, supported by top clusters like 'RSS had no role in freedom struggle' (5 claims)."
+   },
+   {
+    "label": "Concentration in Media Sources",
+    "detail": "All 27 claims originated from media outlets, with ndtv.com accounting for 14 claims and thewire.in for 10, indicating a media-led narrative."
+   },
+   {
+    "label": "Significant High-Severity Content",
+    "detail": "One-third of the claims (9 of 27) were rated as high-severity, with an average score of 5.0, driven by accusations of treason and historical complicity."
+   }
+  ],
+  "rhetorical_patterns": "The rhetoric in August was constructed primarily through historical framing, with 'Historical Falsification and Myth-Making' being the most common method (12 instances). This approach sought to delegitimize the RSS by positioning it outside the national independence movement, as seen in claims that it 'sided with the British'. This historical framing served as a foundation for more severe accusations, including 'Unsubstantiated Accusations of Treason / Dual Loyalty' (3 instances). Labeling strategies were also employed, with speakers like Siddaramaiah defining the RSS as a 'for-hate, and most divisive organisation'. This escalates to fear amplification, categorized as 'Fear-Mongering (\"hindutva\")' (5 instances), by linking the organization's ideology to a threat against constitutional values. The overall tone is accusatory and seeks to justify exclusion by portraying the organization as fundamentally antithetical to the founding principles of the Indian state, a pattern reinforced by claims linking it to Gandhi's assassination.",
+  "watch_next": [
+   "The persistence and potential evolution of historical narratives concerning the freedom struggle.",
+   "Any shift in the distribution of claim severity, particularly an increase in high or severe allegations.",
+   "The potential for these narratives to expand beyond media sources into other platforms or speaker types.",
+   "Development of the 'flag-constitution' theme, which bridges historical claims with contemporary political and legal debates."
+  ],
+  "input_hash": "21a52a138ac4ff9c",
+  "model": "gemini-2.5-pro",
+  "generated_at": "2026-11-25T14:26:18",
+  "usage": {
+   "calls": 1,
+   "prompt_tokens": 2966,
+   "output_tokens": 802,
+   "thinking_tokens": 1191
+  }
+ }
+}

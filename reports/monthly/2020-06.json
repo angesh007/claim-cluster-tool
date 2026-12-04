@@ -1,0 +1,272 @@
+{
+ "type": "monthly",
+ "period": "2020-06",
+ "previous_period": "2020-05",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.0,
+   "max": 6
+  },
+  "severity": {
+   "low": 0,
+   "medium": 0,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "'The RSS and the making of the Deep Nation' review",
+    "url": "https://www.thehindu.com/books/books-reviews/the-rss-and-the-making-of-the-deep-nation-review-the-ambiguity-of-the-rss-and-its-complex-worldview/article31812028.ece",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 6.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 10,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 8,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.8,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 10,
+    "diff": -9,
+    "pct": -90.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 8,
+    "diff": -7,
+    "pct": -87.5
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.0,
+   "prev": 5.8,
+   "diff": 0.2,
+   "pct": 3.4
+  },
+  "severity": {
+   "high": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "low": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 10,
+    "diff": -10,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 6,
+    "diff": -5,
+    "pct": -83.3
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 8,
+    "diff": -7,
+    "pct": -87.5
+   },
+   "extremist-label": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "extremist-label",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2019-07",
+   "claims": 41
+  },
+  {
+   "period": "2019-08",
+   "claims": 111
+  },
+  {
+   "period": "2019-09",
+   "claims": 13
+  },
+  {
+   "period": "2019-10",
+   "claims": 13
+  },
+  {
+   "period": "2019-11",
+   "claims": 0
+  },
+  {
+   "period": "2019-12",
+   "claims": 15
+  },
+  {
+   "period": "2020-01",
+   "claims": 55
+  },
+  {
+   "period": "2020-02",
+   "claims": 3
+  },
+  {
+   "period": "2020-03",
+   "claims": 11
+  },
+  {
+   "period": "2020-04",
+   "claims": 0
+  },
+  {
+   "period": "2020-05",
+   "claims": 10
+  },
+  {
+   "period": "2020-06",
+   "claims": 1
+  }
+ ],
+ "narrative": {
+  "skipped": "fewer than 3 dated claims"
+ }
+}

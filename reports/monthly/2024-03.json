@@ -1,0 +1,442 @@
+{
+ "type": "monthly",
+ "period": "2024-03",
+ "previous_period": "2024-02",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 27,
+   "documents": 5,
+   "clusters": 4,
+   "unclustered_claims": 19,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.26,
+   "max": 7
+  },
+  "severity": {
+   "low": 16,
+   "medium": 6,
+   "high": 5,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 24,
+   "Politicians": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 4
+   },
+   {
+    "method": "7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 4
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 3
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 3
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   },
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 2
+   },
+   {
+    "method": "D28 Guilt by Association",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "50 Historical Guilt by Assassination",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 16,
+   "Fear-Mongering (\"hindutva\")": 9,
+   "Dehumanization or Hate Speech": 7,
+   "Misrepresentation of RSS": 4,
+   "Guilt by Association": 1,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 19,
+   "institutions-capture": 4,
+   "ayodhya-mosques": 2,
+   "communal-violence": 2,
+   "flag-constitution": 1,
+   "hindu-supremacy": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00035",
+    "name": "RSS takeover of JNU",
+    "n": 4,
+    "avg_score": 3.5
+   },
+   {
+    "id": "C00006",
+    "name": "RSS demolished Babri Masjid in 1992",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00283",
+    "name": "RSS never sang national anthem",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00004",
+    "name": "Hindutva = Hindu supremacy",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS at 100: A Sketchy Past and a Quest to Regain Supremacy",
+    "url": "https://m.thewire.in/article/communalism/rashtriya-swayamsevak-sangh-bjp-politics-past-reluctance",
+    "source_type": "Media",
+    "claims": 16,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Bastar to Article 370—Bollywood propaganda movies BJP ...",
+    "url": "https://theprint.in/feature/beyond-the-reel/bastar-to-article-370-bollywood-propaganda-movies-boosting-bjp-soft-power/2013437/",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 5.0
+   },
+   {
+    "title": "Did Congress drop stanzas from 'Vande Mataram'?",
+    "url": "https://www.firstpost.com/explainers/did-congress-drop-stanzas-from-vande-mataram-13948765.html",
+    "source_type": "Politicians",
+    "claims": 3,
+    "doc_score": 5.5
+   },
+   {
+    "title": "What's the row over Bihar temple 'washed' after Congress ...",
+    "url": "https://www.firstpost.com/explainers/bihar-temple-wash-kanhaiya-kumar-visit-row-13875188.html",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 3.25
+   },
+   {
+    "title": "With increase in the number of shakhas, RSS bifurcates its ...",
+    "url": "https://www.thehindu.com/news/national/kerala/with-increase-in-the-number-of-shakhas-rss-bifurcates-its-kerala-unit/article67964833.ece",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 3.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 0,
+   "red_flags": 2,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 7.0,
+   "max": 7
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 27,
+    "prev": 2,
+    "diff": 25,
+    "pct": 1250.0
+   },
+   "documents": {
+    "cur": 5,
+    "prev": 1,
+    "diff": 4,
+    "pct": 400.0
+   },
+   "clusters": {
+    "cur": 4,
+    "prev": 1,
+    "diff": 3,
+    "pct": 300.0
+   },
+   "unclustered_claims": {
+    "cur": 19,
+    "prev": 0,
+    "diff": 19,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.26,
+   "prev": 7.0,
+   "diff": -2.74,
+   "pct": -39.1
+  },
+  "severity": {
+   "low": {
+    "cur": 16,
+    "prev": 0,
+    "diff": 16,
+    "pct": null
+   },
+   "medium": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "high": {
+    "cur": 5,
+    "prev": 2,
+    "diff": 3,
+    "pct": 150.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 24,
+    "prev": 2,
+    "diff": 22,
+    "pct": 1100.0
+   },
+   "Politicians": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 16,
+    "prev": 2,
+    "diff": 14,
+    "pct": 700.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 4,
+    "prev": 2,
+    "diff": 2,
+    "pct": 100.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 19,
+    "prev": 0,
+    "diff": 19,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "ayodhya-mosques": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "islamist-comparison": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "institutions-capture",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "ayodhya-mosques",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "islamist-comparison",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2023-04",
+   "claims": 1
+  },
+  {
+   "period": "2023-05",
+   "claims": 13
+  },
+  {
+   "period": "2023-06",
+   "claims": 3
+  },
+  {
+   "period": "2023-07",
+   "claims": 0
+  },
+  {
+   "period": "2023-08",
+   "claims": 92
+  },
+  {
+   "period": "2023-09",
+   "claims": 3
+  },
+  {
+   "period": "2023-10",
+   "claims": 50
+  },
+  {
+   "period": "2023-11",
+   "claims": 12
+  },
+  {
+   "period": "2023-12",
+   "claims": 2
+  },
+  {
+   "period": "2024-01",
+   "claims": 19
+  },
+  {
+   "period": "2024-02",
+   "claims": 2
+  },
+  {
+   "period": "2024-03",
+   "claims": 27
+  }
+ ],
+ "narrative": null
+}

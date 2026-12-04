@@ -1,0 +1,336 @@
+{
+ "type": "monthly",
+ "period": "2020-10",
+ "previous_period": "2020-09",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 14,
+   "documents": 3,
+   "clusters": 0,
+   "unclustered_claims": 14,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.07,
+   "max": 8
+  },
+  "severity": {
+   "low": 4,
+   "medium": 4,
+   "high": 5,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 12,
+   "Academia": 2
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 3
+   },
+   {
+    "method": "A20 Promotion of Grand Conspiracy Theories",
+    "n": 3
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 7,
+   "Fear-Mongering (\"hindutva\")": 5,
+   "Dehumanization or Hate Speech": 3,
+   "Blaming RSS for Societal Problems": 1,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 14
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "RSS' next target - Mathura - Frontline - The Hindu",
+    "url": "https://frontline.thehindu.com/the-nation/rss-renews-attack/article32749661.ece",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Caste In Heaven- Can Shudras And Dalits Find Moksha In Brahminism_",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 2,
+    "doc_score": 6.25
+   },
+   {
+    "title": "RSS, BJP see women as commodities: Prakash Ambedkar",
+    "url": "https://www.thehindu.com/news/national/rss-bjp-see-women-as-commodities-prakash-ambedkar/article32777033.ece",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 6.25
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 9,
+   "documents": 2,
+   "clusters": 2,
+   "unclustered_claims": 7,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.11,
+   "max": 7
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 14,
+    "prev": 9,
+    "diff": 5,
+    "pct": 55.6
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 14,
+    "prev": 7,
+    "diff": 7,
+    "pct": 100.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.07,
+   "prev": 5.11,
+   "diff": -0.04,
+   "pct": -0.8
+  },
+  "severity": {
+   "high": {
+    "cur": 5,
+    "prev": 4,
+    "diff": 1,
+    "pct": 25.0
+   },
+   "low": {
+    "cur": 4,
+    "prev": 3,
+    "diff": 1,
+    "pct": 33.3
+   },
+   "medium": {
+    "cur": 4,
+    "prev": 2,
+    "diff": 2,
+    "pct": 100.0
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 12,
+    "prev": 9,
+    "diff": 3,
+    "pct": 33.3
+   },
+   "Academia": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 7,
+    "prev": 3,
+    "diff": 4,
+    "pct": 133.3
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 5,
+    "prev": 5,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 14,
+    "prev": 7,
+    "diff": 7,
+    "pct": 100.0
+   },
+   "gandhi-assassination": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "political-attack": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "gandhi-assassination",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "political-attack",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2019-11",
+   "claims": 0
+  },
+  {
+   "period": "2019-12",
+   "claims": 15
+  },
+  {
+   "period": "2020-01",
+   "claims": 55
+  },
+  {
+   "period": "2020-02",
+   "claims": 3
+  },
+  {
+   "period": "2020-03",
+   "claims": 11
+  },
+  {
+   "period": "2020-04",
+   "claims": 0
+  },
+  {
+   "period": "2020-05",
+   "claims": 10
+  },
+  {
+   "period": "2020-06",
+   "claims": 1
+  },
+  {
+   "period": "2020-07",
+   "claims": 0
+  },
+  {
+   "period": "2020-08",
+   "claims": 8
+  },
+  {
+   "period": "2020-09",
+   "claims": 9
+  },
+  {
+   "period": "2020-10",
+   "claims": 14
+  }
+ ],
+ "narrative": null
+}

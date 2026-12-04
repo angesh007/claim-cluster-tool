@@ -1,0 +1,374 @@
+{
+ "type": "monthly",
+ "period": "2022-10",
+ "previous_period": "2022-09",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 26,
+   "documents": 5,
+   "clusters": 2,
+   "unclustered_claims": 22,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.54,
+   "max": 8
+  },
+  "severity": {
+   "low": 6,
+   "medium": 8,
+   "high": 9,
+   "severe": 3
+  },
+  "source_types": {
+   "Media": 14,
+   "Academia": 12
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 9
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 4
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 4
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 3
+   },
+   {
+    "method": "C17 Strategic Mislabeling to Silence and Invert Victimhood",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "D28 Guilt by Association",
+    "n": 1
+   },
+   {
+    "method": "B13 Misleading Use of Decontextualized Data",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 14,
+   "Misrepresentation of RSS": 10,
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Dehumanization or Hate Speech": 2,
+   "Guilt by Association": 1,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 22,
+   "freedom-struggle-british": 4,
+   "golwalkar-savarkar": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00008",
+    "name": "RSS sided with the British",
+    "n": 2,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00137",
+    "name": "Savarkar took British stipend",
+    "n": 2,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Hindutva appropriations of indigeneity",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 12,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Outrage as RSS leader says population balance disturbed ...",
+    "url": "https://www.indiatoday.in/india/story/outrage-as-rss-leader-dattatreya-hosabale-says-population-balance-disturbed-by-one-community-2287825-2022-10-20",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 6.0
+   },
+   {
+    "title": "RSS helped the British while Congress fought for freedom",
+    "url": "https://www.thehindu.com/news/national/karnataka/rss-helped-the-british-while-congress-fought-for-freedom-rahul-gandhi/article65984513.ece",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 5.75
+   },
+   {
+    "title": "Why RSS chief Mohan Bhagwat raised alarm over varna ...",
+    "url": "https://indianexpress.com/article/cities/mumbai/why-rss-chief-mohan-bhagwat-raised-alarm-over-varna-and-jati-8200461/",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 8.75
+   },
+   {
+    "title": "RSS flagging Modi government's failures reveals anxiety ...",
+    "url": "https://indianexpress.com/article/opinion/columns/rss-flagging-modi-governments-failures-reveals-anxiety-and-discontent-within-sangh-parivar-8207343/",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 6.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 3,
+   "documents": 2,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 1,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 6
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 26,
+    "prev": 3,
+    "diff": 23,
+    "pct": 766.7
+   },
+   "documents": {
+    "cur": 5,
+    "prev": 2,
+    "diff": 3,
+    "pct": 150.0
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 22,
+    "prev": 3,
+    "diff": 19,
+    "pct": 633.3
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.54,
+   "prev": 5.0,
+   "diff": 0.54,
+   "pct": 10.8
+  },
+  "severity": {
+   "high": {
+    "cur": 9,
+    "prev": 1,
+    "diff": 8,
+    "pct": 800.0
+   },
+   "medium": {
+    "cur": 8,
+    "prev": 1,
+    "diff": 7,
+    "pct": 700.0
+   },
+   "low": {
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   "severe": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 14,
+    "prev": 3,
+    "diff": 11,
+    "pct": 366.7
+   },
+   "Academia": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 14,
+    "prev": 3,
+    "diff": 11,
+    "pct": 366.7
+   },
+   "Misrepresentation of RSS": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 22,
+    "prev": 3,
+    "diff": 19,
+    "pct": 633.3
+   },
+   "freedom-struggle-british": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2021-11",
+   "claims": 0
+  },
+  {
+   "period": "2021-12",
+   "claims": 14
+  },
+  {
+   "period": "2022-01",
+   "claims": 5
+  },
+  {
+   "period": "2022-02",
+   "claims": 3
+  },
+  {
+   "period": "2022-03",
+   "claims": 13
+  },
+  {
+   "period": "2022-04",
+   "claims": 23
+  },
+  {
+   "period": "2022-05",
+   "claims": 180
+  },
+  {
+   "period": "2022-06",
+   "claims": 0
+  },
+  {
+   "period": "2022-07",
+   "claims": 12
+  },
+  {
+   "period": "2022-08",
+   "claims": 53
+  },
+  {
+   "period": "2022-09",
+   "claims": 3
+  },
+  {
+   "period": "2022-10",
+   "claims": 26
+  }
+ ],
+ "narrative": null
+}

@@ -1,0 +1,380 @@
+{
+ "generated_at": "2026-11-19T14:09:29",
+ "threshold": 0.92,
+ "link_rule": {
+  "jaccard": 0.55,
+  "containment": 0.8,
+  "cosine": 0.92
+ },
+ "inputs": {
+  "claims": 3573,
+  "distinct_texts": 3317,
+  "lexical_links": 127,
+  "baseline": "clusters.json.backups/clusters-before-review-20261029.json",
+  "reviewed": "clusters.json"
+ },
+ "gold_note": "Reviewed clusters (clusters.json) are the reference: the single-linkage output after the 2026-10-29 human review. They cover only the 866 claims kept in 2+ claim clusters, and start from single-linkage boundaries, so they favour single linkage on recall.",
+ "single_original": {
+  "clusters": 3086,
+  "clusters_2plus": 382,
+  "singletons": 2704,
+  "claims_in_2plus": 869,
+  "largest": 22,
+  "size_histogram": {
+   "2": 335,
+   "3": 22,
+   "4": 16,
+   "5": 5,
+   "6": 2,
+   "10": 2
+  },
+  "claims_evaluated": 866,
+  "precision": 0.829,
+  "recall": 0.8251,
+  "f1": 0.8271,
+  "reviewed_clusters_reproduced_exactly": 355,
+  "reviewed_clusters_total": 370,
+  "predicted_clusters_mixing_reviewed_clusters": 2,
+  "mean_min_cosine": 0.9727,
+  "clusters_min_cosine_below_0_80": 4
+ },
+ "complete": {
+  "clusters": 3118,
+  "clusters_2plus": 397,
+  "singletons": 2721,
+  "claims_in_2plus": 852,
+  "largest": 5,
+  "size_histogram": {
+   "2": 360,
+   "3": 18,
+   "4": 17,
+   "5": 2
+  },
+  "claims_evaluated": 866,
+  "precision": 0.9981,
+  "recall": 0.6256,
+  "f1": 0.7691,
+  "reviewed_clusters_reproduced_exactly": 342,
+  "reviewed_clusters_total": 370,
+  "predicted_clusters_mixing_reviewed_clusters": 1,
+  "mean_min_cosine": 0.9753,
+  "clusters_min_cosine_below_0_80": 0,
+  "claims_that_also_fit_another_cluster": 9
+ },
+ "single_clusters_split_by_complete": 19,
+ "reproduction_check": {
+  "single_clusters_recomputed": 383,
+  "single_clusters_original": 382
+ },
+ "review_cases": [
+  {
+   "single_cluster": "C00001",
+   "size": 22,
+   "reviewed_into": [
+    "C00001",
+    "C03087"
+   ],
+   "complete_split": {
+    "CL00001": {
+     "C03087": 5
+    },
+    "CL00011": {
+     "C00001": 4
+    },
+    "CL00025": {
+     "C00001": 3
+    },
+    "CL00134": {
+     "C00001": 1,
+     "C03087": 1
+    },
+    "CL00167": {
+     "C00001": 2
+    },
+    "CL00285": {
+     "C00001": 2
+    },
+    "singleton": {
+     "C03087": 2,
+     "C00001": 2
+    }
+   }
+  },
+  {
+   "single_cluster": "C00002",
+   "size": 10,
+   "reviewed_into": [
+    "C00002",
+    "C03088",
+    "C03089"
+   ],
+   "complete_split": {
+    "CL00055": {
+     "C00002": 2
+    },
+    "CL00067": {
+     "C03089": 2
+    },
+    "CL00216": {
+     "C03088": 2
+    },
+    "CL00253": {
+     "C00002": 2
+    },
+    "singleton": {
+     "C03088": 1,
+     "C03089": 1
+    }
+   }
+  },
+  {
+   "single_cluster": "C00006",
+   "size": 5,
+   "reviewed_into": [
+    "C00006"
+   ],
+   "complete_split": {
+    "CL00030": {
+     "C00006": 3
+    },
+    "singleton": {
+     "C00006": 1,
+     "null": 1
+    }
+   }
+  }
+ ],
+ "sweep": [
+  {
+   "threshold": 0.88,
+   "single": {
+    "clusters": 2144,
+    "clusters_2plus": 297,
+    "singletons": 1847,
+    "claims_in_2plus": 1726,
+    "largest": 937,
+    "size_histogram": {
+     "2": 231,
+     "3": 31,
+     "4": 21,
+     "5": 3,
+     "6": 4,
+     "8": 2,
+     "10": 5
+    },
+    "claims_evaluated": 866,
+    "precision": 0.0177,
+    "recall": 0.9789,
+    "f1": 0.0348,
+    "reviewed_clusters_reproduced_exactly": 221,
+    "reviewed_clusters_total": 370,
+    "predicted_clusters_mixing_reviewed_clusters": 14
+   },
+   "complete": {
+    "clusters": 2710,
+    "clusters_2plus": 626,
+    "singletons": 2084,
+    "claims_in_2plus": 1489,
+    "largest": 9,
+    "size_histogram": {
+     "2": 473,
+     "3": 96,
+     "4": 41,
+     "5": 10,
+     "6": 3,
+     "7": 2,
+     "9": 1
+    },
+    "claims_evaluated": 866,
+    "precision": 0.9009,
+    "recall": 0.7042,
+    "f1": 0.7905,
+    "reviewed_clusters_reproduced_exactly": 324,
+    "reviewed_clusters_total": 370,
+    "predicted_clusters_mixing_reviewed_clusters": 17
+   }
+  },
+  {
+   "threshold": 0.9,
+   "single": {
+    "clusters": 2799,
+    "clusters_2plus": 404,
+    "singletons": 2395,
+    "claims_in_2plus": 1178,
+    "largest": 163,
+    "size_histogram": {
+     "2": 327,
+     "3": 32,
+     "4": 22,
+     "5": 8,
+     "6": 4,
+     "7": 3,
+     "8": 3,
+     "10": 5
+    },
+    "claims_evaluated": 866,
+    "precision": 0.2192,
+    "recall": 0.9554,
+    "f1": 0.3565,
+    "reviewed_clusters_reproduced_exactly": 328,
+    "reviewed_clusters_total": 370,
+    "predicted_clusters_mixing_reviewed_clusters": 9
+   },
+   "complete": {
+    "clusters": 2981,
+    "clusters_2plus": 493,
+    "singletons": 2488,
+    "claims_in_2plus": 1085,
+    "largest": 6,
+    "size_histogram": {
+     "2": 428,
+     "3": 40,
+     "4": 18,
+     "5": 5,
+     "6": 2
+    },
+    "claims_evaluated": 866,
+    "precision": 0.9843,
+    "recall": 0.6643,
+    "f1": 0.7933,
+    "reviewed_clusters_reproduced_exactly": 345,
+    "reviewed_clusters_total": 370,
+    "predicted_clusters_mixing_reviewed_clusters": 2
+   }
+  },
+  {
+   "threshold": 0.92,
+   "single": {
+    "clusters": 3085,
+    "clusters_2plus": 383,
+    "singletons": 2702,
+    "claims_in_2plus": 871,
+    "largest": 22,
+    "size_histogram": {
+     "2": 336,
+     "3": 22,
+     "4": 16,
+     "5": 5,
+     "6": 2,
+     "10": 2
+    },
+    "claims_evaluated": 866,
+    "precision": 0.829,
+    "recall": 0.8251,
+    "f1": 0.8271,
+    "reviewed_clusters_reproduced_exactly": 355,
+    "reviewed_clusters_total": 370,
+    "predicted_clusters_mixing_reviewed_clusters": 2
+   },
+   "complete": {
+    "clusters": 3118,
+    "clusters_2plus": 397,
+    "singletons": 2721,
+    "claims_in_2plus": 852,
+    "largest": 5,
+    "size_histogram": {
+     "2": 360,
+     "3": 18,
+     "4": 17,
+     "5": 2
+    },
+    "claims_evaluated": 866,
+    "precision": 0.9981,
+    "recall": 0.6256,
+    "f1": 0.7691,
+    "reviewed_clusters_reproduced_exactly": 342,
+    "reviewed_clusters_total": 370,
+    "predicted_clusters_mixing_reviewed_clusters": 1
+   }
+  },
+  {
+   "threshold": 0.94,
+   "single": {
+    "clusters": 3158,
+    "clusters_2plus": 353,
+    "singletons": 2805,
+    "claims_in_2plus": 768,
+    "largest": 11,
+    "size_histogram": {
+     "2": 323,
+     "3": 11,
+     "4": 13,
+     "5": 4,
+     "6": 1,
+     "10": 1
+    },
+    "claims_evaluated": 866,
+    "precision": 1.0,
+    "recall": 0.6338,
+    "f1": 0.7759,
+    "reviewed_clusters_reproduced_exactly": 323,
+    "reviewed_clusters_total": 370,
+    "predicted_clusters_mixing_reviewed_clusters": 0
+   },
+   "complete": {
+    "clusters": 3174,
+    "clusters_2plus": 357,
+    "singletons": 2817,
+    "claims_in_2plus": 756,
+    "largest": 5,
+    "size_histogram": {
+     "2": 332,
+     "3": 10,
+     "4": 13,
+     "5": 2
+    },
+    "claims_evaluated": 866,
+    "precision": 1.0,
+    "recall": 0.5387,
+    "f1": 0.7002,
+    "reviewed_clusters_reproduced_exactly": 319,
+    "reviewed_clusters_total": 370,
+    "predicted_clusters_mixing_reviewed_clusters": 0
+   }
+  },
+  {
+   "threshold": 0.96,
+   "single": {
+    "clusters": 3179,
+    "clusters_2plus": 344,
+    "singletons": 2835,
+    "claims_in_2plus": 738,
+    "largest": 6,
+    "size_histogram": {
+     "2": 316,
+     "3": 11,
+     "4": 13,
+     "5": 3,
+     "6": 1
+    },
+    "claims_evaluated": 866,
+    "precision": 1.0,
+    "recall": 0.5493,
+    "f1": 0.7091,
+    "reviewed_clusters_reproduced_exactly": 311,
+    "reviewed_clusters_total": 370,
+    "predicted_clusters_mixing_reviewed_clusters": 0
+   },
+   "complete": {
+    "clusters": 3190,
+    "clusters_2plus": 346,
+    "singletons": 2844,
+    "claims_in_2plus": 729,
+    "largest": 5,
+    "size_histogram": {
+     "2": 323,
+     "3": 10,
+     "4": 12,
+     "5": 1
+    },
+    "claims_evaluated": 866,
+    "precision": 1.0,
+    "recall": 0.5094,
+    "f1": 0.675,
+    "reviewed_clusters_reproduced_exactly": 307,
+    "reviewed_clusters_total": 370,
+    "predicted_clusters_mixing_reviewed_clusters": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,543 @@
+{
+ "type": "monthly",
+ "period": "2024-07",
+ "previous_period": "2024-06",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 51,
+   "documents": 8,
+   "clusters": 11,
+   "unclustered_claims": 29,
+   "red_flags": 2,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 5.41,
+   "max": 8
+  },
+  "severity": {
+   "low": 9,
+   "medium": 17,
+   "high": 23,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 43,
+   "Politicians": 5,
+   "Academia": 3
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 11
+   },
+   {
+    "site": "news18.com",
+    "n": 9
+   }
+  ],
+  "methods": [
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 11
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 8
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 5
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 3
+   },
+   {
+    "method": "A20 Promotion of Grand Conspiracy Theories",
+    "n": 3
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "A19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 24,
+   "Misrepresentation of RSS": 15,
+   "Fear-Mongering (\"hindutva\")": 9,
+   "Dehumanization or Hate Speech": 6,
+   "Guilt by Association": 1,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 29,
+   "gandhi-assassination": 7,
+   "institutions-capture": 6,
+   "political-attack": 6,
+   "flag-constitution": 4,
+   "extremist-label": 3,
+   "freedom-struggle-british": 2,
+   "golwalkar-savarkar": 2,
+   "hindu-supremacy": 1,
+   "anti-muslim-minorities": 1,
+   "nazi-fascist-comparison": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00005",
+    "name": "Patel banned RSS after Gandhi's assassination",
+    "n": 4,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00022",
+    "name": "RSS oath puts Hindutva above nation",
+    "n": 3,
+    "avg_score": 6.67
+   },
+   {
+    "id": "C00026",
+    "name": "RSS member civil servants can't be loyal",
+    "n": 3,
+    "avg_score": 7.33
+   },
+   {
+    "id": "C00085",
+    "name": "RSS 'poison' led to Gandhi's death",
+    "n": 2,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00009",
+    "name": "RSS rejected national flag and Constitution",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00021",
+    "name": "RSS didn't hoist Tricolour for 52 years",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00042",
+    "name": "Bureaucrats may now wear (RSS) shorts",
+    "n": 2,
+    "avg_score": 2.5
+   },
+   {
+    "id": "C02888",
+    "name": "Bureaucrats in knickers (Jairam Ramesh)",
+    "n": 1,
+    "avg_score": 2.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "The Now-Lifted Ban on RSS, an Edifice Built on Hatred and ...",
+    "url": "https://m.thewire.in/article/communalism/the-now-lifted-ban-on-rss-an-edifice-built-on-hatred-and-bigotry-was-justified",
+    "source_type": "Media",
+    "claims": 14,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Allowing Govt Employees to Join RSS is a Political Attempt ...",
+    "url": "https://m.thewire.in/article/communalism/allowing-govt-employees-to-join-rss-is-a-political-attempt-to-normalise-sanghs-majoritarian-agenda",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 9.5
+   },
+   {
+    "title": "Centre Allows Civil Servants To Join RSS, Opposition ...",
+    "url": "https://www.news18.com/politics/civil-servants-can-now-join-rss-opposition-questions-centres-withdrawal-of-1966-order-8973971.html",
+    "source_type": "Media",
+    "claims": 9,
+    "doc_score": 9.0
+   },
+   {
+    "title": "Centre Allows Civil Servants To Join RSS, Opposition ...",
+    "url": "https://www.news18.com/politics/civil-servants-can-now-join-rss-opposition-questions-centres-withdrawal-of-1966-order-8973971.html",
+    "source_type": "Media",
+    "claims": 6,
+    "doc_score": 9.25
+   },
+   {
+    "title": "An Appeal for Hindutva_Rashtriya Swayamsevak Sangh (RSS) Research Institute",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 3,
+    "doc_score": 6.5
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 40,
+   "documents": 4,
+   "clusters": 5,
+   "unclustered_claims": 35,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.12,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 51,
+    "prev": 40,
+    "diff": 11,
+    "pct": 27.5
+   },
+   "documents": {
+    "cur": 8,
+    "prev": 4,
+    "diff": 4,
+    "pct": 100.0
+   },
+   "clusters": {
+    "cur": 11,
+    "prev": 5,
+    "diff": 6,
+    "pct": 120.0
+   },
+   "unclustered_claims": {
+    "cur": 29,
+    "prev": 35,
+    "diff": -6,
+    "pct": -17.1
+   },
+   "red_flags": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.41,
+   "prev": 5.12,
+   "diff": 0.29,
+   "pct": 5.7
+  },
+  "severity": {
+   "high": {
+    "cur": 23,
+    "prev": 12,
+    "diff": 11,
+    "pct": 91.7
+   },
+   "medium": {
+    "cur": 17,
+    "prev": 11,
+    "diff": 6,
+    "pct": 54.5
+   },
+   "low": {
+    "cur": 9,
+    "prev": 14,
+    "diff": -5,
+    "pct": -35.7
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 3,
+    "diff": -1,
+    "pct": -33.3
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 43,
+    "prev": 14,
+    "diff": 29,
+    "pct": 207.1
+   },
+   "Politicians": {
+    "cur": 5,
+    "prev": 5,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Academia": {
+    "cur": 3,
+    "prev": 21,
+    "diff": -18,
+    "pct": -85.7
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 24,
+    "prev": 18,
+    "diff": 6,
+    "pct": 33.3
+   },
+   "Misrepresentation of RSS": {
+    "cur": 15,
+    "prev": 16,
+    "diff": -1,
+    "pct": -6.2
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 9,
+    "prev": 7,
+    "diff": 2,
+    "pct": 28.6
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 6,
+    "prev": 4,
+    "diff": 2,
+    "pct": 50.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 29,
+    "prev": 35,
+    "diff": -6,
+    "pct": -17.1
+   },
+   "gandhi-assassination": {
+    "cur": 7,
+    "prev": 1,
+    "diff": 6,
+    "pct": 600.0
+   },
+   "institutions-capture": {
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   "political-attack": {
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   "flag-constitution": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "freedom-struggle-british": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "caste-brahminism": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "parallel-deep-state": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "gandhi-assassination",
+    "cur": 7,
+    "prev": 1,
+    "diff": 6,
+    "pct": 600.0
+   },
+   {
+    "theme": "political-attack",
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "caste-brahminism",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "parallel-deep-state",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2023-08",
+   "claims": 92
+  },
+  {
+   "period": "2023-09",
+   "claims": 3
+  },
+  {
+   "period": "2023-10",
+   "claims": 50
+  },
+  {
+   "period": "2023-11",
+   "claims": 12
+  },
+  {
+   "period": "2023-12",
+   "claims": 2
+  },
+  {
+   "period": "2024-01",
+   "claims": 19
+  },
+  {
+   "period": "2024-02",
+   "claims": 2
+  },
+  {
+   "period": "2024-03",
+   "claims": 27
+  },
+  {
+   "period": "2024-04",
+   "claims": 13
+  },
+  {
+   "period": "2024-05",
+   "claims": 6
+  },
+  {
+   "period": "2024-06",
+   "claims": 40
+  },
+  {
+   "period": "2024-07",
+   "claims": 51
+  }
+ ],
+ "narrative": null
+}

@@ -1,0 +1,361 @@
+{
+ "type": "monthly",
+ "period": "2021-12",
+ "previous_period": "2021-11",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 14,
+   "documents": 3,
+   "clusters": 3,
+   "unclustered_claims": 10,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.43,
+   "max": 8
+  },
+  "severity": {
+   "low": 3,
+   "medium": 6,
+   "high": 3,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 14
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 5
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 2
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "C18 Denial of Phobia's Existence as a Phobic Act",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 7,
+   "Misrepresentation of RSS": 5,
+   "Dehumanization or Hate Speech": 2,
+   "Fear-Mongering (\"hindutva\")": 2
+  },
+  "themes": {
+   "unclustered": 10,
+   "communal-violence": 3,
+   "conversion": 2,
+   "love-jihad": 1,
+   "vigilantes-militias": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00148",
+    "name": "Violence over 'forced conversion' claims",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00292",
+    "name": "Love jihad laws give credence to conspiracy",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00138",
+    "name": "Hindutva proponents murdered scholars and writers",
+    "n": 1,
+    "avg_score": 8.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation",
+    "url": "",
+    "source_type": "Media",
+    "claims": 7,
+    "doc_score": 9.5
+   },
+   {
+    "title": "RSS Chief Asks Hindus to Pledge to Ensure 'Ghar Wapsi' ...",
+    "url": "https://m.thewire.in/article/communalism/rss-chief-asks-hindus-to-pledge-to-ensure-ghar-wapsi-of-those-who-have-converted",
+    "source_type": "Media",
+    "claims": 6,
+    "doc_score": 7.25
+   },
+   {
+    "title": "TPDK appeals to CEO not to allow RSS shakhas in schools",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/tpdk-appeals-to-ceo-not-to-allow-rss-shakhas-in-schools/article38081943.ece",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 5.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 0,
+   "documents": 0,
+   "clusters": 0,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": null,
+   "max": null
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.43,
+   "prev": 0,
+   "diff": 5.43,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "high": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "conversion": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "love-jihad": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "vigilantes-militias": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "communal-violence",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "conversion",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "vigilantes-militias",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "love-jihad",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2021-01",
+   "claims": 1
+  },
+  {
+   "period": "2021-02",
+   "claims": 19
+  },
+  {
+   "period": "2021-03",
+   "claims": 0
+  },
+  {
+   "period": "2021-04",
+   "claims": 11
+  },
+  {
+   "period": "2021-05",
+   "claims": 0
+  },
+  {
+   "period": "2021-06",
+   "claims": 21
+  },
+  {
+   "period": "2021-07",
+   "claims": 53
+  },
+  {
+   "period": "2021-08",
+   "claims": 4
+  },
+  {
+   "period": "2021-09",
+   "claims": 31
+  },
+  {
+   "period": "2021-10",
+   "claims": 21
+  },
+  {
+   "period": "2021-11",
+   "claims": 0
+  },
+  {
+   "period": "2021-12",
+   "claims": 14
+  }
+ ],
+ "narrative": null
+}

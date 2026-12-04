@@ -1,0 +1,415 @@
+{
+ "type": "monthly",
+ "period": "2023-10",
+ "previous_period": "2023-09",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 50,
+   "documents": 6,
+   "clusters": 3,
+   "unclustered_claims": 46,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.18,
+   "max": 8
+  },
+  "severity": {
+   "low": 15,
+   "medium": 18,
+   "high": 14,
+   "severe": 3
+  },
+  "source_types": {
+   "Media": 39,
+   "Academia": 11
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 14
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 8
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 4
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 3
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 2
+   },
+   {
+    "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 2
+   },
+   {
+    "method": "A29 Catastrophizing and Alarmism",
+    "n": 2
+   },
+   {
+    "method": "C31 Attribution of All Societal Ills",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 22,
+   "Fear-Mongering (\"hindutva\")": 14,
+   "Misrepresentation of RSS": 9,
+   "Dehumanization or Hate Speech": 7,
+   "Blaming RSS for Societal Problems": 5,
+   "Justification of Harm/Discrimination": 1,
+   "Contextual Tone": 1
+  },
+  "themes": {
+   "unclustered": 46,
+   "anti-muslim-minorities": 3,
+   "institutions-capture": 2,
+   "low-value": 1,
+   "history-distortion": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00091",
+    "name": "RSS destroys education for minorities",
+    "n": 2,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00389",
+    "name": "RSS has not moved from its core agenda",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00108",
+    "name": "BJP distorts history to demonize Muslims",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS: 100 Years and the Dark Shadow of Golwalkar's Legacy",
+    "url": "https://m.thewire.in/article/caste/rss-100-years-and-the-dark-shadow-of-golwalkars-legacy",
+    "source_type": "Media",
+    "claims": 12,
+    "doc_score": 9.75
+   },
+   {
+    "title": "The RSS Plan to Eradicate Caste Is Outdated and Skirts ...",
+    "url": "https://thewire.in/caste/the-rss-plan-to-eradicate-caste-is-outdated-and-skirts-the-real-issues-of-today?mid_related_new",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 9.25
+   },
+   {
+    "title": "'RSS is destroying universities to deprive Dalits and ...",
+    "url": "https://www.thehindu.com/news/national/karnataka/rss-is-destroying-universities-to-deprive-dalits-and-backward-communities-of-higher-education/article67408345.ece",
+    "source_type": "Media",
+    "claims": 9,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Why the BJP and RSS Are Trying to Erase Jayaprakash ...",
+    "url": "https://m.thewire.in/article/history/bjp-rss-erase-jayaparakash-narayan-significance",
+    "source_type": "Media",
+    "claims": 8,
+    "doc_score": 6.75
+   },
+   {
+    "title": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 7,
+    "doc_score": 9.5
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 5
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 50,
+    "prev": 3,
+    "diff": 47,
+    "pct": 1566.7
+   },
+   "documents": {
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   "clusters": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 46,
+    "prev": 3,
+    "diff": 43,
+    "pct": 1433.3
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.18,
+   "prev": 4.0,
+   "diff": 1.18,
+   "pct": 29.5
+  },
+  "severity": {
+   "medium": {
+    "cur": 18,
+    "prev": 1,
+    "diff": 17,
+    "pct": 1700.0
+   },
+   "low": {
+    "cur": 15,
+    "prev": 2,
+    "diff": 13,
+    "pct": 650.0
+   },
+   "high": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   },
+   "severe": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 39,
+    "prev": 3,
+    "diff": 36,
+    "pct": 1200.0
+   },
+   "Academia": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 22,
+    "prev": 1,
+    "diff": 21,
+    "pct": 2100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 7,
+    "prev": 1,
+    "diff": 6,
+    "pct": 600.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 46,
+    "prev": 3,
+    "diff": 43,
+    "pct": 1433.3
+   },
+   "anti-muslim-minorities": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "history-distortion": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low-value": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "low-value",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "history-distortion",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2022-11",
+   "claims": 0
+  },
+  {
+   "period": "2022-12",
+   "claims": 7
+  },
+  {
+   "period": "2023-01",
+   "claims": 49
+  },
+  {
+   "period": "2023-02",
+   "claims": 16
+  },
+  {
+   "period": "2023-03",
+   "claims": 42
+  },
+  {
+   "period": "2023-04",
+   "claims": 1
+  },
+  {
+   "period": "2023-05",
+   "claims": 13
+  },
+  {
+   "period": "2023-06",
+   "claims": 3
+  },
+  {
+   "period": "2023-07",
+   "claims": 0
+  },
+  {
+   "period": "2023-08",
+   "claims": 92
+  },
+  {
+   "period": "2023-09",
+   "claims": 3
+  },
+  {
+   "period": "2023-10",
+   "claims": 50
+  }
+ ],
+ "narrative": null
+}

@@ -1,0 +1,288 @@
+{
+ "type": "monthly",
+ "period": "2017-03",
+ "previous_period": "2017-02",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.75,
+   "max": 7
+  },
+  "severity": {
+   "low": 2,
+   "medium": 1,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 4
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 4,
+   "Misrepresentation of RSS": 1,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 3,
+   "anti-muslim-minorities": 1,
+   "golwalkar-savarkar": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00099",
+    "name": "Golwalkar: Muslims, Christians, communists as threats",
+    "n": 1,
+    "avg_score": 3.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS must discard its anti-democratic-secular India agenda",
+    "url": "https://indianexpress.com/article/blogs/rss-rashtriya-swayamsevak-sangh-need-to-be-indianised-4590377/",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 7.75
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 0,
+   "documents": 0,
+   "clusters": 0,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": null,
+   "max": null
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.75,
+   "prev": 0,
+   "diff": 4.75,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2016-04",
+   "claims": 0
+  },
+  {
+   "period": "2016-05",
+   "claims": 0
+  },
+  {
+   "period": "2016-06",
+   "claims": 0
+  },
+  {
+   "period": "2016-07",
+   "claims": 10
+  },
+  {
+   "period": "2016-08",
+   "claims": 0
+  },
+  {
+   "period": "2016-09",
+   "claims": 0
+  },
+  {
+   "period": "2016-10",
+   "claims": 13
+  },
+  {
+   "period": "2016-11",
+   "claims": 0
+  },
+  {
+   "period": "2016-12",
+   "claims": 0
+  },
+  {
+   "period": "2017-01",
+   "claims": 0
+  },
+  {
+   "period": "2017-02",
+   "claims": 0
+  },
+  {
+   "period": "2017-03",
+   "claims": 4
+  }
+ ],
+ "narrative": null
+}

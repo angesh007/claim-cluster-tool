@@ -1,0 +1,447 @@
+{
+ "type": "monthly",
+ "period": "2023-01",
+ "previous_period": "2022-12",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 49,
+   "documents": 5,
+   "clusters": 4,
+   "unclustered_claims": 42,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 8
+  },
+  "severity": {
+   "low": 20,
+   "medium": 14,
+   "high": 11,
+   "severe": 4
+  },
+  "source_types": {
+   "Media": 37,
+   "Academia": 12
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 11
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 7
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 5
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 5
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 4
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 3
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 3
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 3
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 3
+   },
+   {
+    "method": "B8 Misappropriation of Symbols and Practices",
+    "n": 3
+   },
+   {
+    "method": "C21 Collective Guilt and Punishment",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 24,
+   "Misrepresentation of RSS": 14,
+   "Dehumanization or Hate Speech": 14,
+   "Fear-Mongering (\"hindutva\")": 12,
+   "Blaming RSS for Societal Problems": 4,
+   "Justification of Harm/Discrimination": 2
+  },
+  "themes": {
+   "unclustered": 42,
+   "political-attack": 5,
+   "flag-constitution": 3,
+   "communal-violence": 2,
+   "hindu-supremacy": 1,
+   "history-distortion": 1,
+   "nazi-fascist-comparison": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00100",
+    "name": "Lal Chowk flag hoisting as 'RSS agenda'",
+    "n": 3,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00167",
+    "name": "Rahul Gandhi: RSS instigates violence",
+    "n": 2,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00004",
+    "name": "Hindutva = Hindu supremacy",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00332",
+    "name": "History is to Hindutva what race science was to Nazis",
+    "n": 1,
+    "avg_score": 8.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+    "url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+    "source_type": "Media",
+    "claims": 21,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Duty, Discipline, and Dreams- Childhood and Time in Hindutva Nation",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 12,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Bharat Jodo Yatra Highlights: Was warned I might be ...",
+    "url": "https://indianexpress.com/article/political-pulse/bharat-jodo-yatra-rahul-gandhi-kashmir-live-updates-8410436/",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 8.5
+   },
+   {
+    "title": "BBC Film Unveils Unseen UK Govt Gujarat Riots Inquiry ...",
+    "url": "https://livewire.thewire.in/livewire/bbc-film-unveils-unseen-uk-govt-gujarat-riots-inquiry-report-which-holds-modi-directly-responsible/",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   },
+   {
+    "title": "Why RSS-backed outfit will celebrate Vaikom Satyagraha ...",
+    "url": "https://www.indiatoday.in/india-today-insight/story/why-rss-backed-outfit-will-celebrate-vaikom-satyagraha-centenary-in-kerala-2324644-2023-01-21",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 7,
+   "documents": 3,
+   "clusters": 0,
+   "unclustered_claims": 7,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.43,
+   "max": 6
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 49,
+    "prev": 7,
+    "diff": 42,
+    "pct": 600.0
+   },
+   "documents": {
+    "cur": 5,
+    "prev": 3,
+    "diff": 2,
+    "pct": 66.7
+   },
+   "clusters": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 42,
+    "prev": 7,
+    "diff": 35,
+    "pct": 500.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 4.43,
+   "diff": 0.57,
+   "pct": 12.9
+  },
+  "severity": {
+   "low": {
+    "cur": 20,
+    "prev": 4,
+    "diff": 16,
+    "pct": 400.0
+   },
+   "medium": {
+    "cur": 14,
+    "prev": 2,
+    "diff": 12,
+    "pct": 600.0
+   },
+   "high": {
+    "cur": 11,
+    "prev": 1,
+    "diff": 10,
+    "pct": 1000.0
+   },
+   "severe": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 37,
+    "prev": 7,
+    "diff": 30,
+    "pct": 428.6
+   },
+   "Academia": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 24,
+    "prev": 0,
+    "diff": 24,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 14,
+    "prev": 1,
+    "diff": 13,
+    "pct": 1300.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 14,
+    "prev": 3,
+    "diff": 11,
+    "pct": 366.7
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 12,
+    "prev": 3,
+    "diff": 9,
+    "pct": 300.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 4,
+    "prev": 1,
+    "diff": 3,
+    "pct": 300.0
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 42,
+    "prev": 7,
+    "diff": 35,
+    "pct": 500.0
+   },
+   "political-attack": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "history-distortion": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "history-distortion",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2022-02",
+   "claims": 3
+  },
+  {
+   "period": "2022-03",
+   "claims": 13
+  },
+  {
+   "period": "2022-04",
+   "claims": 23
+  },
+  {
+   "period": "2022-05",
+   "claims": 180
+  },
+  {
+   "period": "2022-06",
+   "claims": 0
+  },
+  {
+   "period": "2022-07",
+   "claims": 12
+  },
+  {
+   "period": "2022-08",
+   "claims": 53
+  },
+  {
+   "period": "2022-09",
+   "claims": 3
+  },
+  {
+   "period": "2022-10",
+   "claims": 26
+  },
+  {
+   "period": "2022-11",
+   "claims": 0
+  },
+  {
+   "period": "2022-12",
+   "claims": 7
+  },
+  {
+   "period": "2023-01",
+   "claims": 49
+  }
+ ],
+ "narrative": null
+}

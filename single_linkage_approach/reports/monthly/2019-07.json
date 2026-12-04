@@ -1,0 +1,425 @@
+{
+ "type": "monthly",
+ "period": "2019-07",
+ "previous_period": "2019-06",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 41,
+   "documents": 5,
+   "clusters": 3,
+   "unclustered_claims": 38,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.71,
+   "max": 8
+  },
+  "severity": {
+   "low": 8,
+   "medium": 13,
+   "high": 15,
+   "severe": 5
+  },
+  "source_types": {
+   "Media": 22,
+   "Academia": 19
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 9
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 6
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 5
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 5
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 2
+   },
+   {
+    "method": "D31 Attribution of All Societal Ills",
+    "n": 1
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "D27 Refusal to Acknowledge Nuance, Evolution, or Internal Debate",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 19,
+   "Misrepresentation of RSS": 16,
+   "Fear-Mongering (\"hindutva\")": 9,
+   "Dehumanization or Hate Speech": 4,
+   "Blaming RSS for Societal Problems": 3,
+   "Justification of Harm/Discrimination": 1
+  },
+  "themes": {
+   "unclustered": 38,
+   "flag-constitution": 2,
+   "gandhi-assassination": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00001",
+    "name": "Godse was an RSS member",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00023",
+    "name": "RSS never accepted the Constitution",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00030",
+    "name": "RSS didn't hoist Tricolour for 52 years",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "The Women of the Hindutva brigade",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 19,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Ananya Vajpeyi reviews The RSS — A Menace to India ...",
+    "url": "https://www.thehindu.com/books/books-reviews/the-rss-a-menace-to-india-review-the-enemy-within/article28404354.ece",
+    "source_type": "Media",
+    "claims": 8,
+    "doc_score": 9.75
+   },
+   {
+    "title": "Move to impose RSS's ideology: Congress objects ...",
+    "url": "https://www.indiatoday.in/india/story/move-to-impose-rss-s-ideology-congress-objects-to-nagpur-varsity-decision-on-changing-history-syllabus-1565654-2019-07-09",
+    "source_type": "Media",
+    "claims": 6,
+    "doc_score": 6.25
+   },
+   {
+    "title": "RSS's role in nation-building is now part of Maharashtra ...",
+    "url": "https://www.indiatoday.in/india/story/rss-role-in-nation-building-is-now-part-of-maharashtra-university-syllabus-1565443-2019-07-09",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 7.0
+   },
+   {
+    "title": "RSS ideology is divisive, fascist, says D. Raja",
+    "url": "https://www.thehindu.com/news/national/rss-ideology-is-divisive-fascist-says-d-raja/article28739643.ece",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 7.5
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 32,
+   "documents": 1,
+   "clusters": 4,
+   "unclustered_claims": 27,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.34,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 41,
+    "prev": 32,
+    "diff": 9,
+    "pct": 28.1
+   },
+   "documents": {
+    "cur": 5,
+    "prev": 1,
+    "diff": 4,
+    "pct": 400.0
+   },
+   "clusters": {
+    "cur": 3,
+    "prev": 4,
+    "diff": -1,
+    "pct": -25.0
+   },
+   "unclustered_claims": {
+    "cur": 38,
+    "prev": 27,
+    "diff": 11,
+    "pct": 40.7
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.71,
+   "prev": 5.34,
+   "diff": 0.37,
+   "pct": 6.9
+  },
+  "severity": {
+   "high": {
+    "cur": 15,
+    "prev": 9,
+    "diff": 6,
+    "pct": 66.7
+   },
+   "medium": {
+    "cur": 13,
+    "prev": 11,
+    "diff": 2,
+    "pct": 18.2
+   },
+   "low": {
+    "cur": 8,
+    "prev": 8,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "severe": {
+    "cur": 5,
+    "prev": 4,
+    "diff": 1,
+    "pct": 25.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 22,
+    "prev": 0,
+    "diff": 22,
+    "pct": null
+   },
+   "Academia": {
+    "cur": 19,
+    "prev": 32,
+    "diff": -13,
+    "pct": -40.6
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 19,
+    "prev": 6,
+    "diff": 13,
+    "pct": 216.7
+   },
+   "Misrepresentation of RSS": {
+    "cur": 16,
+    "prev": 15,
+    "diff": 1,
+    "pct": 6.7
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 9,
+    "prev": 6,
+    "diff": 3,
+    "pct": 50.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 4,
+    "prev": 3,
+    "diff": 1,
+    "pct": 33.3
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Contextual Tone": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 38,
+    "prev": 27,
+    "diff": 11,
+    "pct": 40.7
+   },
+   "flag-constitution": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "electoral-polarisation": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "history-distortion": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "flag-constitution",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "history-distortion",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2018-08",
+   "claims": 3
+  },
+  {
+   "period": "2018-09",
+   "claims": 22
+  },
+  {
+   "period": "2018-10",
+   "claims": 10
+  },
+  {
+   "period": "2018-11",
+   "claims": 0
+  },
+  {
+   "period": "2018-12",
+   "claims": 88
+  },
+  {
+   "period": "2019-01",
+   "claims": 0
+  },
+  {
+   "period": "2019-02",
+   "claims": 2
+  },
+  {
+   "period": "2019-03",
+   "claims": 1
+  },
+  {
+   "period": "2019-04",
+   "claims": 16
+  },
+  {
+   "period": "2019-05",
+   "claims": 20
+  },
+  {
+   "period": "2019-06",
+   "claims": 32
+  },
+  {
+   "period": "2019-07",
+   "claims": 41
+  }
+ ],
+ "narrative": null
+}

@@ -1,0 +1,344 @@
+{
+ "type": "monthly",
+ "period": "2024-02",
+ "previous_period": "2024-01",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 0,
+   "red_flags": 2,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 7.0,
+   "max": 7
+  },
+  "severity": {
+   "low": 0,
+   "medium": 0,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 2
+  },
+  "sites": [
+   {
+    "site": "firstpost.com",
+    "n": 2
+   }
+  ],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Misrepresentation of RSS": 2
+  },
+  "themes": {
+   "islamist-comparison": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00269",
+    "name": "RSS compared to Muslim Brotherhood",
+    "n": 2,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Rahul Gandhi In Uk | World News, Latest and Breaking ...",
+    "url": "https://www.firstpost.com/tag/rahul-gandhi-in-uk/",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 7.25
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 19,
+   "documents": 3,
+   "clusters": 5,
+   "unclustered_claims": 14,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.37,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 19,
+    "diff": -17,
+    "pct": -89.5
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "unclustered_claims": {
+    "cur": 0,
+    "prev": 14,
+    "diff": -14,
+    "pct": -100.0
+   },
+   "red_flags": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 7.0,
+   "prev": 5.37,
+   "diff": 1.63,
+   "pct": 30.4
+  },
+  "severity": {
+   "high": {
+    "cur": 2,
+    "prev": 7,
+    "diff": -5,
+    "pct": -71.4
+   },
+   "low": {
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 4,
+    "diff": -2,
+    "pct": -50.0
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 15,
+    "diff": -15,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 3,
+    "diff": -1,
+    "pct": -33.3
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 5,
+    "diff": -3,
+    "pct": -60.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "Contextual Tone": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 9,
+    "diff": -9,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "islamist-comparison": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "ayodhya-mosques": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "hindu-rashtra": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "hindu-supremacy": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "institutions-capture": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "unclustered": {
+    "cur": 0,
+    "prev": 14,
+    "diff": -14,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "islamist-comparison",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "hindu-supremacy",
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   {
+    "theme": "ayodhya-mosques",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "hindu-rashtra",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2023-03",
+   "claims": 42
+  },
+  {
+   "period": "2023-04",
+   "claims": 1
+  },
+  {
+   "period": "2023-05",
+   "claims": 13
+  },
+  {
+   "period": "2023-06",
+   "claims": 3
+  },
+  {
+   "period": "2023-07",
+   "claims": 0
+  },
+  {
+   "period": "2023-08",
+   "claims": 92
+  },
+  {
+   "period": "2023-09",
+   "claims": 3
+  },
+  {
+   "period": "2023-10",
+   "claims": 50
+  },
+  {
+   "period": "2023-11",
+   "claims": 12
+  },
+  {
+   "period": "2023-12",
+   "claims": 2
+  },
+  {
+   "period": "2024-01",
+   "claims": 19
+  },
+  {
+   "period": "2024-02",
+   "claims": 2
+  }
+ ],
+ "narrative": {
+  "skipped": "fewer than 3 dated claims"
+ }
+}

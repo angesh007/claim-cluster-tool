@@ -1,0 +1,381 @@
+{
+ "type": "monthly",
+ "period": "2016-07",
+ "previous_period": "2016-06",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 10,
+   "documents": 1,
+   "clusters": 9,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.7,
+   "max": 8
+  },
+  "severity": {
+   "low": 2,
+   "medium": 2,
+   "high": 5,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 10
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "A28 Guilt by Association",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "A20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 6,
+   "Misrepresentation of RSS": 3,
+   "Dehumanization or Hate Speech": 3
+  },
+  "themes": {
+   "gandhi-assassination": 8,
+   "nazi-fascist-comparison": 2,
+   "low-value": 1,
+   "golwalkar-savarkar": 1,
+   "communal-violence": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00033",
+    "name": "Gandhi: RSS communal, totalitarian like Nazis",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00329",
+    "name": "Self-inflicted wound not healed",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00307",
+    "name": "Stigma of Gandhi's assassination",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00061",
+    "name": "Godse murder framed as 'people's wrath'",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00267",
+    "name": "Golwalkar shared stage with Savarkar",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00238",
+    "name": "RSS behind 1947 Delhi killings",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00111",
+    "name": "RSS celebrated Gandhi's death with sweets",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00367",
+    "name": "'Rot' needing supreme sacrifice",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "The RSS and Gandhi: A Necessary Backstory",
+    "url": "https://thewire.in/politics/the-rss-and-gandhi-2",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 0,
+   "documents": 0,
+   "clusters": 0,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": null,
+   "max": null
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.7,
+   "prev": 0,
+   "diff": 5.7,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "themes": {
+   "gandhi-assassination": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low-value": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "gandhi-assassination",
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "low-value",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2015-08",
+   "claims": 0
+  },
+  {
+   "period": "2015-09",
+   "claims": 0
+  },
+  {
+   "period": "2015-10",
+   "claims": 0
+  },
+  {
+   "period": "2015-11",
+   "claims": 1
+  },
+  {
+   "period": "2015-12",
+   "claims": 0
+  },
+  {
+   "period": "2016-01",
+   "claims": 17
+  },
+  {
+   "period": "2016-02",
+   "claims": 3
+  },
+  {
+   "period": "2016-03",
+   "claims": 0
+  },
+  {
+   "period": "2016-04",
+   "claims": 0
+  },
+  {
+   "period": "2016-05",
+   "claims": 0
+  },
+  {
+   "period": "2016-06",
+   "claims": 0
+  },
+  {
+   "period": "2016-07",
+   "claims": 10
+  }
+ ],
+ "narrative": null
+}

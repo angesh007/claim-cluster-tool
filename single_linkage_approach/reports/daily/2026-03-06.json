@@ -1,0 +1,389 @@
+{
+ "type": "daily",
+ "period": "2026-03-06",
+ "previous_period": "2026-03-05",
+ "range": [
+  "2026-03-06",
+  "2026-03-06"
+ ],
+ "date_basis": "detection date",
+ "generated_at": "2026-11-06T15:08:49",
+ "detected_source": {
+  "file_mtime": 5
+ },
+ "stats": {
+  "counts": {
+   "claims": 5,
+   "documents": 1,
+   "clusters": 4,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.4,
+   "max": 7
+  },
+  "severity": {
+   "low": 0,
+   "medium": 1,
+   "high": 4,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 5
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 3
+   },
+   {
+    "method": "C31 Attribution of All Societal Ills",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 4,
+   "Dehumanization or Hate Speech": 3
+  },
+  "themes": {
+   "political-attack": 4,
+   "unclustered": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00195",
+    "name": "RSS likened to the devil",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00377",
+    "name": "RSS is the devil",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00152",
+    "name": "Fight the devil (RSS)",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00145",
+    "name": "Alleged money laundering",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS_is_devil__BJP_its_shadow__Priyank_Kharge_s_jab_at_organi",
+    "url": "https://www.indiatoday.in/india/karnataka/story/rss-is-devil-bjp-its-shadow-priyank-kharge-jab-organisation-funding-legal-status-2868776-2026-02-16",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 8.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.4,
+   "prev": 0,
+   "diff": 6.4,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "themes": {
+   "political-attack": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS_is_devil__BJP_its_shadow__Priyank_Kharge_s_jab_at_organi.json::1#0",
+   "sentence": "RSS is devil",
+   "score": 7,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The statement explicitly labels the RSS as the 'devil,' which is a form of extreme, dehumanizing invective intended to demonize the organization.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_is_devil__BJP_its_shadow__Priyank_Kharge_s_jab_at_organi.json",
+   "doc_title": "RSS_is_devil__BJP_its_shadow__Priyank_Kharge_s_jab_at_organi",
+   "doc_url": "https://www.indiatoday.in/india/karnataka/story/rss-is-devil-bjp-its-shadow-priyank-kharge-jab-organisation-funding-legal-status-2868776-2026-02-16",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2026-02-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-06",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_is_devil__BJP_its_shadow__Priyank_Kharge_s_jab_at_organi.json::2",
+   "sentence": "likening it to the \"devil",
+   "score": 7,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This phrase reports the act of comparing the RSS to the 'devil,' which is a clear use of dehumanizing and vituperative language to demonize.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_is_devil__BJP_its_shadow__Priyank_Kharge_s_jab_at_organi.json",
+   "doc_title": "RSS_is_devil__BJP_its_shadow__Priyank_Kharge_s_jab_at_organi",
+   "doc_url": "https://www.indiatoday.in/india/karnataka/story/rss-is-devil-bjp-its-shadow-priyank-kharge-jab-organisation-funding-legal-status-2868776-2026-02-16",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2026-02-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-06",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00195",
+   "cluster_name": "RSS likened to the devil",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_is_devil__BJP_its_shadow__Priyank_Kharge_s_jab_at_organi.json::3",
+   "sentence": "Who is the devil? It's the RSS.",
+   "score": 7,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This direct quote explicitly identifies the RSS as 'the devil,' employing extreme, emotionally charged invective to demonize the organization.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_is_devil__BJP_its_shadow__Priyank_Kharge_s_jab_at_organi.json",
+   "doc_title": "RSS_is_devil__BJP_its_shadow__Priyank_Kharge_s_jab_at_organi",
+   "doc_url": "https://www.indiatoday.in/india/karnataka/story/rss-is-devil-bjp-its-shadow-priyank-kharge-jab-organisation-funding-legal-status-2868776-2026-02-16",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2026-02-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-06",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00377",
+   "cluster_name": "RSS is the devil",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_is_devil__BJP_its_shadow__Priyank_Kharge_s_jab_at_organi.json::4",
+   "sentence": "If we stop fighting the shadow and fight the devil, our country will automatically improve.",
+   "score": 6,
+   "method": "C31 Attribution of All Societal Ills",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "This statement presents the RSS (the 'devil') as the singular cause of the country's problems, suggesting its removal is the sole solution for national improvement.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_is_devil__BJP_its_shadow__Priyank_Kharge_s_jab_at_organi.json",
+   "doc_title": "RSS_is_devil__BJP_its_shadow__Priyank_Kharge_s_jab_at_organi",
+   "doc_url": "https://www.indiatoday.in/india/karnataka/story/rss-is-devil-bjp-its-shadow-priyank-kharge-jab-organisation-funding-legal-status-2868776-2026-02-16",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2026-02-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-06",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00152",
+   "cluster_name": "Fight the devil (RSS)",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_is_devil__BJP_its_shadow__Priyank_Kharge_s_jab_at_organi.json::5",
+   "sentence": "I am telling...that these people are into money laundering,",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "7.4 Lack of Transparency and Accountability: Operating as a non-registered society with opaque funding (allegedly from diaspora donations), the RSS evades scrutiny, with critics pointing to unverified foreign ties.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a direct and unsubstantiated accusation of a specific criminal act ('money laundering'), presented as a fact without any supporting evidence.",
+   "rebuttal": "The RSS operates on the traditional principle of 'Guru Dakshina,' where funds are voluntarily contributed by members annually, ensuring the organization remains self-reliant and independent of state or corporate control. This decentralized funding model is internal and transparent to its members. Allegations of opaque foreign ties contradict the organization's core philosophy of Swadeshi (indigenous self-reliance).",
+   "rebuttal_source": "https://www.rss.org/Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_is_devil__BJP_its_shadow__Priyank_Kharge_s_jab_at_organi.json",
+   "doc_title": "RSS_is_devil__BJP_its_shadow__Priyank_Kharge_s_jab_at_organi",
+   "doc_url": "https://www.indiatoday.in/india/karnataka/story/rss-is-devil-bjp-its-shadow-priyank-kharge-jab-organisation-funding-legal-status-2868776-2026-02-16",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2026-02-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-06",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00145",
+   "cluster_name": "Alleged money laundering",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "medium"
+  }
+ ]
+}

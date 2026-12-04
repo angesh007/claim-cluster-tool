@@ -1,0 +1,561 @@
+{
+ "type": "monthly",
+ "period": "2021-07",
+ "previous_period": "2021-06",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 53,
+   "documents": 8,
+   "clusters": 12,
+   "unclustered_claims": 33,
+   "red_flags": 5,
+   "slurs": 2
+  },
+  "score": {
+   "avg": 5.51,
+   "max": 8
+  },
+  "severity": {
+   "low": 11,
+   "medium": 16,
+   "high": 24,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 52,
+   "Academia": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 14
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 8
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 5
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 5
+   },
+   {
+    "method": "D28 Guilt by Association",
+    "n": 3
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 2
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "D33 Dismissal of Democratic Legitimacy",
+    "n": 1
+   },
+   {
+    "method": "M64 Leader as Embodiment of Authoritarian Guruship",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 21,
+   "Negative Stereotyping of RSS": 21,
+   "Dehumanization or Hate Speech": 6,
+   "Misrepresentation of RSS": 6,
+   "Blaming RSS for Societal Problems": 6,
+   "Guilt by Association": 3,
+   "Justification of Harm/Discrimination": 1
+  },
+  "themes": {
+   "unclustered": 33,
+   "anti-muslim-minorities": 6,
+   "vigilantes-militias": 6,
+   "communal-violence": 5,
+   "gandhi-assassination": 2,
+   "electoral-polarisation": 2,
+   "gujarat-2002": 2,
+   "modi": 2,
+   "institutions-capture": 2,
+   "hindu-supremacy": 1,
+   "cow-protection": 1,
+   "diaspora-abroad": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00001",
+    "name": "Godse was an RSS member",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00333",
+    "name": "Riots peaked at election time",
+    "n": 2,
+    "avg_score": 6.5
+   },
+   {
+    "id": "C00126",
+    "name": "Provocative processions spark riots",
+    "n": 2,
+    "avg_score": 7.5
+   },
+   {
+    "id": "C00103",
+    "name": "2002 pogrom when Modi was CM",
+    "n": 2,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00130",
+    "name": "Post-2014 campaigns against minorities",
+    "n": 2,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00094",
+    "name": "Police act against minorities",
+    "n": 2,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00240",
+    "name": "State actively participates in violence",
+    "n": 2,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00058",
+    "name": "RSS divides people by religion",
+    "n": 2,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Christophe Jaffrelot on Narendra Modi and Hindu Nationalism - Democracy Paradox",
+    "url": "",
+    "source_type": "Media",
+    "claims": 16,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Christophe Jaffrelot on Narendra Modi and Hindu Nationalism - Democracy Paradox",
+    "url": "",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 10.0
+   },
+   {
+    "title": "The Hypocrisy and Opportunism of the RSS's 'Outreach' to ...",
+    "url": "https://m.thewire.in/article/communalism/mohan-bhagwats-rss-outreach-muslims-hypocrisy-or-deviation-from-communal-ideology",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 9.5
+   },
+   {
+    "title": "RSS Chief Bhagwat's Talk of Uniformity is an Attack on ...",
+    "url": "https://thewire.in/rights/the-rss-chief-should-eschew-uniformity-in-favour-of-gandhi-ambedkars-ideals-of-plurality",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 8.0
+   },
+   {
+    "title": "hindusforhumanrights.org-Steps Away from US Capitol VHPA Holds Event with January 6th Rioter Middle East Forum Leader Hindus",
+    "url": "",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 8.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 21,
+   "documents": 2,
+   "clusters": 5,
+   "unclustered_claims": 16,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.14,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 53,
+    "prev": 21,
+    "diff": 32,
+    "pct": 152.4
+   },
+   "documents": {
+    "cur": 8,
+    "prev": 2,
+    "diff": 6,
+    "pct": 300.0
+   },
+   "clusters": {
+    "cur": 12,
+    "prev": 5,
+    "diff": 7,
+    "pct": 140.0
+   },
+   "unclustered_claims": {
+    "cur": 33,
+    "prev": 16,
+    "diff": 17,
+    "pct": 106.2
+   },
+   "red_flags": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.51,
+   "prev": 5.14,
+   "diff": 0.37,
+   "pct": 7.2
+  },
+  "severity": {
+   "high": {
+    "cur": 24,
+    "prev": 9,
+    "diff": 15,
+    "pct": 166.7
+   },
+   "medium": {
+    "cur": 16,
+    "prev": 3,
+    "diff": 13,
+    "pct": 433.3
+   },
+   "low": {
+    "cur": 11,
+    "prev": 8,
+    "diff": 3,
+    "pct": 37.5
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 52,
+    "prev": 8,
+    "diff": 44,
+    "pct": 550.0
+   },
+   "Academia": {
+    "cur": 1,
+    "prev": 13,
+    "diff": -12,
+    "pct": -92.3
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 21,
+    "prev": 6,
+    "diff": 15,
+    "pct": 250.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 21,
+    "prev": 11,
+    "diff": 10,
+    "pct": 90.9
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 6,
+    "prev": 3,
+    "diff": 3,
+    "pct": 100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 6,
+    "prev": 7,
+    "diff": -1,
+    "pct": -14.3
+   },
+   "Misrepresentation of RSS": {
+    "cur": 6,
+    "prev": 3,
+    "diff": 3,
+    "pct": 100.0
+   },
+   "Guilt by Association": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 33,
+    "prev": 16,
+    "diff": 17,
+    "pct": 106.2
+   },
+   "anti-muslim-minorities": {
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   "vigilantes-militias": {
+    "cur": 6,
+    "prev": 2,
+    "diff": 4,
+    "pct": 200.0
+   },
+   "communal-violence": {
+    "cur": 5,
+    "prev": 1,
+    "diff": 4,
+    "pct": 400.0
+   },
+   "electoral-polarisation": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "gandhi-assassination": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "gujarat-2002": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "modi": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "cow-protection": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "diaspora-abroad": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "caste-brahminism": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "love-jihad": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "majoritarianism-ethnic-democracy": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "political-attack": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 5,
+    "prev": 1,
+    "diff": 4,
+    "pct": 400.0
+   },
+   {
+    "theme": "vigilantes-militias",
+    "cur": 6,
+    "prev": 2,
+    "diff": 4,
+    "pct": 200.0
+   },
+   {
+    "theme": "modi",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "gujarat-2002",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "caste-brahminism",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "love-jihad",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "majoritarianism-ethnic-democracy",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "political-attack",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2020-08",
+   "claims": 8
+  },
+  {
+   "period": "2020-09",
+   "claims": 9
+  },
+  {
+   "period": "2020-10",
+   "claims": 14
+  },
+  {
+   "period": "2020-11",
+   "claims": 3
+  },
+  {
+   "period": "2020-12",
+   "claims": 0
+  },
+  {
+   "period": "2021-01",
+   "claims": 1
+  },
+  {
+   "period": "2021-02",
+   "claims": 19
+  },
+  {
+   "period": "2021-03",
+   "claims": 0
+  },
+  {
+   "period": "2021-04",
+   "claims": 11
+  },
+  {
+   "period": "2021-05",
+   "claims": 0
+  },
+  {
+   "period": "2021-06",
+   "claims": 21
+  },
+  {
+   "period": "2021-07",
+   "claims": 53
+  }
+ ],
+ "narrative": null
+}

@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claim cluster review</title>
+<style>
+  :root{
+    --bg:#0f1115; --panel:#161922; --panel2:#1d2130; --line:#2a2f3e;
+    --txt:#e6e8ee; --dim:#9aa3b2; --accent:#6ea8fe; --ok:#4ade80;
+    --bad:#f87171; --warn:#fbbf24;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;background:var(--bg);color:var(--txt);
+    font:14px/1.5 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif}
+  button,input,textarea,select{font:inherit;color:inherit}
+  button{background:var(--panel2);border:1px solid var(--line);border-radius:6px;
+    padding:5px 10px;cursor:pointer}
+  button:hover{border-color:var(--accent)}
+  button.primary{background:#1e3a8a;border-color:#2b5bd7}
+  button.danger{background:#3b1d1d;border-color:#6b2b2b}
+  button.ghost{background:transparent}
+  button:disabled{opacity:.45;cursor:not-allowed}
+  input,textarea,select{background:#11141c;border:1px solid var(--line);
+    border-radius:6px;padding:6px 8px;width:100%}
+  textarea{resize:vertical}
+  a{color:var(--accent)}
+
+  header{display:flex;gap:10px;align-items:center;padding:8px 12px;
+    border-bottom:1px solid var(--line);background:var(--panel);flex-wrap:wrap}
+  header h1{font-size:14px;margin:0 8px 0 0;font-weight:600;letter-spacing:.3px}
+  .stat{color:var(--dim);font-size:12px;white-space:nowrap}
+  .spacer{flex:1}
+  #dirty{color:var(--warn);font-size:12px;display:none}
+  #dirty.on{display:inline}
+
+  main{display:grid;grid-template-columns:minmax(300px,30%) 1fr;height:calc(100vh - 47px)}
+  #left{border-right:1px solid var(--line);display:flex;flex-direction:column;min-width:0}
+  #filters{padding:8px;display:grid;gap:6px;border-bottom:1px solid var(--line)}
+  .row{display:flex;gap:6px;align-items:center}
+  .row>*{min-width:0}
+  #list{overflow:auto;flex:1}
+  .item{padding:8px 10px;border-bottom:1px solid var(--line);cursor:pointer}
+  .item:hover{background:var(--panel)}
+  .item.sel{background:#1b2540;border-left:3px solid var(--accent);padding-left:7px}
+  .item .t{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+    overflow:hidden;font-size:13px}
+  .item .m{display:flex;gap:6px;align-items:center;margin-top:4px;font-size:11px;color:var(--dim)}
+  .badge{border:1px solid var(--line);border-radius:999px;padding:0 6px;font-size:11px}
+  .badge.size{background:#1f2937}
+  .badge.sug{background:#3a2d12;border-color:#6b5324;color:#fbbf24}
+  .sugrow{display:flex;gap:8px;align-items:flex-start;padding:8px 0;
+    border-bottom:1px solid var(--line)}
+  .sugrow:last-child{border-bottom:0}
+  .sugrow .sc{font-variant-numeric:tabular-nums;color:var(--warn);white-space:nowrap}
+  .st-approved{color:var(--ok)} .st-rejected{color:var(--bad)} .st-pending{color:var(--dim)}
+
+  #right{overflow:auto;padding:14px 16px;min-width:0}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:8px;
+    padding:12px;margin-bottom:12px}
+  .card h2{font-size:13px;margin:0 0 8px;color:var(--dim);font-weight:600;
+    text-transform:uppercase;letter-spacing:.6px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .chip{background:#223052;border:1px solid #30406b;border-radius:999px;
+    padding:2px 8px;font-size:12px;display:flex;gap:6px;align-items:center}
+  .chip b{font-weight:500}
+  .chip span{cursor:pointer;color:var(--dim)}
+  .chip span:hover{color:var(--bad)}
+
+  table{width:100%;border-collapse:collapse}
+  th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);
+    vertical-align:top;font-size:13px}
+  th{font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.5px}
+  tr.exc td{opacity:.42;text-decoration:line-through}
+  td.src{font-size:11px;color:var(--dim);white-space:nowrap;max-width:190px;overflow:hidden;
+    text-overflow:ellipsis}
+  td.num{text-align:right;white-space:nowrap}
+  .mini{font-size:11px;color:var(--dim)}
+  .hint{color:var(--dim);font-size:12px}
+  kbd{background:#11141c;border:1px solid var(--line);border-radius:4px;padding:0 4px;font-size:11px}
+  #toast{position:fixed;right:14px;bottom:14px;background:var(--panel2);
+    border:1px solid var(--line);border-radius:8px;padding:8px 12px;display:none;z-index:9}
+  #toast.on{display:block}
+  .tagrow{display:flex;justify-content:space-between;gap:8px;padding:6px 8px;
+    border-bottom:1px solid var(--line);align-items:center}
+</style>
+</head>
+<body>
+<header>
+  <h1>Claim cluster review</h1>
+  <span class="stat" id="stats">loading…</span>
+  <span class="spacer"></span>
+  <span id="dirty">● unsaved</span>
+  <button id="btnView" class="ghost" title="Toggle tag/supergroup view">Tags view</button>
+  <button id="btnExport" class="ghost">Export</button>
+  <button id="btnSave" class="primary">Save</button>
+</header>
+
+<main>
+  <section id="left">
+    <div id="filters">
+      <input id="q" placeholder="search claim text / topic / file…  (/)">
+      <div class="row">
+        <select id="fStatus">
+          <option value="">all status</option>
+          <option value="pending">pending</option>
+          <option value="approved">approved</option>
+          <option value="rejected">rejected</option>
+        </select>
+        <select id="fSize">
+          <option value="multi">groups (2+)</option>
+          <option value="">all</option>
+          <option value="single">singletons</option>
+          <option value="sugg">with suggestions</option>
+        </select>
+        <select id="fTag"><option value="">any tag</option></select>
+      </div>
+      <div class="row">
+        <span class="mini" id="listCount"></span>
+        <span class="spacer"></span>
+        <button class="ghost" id="btnNew" title="Create an empty cluster">+ cluster</button>
+      </div>
+    </div>
+    <div id="list"></div>
+  </section>
+
+  <section id="right">
+    <div class="hint">Pick a cluster on the left.
+      <kbd>j</kbd>/<kbd>k</kbd> move · <kbd>a</kbd> approve · <kbd>x</kbd> reject ·
+      <kbd>ctrl+s</kbd> save</div>
+  </section>
+</main>
+
+<div id="toast"></div>
+
+<script>
+"use strict";
+let DATA = null, dirty = false, curId = null, view = "clusters", filtered = [];
+const $ = s => document.querySelector(s);
+const esc = s => (s==null?"":String(s)).replace(/[&<>"]/g, c =>
+  ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+/* ------------------------------------------------------------------ data */
+async function load(){
+  const r = await fetch("/api/data");
+  const j = await r.json();
+  if (j.error){ $("#right").innerHTML = `<div class="card">${esc(j.error)}</div>`; return; }
+  DATA = j;
+  DATA.clusters.forEach(c => { c.tags = c.tags || []; c.status = c.status || "pending";
+    c.suggested = c.suggested || []; });
+  DATA.dismissed_pairs = DATA.dismissed_pairs || [];
+  rebuildTagSelect();
+  renderList();
+  renderStats();
+}
+function setDirty(v){ dirty = v; $("#dirty").classList.toggle("on", v); }
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("on");
+  clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove("on"),2200); }
+
+async function save(silent){
+  if(!DATA) return;
+  $("#btnSave").disabled = true;
+  try{
+    const r = await fetch("/api/data",{method:"POST",headers:{"Content-Type":"application/json"},
+      body: JSON.stringify(DATA)});
+    const j = await r.json();
+    if(j.ok){ setDirty(false); if(!silent) toast("saved"); }
+    else toast("save failed: "+(j.error||"?"));
+  }catch(e){ toast("save failed: "+e.message); }
+  $("#btnSave").disabled = false;
+}
+async function doExport(){
+  await save(true);
+  const r = await fetch("/api/export",{method:"POST",headers:{"Content-Type":"application/json"},
+    body: JSON.stringify(DATA)});
+  const j = await r.json();
+  toast(j.ok ? "exported _export.json + _export.csv" : "export failed");
+}
+
+/* --------------------------------------------------------------- helpers */
+const clusterById = id => DATA.clusters.find(c => c.id === id);
+const member = k => DATA.members[k];
+function clusterOf(key){ return DATA.clusters.find(c => c.member_keys.includes(key)); }
+function liveKeys(c){ return c.member_keys.filter(k => member(k) && !member(k).excluded); }
+function nextId(){
+  let n = 1;
+  DATA.clusters.forEach(c => { const m=/^C(\d+)$/.exec(c.id); if(m) n = Math.max(n, +m[1]+1); });
+  return "C" + String(n).padStart(5,"0");
+}
+function rebuildTagSelect(){
+  const tags = [...new Set(DATA.clusters.flatMap(c => c.tags))].sort();
+  DATA.tags = tags;
+  const sel = $("#fTag"), keep = sel.value;
+  sel.innerHTML = `<option value="">any tag</option>` +
+    `<option value="__none">— untagged —</option>` +
+    tags.map(t=>`<option>${esc(t)}</option>`).join("");
+  sel.value = keep;
+}
+function renderStats(){
+  const cs = DATA.clusters, mk = Object.keys(DATA.members).length;
+  const multi = cs.filter(c=>c.member_keys.length>1).length;
+  const ap = cs.filter(c=>c.status==="approved").length;
+  const rj = cs.filter(c=>c.status==="rejected").length;
+  const exc = Object.values(DATA.members).filter(m=>m.excluded).length;
+  const sug = cs.reduce((n,c)=>n+(c.suggested||[]).length,0);
+  $("#stats").textContent =
+    `${mk} claims · ${cs.length} clusters (${multi} grouped) · ${ap} approved · ${rj} rejected · `
+    + `${exc} excluded · ${DATA.tags.length} tags` + (sug?` · ${sug} suggestions`:"");
+}
+
+/* ------------------------------------------------------------------ list */
+function matches(c, q){
+  if(!q) return true;
+  if(c.id.toLowerCase().includes(q)) return true;
+  if((c.canonical_text||"").toLowerCase().includes(q)) return true;
+  if(c.tags.some(t=>t.toLowerCase().includes(q))) return true;
+  if((c.notes||"").toLowerCase().includes(q)) return true;
+  return c.member_keys.some(k => { const m=member(k); return m &&
+    ((m.text||"").toLowerCase().includes(q) || (m.topic_name||"").toLowerCase().includes(q) ||
+     (m.file||"").toLowerCase().includes(q) || (m.topic_id||"").toLowerCase().includes(q)); });
+}
+function renderList(){
+  if(view === "tags") return renderTagsView();
+  const q = $("#q").value.trim().toLowerCase();
+  const st = $("#fStatus").value, sz = $("#fSize").value, tg = $("#fTag").value;
+  filtered = DATA.clusters.filter(c => {
+    if(st && c.status !== st) return false;
+    const n = c.member_keys.length;
+    if(sz === "multi" && n < 2) return false;
+    if(sz === "single" && n > 1) return false;
+    if(sz === "sugg" && !(c.suggested||[]).length) return false;
+    if(sz === "sugg" && !(c.suggested||[]).length) return false;
+    if(tg === "__none" && c.tags.length) return false;
+    if(tg && tg !== "__none" && !c.tags.includes(tg)) return false;
+    return matches(c, q);
+  });
+  $("#listCount").textContent = `${filtered.length} shown`;
+  const cap = 600;
+  $("#list").innerHTML = filtered.slice(0,cap).map(c => {
+    const n = c.member_keys.length, live = liveKeys(c).length;
+    return `<div class="item ${c.id===curId?"sel":""}" data-id="${c.id}">
+      <div class="t">${esc(c.canonical_text||"(empty)")}</div>
+      <div class="m">
+        <span class="badge size">×${live}${live!==n?`/${n}`:""}</span>
+        <span class="st-${c.status}">${c.status}</span>
+        <span>${esc(c.id)}</span>
+        ${(c.suggested||[]).length?`<span class="badge sug">~${c.suggested.length}</span>`:""}
+        ${(c.suggested||[]).length?`<span class="badge" title="semantic suggestions">~${c.suggested.length}</span>`:""}
+        ${c.tags.map(t=>`<span class="badge">${esc(t)}</span>`).join("")}
+      </div></div>`;
+  }).join("") + (filtered.length>cap
+      ? `<div class="item"><span class="mini">… ${filtered.length-cap} more, refine the filters</span></div>` : "");
+  $("#list").querySelectorAll(".item[data-id]").forEach(el =>
+    el.onclick = () => select(el.dataset.id));
+  if(curId && !filtered.some(c=>c.id===curId)) { /* keep detail open */ }
+}
+function select(id){ curId = id; renderList(); renderDetail(); 
+  const el = $(`.item[data-id="${id}"]`); if(el) el.scrollIntoView({block:"nearest"}); }
+function step(d){
+  if(!filtered.length) return;
+  let i = filtered.findIndex(c=>c.id===curId);
+  i = i < 0 ? 0 : Math.min(filtered.length-1, Math.max(0, i+d));
+  select(filtered[i].id);
+}
+
+/* ---------------------------------------------------------------- detail */
+function renderDetail(){
+  const c = clusterById(curId);
+  if(!c){ $("#right").innerHTML = `<div class="hint">Cluster gone.</div>`; return; }
+  const others = DATA.clusters.filter(x=>x.id!==c.id)
+    .slice().sort((a,b)=>b.member_keys.length-a.member_keys.length);
+
+  $("#right").innerHTML = `
+  <div class="card">
+    <h2>${esc(c.id)} — canonical claim
+      <span class="mini">(${liveKeys(c).length} kept / ${c.member_keys.length} members,
+      ${new Set(c.member_keys.map(k=>member(k)&&member(k).file)).size} files${
+        c.auto?`, auto-sim ${c.auto.min_link_jaccard}`:""})</span></h2>
+    <textarea id="canon" rows="4">${esc(c.canonical_text||"")}</textarea>
+    <div class="row" style="margin-top:8px">
+      <button id="stA" class="${c.status==="approved"?"primary":""}">✓ approve</button>
+      <button id="stP" class="${c.status==="pending"?"primary":""}">· pending</button>
+      <button id="stR" class="${c.status==="rejected"?"danger":""}">✕ reject</button>
+      <span class="spacer"></span>
+      <button id="btnDel" class="danger ghost" title="Delete cluster, members go back to the pool">delete cluster</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Tags — many clusters → one tag (your supergroups)</h2>
+    <div class="row">
+      <input id="tagIn" list="tagList" placeholder="type a tag, Enter to add">
+      <datalist id="tagList">${DATA.tags.map(t=>`<option>${esc(t)}</option>`).join("")}</datalist>
+      <button id="tagAdd">add</button>
+    </div>
+    <div class="chips" id="tagChips">${c.tags.map(t=>
+      `<div class="chip"><b>${esc(t)}</b><span data-t="${esc(t)}" title="remove">✕</span></div>`).join("")
+      || `<span class="mini">no tags</span>`}</div>
+    <div style="margin-top:10px"><textarea id="notes" rows="2"
+      placeholder="notes for this cluster…">${esc(c.notes||"")}</textarea></div>
+  </div>
+
+  ${(c.suggested||[]).length ? `<div class="card">
+    <h2>Possibly the same assertion — ${c.suggested.length} suggestion(s)</h2>
+    <div class="mini">Matched by meaning, not wording. Merging moves every claim from the
+      other cluster into ${esc(c.id)} and deletes it. Dismissing hides the pair for good.</div>
+    ${c.suggested.map(sg => { const o = clusterById(sg.id); if(!o) return "";
+      return `<div class="sugrow">
+        <span class="sc">${sg.score.toFixed(3)}</span>
+        <div style="flex:1;min-width:0">${esc(o.canonical_text||"(empty)")}
+          <div class="mini">${esc(o.id)} · ×${o.member_keys.length} ·
+            <span class="st-${o.status}">${o.status}</span>
+            ${(o.tags||[]).map(t=>` · ${esc(t)}`).join("")}</div></div>
+        <button class="ghost sgOpen" data-id="${sg.id}">open</button>
+        <button class="sgMerge" data-id="${sg.id}">merge in</button>
+        <button class="ghost sgDrop" data-pair="${esc(sg.pair)}">dismiss</button>
+      </div>`; }).join("")}
+  </div>` : ""}
+
+  <div class="card">
+    <h2>Members</h2>
+    <div class="row" style="margin-bottom:8px;flex-wrap:wrap">
+      <button id="selAll" class="ghost">select all</button>
+      <button id="selNone" class="ghost">none</button>
+      <span class="spacer"></span>
+      <button id="mExc" class="danger">remove selected</button>
+      <button id="mInc" class="ghost">restore selected</button>
+      <button id="mSplit">split → new cluster</button>
+      <select id="moveTo" style="max-width:260px">
+        <option value="">move selected to…</option>
+        ${others.slice(0,400).map(x=>`<option value="${x.id}">${esc(x.id)} ×${x.member_keys.length} — ${esc((x.canonical_text||"").slice(0,70))}</option>`).join("")}
+      </select>
+    </div>
+    <table>
+      <thead><tr><th style="width:26px"></th><th>claim text</th><th>source</th>
+        <th>topic / method</th><th class="num">score</th><th></th></tr></thead>
+      <tbody id="mbody">${c.member_keys.map(k=>{
+        const m = member(k); if(!m) return "";
+        return `<tr class="${m.excluded?"exc":""}" data-k="${esc(k)}">
+          <td><input type="checkbox" class="mchk" style="width:auto"></td>
+          <td>${esc(m.text)}</td>
+          <td class="src" title="${esc(m.file)}">${esc(m.file)}<br>#${esc(m.ref_id)}</td>
+          <td class="mini">${esc(m.topic_id)} ${esc(m.topic_name)}<br>${esc(m.method_code)} ${esc(m.method_name)}</td>
+          <td class="num">${m.score??""}</td>
+          <td><button class="ghost btnX" title="${m.excluded?"restore":"remove from cluster"}">${m.excluded?"↺":"✕"}</button></td>
+        </tr>`;}).join("")}</tbody>
+    </table>
+  </div>
+
+  ${(c.suggested||[]).length ? `<div class="card">
+    <h2>Semantically similar clusters — same assertion, different words?</h2>
+    <div class="mini" style="margin-bottom:6px">Suggested by embedding similarity.
+      Nothing is merged until you say so.</div>
+    ${c.suggested.map(s => { const o = clusterById(s.id); if(!o) return "";
+      return `<div class="tagrow"><div><div>${esc(o.canonical_text||"(empty)")}</div>
+        <div class="mini">${esc(o.id)} · ×${o.member_keys.length} ·
+          <span class="st-${o.status}">${o.status}</span> ·
+          similarity <b>${s.score.toFixed(3)}</b></div></div>
+        <div class="row" style="width:auto;flex:0 0 auto">
+          <button class="ghost sgOpen" data-id="${esc(o.id)}">open</button>
+          <button class="sgMerge" data-id="${esc(o.id)}" title="Pull its claims into ${esc(c.id)}">merge in</button>
+          <button class="ghost sgDrop" data-id="${esc(o.id)}" title="Not the same claim">dismiss</button>
+        </div></div>`; }).join("")}
+  </div>` : ""}
+
+  <div class="card">
+    <h2>Add claims from the whole dataset</h2>
+    <div class="row">
+      <input id="poolQ" placeholder="search every claim text / topic / file…">
+      <select id="poolScope" style="max-width:170px">
+        <option value="free">unassigned + excluded</option>
+        <option value="all">all claims</option>
+      </select>
+    </div>
+    <div id="poolRes" class="mini" style="margin-top:8px">type at least 3 characters</div>
+  </div>`;
+
+  // --- wiring
+  const touch = () => { setDirty(true); renderStats(); };
+  $("#canon").onchange = e => { c.canonical_text = e.target.value.trim();
+    c.canonical_edited = true; c.label = c.canonical_text.slice(0,120); touch(); renderList(); };
+  $("#notes").onchange = e => { c.notes = e.target.value; touch(); };
+  const setStatus = s => { c.status = s; touch(); renderList(); renderDetail(); };
+  $("#stA").onclick = ()=>setStatus("approved");
+  $("#stP").onclick = ()=>setStatus("pending");
+  $("#stR").onclick = ()=>setStatus("rejected");
+  $("#btnDel").onclick = () => {
+    if(!confirm(`Delete ${c.id}? Its ${c.member_keys.length} claims go back to the pool.`)) return;
+    c.member_keys.forEach(k => { if(member(k)) member(k).manual_cluster = null; });
+    DATA.clusters = DATA.clusters.filter(x=>x.id!==c.id);
+    curId = null; touch(); rebuildTagSelect(); renderList();
+    $("#right").innerHTML = `<div class="hint">Deleted. Pick another cluster.</div>`;
+  };
+
+  const addTag = () => {
+    const v = $("#tagIn").value.trim();
+    if(!v) return;
+    if(!c.tags.includes(v)) c.tags.push(v);
+    $("#tagIn").value = ""; touch(); rebuildTagSelect(); renderList(); renderDetail();
+  };
+  $("#tagAdd").onclick = addTag;
+  $("#tagIn").onkeydown = e => { if(e.key==="Enter"){ e.preventDefault(); addTag(); } };
+  $("#tagChips").querySelectorAll("span[data-t]").forEach(s => s.onclick = () => {
+    c.tags = c.tags.filter(t=>t!==s.dataset.t); touch(); rebuildTagSelect(); renderList(); renderDetail(); });
+
+  const checked = () => [...$("#mbody").querySelectorAll(".mchk")]
+    .map((cb,i)=>cb.checked ? cb.closest("tr").dataset.k : null).filter(Boolean);
+  $("#selAll").onclick = ()=>$("#mbody").querySelectorAll(".mchk").forEach(cb=>cb.checked=true);
+  $("#selNone").onclick = ()=>$("#mbody").querySelectorAll(".mchk").forEach(cb=>cb.checked=false);
+  $("#mExc").onclick = ()=>{ checked().forEach(k=>member(k).excluded=true); touch(); renderDetail(); renderList(); };
+  $("#mInc").onclick = ()=>{ checked().forEach(k=>member(k).excluded=false); touch(); renderDetail(); renderList(); };
+  $("#mSplit").onclick = ()=>{
+    const ks = checked(); if(!ks.length) return toast("select some rows first");
+    const nc = { id: nextId(), canonical_text: member(ks[0]).text,
+      label: member(ks[0]).text.slice(0,120), member_keys: [...ks], tags: [...c.tags],
+      status:"pending", notes:"", suggested:[], auto:{size:ks.length, split_from:c.id} };
+    c.member_keys = c.member_keys.filter(k=>!ks.includes(k));
+    ks.forEach(k=>{ member(k).manual_cluster = nc.id; member(k).excluded = false; });
+    DATA.clusters.push(nc);
+    if(!c.member_keys.length) DATA.clusters = DATA.clusters.filter(x=>x.id!==c.id);
+    touch(); renderList(); select(nc.id);
+  };
+  $("#moveTo").onchange = e => {
+    const tid = e.target.value; if(!tid) return;
+    const ks = checked(); e.target.value = "";
+    if(!ks.length) return toast("select some rows first");
+    const dest = clusterById(tid);
+    ks.forEach(k => { if(!dest.member_keys.includes(k)) dest.member_keys.push(k);
+      member(k).manual_cluster = dest.id; member(k).excluded = false; });
+    c.member_keys = c.member_keys.filter(k=>!ks.includes(k));
+    if(!c.member_keys.length){ DATA.clusters = DATA.clusters.filter(x=>x.id!==c.id); curId = dest.id; }
+    touch(); renderList(); renderDetail(); toast(`moved ${ks.length} → ${dest.id}`);
+  };
+  $("#mbody").querySelectorAll(".btnX").forEach(b => b.onclick = () => {
+    const k = b.closest("tr").dataset.k; const m = member(k);
+    m.excluded = !m.excluded; touch(); renderDetail(); renderList(); });
+
+  // suggestions
+  $("#right").querySelectorAll(".sgOpen").forEach(b => b.onclick = () => select(b.dataset.id));
+  $("#right").querySelectorAll(".sgMerge").forEach(b => b.onclick = () => {
+    const o = clusterById(b.dataset.id); if(!o) return;
+    if(!confirm(`Merge ${o.id} (${o.member_keys.length} claims) into ${c.id}?`)) return;
+    o.member_keys.forEach(k => { if(!c.member_keys.includes(k)) c.member_keys.push(k);
+      if(member(k)) member(k).manual_cluster = c.id; });
+    o.tags.forEach(t => { if(!c.tags.includes(t)) c.tags.push(t); });
+    if(o.notes) c.notes = (c.notes ? c.notes + " | " : "") + o.notes;
+    DATA.clusters = DATA.clusters.filter(x => x.id !== o.id);
+    DATA.clusters.forEach(x => x.suggested = (x.suggested||[]).filter(sg => sg.id !== o.id));
+    c.suggested = (c.suggested||[]).filter(sg => sg.id !== o.id);
+    touch(); rebuildTagSelect(); renderList(); renderDetail(); toast(`merged ${o.id} in`);
+  });
+  $("#right").querySelectorAll(".sgDrop").forEach(b => b.onclick = () => {
+    const pair = b.dataset.pair;
+    if(!DATA.dismissed_pairs.includes(pair)) DATA.dismissed_pairs.push(pair);
+    DATA.clusters.forEach(x => x.suggested = (x.suggested||[]).filter(sg => sg.pair !== pair));
+    touch(); renderList(); renderDetail();
+  });
+
+  // pool search
+  const runPool = () => {
+    const q = $("#poolQ").value.trim().toLowerCase();
+    const box = $("#poolRes");
+    if(q.length < 3){ box.innerHTML = "type at least 3 characters"; return; }
+    const scope = $("#poolScope").value;
+    const assigned = new Set(DATA.clusters.flatMap(x => x.id===c.id ? [] : x.member_keys));
+    const here = new Set(c.member_keys);
+    const hits = [];
+    for(const [k,m] of Object.entries(DATA.members)){
+      if(here.has(k)) continue;
+      if(scope==="free" && assigned.has(k) && !m.excluded) continue;
+      const hay = (m.text+" "+m.topic_name+" "+m.file+" "+m.method_name).toLowerCase();
+      if(hay.includes(q)) hits.push([k,m]);
+      if(hits.length >= 80) break;
+    }
+    box.innerHTML = hits.length ? `<table><tbody>${hits.map(([k,m])=>
+      `<tr><td>${esc(m.text)}<div class="mini">${esc(m.file)} #${esc(m.ref_id)}${
+        assigned.has(k)?` · in ${esc((clusterOf(k)||{}).id||"?")}`:""}${m.excluded?" · excluded":""}</div></td>
+       <td style="width:70px"><button class="ghost poolAdd" data-k="${esc(k)}">+ add</button></td></tr>`
+      ).join("")}</tbody></table>` : "no matches";
+    box.querySelectorAll(".poolAdd").forEach(b => b.onclick = () => {
+      const k = b.dataset.k;
+      DATA.clusters.forEach(x => { if(x.id!==c.id) x.member_keys = x.member_keys.filter(y=>y!==k); });
+      DATA.clusters = DATA.clusters.filter(x => x.member_keys.length || x.id===c.id);
+      if(!c.member_keys.includes(k)) c.member_keys.push(k);
+      member(k).excluded = false; member(k).manual_cluster = c.id;
+      touch(); renderList(); renderDetail(); toast("added");
+    });
+  };
+  // suggestions
+  $("#right").querySelectorAll(".sgOpen").forEach(b => b.onclick = () => {
+    $("#fSize").value = ""; renderList(); select(b.dataset.id); });
+  $("#right").querySelectorAll(".sgMerge").forEach(b => b.onclick = () => {
+    const o = clusterById(b.dataset.id); if(!o) return;
+    if(!confirm(`Merge ${o.id} (${o.member_keys.length} claims) into ${c.id}?`)) return;
+    o.member_keys.forEach(k => { if(!c.member_keys.includes(k)) c.member_keys.push(k);
+      if(member(k)) member(k).manual_cluster = c.id; });
+    o.tags.forEach(t => { if(!c.tags.includes(t)) c.tags.push(t); });
+    if(o.notes) c.notes = (c.notes ? c.notes + "\n" : "") + o.notes;
+    c.suggested = (c.suggested||[]).filter(s => s.id !== o.id);
+    c.merged_from = [...(c.merged_from||[]), o.id];
+    DATA.clusters = DATA.clusters.filter(x => x.id !== o.id);
+    DATA.clusters.forEach(x => { if(x.suggested)
+      x.suggested = x.suggested.filter(s => s.id !== o.id); });
+    touch(); rebuildTagSelect(); renderList(); renderDetail(); toast(`merged ${o.id} → ${c.id}`);
+  });
+  $("#right").querySelectorAll(".sgDrop").forEach(b => b.onclick = () => {
+    const oid = b.dataset.id, o = clusterById(oid);
+    c.suggested = (c.suggested||[]).filter(s => s.id !== oid);
+    c.dismissed = [...new Set([...(c.dismissed||[]), oid])];
+    if(o){ o.suggested = (o.suggested||[]).filter(s => s.id !== c.id);
+      o.dismissed = [...new Set([...(o.dismissed||[]), c.id])]; }
+    touch(); renderDetail();
+  });
+
+  let ph; $("#poolQ").oninput = () => { clearTimeout(ph); ph = setTimeout(runPool, 180); };
+  $("#poolScope").onchange = runPool;
+}
+
+/* ------------------------------------------------------------- tags view */
+function renderTagsView(){
+  const groups = {};
+  DATA.clusters.forEach(c => (c.tags.length ? c.tags : ["(untagged)"]).forEach(t =>
+    (groups[t] = groups[t] || []).push(c)));
+  const entries = Object.entries(groups).sort((a,b)=>b[1].length-a[1].length);
+  $("#listCount").textContent = `${entries.length} tags`;
+  $("#list").innerHTML = entries.map(([t,cs]) =>
+    `<div class="item" data-tag="${esc(t)}"><div class="t">${esc(t)}</div>
+      <div class="m"><span class="badge size">${cs.length} clusters</span>
+      <span class="badge">${cs.reduce((n,c)=>n+c.member_keys.length,0)} claims</span></div></div>`).join("");
+  $("#list").querySelectorAll(".item[data-tag]").forEach(el => el.onclick = () => showTag(el.dataset.tag));
+}
+function showTag(tag){
+  const cs = (tag==="(untagged)" ? DATA.clusters.filter(c=>!c.tags.length)
+                                 : DATA.clusters.filter(c=>c.tags.includes(tag)))
+             .sort((a,b)=>b.member_keys.length-a.member_keys.length);
+  $("#right").innerHTML = `
+    <div class="card"><h2>Tag: ${esc(tag)}</h2>
+      <div class="row">
+        <input id="renameIn" value="${esc(tag)}">
+        <button id="renameGo">rename everywhere</button>
+        <button id="dropGo" class="danger ghost">remove tag from all</button>
+      </div>
+      <div class="mini" style="margin-top:6px">${cs.length} clusters ·
+        ${cs.reduce((n,c)=>n+c.member_keys.length,0)} claims</div>
+    </div>
+    <div class="card"><h2>Clusters under this tag</h2>
+      ${cs.map(c=>`<div class="tagrow"><div><div>${esc(c.canonical_text||"(empty)")}</div>
+        <div class="mini">${esc(c.id)} · ×${c.member_keys.length} · <span class="st-${c.status}">${c.status}</span></div></div>
+        <button class="ghost goC" data-id="${c.id}">open</button></div>`).join("") || `<span class="mini">none</span>`}
+    </div>`;
+  $("#right").querySelectorAll(".goC").forEach(b => b.onclick = () => {
+    view = "clusters"; $("#btnView").textContent = "Tags view";
+    $("#fTag").value = tag==="(untagged)" ? "__none" : tag; renderList(); select(b.dataset.id); });
+  if(tag!=="(untagged)"){
+    $("#renameGo").onclick = () => {
+      const nv = $("#renameIn").value.trim(); if(!nv || nv===tag) return;
+      DATA.clusters.forEach(c => { if(c.tags.includes(tag))
+        c.tags = [...new Set(c.tags.map(t=>t===tag?nv:t))]; });
+      setDirty(true); rebuildTagSelect(); renderTagsView(); showTag(nv); toast("renamed");
+    };
+    $("#dropGo").onclick = () => {
+      if(!confirm(`Remove tag "${tag}" from ${cs.length} clusters?`)) return;
+      DATA.clusters.forEach(c => c.tags = c.tags.filter(t=>t!==tag));
+      setDirty(true); rebuildTagSelect(); renderTagsView();
+      $("#right").innerHTML = `<div class="hint">Tag removed.</div>`;
+    };
+  } else { $("#renameGo").disabled = true; $("#dropGo").disabled = true; }
+}
+
+/* ------------------------------------------------------------------ wire */
+let qh; $("#q").oninput = () => { clearTimeout(qh); qh = setTimeout(renderList, 160); };
+["#fStatus","#fSize","#fTag"].forEach(s => $(s).onchange = renderList);
+$("#btnSave").onclick = () => save();
+$("#btnExport").onclick = doExport;
+$("#btnNew").onclick = () => {
+  const nc = { id: nextId(), canonical_text:"", label:"", member_keys:[], tags:[],
+    status:"pending", notes:"", suggested:[], auto:{size:0, manual:true} };
+  DATA.clusters.unshift(nc); setDirty(true); $("#fSize").value=""; renderList(); select(nc.id);
+};
+$("#btnView").onclick = () => {
+  view = view==="clusters" ? "tags" : "clusters";
+  $("#btnView").textContent = view==="clusters" ? "Tags view" : "Clusters view";
+  renderList();
+};
+document.addEventListener("keydown", e => {
+  if(e.target.matches("input,textarea,select")){
+    if(e.key==="s" && (e.metaKey||e.ctrlKey)){ e.preventDefault(); save(); }
+    return;
+  }
+  if(e.key==="s" && (e.metaKey||e.ctrlKey)){ e.preventDefault(); return save(); }
+  if(e.key==="/"){ e.preventDefault(); $("#q").focus(); return; }
+  if(view!=="clusters" || !curId) { if(e.key==="j") step(1); if(e.key==="k") step(-1); return; }
+  const c = clusterById(curId);
+  if(e.key==="j") step(1);
+  else if(e.key==="k") step(-1);
+  else if(e.key==="a"){ c.status="approved"; setDirty(true); renderList(); renderDetail(); }
+  else if(e.key==="x"){ c.status="rejected"; setDirty(true); renderList(); renderDetail(); }
+  else if(e.key==="p"){ c.status="pending"; setDirty(true); renderList(); renderDetail(); }
+});
+window.addEventListener("beforeunload", e => { if(dirty){ e.preventDefault(); e.returnValue=""; } });
+setInterval(() => { if(dirty) save(true); }, 45000);
+load();
+</script>
+</body>
+</html>

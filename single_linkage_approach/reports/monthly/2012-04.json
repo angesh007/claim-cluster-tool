@@ -1,0 +1,293 @@
+{
+ "type": "monthly",
+ "period": "2012-04",
+ "previous_period": "2012-03",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:48",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 10,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 9,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.3,
+   "max": 8
+  },
+  "severity": {
+   "low": 2,
+   "medium": 5,
+   "high": 2,
+   "severe": 1
+  },
+  "source_types": {
+   "Academia": 10
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "C28 Guilt by Association",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 6,
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Dehumanization or Hate Speech": 2,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 9,
+   "gandhi-assassination": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00001",
+    "name": "Godse was an RSS member",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Cyber-Hindutva -Therwath-Hindutva-EN",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 10,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 0,
+   "documents": 0,
+   "clusters": 0,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": null,
+   "max": null
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.3,
+   "prev": 0,
+   "diff": 5.3,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "gandhi-assassination",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2011-05",
+   "claims": 0
+  },
+  {
+   "period": "2011-06",
+   "claims": 0
+  },
+  {
+   "period": "2011-07",
+   "claims": 0
+  },
+  {
+   "period": "2011-08",
+   "claims": 0
+  },
+  {
+   "period": "2011-09",
+   "claims": 0
+  },
+  {
+   "period": "2011-10",
+   "claims": 0
+  },
+  {
+   "period": "2011-11",
+   "claims": 0
+  },
+  {
+   "period": "2011-12",
+   "claims": 0
+  },
+  {
+   "period": "2012-01",
+   "claims": 0
+  },
+  {
+   "period": "2012-02",
+   "claims": 0
+  },
+  {
+   "period": "2012-03",
+   "claims": 0
+  },
+  {
+   "period": "2012-04",
+   "claims": 10
+  }
+ ],
+ "narrative": null
+}

@@ -1,0 +1,379 @@
+{
+ "type": "monthly",
+ "period": "2024-12",
+ "previous_period": "2024-11",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 9,
+   "documents": 3,
+   "clusters": 1,
+   "unclustered_claims": 8,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.22,
+   "max": 5
+  },
+  "severity": {
+   "low": 5,
+   "medium": 4,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 6,
+   "Academia": 3
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 6
+   }
+  ],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 5
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality:",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 5,
+   "Negative Stereotyping of RSS": 4
+  },
+  "themes": {
+   "unclustered": 8,
+   "flag-constitution": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00023",
+    "name": "RSS never accepted the Constitution",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Ambedkar and RSS-BJP: How and why the Sangh began ...",
+    "url": "https://indianexpress.com/article/explained/explained-history/ambedkar-rss-bjp-9734618/",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 4.75
+   },
+   {
+    "title": "Examining_the_Intervention_of_",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 3,
+    "doc_score": 5.5
+   },
+   {
+    "title": "'BJP-RSS mindset is anti-Constitution, anti-Ambedkar,' ...",
+    "url": "https://indianexpress.com/article/india/bjp-rss-mindset-is-anti-constitution-anti-ambedkar-rahul-gandhi-amit-shah-ambedkar-adani-9734392/",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 38,
+   "documents": 4,
+   "clusters": 4,
+   "unclustered_claims": 34,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.0,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 9,
+    "prev": 38,
+    "diff": -29,
+    "pct": -76.3
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 4,
+    "diff": -1,
+    "pct": -25.0
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 4,
+    "diff": -3,
+    "pct": -75.0
+   },
+   "unclustered_claims": {
+    "cur": 8,
+    "prev": 34,
+    "diff": -26,
+    "pct": -76.5
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.22,
+   "prev": 6.0,
+   "diff": -1.78,
+   "pct": -29.7
+  },
+  "severity": {
+   "low": {
+    "cur": 5,
+    "prev": 4,
+    "diff": 1,
+    "pct": 25.0
+   },
+   "medium": {
+    "cur": 4,
+    "prev": 8,
+    "diff": -4,
+    "pct": -50.0
+   },
+   "high": {
+    "cur": 0,
+    "prev": 21,
+    "diff": -21,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 6,
+    "prev": 21,
+    "diff": -15,
+    "pct": -71.4
+   },
+   "Academia": {
+    "cur": 3,
+    "prev": 17,
+    "diff": -14,
+    "pct": -82.4
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 5,
+    "prev": 10,
+    "diff": -5,
+    "pct": -50.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 19,
+    "diff": -15,
+    "pct": -78.9
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 13,
+    "diff": -13,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 8,
+    "prev": 34,
+    "diff": -26,
+    "pct": -76.5
+   },
+   "flag-constitution": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "diaspora-abroad": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "golwalkar-savarkar": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "hindu-supremacy": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "victimhood-narrative": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "flag-constitution",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "diaspora-abroad",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "victimhood-narrative",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2024-01",
+   "claims": 19
+  },
+  {
+   "period": "2024-02",
+   "claims": 2
+  },
+  {
+   "period": "2024-03",
+   "claims": 27
+  },
+  {
+   "period": "2024-04",
+   "claims": 13
+  },
+  {
+   "period": "2024-05",
+   "claims": 6
+  },
+  {
+   "period": "2024-06",
+   "claims": 40
+  },
+  {
+   "period": "2024-07",
+   "claims": 51
+  },
+  {
+   "period": "2024-08",
+   "claims": 24
+  },
+  {
+   "period": "2024-09",
+   "claims": 17
+  },
+  {
+   "period": "2024-10",
+   "claims": 15
+  },
+  {
+   "period": "2024-11",
+   "claims": 38
+  },
+  {
+   "period": "2024-12",
+   "claims": 9
+  }
+ ],
+ "narrative": null
+}

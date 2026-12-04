@@ -1,0 +1,339 @@
+{
+ "type": "monthly",
+ "period": "2018-03",
+ "previous_period": "2018-02",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:48",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 22,
+   "documents": 3,
+   "clusters": 1,
+   "unclustered_claims": 21,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.36,
+   "max": 8
+  },
+  "severity": {
+   "low": 8,
+   "medium": 5,
+   "high": 5,
+   "severe": 4
+  },
+  "source_types": {
+   "Media": 22
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 6
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 3
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 3
+   },
+   {
+    "method": "A19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 12,
+   "Misrepresentation of RSS": 12,
+   "Dehumanization or Hate Speech": 3,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 21,
+   "anti-muslim-minorities": 1,
+   "golwalkar-savarkar": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00044",
+    "name": "Golwalkar: Muslims, Christians, communists as threats",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Foreign hand in the Sangh",
+    "url": "https://indianexpress.com/article/opinion/columns/foreign-hand-in-the-sangh-rss-hindu-society-muslims-christians-5117648/",
+    "source_type": "Media",
+    "claims": 17,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Hinduism for Hindutva",
+    "url": "https://indianexpress.com/article/opinion/columns/hinduism-for-hindutva-5111179/",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   },
+   {
+    "title": "Destruction Of Statues Exposes RSS Ideology",
+    "url": "https://www.ndtv.com/opinion/destruction-of-statues-exposes-rss-ideology-by-brinda-karat-1820636",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 4,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.25,
+   "max": 5
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 22,
+    "prev": 4,
+    "diff": 18,
+    "pct": 450.0
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 21,
+    "prev": 4,
+    "diff": 17,
+    "pct": 425.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.36,
+   "prev": 4.25,
+   "diff": 1.11,
+   "pct": 26.1
+  },
+  "severity": {
+   "low": {
+    "cur": 8,
+    "prev": 2,
+    "diff": 6,
+    "pct": 300.0
+   },
+   "high": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "medium": {
+    "cur": 5,
+    "prev": 2,
+    "diff": 3,
+    "pct": 150.0
+   },
+   "severe": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 22,
+    "prev": 4,
+    "diff": 18,
+    "pct": 450.0
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 12,
+    "prev": 1,
+    "diff": 11,
+    "pct": 1100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 21,
+    "prev": 4,
+    "diff": 17,
+    "pct": 425.0
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2017-04",
+   "claims": 33
+  },
+  {
+   "period": "2017-05",
+   "claims": 17
+  },
+  {
+   "period": "2017-06",
+   "claims": 0
+  },
+  {
+   "period": "2017-07",
+   "claims": 65
+  },
+  {
+   "period": "2017-08",
+   "claims": 9
+  },
+  {
+   "period": "2017-09",
+   "claims": 4
+  },
+  {
+   "period": "2017-10",
+   "claims": 1
+  },
+  {
+   "period": "2017-11",
+   "claims": 0
+  },
+  {
+   "period": "2017-12",
+   "claims": 7
+  },
+  {
+   "period": "2018-01",
+   "claims": 12
+  },
+  {
+   "period": "2018-02",
+   "claims": 4
+  },
+  {
+   "period": "2018-03",
+   "claims": 22
+  }
+ ],
+ "narrative": null
+}

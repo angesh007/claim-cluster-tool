@@ -1,0 +1,479 @@
+{
+ "type": "monthly",
+ "period": "2025-11",
+ "previous_period": "2025-10",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:27:13",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 15,
+   "documents": 3,
+   "clusters": 0,
+   "unclustered_claims": 15,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 3.67,
+   "max": 6
+  },
+  "severity": {
+   "low": 11,
+   "medium": 3,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 15
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 6
+   }
+  ],
+  "methods": [
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 4
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 4
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   },
+   {
+    "method": "C29 Catastrophizing and Alarmism",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 9,
+   "Negative Stereotyping of RSS": 8,
+   "Dehumanization or Hate Speech": 3,
+   "Blaming RSS for Societal Problems": 1,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 15
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "The genesis of the RSS, and its history of mystery - India Today",
+    "url": "https://www.indiatoday.in/india/story/the-genesis-of-the-rashtriya-swayamsevak-sangh-and-its-history-of-mystery-hedgewar-savarkar-bhagwat-2816769-2025-11-10",
+    "source_type": "Media",
+    "claims": 9,
+    "doc_score": 7.0
+   },
+   {
+    "title": "RSS Lobbying In US Via Firm Also Representing Pakistan ...",
+    "url": "https://m.thewire.in/article/diplomacy/rss-lobbying-capitol-hill-via-firm-pakistan-row-questions",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 6.0
+   },
+   {
+    "title": "Modi, Shah Taking Forward RSS's Role to Undermine ...",
+    "url": "https://m.thewire.in/article/history/modi-shah-taking-forward-rsss-role-to-undermine-constitution-jairam-ramesh",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 6.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 87,
+   "documents": 7,
+   "clusters": 14,
+   "unclustered_claims": 69,
+   "red_flags": 3,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 5.1,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 15,
+    "prev": 87,
+    "diff": -72,
+    "pct": -82.8
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 7,
+    "diff": -4,
+    "pct": -57.1
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 14,
+    "diff": -14,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 15,
+    "prev": 69,
+    "diff": -54,
+    "pct": -78.3
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 3.67,
+   "prev": 5.1,
+   "diff": -1.43,
+   "pct": -28.0
+  },
+  "severity": {
+   "low": {
+    "cur": 11,
+    "prev": 30,
+    "diff": -19,
+    "pct": -63.3
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 30,
+    "diff": -27,
+    "pct": -90.0
+   },
+   "high": {
+    "cur": 1,
+    "prev": 20,
+    "diff": -19,
+    "pct": -95.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 15,
+    "prev": 75,
+    "diff": -60,
+    "pct": -80.0
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 12,
+    "diff": -12,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 9,
+    "prev": 29,
+    "diff": -20,
+    "pct": -69.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 8,
+    "prev": 36,
+    "diff": -28,
+    "pct": -77.8
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 14,
+    "diff": -11,
+    "pct": -78.6
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 9,
+    "diff": -8,
+    "pct": -88.9
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 26,
+    "diff": -25,
+    "pct": -96.2
+   },
+   "Contextual Tone": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 15,
+    "prev": 69,
+    "diff": -54,
+    "pct": -78.3
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "caste-brahminism": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "electoral-polarisation": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "extremist-label": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "flag-constitution": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "freedom-struggle-british": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "gandhi-assassination": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "hindu-rashtra": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "hindu-supremacy": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "low-value": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "parallel-deep-state": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "victimhood-narrative": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "caste-brahminism",
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   {
+    "theme": "hindu-rashtra",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2024-12",
+   "claims": 9
+  },
+  {
+   "period": "2025-01",
+   "claims": 37
+  },
+  {
+   "period": "2025-02",
+   "claims": 3
+  },
+  {
+   "period": "2025-03",
+   "claims": 7
+  },
+  {
+   "period": "2025-04",
+   "claims": 1
+  },
+  {
+   "period": "2025-05",
+   "claims": 0
+  },
+  {
+   "period": "2025-06",
+   "claims": 12
+  },
+  {
+   "period": "2025-07",
+   "claims": 0
+  },
+  {
+   "period": "2025-08",
+   "claims": 27
+  },
+  {
+   "period": "2025-09",
+   "claims": 49
+  },
+  {
+   "period": "2025-10",
+   "claims": 87
+  },
+  {
+   "period": "2025-11",
+   "claims": 15
+  }
+ ],
+ "narrative": {
+  "headline": "Critical narrative volume and severity collapsed in November, replaced by low-level, uncoordinated media claims.",
+  "summary": "November 2025 saw a dramatic de-escalation in critical narratives about the RSS, with claim volume plummeting by 82.8% to just 15 claims, down from 87 in October. The average severity score also decreased by 28%. This decline was most pronounced in higher severity categories, with high and severe claims dropping from a combined 27 to only 1. A key feature of the month was the complete disappearance of thematic clusters, which fell from 14 to zero, indicating a shift from sustained, repeating narratives to disparate, individual assertions. All 15 claims recorded were unclustered. Prominent themes from the previous month, such as 'gandhi-assassination', 'nazi-fascist-comparison', and 'caste-brahminism', were entirely absent. All claims originated from Media sources, with academic contributions dropping to zero from 12 in the prior month. The remaining low-volume criticism, primarily from outlets like thewire.in, focused on negative stereotyping and fear-mongering, with claims from figures like Jairam Ramesh and Audrey Truschke characterizing the organization as anti-constitutional and secretive.",
+  "key_movements": [
+   {
+    "label": "Collapse in Volume and Severity",
+    "detail": "Total claims fell 82.8% (from 87 to 15), while high-severity claims dropped by 95% (from 20 to 1)."
+   },
+   {
+    "label": "Narrative Fragmentation",
+    "detail": "Thematic clusters completely disappeared, falling from 14 to 0, with all 15 of the month's claims being unclustered."
+   },
+   {
+    "label": "Disappearance of Major Themes",
+    "detail": "Previously significant themes like 'gandhi-assassination' (4 to 0) and 'nazi-fascist-comparison' (3 to 0) were entirely absent."
+   },
+   {
+    "label": "Shift in Source Type",
+    "detail": "Academic sources vanished from the dataset (12 to 0), leaving Media as the sole carrier of all 15 claims."
+   }
+  ],
+  "rhetorical_patterns": "The month's rhetoric, though low in volume, relied on characterological attacks rather than event-based criticism. The dominant methods were 'Ominous Innuendo' and 'Rejection of Any Possibility of Good Intent' (4 instances each), used to frame the RSS as inherently secretive and malevolent. For example, Sayan Ganguly's narrative in indiatoday.in constructs the organization as being built on 'deliberate mystery' to be 'invisible to... oversight'. Labeling strategies included direct pejoratives like 'pseudo-nationalist outfit' (Jairam Ramesh). Fear amplification was present but less severe; a claim by Audrey Truschke about lobbying was immediately followed by the catastrophizing statement, 'It's bad news for America.' The overall tone was accusatory but lacked the coordinated, high-severity thematic focus of the previous month. The construction of claims centered on portraying the RSS's nature as fundamentally anti-constitutional and duplicitous, a framing that justifies suspicion of any of its activities.",
+  "watch_next": [
+   "Potential for volume rebound in December after November's significant drop.",
+   "Re-emergence of thematic clusters, which would signal a return to more coordinated narratives.",
+   "Activity from academic sources, which were silent this month.",
+   "Development of the specific claim regarding RSS lobbying in the US, to see if it becomes a recurring theme."
+  ],
+  "input_hash": "97ffbe1750b8c39d",
+  "model": "gemini-2.5-pro",
+  "generated_at": "2026-11-25T14:27:13",
+  "usage": {
+   "calls": 1,
+   "prompt_tokens": 3237,
+   "output_tokens": 831,
+   "thinking_tokens": 1072
+  }
+ }
+}

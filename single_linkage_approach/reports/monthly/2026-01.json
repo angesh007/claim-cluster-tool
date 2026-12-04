@@ -1,0 +1,374 @@
+{
+ "type": "monthly",
+ "period": "2026-01",
+ "previous_period": "2025-12",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 1,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 2
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 2
+   }
+  ],
+  "methods": [
+   {
+    "method": "A31 Attribution of All Societal Ills",
+    "n": 1
+   },
+   {
+    "method": "A29 Catastrophizing and Alarmism",
+    "n": 1
+   }
+  ],
+  "harm_categories": {},
+  "themes": {
+   "unclustered": 2
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Congress' fight for MGNREGA constitutional, RSS & BJP ...",
+    "url": "https://indianexpress.com/article/cities/lucknow/congress-fight-for-mgnrega-constitutional-rss-bjp-erasing-gandhis-ideology-rahul-gandhi-10485702/",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 92,
+   "documents": 3,
+   "clusters": 17,
+   "unclustered_claims": 66,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.91,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 92,
+    "diff": -90,
+    "pct": -97.8
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 17,
+    "diff": -17,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 66,
+    "diff": -64,
+    "pct": -97.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.0,
+   "prev": 5.91,
+   "diff": -1.91,
+   "pct": -32.3
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 13,
+    "diff": -12,
+    "pct": -92.3
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 27,
+    "diff": -26,
+    "pct": -96.3
+   },
+   "high": {
+    "cur": 0,
+    "prev": 37,
+    "diff": -37,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 15,
+    "diff": -15,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 8,
+    "diff": -6,
+    "pct": -75.0
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 84,
+    "diff": -84,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   "Contextual Tone": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 11,
+    "diff": -11,
+    "pct": -100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 14,
+    "diff": -14,
+    "pct": -100.0
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 34,
+    "diff": -34,
+    "pct": -100.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 0,
+    "prev": 50,
+    "diff": -50,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 66,
+    "diff": -64,
+    "pct": -97.0
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "ayodhya-mosques": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   "diaspora-abroad": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "extremist-label": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "gandhi-assassination": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "hindu-rashtra": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "hindu-supremacy": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   "institutions-capture": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   },
+   {
+    "theme": "ayodhya-mosques",
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   {
+    "theme": "diaspora-abroad",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2025-02",
+   "claims": 3
+  },
+  {
+   "period": "2025-03",
+   "claims": 7
+  },
+  {
+   "period": "2025-04",
+   "claims": 1
+  },
+  {
+   "period": "2025-05",
+   "claims": 0
+  },
+  {
+   "period": "2025-06",
+   "claims": 12
+  },
+  {
+   "period": "2025-07",
+   "claims": 0
+  },
+  {
+   "period": "2025-08",
+   "claims": 27
+  },
+  {
+   "period": "2025-09",
+   "claims": 49
+  },
+  {
+   "period": "2025-10",
+   "claims": 87
+  },
+  {
+   "period": "2025-11",
+   "claims": 15
+  },
+  {
+   "period": "2025-12",
+   "claims": 92
+  },
+  {
+   "period": "2026-01",
+   "claims": 2
+  }
+ ],
+ "narrative": {
+  "skipped": "fewer than 3 dated claims"
+ }
+}

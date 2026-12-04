@@ -1,0 +1,290 @@
+{
+ "type": "monthly",
+ "period": "2016-02",
+ "previous_period": "2016-01",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 2.33,
+   "max": 3
+  },
+  "severity": {
+   "low": 3,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 3,
+   "Dehumanization or Hate Speech": 2,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Mohan Bhagwat defies restraint, hoists flag in Kerala school",
+    "url": "https://www.firstpost.com/india/mohan-bhagwat-defies-restraint-hoists-flag-in-kerala-school-why-rss-did-not-fly-tricolour-for-52-years-2633006.html",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 3.5
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 17,
+   "documents": 2,
+   "clusters": 3,
+   "unclustered_claims": 11,
+   "red_flags": 2,
+   "slurs": 2
+  },
+  "score": {
+   "avg": 5.41,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 17,
+    "diff": -14,
+    "pct": -82.4
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 11,
+    "diff": -8,
+    "pct": -72.7
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 2.33,
+   "prev": 5.41,
+   "diff": -3.08,
+   "pct": -56.9
+  },
+  "severity": {
+   "low": {
+    "cur": 3,
+    "prev": 5,
+    "diff": -2,
+    "pct": -40.0
+   },
+   "high": {
+    "cur": 0,
+    "prev": 9,
+    "diff": -9,
+    "pct": -100.0
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 9,
+    "diff": -6,
+    "pct": -66.7
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 12,
+    "diff": -9,
+    "pct": -75.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 14,
+    "diff": -12,
+    "pct": -85.7
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 11,
+    "diff": -8,
+    "pct": -72.7
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "electoral-polarisation": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "gujarat-2002": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "gujarat-2002",
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2015-03",
+   "claims": 0
+  },
+  {
+   "period": "2015-04",
+   "claims": 0
+  },
+  {
+   "period": "2015-05",
+   "claims": 0
+  },
+  {
+   "period": "2015-06",
+   "claims": 0
+  },
+  {
+   "period": "2015-07",
+   "claims": 0
+  },
+  {
+   "period": "2015-08",
+   "claims": 0
+  },
+  {
+   "period": "2015-09",
+   "claims": 0
+  },
+  {
+   "period": "2015-10",
+   "claims": 0
+  },
+  {
+   "period": "2015-11",
+   "claims": 1
+  },
+  {
+   "period": "2015-12",
+   "claims": 0
+  },
+  {
+   "period": "2016-01",
+   "claims": 17
+  },
+  {
+   "period": "2016-02",
+   "claims": 3
+  }
+ ],
+ "narrative": null
+}

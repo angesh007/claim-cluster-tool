@@ -1,0 +1,335 @@
+{
+ "type": "monthly",
+ "period": "2018-01",
+ "previous_period": "2017-12",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 12,
+   "documents": 2,
+   "clusters": 1,
+   "unclustered_claims": 9,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.92,
+   "max": 8
+  },
+  "severity": {
+   "low": 1,
+   "medium": 3,
+   "high": 7,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 12
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 9
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality:",
+    "n": 5
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 8,
+   "Misrepresentation of RSS": 2,
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Dehumanization or Hate Speech": 1,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 9,
+   "caste-brahminism": 3
+  },
+  "top_clusters": [
+   {
+    "id": "C00076",
+    "name": "Right wing exploits anti-Dalit sentiment",
+    "n": 3,
+    "avg_score": 5.67
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "The Two Faces of Hindutva's Dalit Agenda",
+    "url": "https://m.thewire.in/article/caste/the-two-faces-of-hindutvas-dalit-agenda",
+    "source_type": "Media",
+    "claims": 9,
+    "doc_score": 9.0
+   },
+   {
+    "title": "Alwar's Long History of Hindutva Casts a Shadow Even ...",
+    "url": "https://m.thewire.in/article/history/alwars-long-history-hindutva-casts-shadow-even-today",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 8.5
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 7,
+   "documents": 2,
+   "clusters": 2,
+   "unclustered_claims": 4,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.86,
+   "max": 7
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 12,
+    "prev": 7,
+    "diff": 5,
+    "pct": 71.4
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "unclustered_claims": {
+    "cur": 9,
+    "prev": 4,
+    "diff": 5,
+    "pct": 125.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.92,
+   "prev": 4.86,
+   "diff": 1.06,
+   "pct": 21.8
+  },
+  "severity": {
+   "high": {
+    "cur": 7,
+    "prev": 2,
+    "diff": 5,
+    "pct": 250.0
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   },
+   "low": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 12,
+    "prev": 7,
+    "diff": 5,
+    "pct": 71.4
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 8,
+    "prev": 2,
+    "diff": 6,
+    "pct": 300.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 4,
+    "diff": -3,
+    "pct": -75.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 9,
+    "prev": 4,
+    "diff": 5,
+    "pct": 125.0
+   },
+   "caste-brahminism": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "political-attack": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "caste-brahminism",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2017-02",
+   "claims": 0
+  },
+  {
+   "period": "2017-03",
+   "claims": 4
+  },
+  {
+   "period": "2017-04",
+   "claims": 33
+  },
+  {
+   "period": "2017-05",
+   "claims": 17
+  },
+  {
+   "period": "2017-06",
+   "claims": 0
+  },
+  {
+   "period": "2017-07",
+   "claims": 65
+  },
+  {
+   "period": "2017-08",
+   "claims": 9
+  },
+  {
+   "period": "2017-09",
+   "claims": 4
+  },
+  {
+   "period": "2017-10",
+   "claims": 1
+  },
+  {
+   "period": "2017-11",
+   "claims": 0
+  },
+  {
+   "period": "2017-12",
+   "claims": 7
+  },
+  {
+   "period": "2018-01",
+   "claims": 12
+  }
+ ],
+ "narrative": null
+}

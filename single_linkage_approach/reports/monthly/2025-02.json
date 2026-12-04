@@ -1,0 +1,350 @@
+{
+ "type": "monthly",
+ "period": "2025-02",
+ "previous_period": "2025-01",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 3.67,
+   "max": 4
+  },
+  "severity": {
+   "low": 3,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 3
+   }
+  ],
+  "methods": [
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 2
+   },
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Negative Stereotyping of RSS": 2
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Kejriwal's Ideological Promiscuity and the AAP's Defeat",
+    "url": "https://m.thewire.in/article/politics/calming-the-storm-kejriwal-ideological-promiscuity-aap-defeat",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 4.5
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 37,
+   "documents": 2,
+   "clusters": 2,
+   "unclustered_claims": 33,
+   "red_flags": 2,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.49,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 37,
+    "diff": -34,
+    "pct": -91.9
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 33,
+    "diff": -30,
+    "pct": -90.9
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 3.67,
+   "prev": 5.49,
+   "diff": -1.82,
+   "pct": -33.2
+  },
+  "severity": {
+   "low": {
+    "cur": 3,
+    "prev": 11,
+    "diff": -8,
+    "pct": -72.7
+   },
+   "high": {
+    "cur": 0,
+    "prev": 12,
+    "diff": -12,
+    "pct": -100.0
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 10,
+    "diff": -10,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 37,
+    "diff": -34,
+    "pct": -91.9
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 4,
+    "diff": -1,
+    "pct": -25.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 21,
+    "diff": -19,
+    "pct": -90.5
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 23,
+    "diff": -23,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 33,
+    "diff": -30,
+    "pct": -90.9
+   },
+   "extremist-label": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "islamist-comparison": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "low-value": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "extremist-label",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "islamist-comparison",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "low-value",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2024-03",
+   "claims": 27
+  },
+  {
+   "period": "2024-04",
+   "claims": 13
+  },
+  {
+   "period": "2024-05",
+   "claims": 6
+  },
+  {
+   "period": "2024-06",
+   "claims": 40
+  },
+  {
+   "period": "2024-07",
+   "claims": 51
+  },
+  {
+   "period": "2024-08",
+   "claims": 24
+  },
+  {
+   "period": "2024-09",
+   "claims": 17
+  },
+  {
+   "period": "2024-10",
+   "claims": 15
+  },
+  {
+   "period": "2024-11",
+   "claims": 38
+  },
+  {
+   "period": "2024-12",
+   "claims": 9
+  },
+  {
+   "period": "2025-01",
+   "claims": 37
+  },
+  {
+   "period": "2025-02",
+   "claims": 3
+  }
+ ],
+ "narrative": {
+  "headline": "February sees a near-total collapse in critical RSS narrative volume, with only low-severity claims from a single source.",
+  "summary": "February 2025 was characterized by a dramatic contraction in critical narratives about the RSS. Claim volume plummeted by 91.9% against the previous month, from 37 to just 3 claims, all originating from a single media outlet, thewire.in. This decline was mirrored in severity, with the average score dropping by 33.2% to 3.67. High and severe claims, which numbered 16 in January, disappeared entirely, leaving only 3 low-severity claims. Thematically, the month saw a complete absence of previously tracked narrative clusters like 'nazi-fascist-comparison' and 'extremist-label'. The only claims recorded were unclustered and, based on representative examples, focused on questioning the ideological relationship between the RSS and the AAP party. Harm categories saw significant decreases, with 'Misrepresentation of RSS' falling from 23 claims to zero and 'Negative Stereotyping' dropping by 90.5%. The dominant rhetorical methods employed were suggestive innuendo and the creation of false dichotomies. Overall, the data indicates a month of exceptionally low and low-intensity activity, a stark departure from January's higher volume and severity.",
+  "key_movements": [
+   {
+    "label": "Volume Collapse",
+    "detail": "The total number of claims fell by 91.9% from 37 to 3, with all February claims originating from a single media document."
+   },
+   {
+    "label": "Severity Reduction",
+    "detail": "High and severe claims dropped from a combined 16 to 0, and the average claim severity score decreased by 33.2%."
+   },
+   {
+    "label": "Thematic Disappearance",
+    "detail": "All tracked thematic clusters, including 'nazi-fascist-comparison' and 'extremist-label', recorded zero claims, a 100% decrease for each."
+   },
+   {
+    "label": "Shift in Harm Allegations",
+    "detail": "Claims alleging 'Misrepresentation of RSS' fell from 23 to 0, and 'Negative Stereotyping' claims decreased by 90.5% from 21 to 2."
+   }
+  ],
+  "rhetorical_patterns": "The month's rhetoric, confined to a single article by Ravish Kumar in The Wire, relied on insinuation rather than direct accusation. The primary method was 'Ominous Innuendo and Suggestive Language' (2 instances), which constructs suspicion by posing unanswered questions about the RSS's role behind the rise of another party. This technique frames the RSS as a shadowy influence without making a direct, falsifiable claim. The use of 'Creation of a False Dichotomy' (1 instance) further reinforces this by positioning an alliance's ideology as 'completely different from the RSS,' thereby framing the RSS as a singular, oppositional ideological pole. The tone is speculative and questioning, amplifying uncertainty around the RSS's political influence. This approach avoids the high-severity language seen in previous months, instead building a narrative of pervasive, unacknowledged influence through subtle association and unresolved questions.",
+  "watch_next": [
+   "Volume Rebound: Monitor whether the 91.9% drop in claim volume represents a temporary lull or a new baseline for narrative activity.",
+   "Thematic Re-emergence: Watch for the potential return of high-severity themes like 'nazi-fascist-comparison' which were absent this month.",
+   "Source Concentration: Observe if narrative generation remains concentrated in a single outlet or if it diversifies in the coming month.",
+   "AAP-RSS Narrative Thread: Track if the focus on the RSS's relationship with the AAP party becomes a recurring or developing theme."
+  ],
+  "input_hash": "d6f13e9ed909e2c0",
+  "model": "gemini-2.5-pro",
+  "generated_at": "2026-11-02T14:50:50",
+  "usage": {
+   "calls": 1,
+   "prompt_tokens": 1989,
+   "output_tokens": 825,
+   "thinking_tokens": 1086
+  }
+ }
+}

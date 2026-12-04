@@ -1,0 +1,363 @@
+{
+ "type": "monthly",
+ "period": "2021-02",
+ "previous_period": "2021-01",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 19,
+   "documents": 2,
+   "clusters": 2,
+   "unclustered_claims": 17,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 8
+  },
+  "severity": {
+   "low": 7,
+   "medium": 5,
+   "high": 4,
+   "severe": 3
+  },
+  "source_types": {
+   "Media": 19
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 6
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 4
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 15,
+   "Dehumanization or Hate Speech": 9,
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Misrepresentation of RSS": 3,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 17,
+   "anti-muslim-minorities": 2,
+   "golwalkar-savarkar": 1,
+   "nazi-fascist-comparison": 1,
+   "electoral-polarisation": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00007",
+    "name": "Golwalkar admired Hitler's treatment of minorities",
+    "n": 1,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00079",
+    "name": "RSS unites Hindus by spreading hatred",
+    "n": 1,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS as Vishwaguru - Frontline - The Hindu",
+    "url": "https://frontline.thehindu.com/the-nation/rss-as-vishwaguru/article33828726.ece",
+    "source_type": "Media",
+    "claims": 14,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Culture Ministry Tweets Tribute to M.S. Golwalkar Who ...",
+    "url": "https://thewire.in/politics/culture-ministry-ms-golwalkar-hitler-caste-muslim-rss",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 9.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 3.0,
+   "max": 3
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 19,
+    "prev": 1,
+    "diff": 18,
+    "pct": 1800.0
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 17,
+    "prev": 1,
+    "diff": 16,
+    "pct": 1600.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 3.0,
+   "diff": 2.0,
+   "pct": 66.7
+  },
+  "severity": {
+   "low": {
+    "cur": 7,
+    "prev": 1,
+    "diff": 6,
+    "pct": 600.0
+   },
+   "medium": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "high": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "severe": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 19,
+    "prev": 1,
+    "diff": 18,
+    "pct": 1800.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 15,
+    "prev": 1,
+    "diff": 14,
+    "pct": 1400.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 17,
+    "prev": 1,
+    "diff": 16,
+    "pct": 1600.0
+   },
+   "anti-muslim-minorities": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2020-03",
+   "claims": 11
+  },
+  {
+   "period": "2020-04",
+   "claims": 0
+  },
+  {
+   "period": "2020-05",
+   "claims": 10
+  },
+  {
+   "period": "2020-06",
+   "claims": 1
+  },
+  {
+   "period": "2020-07",
+   "claims": 0
+  },
+  {
+   "period": "2020-08",
+   "claims": 8
+  },
+  {
+   "period": "2020-09",
+   "claims": 9
+  },
+  {
+   "period": "2020-10",
+   "claims": 14
+  },
+  {
+   "period": "2020-11",
+   "claims": 3
+  },
+  {
+   "period": "2020-12",
+   "claims": 0
+  },
+  {
+   "period": "2021-01",
+   "claims": 1
+  },
+  {
+   "period": "2021-02",
+   "claims": 19
+  }
+ ],
+ "narrative": null
+}

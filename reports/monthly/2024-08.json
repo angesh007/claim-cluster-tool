@@ -1,0 +1,460 @@
+{
+ "type": "monthly",
+ "period": "2024-08",
+ "previous_period": "2024-07",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 24,
+   "documents": 2,
+   "clusters": 2,
+   "unclustered_claims": 22,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.38,
+   "max": 8
+  },
+  "severity": {
+   "low": 6,
+   "medium": 7,
+   "high": 9,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 24
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 5
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 3
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 3
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 2
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "C17 Strategic Mislabeling to Silence and Invert Victimhood",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 13,
+   "Fear-Mongering (\"hindutva\")": 10,
+   "Misrepresentation of RSS": 7,
+   "Dehumanization or Hate Speech": 6,
+   "Blaming RSS for Societal Problems": 5
+  },
+  "themes": {
+   "unclustered": 22,
+   "diaspora-abroad": 1,
+   "parallel-deep-state": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00086",
+    "name": "Xenophobia, casteism, Islamophobia",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00096",
+    "name": "RSS is a secretive organisation",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS and the Global Far-Right: Expanding Links, Growing ...",
+    "url": "https://m.thewire.in/article/communalism/rss-and-the-global-far-right-expanding-links-growing-ambition",
+    "source_type": "Media",
+    "claims": 13,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Why RSS is a political organisation — and shouldn't be ...",
+    "url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 51,
+   "documents": 8,
+   "clusters": 11,
+   "unclustered_claims": 29,
+   "red_flags": 2,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 5.41,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 24,
+    "prev": 51,
+    "diff": -27,
+    "pct": -52.9
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 8,
+    "diff": -6,
+    "pct": -75.0
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 11,
+    "diff": -9,
+    "pct": -81.8
+   },
+   "unclustered_claims": {
+    "cur": 22,
+    "prev": 29,
+    "diff": -7,
+    "pct": -24.1
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 5.38,
+   "prev": 5.41,
+   "diff": -0.03,
+   "pct": -0.6
+  },
+  "severity": {
+   "high": {
+    "cur": 9,
+    "prev": 23,
+    "diff": -14,
+    "pct": -60.9
+   },
+   "medium": {
+    "cur": 7,
+    "prev": 17,
+    "diff": -10,
+    "pct": -58.8
+   },
+   "low": {
+    "cur": 6,
+    "prev": 9,
+    "diff": -3,
+    "pct": -33.3
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 24,
+    "prev": 43,
+    "diff": -19,
+    "pct": -44.2
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "Politicians": {
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 13,
+    "prev": 24,
+    "diff": -11,
+    "pct": -45.8
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 10,
+    "prev": 9,
+    "diff": 1,
+    "pct": 11.1
+   },
+   "Misrepresentation of RSS": {
+    "cur": 7,
+    "prev": 15,
+    "diff": -8,
+    "pct": -53.3
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 6,
+    "prev": 6,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 5,
+    "prev": 1,
+    "diff": 4,
+    "pct": 400.0
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 22,
+    "prev": 29,
+    "diff": -7,
+    "pct": -24.1
+   },
+   "diaspora-abroad": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "parallel-deep-state": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "extremist-label": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "flag-constitution": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "freedom-struggle-british": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "gandhi-assassination": {
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   },
+   "golwalkar-savarkar": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "hindu-supremacy": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "institutions-capture": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "political-attack": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "parallel-deep-state",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "diaspora-abroad",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "gandhi-assassination",
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   {
+    "theme": "political-attack",
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2023-09",
+   "claims": 3
+  },
+  {
+   "period": "2023-10",
+   "claims": 50
+  },
+  {
+   "period": "2023-11",
+   "claims": 12
+  },
+  {
+   "period": "2023-12",
+   "claims": 2
+  },
+  {
+   "period": "2024-01",
+   "claims": 19
+  },
+  {
+   "period": "2024-02",
+   "claims": 2
+  },
+  {
+   "period": "2024-03",
+   "claims": 27
+  },
+  {
+   "period": "2024-04",
+   "claims": 13
+  },
+  {
+   "period": "2024-05",
+   "claims": 6
+  },
+  {
+   "period": "2024-06",
+   "claims": 40
+  },
+  {
+   "period": "2024-07",
+   "claims": 51
+  },
+  {
+   "period": "2024-08",
+   "claims": 24
+  }
+ ],
+ "narrative": null
+}

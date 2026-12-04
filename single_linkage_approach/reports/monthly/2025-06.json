@@ -1,0 +1,341 @@
+{
+ "type": "monthly",
+ "period": "2025-06",
+ "previous_period": "2025-05",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 12,
+   "documents": 3,
+   "clusters": 1,
+   "unclustered_claims": 10,
+   "red_flags": 1,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 4.75,
+   "max": 6
+  },
+  "severity": {
+   "low": 3,
+   "medium": 6,
+   "high": 3,
+   "severe": 0
+  },
+  "source_types": {
+   "Academia": 8,
+   "Media": 4
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 3
+   },
+   {
+    "site": "indiatoday.in",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 5
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 10,
+   "Dehumanization or Hate Speech": 3,
+   "Misrepresentation of RSS": 2
+  },
+  "themes": {
+   "unclustered": 10,
+   "flag-constitution": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00023",
+    "name": "RSS never accepted the Constitution",
+    "n": 2,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Rewriting the Nation -Historical Revisionism ",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 8,
+    "doc_score": 7.75
+   },
+   {
+    "title": "'RSS never accepted Constitution': Congress slams ...",
+    "url": "https://indianexpress.com/article/india/rss-constitution-congress-dattatreya-hosabale-10092269/",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   },
+   {
+    "title": "Why debate to drop socialist, secular from Preamble is ...",
+    "url": "https://www.indiatoday.in/india/story/why-debate-to-drop-socialist-secular-from-preamble-of-indian-constitution-is-needless-noise-2747245-2025-06-27",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 5.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 0,
+   "documents": 0,
+   "clusters": 0,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": null,
+   "max": null
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.75,
+   "prev": 0,
+   "diff": 4.75,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "high": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "Media": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "flag-constitution",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2024-07",
+   "claims": 51
+  },
+  {
+   "period": "2024-08",
+   "claims": 24
+  },
+  {
+   "period": "2024-09",
+   "claims": 17
+  },
+  {
+   "period": "2024-10",
+   "claims": 15
+  },
+  {
+   "period": "2024-11",
+   "claims": 38
+  },
+  {
+   "period": "2024-12",
+   "claims": 9
+  },
+  {
+   "period": "2025-01",
+   "claims": 37
+  },
+  {
+   "period": "2025-02",
+   "claims": 3
+  },
+  {
+   "period": "2025-03",
+   "claims": 7
+  },
+  {
+   "period": "2025-04",
+   "claims": 1
+  },
+  {
+   "period": "2025-05",
+   "claims": 0
+  },
+  {
+   "period": "2025-06",
+   "claims": 12
+  }
+ ],
+ "narrative": {
+  "headline": "June saw new academic and media claims emerge, questioning RSS's constitutional loyalty and historical narratives.",
+  "summary": "June marked the emergence of new critical narratives against the RSS, with 12 claims recorded across 3 documents, a significant increase from zero in May. The average claim severity was 4.75, with a mix of 3 high, 6 medium, and 3 low-severity claims. The narrative volume was driven primarily by academic sources, which accounted for 8 claims, while media outlets contributed the remaining 4. Thematically, claims were varied, with 10 being unclustered. However, a specific new cluster (2 claims) alleged the RSS has never accepted the Indian Constitution, a claim echoed by figures like Jairam Ramesh. Other significant allegations included historical revisionism to promote \"Hindu cultural supremacy\" and marginalize minorities, unsubstantiated accusations of spreading hate (\"Manuvad\"), and alleged involvement in Mahatma Gandhi's assassination. The most frequent rhetorical methods involved unsubstantiated accusations of malice or bigotry (5 claims) and the use of derogatory slurs (3 claims). This activity represents a new baseline for monitoring, originating from both academic and media spheres.",
+  "key_movements": [
+   {
+    "label": "New Narrative Activity Emerges",
+    "detail": "Narrative activity appeared in June with 12 new claims across 3 documents, a complete increase from zero claims in May."
+   },
+   {
+    "label": "Academic Sources Lead Volume",
+    "detail": "Academic sources were the primary carriers of these new claims, accounting for 8 of the 12 total claims recorded."
+   },
+   {
+    "label": "Constitutional Loyalty Questioned",
+    "detail": "A new narrative cluster (C00023) emerged with 2 claims alleging the RSS has never accepted the Indian Constitution."
+   },
+   {
+    "label": "High-Severity Accusations Surface",
+    "detail": "The month's claims included 3 high-severity allegations, with top methods including unsubstantiated accusations of malice (5 claims) and treason (2 claims)."
+   }
+  ],
+  "rhetorical_patterns": "The month's rhetoric relied on definitive framing and historical association. Labeling strategies were prominent, with Manickam Tagore using \"Manuvad\" to frame the RSS as inherently hateful, and academic texts using terms like \"Saffronisation\" and \"revisionist agenda\" to characterize educational and historical narratives negatively. Escalation was achieved by linking the organization to severe national harms, such as posing a \"threat to the democratic values\" and alleged involvement in Mahatma Gandhi's assassination. This framing justifies opposition by portraying the group as a fundamental danger to the state. The tone was frequently absolute and accusatory. For instance, Jairam Ramesh's statement that the RSS \"has NEVER accepted the Constitution\" uses capitalization for emphasis, presenting the claim as an incontrovertible fact. Academic claims, though unattributed, employed similarly strong language like \"deliberate downplaying or erasure\" to assert intentional malice in historical interpretations, amplifying the perceived threat.",
+  "watch_next": [
+   "Growth of the 'flag-constitution' cluster (C00023) and its adoption by more speakers or outlets.",
+   "Continuation of high claim volume from academic sources, to determine if this is a sustained trend.",
+   "Severity levels, specifically whether the number of high-severity claims (3 this month) increases or stabilizes.",
+   "The adoption of the term 'Manuvad' as a recurring label for the RSS in political and media discourse."
+  ],
+  "input_hash": "28524c490007750f",
+  "model": "gemini-2.5-pro",
+  "generated_at": "2026-11-02T14:45:56",
+  "usage": {
+   "calls": 1,
+   "prompt_tokens": 1968,
+   "output_tokens": 784,
+   "thinking_tokens": 1602
+  }
+ }
+}

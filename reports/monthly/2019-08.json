@@ -1,0 +1,607 @@
+{
+ "type": "monthly",
+ "period": "2019-08",
+ "previous_period": "2019-07",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 111,
+   "documents": 7,
+   "clusters": 27,
+   "unclustered_claims": 66,
+   "red_flags": 11,
+   "slurs": 3
+  },
+  "score": {
+   "avg": 5.32,
+   "max": 8
+  },
+  "severity": {
+   "low": 23,
+   "medium": 37,
+   "high": 46,
+   "severe": 5
+  },
+  "source_types": {
+   "Academia": 74,
+   "Media": 37
+  },
+  "sites": [
+   {
+    "site": "thehindu.com",
+    "n": 3
+   }
+  ],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 27
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 20
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 19
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 10
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 6
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 5
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 5
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 5
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 4
+   },
+   {
+    "method": "A19 Rejection of Any Possibility of Good Intent",
+    "n": 3
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 57,
+   "Negative Stereotyping of RSS": 41,
+   "Blaming RSS for Societal Problems": 33,
+   "Dehumanization or Hate Speech": 15,
+   "Misrepresentation of RSS": 14
+  },
+  "themes": {
+   "unclustered": 66,
+   "vigilantes-militias": 15,
+   "hindu-rashtra": 9,
+   "anti-muslim-minorities": 8,
+   "parallel-deep-state": 8,
+   "communal-violence": 7,
+   "cow-protection": 6,
+   "majoritarianism-ethnic-democracy": 3,
+   "gujarat-2002": 2,
+   "nazi-fascist-comparison": 2,
+   "low-value": 2,
+   "hindu-supremacy": 2,
+   "conversion": 2,
+   "institutions-capture": 2,
+   "modi": 1,
+   "golwalkar-savarkar": 1,
+   "history-distortion": 1,
+   "electoral-polarisation": 1,
+   "political-attack": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00036",
+    "name": "Violence of Hindu nationalism (citations)",
+    "n": 2,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00059",
+    "name": "Vigilantism built into RSS mission",
+    "n": 2,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00406",
+    "name": "RSS as defender of Hindus",
+    "n": 2,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00305",
+    "name": "RSS outsourced coercion from 1980s",
+    "n": 2,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00276",
+    "name": "Cow as focus of vigilante activism",
+    "n": 2,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00313",
+    "name": "Cow protection masks anti-Muslim hostility",
+    "n": 2,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00215",
+    "name": "State subcontracts policing to vigilantes",
+    "n": 2,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00217",
+    "name": "Sangh Parivar as India's deep state",
+    "n": 2,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "majoritarian state - vigilantism rss-1",
+    "url": "",
+    "source_type": "Media",
+    "claims": 25,
+    "doc_score": 10.0
+   },
+   {
+    "title": "majoritarian state - RSS re-writes history - edited by jaffrelot-1",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 23,
+    "doc_score": 10.0
+   },
+   {
+    "title": "majoritarian state - vigilantism rss-1",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 22,
+    "doc_score": 10.0
+   },
+   {
+    "title": "majoritarian state - sangh and sarkar-1",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 21,
+    "doc_score": 10.0
+   },
+   {
+    "title": "caravanmagazine.in-How the American Sangh built up Tulsi Gabbard",
+    "url": "",
+    "source_type": "Media",
+    "claims": 9,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 41,
+   "documents": 5,
+   "clusters": 7,
+   "unclustered_claims": 34,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.71,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 111,
+    "prev": 41,
+    "diff": 70,
+    "pct": 170.7
+   },
+   "documents": {
+    "cur": 7,
+    "prev": 5,
+    "diff": 2,
+    "pct": 40.0
+   },
+   "clusters": {
+    "cur": 27,
+    "prev": 7,
+    "diff": 20,
+    "pct": 285.7
+   },
+   "unclustered_claims": {
+    "cur": 66,
+    "prev": 34,
+    "diff": 32,
+    "pct": 94.1
+   },
+   "red_flags": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.32,
+   "prev": 5.71,
+   "diff": -0.39,
+   "pct": -6.8
+  },
+  "severity": {
+   "high": {
+    "cur": 46,
+    "prev": 15,
+    "diff": 31,
+    "pct": 206.7
+   },
+   "medium": {
+    "cur": 37,
+    "prev": 13,
+    "diff": 24,
+    "pct": 184.6
+   },
+   "low": {
+    "cur": 23,
+    "prev": 8,
+    "diff": 15,
+    "pct": 187.5
+   },
+   "severe": {
+    "cur": 5,
+    "prev": 5,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 74,
+    "prev": 19,
+    "diff": 55,
+    "pct": 289.5
+   },
+   "Media": {
+    "cur": 37,
+    "prev": 22,
+    "diff": 15,
+    "pct": 68.2
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 57,
+    "prev": 9,
+    "diff": 48,
+    "pct": 533.3
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 41,
+    "prev": 19,
+    "diff": 22,
+    "pct": 115.8
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 33,
+    "prev": 3,
+    "diff": 30,
+    "pct": 1000.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 15,
+    "prev": 4,
+    "diff": 11,
+    "pct": 275.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 14,
+    "prev": 16,
+    "diff": -2,
+    "pct": -12.5
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 66,
+    "prev": 34,
+    "diff": 32,
+    "pct": 94.1
+   },
+   "vigilantes-militias": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 9,
+    "prev": 1,
+    "diff": 8,
+    "pct": 800.0
+   },
+   "anti-muslim-minorities": {
+    "cur": 8,
+    "prev": 1,
+    "diff": 7,
+    "pct": 700.0
+   },
+   "parallel-deep-state": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "cow-protection": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "majoritarianism-ethnic-democracy": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "conversion": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "gujarat-2002": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "institutions-capture": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low-value": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "electoral-polarisation": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "history-distortion": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "modi": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "caste-brahminism": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "flag-constitution": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "freedom-struggle-british": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "gandhi-assassination": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "vigilantes-militias",
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   },
+   {
+    "theme": "parallel-deep-state",
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   {
+    "theme": "hindu-rashtra",
+    "cur": 9,
+    "prev": 1,
+    "diff": 8,
+    "pct": 800.0
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 8,
+    "prev": 1,
+    "diff": 7,
+    "pct": 700.0
+   },
+   {
+    "theme": "cow-protection",
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "flag-constitution",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "caste-brahminism",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2018-09",
+   "claims": 22
+  },
+  {
+   "period": "2018-10",
+   "claims": 10
+  },
+  {
+   "period": "2018-11",
+   "claims": 0
+  },
+  {
+   "period": "2018-12",
+   "claims": 88
+  },
+  {
+   "period": "2019-01",
+   "claims": 0
+  },
+  {
+   "period": "2019-02",
+   "claims": 2
+  },
+  {
+   "period": "2019-03",
+   "claims": 1
+  },
+  {
+   "period": "2019-04",
+   "claims": 16
+  },
+  {
+   "period": "2019-05",
+   "claims": 20
+  },
+  {
+   "period": "2019-06",
+   "claims": 32
+  },
+  {
+   "period": "2019-07",
+   "claims": 41
+  },
+  {
+   "period": "2019-08",
+   "claims": 111
+  }
+ ],
+ "narrative": null
+}

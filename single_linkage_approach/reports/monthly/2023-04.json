@@ -1,0 +1,298 @@
+{
+ "type": "monthly",
+ "period": "2023-04",
+ "previous_period": "2023-03",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 0,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Academia": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Doing_Dialogue_Differently_Qu",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 1,
+    "doc_score": 5.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 42,
+   "documents": 4,
+   "clusters": 2,
+   "unclustered_claims": 35,
+   "red_flags": 2,
+   "slurs": 2
+  },
+  "score": {
+   "avg": 5.76,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 42,
+    "diff": -41,
+    "pct": -97.6
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 4,
+    "diff": -3,
+    "pct": -75.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 35,
+    "diff": -34,
+    "pct": -97.1
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 5.76,
+   "diff": -0.76,
+   "pct": -13.2
+  },
+  "severity": {
+   "medium": {
+    "cur": 1,
+    "prev": 11,
+    "diff": -10,
+    "pct": -90.9
+   },
+   "high": {
+    "cur": 0,
+    "prev": 22,
+    "diff": -22,
+    "pct": -100.0
+   },
+   "low": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 1,
+    "prev": 17,
+    "diff": -16,
+    "pct": -94.1
+   },
+   "Media": {
+    "cur": 0,
+    "prev": 25,
+    "diff": -25,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 27,
+    "diff": -26,
+    "pct": -96.3
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 11,
+    "diff": -11,
+    "pct": -100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 35,
+    "diff": -34,
+    "pct": -97.1
+   },
+   "gandhi-assassination": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "institutions-capture": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "institutions-capture",
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2022-05",
+   "claims": 180
+  },
+  {
+   "period": "2022-06",
+   "claims": 0
+  },
+  {
+   "period": "2022-07",
+   "claims": 12
+  },
+  {
+   "period": "2022-08",
+   "claims": 53
+  },
+  {
+   "period": "2022-09",
+   "claims": 3
+  },
+  {
+   "period": "2022-10",
+   "claims": 26
+  },
+  {
+   "period": "2022-11",
+   "claims": 0
+  },
+  {
+   "period": "2022-12",
+   "claims": 7
+  },
+  {
+   "period": "2023-01",
+   "claims": 49
+  },
+  {
+   "period": "2023-02",
+   "claims": 16
+  },
+  {
+   "period": "2023-03",
+   "claims": 42
+  },
+  {
+   "period": "2023-04",
+   "claims": 1
+  }
+ ],
+ "narrative": {
+  "skipped": "fewer than 3 dated claims"
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "type": "monthly",
+ "period": "2018-02",
+ "previous_period": "2018-01",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 4,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.25,
+   "max": 5
+  },
+  "severity": {
+   "low": 2,
+   "medium": 2,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 4
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "D28 Guilt by Association",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Guilt by Association": 1,
+   "Negative Stereotyping of RSS": 1,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 4
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "caravanmagazine.in-The Latest Skirmish in Californias Textbooks War Reveals the Mounting Influence of Hindutva in the Un",
+    "url": "",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 5.75
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 12,
+   "documents": 2,
+   "clusters": 1,
+   "unclustered_claims": 9,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.92,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 12,
+    "diff": -8,
+    "pct": -66.7
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 4,
+    "prev": 9,
+    "diff": -5,
+    "pct": -55.6
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.25,
+   "prev": 5.92,
+   "diff": -1.67,
+   "pct": -28.2
+  },
+  "severity": {
+   "low": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 3,
+    "diff": -1,
+    "pct": -33.3
+   },
+   "high": {
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 4,
+    "prev": 12,
+    "diff": -8,
+    "pct": -66.7
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 8,
+    "diff": -7,
+    "pct": -87.5
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 4,
+    "prev": 9,
+    "diff": -5,
+    "pct": -55.6
+   },
+   "caste-brahminism": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "caste-brahminism",
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2017-03",
+   "claims": 4
+  },
+  {
+   "period": "2017-04",
+   "claims": 33
+  },
+  {
+   "period": "2017-05",
+   "claims": 17
+  },
+  {
+   "period": "2017-06",
+   "claims": 0
+  },
+  {
+   "period": "2017-07",
+   "claims": 65
+  },
+  {
+   "period": "2017-08",
+   "claims": 9
+  },
+  {
+   "period": "2017-09",
+   "claims": 4
+  },
+  {
+   "period": "2017-10",
+   "claims": 1
+  },
+  {
+   "period": "2017-11",
+   "claims": 0
+  },
+  {
+   "period": "2017-12",
+   "claims": 7
+  },
+  {
+   "period": "2018-01",
+   "claims": 12
+  },
+  {
+   "period": "2018-02",
+   "claims": 4
+  }
+ ],
+ "narrative": null
+}

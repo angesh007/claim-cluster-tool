@@ -1,0 +1,521 @@
+{
+ "type": "monthly",
+ "period": "2025-12",
+ "previous_period": "2025-11",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 92,
+   "documents": 3,
+   "clusters": 17,
+   "unclustered_claims": 66,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.91,
+   "max": 8
+  },
+  "severity": {
+   "low": 13,
+   "medium": 27,
+   "high": 37,
+   "severe": 15
+  },
+  "source_types": {
+   "Academia": 84,
+   "Media": 8
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 8
+   }
+  ],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 23
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 16
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 5
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 5
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 5
+   },
+   {
+    "method": "C29 Catastrophizing and Alarmism",
+    "n": 4
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 4
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 4
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 3
+   },
+   {
+    "method": "A7 Appeal to Inappropriate Authority or Consensus",
+    "n": 3
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 50,
+   "Misrepresentation of RSS": 34,
+   "Fear-Mongering (\"hindutva\")": 14,
+   "Dehumanization or Hate Speech": 11,
+   "Blaming RSS for Societal Problems": 6,
+   "Contextual Tone": 3,
+   "Guilt by Association": 1
+  },
+  "themes": {
+   "unclustered": 66,
+   "nazi-fascist-comparison": 7,
+   "hindu-supremacy": 6,
+   "ayodhya-mosques": 6,
+   "extremist-label": 4,
+   "anti-muslim-minorities": 3,
+   "diaspora-abroad": 2,
+   "hindu-rashtra": 1,
+   "institutions-capture": 1,
+   "gandhi-assassination": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00004",
+    "name": "RSS as India's Nazi party",
+    "n": 4,
+    "avg_score": 7.75
+   },
+   {
+    "id": "C00029",
+    "name": "RSS demolishing mosques, erasing Muslim heritage",
+    "n": 3,
+    "avg_score": 6.67
+   },
+   {
+    "id": "C03088",
+    "name": "RSS: India belongs only to Hindus",
+    "n": 3,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00157",
+    "name": "Nazification vindicates two-nation theory",
+    "n": 2,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00191",
+    "name": "Animosity fuelled by extremist Hindutva",
+    "n": 2,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00002",
+    "name": "RSS is extremist / militant",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00266",
+    "name": "BJP remaking India as supremacist state",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00117",
+    "name": "Modi undercut Supreme Court autonomy",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS phobia - articles in 2023 Files(15)",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 84,
+    "doc_score": 10.0
+   },
+   {
+    "title": "'We will come looking for you': In Lok Sabha, Rahul Gandhi ...",
+    "url": "https://indianexpress.com/article/india/lok-sabha-rahul-gandhi-law-pertaining-ec-will-be-changed-10411226/",
+    "source_type": "Media",
+    "claims": 7,
+    "doc_score": 8.5
+   },
+   {
+    "title": "Row after row, how Digvijaya has rocked Cong's boat in ...",
+    "url": "https://indianexpress.com/article/political-pulse/row-after-row-how-digvijaya-has-rocked-congs-boat-in-the-past-10442385/",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 4.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 15,
+   "documents": 3,
+   "clusters": 0,
+   "unclustered_claims": 15,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 3.67,
+   "max": 6
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 92,
+    "prev": 15,
+    "diff": 77,
+    "pct": 513.3
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 3,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 17,
+    "prev": 0,
+    "diff": 17,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 66,
+    "prev": 15,
+    "diff": 51,
+    "pct": 340.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.91,
+   "prev": 3.67,
+   "diff": 2.24,
+   "pct": 61.0
+  },
+  "severity": {
+   "high": {
+    "cur": 37,
+    "prev": 1,
+    "diff": 36,
+    "pct": 3600.0
+   },
+   "medium": {
+    "cur": 27,
+    "prev": 3,
+    "diff": 24,
+    "pct": 800.0
+   },
+   "severe": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   },
+   "low": {
+    "cur": 13,
+    "prev": 11,
+    "diff": 2,
+    "pct": 18.2
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 84,
+    "prev": 0,
+    "diff": 84,
+    "pct": null
+   },
+   "Media": {
+    "cur": 8,
+    "prev": 15,
+    "diff": -7,
+    "pct": -46.7
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 50,
+    "prev": 8,
+    "diff": 42,
+    "pct": 525.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 34,
+    "prev": 1,
+    "diff": 33,
+    "pct": 3300.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 14,
+    "prev": 9,
+    "diff": 5,
+    "pct": 55.6
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 11,
+    "prev": 3,
+    "diff": 8,
+    "pct": 266.7
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   "Contextual Tone": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 66,
+    "prev": 15,
+    "diff": 51,
+    "pct": 340.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "ayodhya-mosques": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "diaspora-abroad": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   {
+    "theme": "ayodhya-mosques",
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "diaspora-abroad",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2025-01",
+   "claims": 37
+  },
+  {
+   "period": "2025-02",
+   "claims": 3
+  },
+  {
+   "period": "2025-03",
+   "claims": 7
+  },
+  {
+   "period": "2025-04",
+   "claims": 1
+  },
+  {
+   "period": "2025-05",
+   "claims": 0
+  },
+  {
+   "period": "2025-06",
+   "claims": 12
+  },
+  {
+   "period": "2025-07",
+   "claims": 0
+  },
+  {
+   "period": "2025-08",
+   "claims": 27
+  },
+  {
+   "period": "2025-09",
+   "claims": 49
+  },
+  {
+   "period": "2025-10",
+   "claims": 87
+  },
+  {
+   "period": "2025-11",
+   "claims": 15
+  },
+  {
+   "period": "2025-12",
+   "claims": 92
+  }
+ ],
+ "narrative": {
+  "headline": "A surge in high-severity claims from academic sources framed the RSS through Nazi comparisons and supremacist ideology accusations.",
+  "summary": "December saw a dramatic escalation in critical narratives, with claim volume surging by 513% from 15 to 92. Average claim severity also rose significantly by 61%, driven by a massive increase in high-severity claims (from 1 to 37) and the appearance of 15 new 'severe' claims. This shift was almost entirely propelled by academic sources, which accounted for 84 claims compared to zero in the previous month, while media-sourced claims declined. Thematically, the month was dominated by the emergence of new, high-severity narratives. The most prominent theme was 'nazi-fascist-comparison' (7 claims), supported by clusters like 'RSS as India's Nazi party'. Other new themes included 'hindu-supremacy' (6 claims) and accusations related to 'ayodhya-mosques' (6 claims). Representative claims from an academic paper by Tusha Mittal and James M. Dorsey explicitly used terms like 'Nazification of India', accused the RSS of adopting Nazi policies against minorities, and framed its ideology as a call for 'ethnic cleansing' and the creation of a 'Hindu supremacist state'. The primary rhetorical method employed was 'Simplistic and Ahistorical Equivalencies', appearing in 23 instances.",
+  "key_movements": [
+   {
+    "label": "Massive Spike in Claim Volume and Severity",
+    "detail": "Total claims surged by 513% (from 15 to 92), while high-severity claims increased from 1 to 37 and 15 new 'severe' claims were recorded."
+   },
+   {
+    "label": "Shift to Dominant Academic Sourcing",
+    "detail": "Academic sources, which made zero claims in the prior month, drove the narrative by accounting for 84 of the 92 total claims in December."
+   },
+   {
+    "label": "Emergence of Nazi and Fascist Analogies",
+    "detail": "The 'nazi-fascist-comparison' theme appeared for the first time with 7 claims, reinforced by the top cluster 'RSS as India's Nazi party' (4 claims)."
+   },
+   {
+    "label": "Rise in Negative Stereotyping and Misrepresentation",
+    "detail": "Claims categorized as 'Negative Stereotyping of RSS' grew by 525% to 50 instances, while 'Misrepresentation of RSS' claims increased from 1 to 34."
+   }
+  ],
+  "rhetorical_patterns": "The month's narratives were constructed primarily through the rhetorical strategy of historical analogy, specifically framing the RSS as equivalent to European fascist movements. This pattern, identified as 'Simplistic and Ahistorical Equivalencies' in 23 claims, was deployed by academic authors Tusha Mittal and James M. Dorsey to label the organization and its ideology through terms like 'Nazification'. This framing served as a foundation for escalation, moving from political critique to accusations of genocidal intent with phrases like 'ethnic cleansing' and claims that the RSS seeks to 'eliminate' non-Hindus. Fear amplification was achieved by directly comparing contemporary events, such as disputes over mosques, to historical atrocities like the destruction of synagogues in Nazi Germany. The tone, while presented in an academic format, is intensely alarmist and accusatory, rejecting any possibility of good intent and promoting a narrative of a grand supremacist conspiracy. This constructs a framework where the subject is defined not by its own stated goals but by its alleged resemblance to a universally condemned historical evil.",
+  "watch_next": [
+   "Monitor whether the 'nazi-fascist-comparison' frame is adopted by media or other source types beyond the initial academic publication.",
+   "Track the volume and severity of claims from academic sources to see if this becomes a sustained trend.",
+   "Observe if the high number of unclustered claims begins to form new, distinct narrative clusters around themes of supremacy or anti-minority action."
+  ],
+  "input_hash": "9e9ce18aad1c0a32",
+  "model": "gemini-2.5-pro",
+  "generated_at": "2026-11-02T14:52:55",
+  "usage": {
+   "calls": 1,
+   "prompt_tokens": 3532,
+   "output_tokens": 886,
+   "thinking_tokens": 1509
+  }
+ }
+}

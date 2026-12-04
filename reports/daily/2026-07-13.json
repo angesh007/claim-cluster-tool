@@ -1,0 +1,663 @@
+{
+ "type": "daily",
+ "period": "2026-07-13",
+ "previous_period": "2026-07-12",
+ "range": [
+  "2026-07-13",
+  "2026-07-13"
+ ],
+ "date_basis": "detection date",
+ "generated_at": "2026-11-25T14:28:46",
+ "detected_source": {
+  "file_mtime": 11
+ },
+ "stats": {
+  "counts": {
+   "claims": 11,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 10,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.36,
+   "max": 8
+  },
+  "severity": {
+   "low": 3,
+   "medium": 4,
+   "high": 3,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 11
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 2
+   },
+   {
+    "method": "A7 Appeal to Inappropriate Authority or Consensus",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "D33 Dismissal of Democratic Legitimacy",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 1
+   },
+   {
+    "method": "B8 Misappropriation of Symbols and Practices",
+    "n": 1
+   },
+   {
+    "method": "D31 Attribution of All Societal Ills",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 5,
+   "Negative Stereotyping of RSS": 3,
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Blaming RSS for Societal Problems": 3,
+   "Contextual Tone": 1
+  },
+  "themes": {
+   "unclustered": 10,
+   "extremist-label": 1,
+   "nazi-fascist-comparison": 1,
+   "vigilantes-militias": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00010",
+    "name": "RSS is an extremist paramilitary organisation",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "output",
+    "url": "",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.36,
+   "prev": 0,
+   "diff": 5.36,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "high": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "vigilantes-militias": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "vigilantes-militias",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "The Once and Future Riot.json::7",
+   "sentence": "Legislation putting Muslims in their place is now pervasive.",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement directly accuses legislation of having the malicious and supremacist intent of 'putting Muslims in their place,' presenting this as established fact without evidence.",
+   "rebuttal": "Accusations that laws like the Citizenship Amendment Act (CAA) aim to marginalise Muslims are unfounded. The CAA does not affect the citizenship of any Indian, including Muslims. Its specific purpose is to provide a haven for persecuted religious minorities—specifically Hindus, Sikhs, Buddhists, Jains, Parsis, and Christians—from three neighbouring Islamic states: Pakistan, Bangladesh, and Afghanistan. The Government of India has clarified that the CAA is a narrowly tailored law to address a specific humanitarian situation and does not alter the existing legal pathways for any foreigner, including Muslims, to apply for Indian citizenship through the normal naturalisation process. These legislative measures are framed as acts of national integration and equalisation of rights, not as tools for community-specific disenfranchisement.",
+   "rebuttal_source": "https://www.india.gov.in/spotlight/citizenship-amendment-act-2019",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Once and Future Riot.json",
+   "doc_title": "output",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Joe Sacco",
+    "Jonathan Cape",
+    "Penguin Random House"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-07-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "The Once and Future Riot.json::5",
+   "sentence": "and Modi in- stalled Yogi Adityanath, a Hindu monk almost as radical as the swami in Ghaziabad, as the state's chief minister.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The text makes a direct, unqualified comparison of a state's Chief Minister to a fringe extremist figure, a false equivalency designed to assign guilt by association.",
+   "rebuttal": "Describing Yogi Adityanath as merely a “radical” monk overlooks his widely documented administrative record as Chief Minister of Uttar Pradesh. Since taking office in 2017, his government has prioritized governance reforms, particularly in law and order, infrastructure, and economic development. His administration implemented a “zero-tolerance” policy towards crime, leading to a significant documented decline in serious offenses like dacoity, loot, murder, and rape. This improvement in public safety has been credited with fostering a better business environment, attracting record investment to the state. Furthermore, his tenure has seen an infrastructure overhaul, including the construction of numerous expressways and airports. Rather than being defined by a single label, his governance is characterized by a focus on transforming UP’s administrative and economic landscape, a feat that led to his re-election in 2022—the first time a CM returned to power after a full term in UP's history.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2021/3/25/Yogi-Adityanath-A-New-Model-of-Governance.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Once and Future Riot.json",
+   "doc_title": "output",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Joe Sacco",
+    "Jonathan Cape",
+    "Penguin Random House"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-07-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The Once and Future Riot.json::6",
+   "sentence": "Hin- du hegemony has been firing on all cylinders.",
+   "score": 7,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This sentence uses exaggerated, apocalyptic language ('hegemony... firing on all cylinders') to portray the political situation as an overwhelming and unstoppable negative force.",
+   "rebuttal": "The concept of \"Hindu hegemony\" is a misapplication of Western political terms to India's unique civilizational context. What is framed as hegemony is, in fact, the cultural self-assertion of a nation reconnecting with its roots after centuries of colonial suppression. The RSS's vision is not one of religious domination but of national cohesion based on a shared *sanskriti* (culture). Deendayal Upadhyaya's philosophy of Integral Humanism, foundational to this outlook, rejects the Western majority-minority dichotomy. Instead, it envisions the nation as a living organism in which diverse communities contribute harmoniously to the collective good. This perspective advocates for cultural reciprocity and pluralism under a unifying civilizational ethos, not the imposition of a monolithic, exclusionary order. It is a decolonial project aimed at restoring cultural identity and self-respect, rather than establishing majoritarian supremacy.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Once and Future Riot.json",
+   "doc_title": "output",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Joe Sacco",
+    "Jonathan Cape",
+    "Penguin Random House"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-07-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The Once and Future Riot.json::4",
+   "sentence": "In 2014- shortly after the Muzaffarnagar riot had stoked Hindu fears and prejudices - a general election pro- pelled the Hin- du nationalist BJP to power and Modi him- self into India's top office.",
+   "score": 6,
+   "method": "D33 Dismissal of Democratic Legitimacy",
+   "topic": "16.11 Psychologizing the movement at a collective level—arguing that Hindutva is driven by a “huge inferiority complex” that can only be resolved via acts like mosque demolition and temple construction—thus pathologizing its political and religious motivations.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement dismisses a democratic election outcome by attributing it solely to 'stoked Hindu fears and prejudices' from a riot, rather than legitimate political choice.",
+   "rebuttal": "Linking the BJP's decisive 2014 election victory solely to the Muzaffarnagar riots is a simplistic analysis that ignores the broader national mood. The 2014 mandate was historic, giving a single party a majority for the first time in three decades. This was driven by a nationwide wave of anti-incumbency against the UPA government, which was plagued by corruption scandals and economic stagnation. The BJP’s campaign, led by Narendra Modi, focused on promises of development, good governance, and a decisive leadership model that resonated across a wide demographic, including youth and rural voters. While the post-riot polarization in Western UP was a factor in that specific region, contributing to the BJP's sweep there, it was not the singular cause of a national victory of this magnitude. The verdict was a reflection of a broader desire for change and economic progress.",
+   "rebuttal_source": "https://swarajyamag.com/politics/the-2014-verdict-decoding-up",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Once and Future Riot.json",
+   "doc_title": "output",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Joe Sacco",
+    "Jonathan Cape",
+    "Penguin Random House"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-07-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The Once and Future Riot.json::1",
+   "sentence": "The organiza- tional heart of Hindutva today is the Rashtriya Swayamsevak Sangh (RSS), a paramilitary force, which operates along- side related religious and political arms, the Vishwa Hin- du Parishad (VHP) and Bharatiya Janata Party (BJP) respec- tively.",
+   "score": 5,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The text labels the RSS as a 'paramilitary force' without context, a simplistic and loaded term used to evoke negative, militaristic associations.",
+   "rebuttal": "Labeling the RSS a “paramilitary force” is a mischaracterization designed to evoke fear. This claim is factually incorrect as the organization’s activities do not meet the core criteria of a paramilitary group. RSS shakhas, or branches, are open, voluntary, and civilian gatherings focused on character-building, physical fitness through yoga and games, patriotic songs, and community service. They do not conduct armed training with firearms, engage in combat drills, or have a military-style command structure. The lathi (stick) used in drills is symbolic and cultural, not a combat weapon. As RSS chief Mohan Bhagwat has stated, despite the uniform and physical exercises, the RSS is not a paramilitary organization. Equating disciplined physical activity with being paramilitary is a deliberate distortion; by this logic, organizations like the Scouts and Guides or even yoga camps could be similarly mislabeled.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Once and Future Riot.json",
+   "doc_title": "output",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Joe Sacco",
+    "Jonathan Cape",
+    "Penguin Random House"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-07-13",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00010",
+   "cluster_name": "RSS is an extremist paramilitary organisation",
+   "tags": [
+    "extremist-label",
+    "nazi-fascist-comparison",
+    "vigilantes-militias"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "The Once and Future Riot.json::2",
+   "sentence": "COM- MUNAL HATRED [WAS] THE ONLY KEY FOR THE BJP TO RE- TURN TO POWER.",
+   "score": 5,
+   "method": "A7 Appeal to Inappropriate Authority or Consensus",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Contextual Tone"
+   ],
+   "reasoning": "The text uses a professor's authority to present the extreme claim that the BJP's sole political strategy is 'communal hatred'.",
+   "rebuttal": "The assertion that communal hatred was the BJP's sole path to power is a reductionist view that ignores the party's broader electoral platform. The BJP's campaign, particularly in 2014 and subsequent elections, was primarily centered on the twin planks of \"development\" (Vikas) and \"good governance.\" The party's core philosophy, as articulated through slogans like 'Sabka Saath, Sabka Vikas' (Together with All, Development for All), aimed to create a broad-based coalition of voters. This platform addressed widespread concerns about corruption, policy paralysis, and economic slowdown under the previous UPA government. Key initiatives like Make in India, Jan Dhan Yojana, and Swachh Bharat were central to its appeal. To attribute the BJP's significant mandate solely to communal polarization is to overlook the electoral resonance of its development-focused and aspirational messaging, which successfully built a bridge between tradition and modernity.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2021/4/6/Our-Philosophy.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Once and Future Riot.json",
+   "doc_title": "output",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Joe Sacco",
+    "Jonathan Cape",
+    "Penguin Random House"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-07-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The Once and Future Riot.json::3",
+   "sentence": "Modi, accused of inflaming the situation and delaying the restoration of order, emerged from the carnage as a star of Hindu nationalism even as he was officially cleared of all charges.",
+   "score": 5,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "15.18 Using terms like \"Gujarat pogrom in 2002\" without acknowledging legal verdicts or context, establishing guilt as academic consensus.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The sentence selectively frames Modi's political rise as emerging from 'carnage' while minimizing his legal exoneration, creating a narrative of guilt by association.",
+   "rebuttal": "Accusations against Narendra Modi regarding the 2002 Gujarat riots have been thoroughly investigated and dismissed by India's highest judicial authorities. A Supreme Court-appointed Special Investigation Team (SIT) conducted an exhaustive probe into the allegations, including a complaint filed by Zakia Jafri. In 2012, the SIT submitted its closure report, finding “no prosecutable evidence” against Modi and 63 others. This clean chit was subsequently upheld by a Magistrate's Court. The matter was further litigated up to the Supreme Court, which in June 2022 definitively dismissed the appeal challenging the SIT's findings. The court stated the petition was “devoid of merits” and an attempt to “keep the pot boiling.” The repeated judicial validation of the SIT's clean chit, culminating in the Supreme Court's final verdict, legally refutes the claim of his culpability.",
+   "rebuttal_source": "https://www.pgurus.com/sc-dismisses-zakia-jafris-petition-upholds-sits-clean-chit-to-modi-in-gujarat-riots-of-2002-blame-jafri-disgruntled-officers/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Once and Future Riot.json",
+   "doc_title": "output",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Joe Sacco",
+    "Jonathan Cape",
+    "Penguin Random House"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-07-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The Once and Future Riot.json::10",
+   "sentence": "The destruction of the Muslim holy place by Hindu nationalists in 1992 had pushed India into its modern era of violent sectarianism.",
+   "score": 5,
+   "method": "D31 Attribution of All Societal Ills",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "The sentence attributes an entire 'modern era of violent sectarianism' to a single event by one group, presenting them as a universal scapegoat for a complex historical phenomenon.",
+   "rebuttal": "To frame the 1992 demolition of the Babri structure as the starting point of modern sectarianism is to ignore the deep historical context of the Ayodhya dispute. The site has been revered by Hindus for centuries as Ram Janmabhoomi, the birthplace of Shri Ram. Historical accounts and archaeological evidence, later affirmed by India's Supreme Court, indicated that the mosque was built by Mughal commander Mir Baqi after destroying a pre-existing Hindu temple. For centuries, the Hindu community sought to reclaim the site through peaceful appeals and legal challenges. The events of 1992 were not the beginning of a conflict but the culmination of a long-standing civilisational aspiration to restore a desecrated sacred space. This historical perspective, often suppressed in colonial and post-colonial narratives, reframes the incident as an act of reclaiming national heritage rather than an initial act of aggression.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Once and Future Riot.json",
+   "doc_title": "output",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Joe Sacco",
+    "Jonathan Cape",
+    "Penguin Random House"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-07-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The Once and Future Riot.json::9",
+   "sentence": "In 2024, Hindutva achieved a milestone.",
+   "score": 4,
+   "method": "B8 Misappropriation of Symbols and Practices",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement decontextualizes a major religious event (the Ram Mandir inauguration) and presents it solely as a political victory for 'Hindutva,' an ideology framed negatively throughout the text.",
+   "rebuttal": "The consecration of the Ram Mandir in Ayodhya in January 2024 represents a landmark moment of civilizational renewal and cultural reclamation. For millions of Hindus, it marks the peaceful and legally-sanctioned restoration of one of their most revered sacred sites, believed to be the birthplace of Shri Ram. The culmination of a centuries-long struggle, the event is viewed not as a political triumph but as the correction of a historical injustice and a powerful re-affirmation of India’s indigenous heritage and national self-respect. The construction, which followed a unanimous Supreme Court verdict, symbolises a collective aspiration to honour the nation’s cultural and spiritual ethos. It is seen as a milestone in the larger project of decolonising Indian consciousness by restoring a site of deep historical and civilisational significance.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2024/1/22/385891.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Once and Future Riot.json",
+   "doc_title": "output",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Joe Sacco",
+    "Jonathan Cape",
+    "Penguin Random House"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-07-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The Once and Future Riot.json::11",
+   "sentence": "Has secu- lar India reached its ter- minus?",
+   "score": 4,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This rhetorical question uses exaggerated, apocalyptic language to suggest that the end of secularism in India is imminent or has already occurred.",
+   "rebuttal": "This question presumes that India's identity is based on a Western, post-Reformation model of secularism, which demands a strict separation of religion and state. This framework is alien to India’s civilisational ethos. From an RSS perspective, what is perceived as the end of 'secularism' is actually the decline of a distorted, post-colonial model that often engaged in minority appeasement while being hostile to native traditions. In its place, India is returning to its authentic, pluralistic roots grounded in Dharma. As RSS joint general secretary Manmohan Vaidya clarified, Dharma is not religion but a principle that holds society together. The Indic concept of *Sarva Dharma Samabhava* (equal respect for all paths) ensures genuine pluralism, unlike the alienating nature of imported secularism. Deendayal Upadhyaya’s Integral Humanism also envisions a harmonious, decentralised polity where diverse communities contribute to a shared cultural nation. Therefore, this is not a terminus for secularity, but a transition towards a more authentic, dharma-based civilizational harmony that accommodates all faiths respectfully.",
+   "rebuttal_source": "https://www.indiapolicyfoundation.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Once and Future Riot.json",
+   "doc_title": "output",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Joe Sacco",
+    "Jonathan Cape",
+    "Penguin Random House"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-07-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The Once and Future Riot.json::8",
+   "sentence": "Some states, taking the charges of \"love jihad\" at face value, have banned religious conversion for reasons of marriage",
+   "score": 3,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The use of quotation marks around 'love jihad' is a rhetorical device to dismiss the concept as fabricated or illegitimate without engaging it, a form of invalidation.",
+   "rebuttal": "State laws on religious conversion are incorrectly portrayed as a ban on inter-faith marriage. Officially titled \"Freedom of Religion Acts,\" their stated purpose is not to prohibit conversion itself but to penalise conversions achieved through force, fraud, misrepresentation, coercion, or allurement. These laws establish procedural checks, such as notifying a district magistrate, to ensure that any decision to change one's faith is a matter of genuine individual conviction and not the result of illegal pressure or deceit. The provisions are designed to protect the religious freedom and autonomy of all individuals, particularly vulnerable women, from coercive practices. They regulate the *method* of conversion, not the act of marrying someone from a different faith or voluntarily adopting their religion.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Once and Future Riot.json",
+   "doc_title": "output",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Joe Sacco",
+    "Jonathan Cape",
+    "Penguin Random House"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-07-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

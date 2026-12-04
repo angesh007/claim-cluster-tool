@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linkage experiment</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --saffron: #ff9933; --saffron-ink: #a84d00; --saffron-action: #b45309; --saffron-wash: #fff8f0; --saffron-border: #fed7aa;
+    --green: #138808; --midnight: #0f172a; --s900: #1e293b; --s700: #334155; --s600: #475569; --s500: #64748b;
+    --s400: #94a3b8; --s300: #cbd5e1; --s200: #e2e8f0; --s100: #f1f5f9; --cloud: #f8fafc; --white: #fff;
+    --danger: #b91c1c; --danger-wash: #fef2f2; --ok: #15803d; --ok-wash: #f0fdf4;
+    --radius: 16px; --shadow: 0 4px 20px rgba(0,0,0,.08);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--cloud); color: var(--s900); font: 15px/1.6 Inter, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+  a { color: var(--saffron-action); }
+  .hero { color: var(--white); background: linear-gradient(125deg, var(--midnight) 0%, #17263b 68%, #203348 100%); position: relative; overflow: hidden; }
+  .hero::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 82% 40%, rgba(255,153,51,.14), transparent 30%); pointer-events: none; }
+  .hero .wrap { position: relative; padding-top: 48px; padding-bottom: 96px; }
+  .accent { display: flex; gap: 5px; margin-bottom: 22px; } .accent i { height: 3px; border-radius: 2px; display: block; }
+  h1 { margin: 0 0 12px; font-size: 2.6rem; font-weight: 800; letter-spacing: -.03em; line-height: 1.1; }
+  h1 em { color: var(--saffron); font-style: normal; }
+  .lede { max-width: 760px; margin: 0; color: rgba(255,255,255,.78); font-size: 1.02rem; }
+  .meta { margin-top: 18px; color: rgba(255,255,255,.6); font-size: .85rem; font-weight: 600; }
+  .verdict { position: relative; z-index: 2; margin-top: -64px; padding: 22px 26px; background: var(--white); border: 1px solid var(--s200); border-radius: var(--radius); box-shadow: var(--shadow); }
+  .verdict h2 { margin: 0 0 6px; font-size: 1.15rem; color: var(--midnight); }
+  .verdict p { margin: 0; color: var(--s700); }
+  section { margin-top: 28px; }
+  h3 { margin: 0 0 12px; color: var(--s600); font-size: .72rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+  .card { background: var(--white); border: 1px solid var(--s200); border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px 22px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: .88rem; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid var(--s100); text-align: right; font-variant-numeric: tabular-nums; }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: var(--s500); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; }
+  td.win { color: var(--ok); font-weight: 800; }
+  tr.cur td { background: var(--saffron-wash); }
+  .note { margin: 10px 0 0; color: var(--s500); font-size: .8rem; }
+  .tabs { display: inline-flex; gap: 2px; padding: 4px; border: 1px solid var(--s200); border-radius: 12px; background: var(--s100); }
+  .tabs button { border: 0; background: none; padding: 7px 14px; border-radius: 9px; font: inherit; font-size: .85rem; font-weight: 700; color: var(--s600); cursor: pointer; }
+  .tabs button.on { background: var(--white); color: var(--saffron-action); box-shadow: 0 1px 4px rgba(15,23,42,.12); }
+  .bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+  input[type=search], select { min-height: 38px; padding: 6px 12px; border: 1px solid var(--s200); border-radius: 10px; font: inherit; font-size: .88rem; background: var(--white); }
+  .list { display: grid; gap: 12px; }
+  .cl { background: var(--white); border: 1px solid var(--s200); border-radius: 14px; overflow: hidden; }
+  .cl > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 92px minmax(0,1fr) auto; gap: 14px; align-items: center; padding: 12px 16px; }
+  .cl > summary::-webkit-details-marker { display: none; }
+  .cl[open] > summary { border-bottom: 1px solid var(--s100); background: var(--cloud); }
+  .id { font-weight: 800; color: var(--s500); font-size: .78rem; letter-spacing: .06em; }
+  .title { color: var(--midnight); font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+  .chip { padding: 1px 9px; border-radius: 999px; border: 1px solid var(--s200); background: var(--s100); color: var(--s700); font-size: .72rem; font-weight: 700; white-space: nowrap; }
+  .chip.warn { background: var(--danger-wash); border-color: #fecaca; color: var(--danger); }
+  .chip.good { background: var(--ok-wash); border-color: #bbf7d0; color: var(--ok); }
+  .chip.sa { background: var(--saffron-wash); border-color: var(--saffron-border); color: var(--saffron-ink); }
+  .body { padding: 14px 16px 16px; }
+  .claims { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+  .claims li { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 10px; padding: 8px 10px; border-left: 3px solid var(--saffron-border); background: var(--cloud); border-radius: 6px; font-size: .88rem; }
+  .claims .src { display: block; color: var(--s400); font-size: .74rem; margin-top: 2px; }
+  .split { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
+  .part { border: 1px solid var(--s200); border-radius: 12px; padding: 10px 12px; background: var(--white); }
+  .part h4 { margin: 0 0 8px; display: flex; justify-content: space-between; gap: 8px; font-size: .82rem; color: var(--midnight); }
+  .part.single h4 { color: var(--s500); }
+  .rv { font-size: .7rem; font-weight: 800; padding: 1px 7px; border-radius: 999px; white-space: nowrap; align-self: start; color: var(--white); }
+  .legend { color: var(--s500); font-size: .8rem; margin: 0 0 12px; }
+  .more { display: flex; justify-content: center; margin-top: 14px; }
+  .more button { border: 1px solid var(--s200); background: var(--white); border-radius: 10px; padding: 8px 16px; font: inherit; font-weight: 700; cursor: pointer; }
+  .err { color: var(--danger); font-weight: 700; }
+  @media (max-width: 800px) { .grid2 { grid-template-columns: 1fr; } h1 { font-size: 2rem; } .cl > summary { grid-template-columns: 1fr; } .chips { justify-content: flex-start; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <nav style="display:flex;gap:8px;margin-bottom:26px;font-size:.85rem;font-weight:700">
+      <a href="/experiment" style="padding:6px 12px;border-radius:9px;background:var(--saffron);color:var(--midnight);text-decoration:none">Experiment 1 · Complete linkage</a>
+      <a href="/experiment/hybrid" style="padding:6px 12px;border-radius:9px;border:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.7);text-decoration:none">Experiment 2 · Hybrid</a>
+    </nav>
+    <div class="accent"><i style="width:24px;background:var(--saffron)"></i><i style="width:12px;background:#fff;opacity:.8"></i><i style="width:6px;background:var(--green)"></i></div>
+    <h1>Linkage <em>Experiment</em></h1>
+    <p class="lede">Complete linkage vs the existing single linkage, on the same claims, embeddings and link rule. Only how links become clusters differs: single linkage joins on any chain of links; complete linkage requires every pair in a cluster to be linked.</p>
+    <p class="meta" id="meta">Loading…</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="verdict" id="verdict"></div>
+
+  <section class="grid2">
+    <div class="card"><h3>Scorecard at the production threshold</h3><div id="score"></div>
+      <p class="note">Precision / recall are pairwise against the human-reviewed clusters (866 claims). Those started from single-linkage output, so they favour single linkage on recall.</p></div>
+    <div class="card"><h3>Threshold sweep (F1 · largest cluster)</h3><div id="sweep"></div>
+      <p class="note">Single linkage collapses into one giant chain as the threshold drops; complete linkage stays stable.</p></div>
+  </section>
+
+  <section>
+    <div class="bar">
+      <div class="tabs" id="tabs">
+        <button data-tab="split" class="on">Single clusters it split</button>
+        <button data-tab="complete">Complete-linkage clusters</button>
+        <button data-tab="single">Single-linkage clusters</button>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <input type="search" id="q" placeholder="Search claim text or ID">
+        <select id="sort"><option value="size">Largest first</option><option value="weak">Weakest link first</option><option value="id">By ID</option></select>
+      </div>
+    </div>
+    <p class="legend" id="legend"></p>
+    <div class="list" id="list"></div>
+    <div class="more" id="more"></div>
+  </section>
+  <p class="note" style="margin:40px 0 60px">Files: experiment/complete_linkage.py → experiment/results/*.json</p>
+</main>
+
+<script>
+const API = '/api/experiment/';
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct = x => (x * 100).toFixed(1) + '%';
+const PALETTE = ['#0f766e','#b45309','#7c3aed','#be123c','#1d4ed8','#4d7c0f','#a16207','#0e7490'];
+let CMP, CL, SL, tab = 'split', limit = 40;
+
+function reviewColor(id) {
+  if (!id) return '#94a3b8';
+  let h = 0; for (const ch of id) h = (h * 31 + ch.charCodeAt(0)) % 997;
+  return PALETTE[h % PALETTE.length];
+}
+const rvChip = id => `<span class="rv" style="background:${reviewColor(id)}" title="Human-reviewed cluster">${id ? esc(id) : 'not kept'}</span>`;
+const claimLi = c => `<li><span>${esc(c.text)}<span class="src">${esc(c.doc_title || c.file)} · score ${c.score ?? '–'}${c.single_cluster ? ' · single ' + esc(c.single_cluster) : ''}</span></span>${rvChip(c.reviewed_cluster)}</li>`;
+
+function header() {
+  const c = CMP;
+  $('#meta').textContent = `${c.inputs.claims} claims · ${c.inputs.distinct_texts} distinct texts · link rule: Jaccard ≥ ${c.link_rule.jaccard}, containment ≥ ${c.link_rule.containment}, cosine ≥ ${c.threshold} `;
+  const s = c.single_original, k = c.complete;
+  $('#verdict').innerHTML = `<h2>Complete linkage is ${k.precision > s.precision ? 'more' : 'less'} precise but splits ${pct(1 - k.recall)} of same-claim pairs apart</h2>
+    <p>At cosine ${c.threshold} it almost never groups different claims (precision ${pct(k.precision)} vs ${pct(s.precision)}) and its largest cluster has ${k.largest} claims instead of ${s.largest}.
+    But recall drops from ${pct(s.recall)} to ${pct(k.recall)}, so F1 is ${k.f1.toFixed(3)} vs ${s.f1.toFixed(3)}. It split ${c.single_clusters_split_by_complete} single-linkage clusters, including C00001.</p>`;
+  const rows = [
+    ['Clusters (2+ claims)', s.clusters_2plus, k.clusters_2plus, null],
+    ['Claims in those clusters', s.claims_in_2plus, k.claims_in_2plus, null],
+    ['Largest cluster', s.largest, k.largest, 'low'],
+    ['Precision', pct(s.precision), pct(k.precision), 'high', s.precision, k.precision],
+    ['Recall', pct(s.recall), pct(k.recall), 'high', s.recall, k.recall],
+    ['F1', s.f1.toFixed(3), k.f1.toFixed(3), 'high', s.f1, k.f1],
+    ['Clusters with a pair below cosine 0.80', s.clusters_min_cosine_below_0_80, k.clusters_min_cosine_below_0_80, 'low'],
+    ['Claims fitting a 2nd cluster too', '—', k.claims_that_also_fit_another_cluster, null],
+  ];
+  $('#score').innerHTML = `<table><tr><th>Metric</th><th>Single</th><th>Complete</th></tr>${rows.map(([n, a, b, better, av = a, bv = b]) => {
+    const win = better && av !== bv ? ((better === 'high') === (+bv > +av) ? 'b' : 'a') : '';
+    return `<tr><td>${n}</td><td class="${win === 'a' ? 'win' : ''}">${a}</td><td class="${win === 'b' ? 'win' : ''}">${b}</td></tr>`; }).join('')}</table>`;
+  $('#sweep').innerHTML = `<table><tr><th>Cosine</th><th>Single F1</th><th>largest</th><th>Complete F1</th><th>largest</th></tr>${c.sweep.map(r =>
+    `<tr class="${r.threshold === c.threshold ? 'cur' : ''}"><td>${r.threshold.toFixed(2)}</td><td class="${r.single.f1 > r.complete.f1 ? 'win' : ''}">${r.single.f1.toFixed(3)}</td><td>${r.single.largest}</td><td class="${r.complete.f1 > r.single.f1 ? 'win' : ''}">${r.complete.f1.toFixed(3)}</td><td>${r.complete.largest}</td></tr>`).join('')}</table>`;
+}
+
+function matches(c, q) {
+  if (!q) return true;
+  return (c.id + ' ' + (c.label || '') + ' ' + c.claims.map(x => x.text + ' ' + (x.reviewed_cluster || '') + ' ' + (x.single_cluster || '')).join(' ')).toLowerCase().includes(q);
+}
+function sorted(arr) {
+  const s = $('#sort').value;
+  return [...arr].sort(s === 'weak' ? (a, b) => (a.min_cosine ?? 1) - (b.min_cosine ?? 1) : s === 'id' ? (a, b) => a.id.localeCompare(b.id) : (a, b) => b.size - a.size);
+}
+
+function renderList() {
+  const q = $('#q').value.trim().toLowerCase();
+  let items, html;
+  if (tab === 'split') {
+    $('#legend').textContent = 'Each single-linkage cluster that complete linkage broke up, shown as its complete-linkage parts. The coloured badge is the cluster the human review put each claim in: a part with one colour agrees with the review.';
+    const byId = Object.fromEntries(CL.map(c => [c.id, c]));
+    items = sorted(SL.filter(c => c.complete_clusters.length > 1 && matches(c, q)));
+    html = items.slice(0, limit).map(c => {
+      const parts = {};
+      for (const x of c.claims) { const p = CL.find(k => k.claims.some(y => y.key === x.key))?.id || 'Left alone (singleton)'; (parts[p] ||= []).push(x); }
+      return `<details class="cl" open><summary><span class="id">${esc(c.id)}</span><span class="title">${esc(c.label)}</span><span class="chips"><span class="chip">${c.size} claims</span><span class="chip ${c.min_cosine < .8 ? 'warn' : ''}">weakest cosine ${c.min_cosine.toFixed(3)}</span><span class="chip sa">→ ${Object.keys(parts).length} parts</span></span></summary>
+        <div class="body"><div class="split">${Object.entries(parts).map(([p, xs]) => `<div class="part ${p.startsWith('Left') ? 'single' : ''}"><h4><span>${esc(p)}</span>${byId[p] ? `<span class="chip">weakest ${byId[p].weakest_link.toFixed(3)}</span>` : ''}</h4><ul class="claims">${xs.map(claimLi).join('')}</ul></div>`).join('')}</div></div></details>`;
+    }).join('');
+  } else {
+    const src = tab === 'complete' ? CL : SL;
+    $('#legend').textContent = tab === 'complete'
+      ? 'Every pair of claims inside a complete-linkage cluster is linked. "Also fits" marks a claim that would fully qualify for another cluster too.'
+      : 'The original single-linkage clusters (before the human review), with the same cohesion measures.';
+    items = sorted(src.filter(c => matches(c, q)));
+    html = items.slice(0, limit).map(c => {
+      const first = c.claims[0]?.text || '';
+      const also = (c.also_fits || []);
+      const chips = [`<span class="chip">${c.size} claims</span>`,
+        `<span class="chip ${c.min_cosine < .8 ? 'warn' : c.min_cosine >= .95 ? 'good' : ''}">weakest cosine ${c.min_cosine.toFixed(3)}</span>`,
+        c.reviewed_clusters.length > 1 ? `<span class="chip warn">mixes ${c.reviewed_clusters.length} reviewed</span>` : '',
+        tab === 'single' && c.complete_clusters.length > 1 ? `<span class="chip sa">split into ${c.complete_clusters.length}</span>` : '',
+        tab === 'complete' && c.single_clusters.length ? `<span class="chip">from ${esc(c.single_clusters.join(', '))}</span>` : '',
+        also.length ? `<span class="chip sa">${also.length} also fit elsewhere</span>` : ''].join('');
+      return `<details class="cl"><summary><span class="id">${esc(c.id)}</span><span class="title">${esc(c.label || first)}</span><span class="chips">${chips}</span></summary>
+        <div class="body"><ul class="claims">${c.claims.map(claimLi).join('')}</ul>${also.length ? `<p class="note"><b>Also fits:</b> ${also.map(a => `"${esc(a.text.slice(0, 90))}…" → ${esc(a.also_fits)} (weakest ${a.weakest_link})`).join('<br>')}</p>` : ''}</div></details>`;
+    }).join('');
+  }
+  $('#list').innerHTML = html || '<p class="note">Nothing matches.</p>';
+  $('#more').innerHTML = items.length > limit ? `<button type="button">Show more (${items.length - limit} left)</button>` : '';
+  $('#more button')?.addEventListener('click', () => { limit += 40; renderList(); });
+}
+
+$('#tabs').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  tab = b.dataset.tab; limit = 40;
+  document.querySelectorAll('#tabs button').forEach(x => x.classList.toggle('on', x === b));
+  renderList();
+});
+$('#q').addEventListener('input', () => { limit = 40; renderList(); });
+$('#sort').addEventListener('change', renderList);
+
+Promise.all(['comparison.json', 'complete_linkage_clusters.json', 'single_linkage_clusters.json'].map(f => fetch(API + f).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); })))
+  .then(([cmp, cl, sl]) => { CMP = cmp; CL = cl.clusters; SL = sl.clusters; header(); renderList(); })
+  .catch(e => { $('#meta').innerHTML = `<span class="err">Could not load results (${esc(e.message)}). Run: ~/Desktop/CodeBase/.venv/bin/python experiment/complete_linkage.py</span>`; });
+</script>
+</body>
+</html>

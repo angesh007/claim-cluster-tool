@@ -1,0 +1,424 @@
+{
+ "type": "monthly",
+ "period": "2024-04",
+ "previous_period": "2024-03",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 13,
+   "documents": 3,
+   "clusters": 3,
+   "unclustered_claims": 9,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.69,
+   "max": 6
+  },
+  "severity": {
+   "low": 5,
+   "medium": 7,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 9,
+   "Politicians": 4
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 5
+   },
+   {
+    "site": "indiatoday.in",
+    "n": 4
+   }
+  ],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 6
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 3
+   },
+   {
+    "method": "C29 Catastrophizing and Alarmism",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 7,
+   "Blaming RSS for Societal Problems": 6,
+   "Misrepresentation of RSS": 4,
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "unclustered": 9,
+   "institutions-capture": 2,
+   "freedom-struggle-british": 2,
+   "parallel-deep-state": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00092",
+    "name": "RSS didn't support Quit India",
+    "n": 2,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00264",
+    "name": "Most Vice Chancellors are from the RSS",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00419",
+    "name": "RSS infiltrates and captures institutions",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Amid BJP-Congress Sparring Over Reservations, CM ...",
+    "url": "https://m.thewire.in/article/politics/amid-bjp-congress-sparring-over-reservations-cm-revanth-vows-to-hike-quota-in-telangana",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 6.0
+   },
+   {
+    "title": "Central agencies not personal property of PM Modi",
+    "url": "https://www.indiatoday.in/india/story/rahul-gandhi-coimbatore-tamil-nadu-lok-sabha-elections-india-bloc-congress-dmk-stalin-2526615-2024-04-12",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 6.75
+   },
+   {
+    "title": "Mallikarjun Kharge at Idea Exchange: 'Leaders may run ...",
+    "url": "https://indianexpress.com/article/india/congress-president-mallikarjun-kharge-interview-lok-sabha-elections-2024-bjp-india-alliance-9283409/",
+    "source_type": "Politicians",
+    "claims": 4,
+    "doc_score": 5.75
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 27,
+   "documents": 5,
+   "clusters": 4,
+   "unclustered_claims": 19,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.26,
+   "max": 7
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 13,
+    "prev": 27,
+    "diff": -14,
+    "pct": -51.9
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 5,
+    "diff": -2,
+    "pct": -40.0
+   },
+   "clusters": {
+    "cur": 3,
+    "prev": 4,
+    "diff": -1,
+    "pct": -25.0
+   },
+   "unclustered_claims": {
+    "cur": 9,
+    "prev": 19,
+    "diff": -10,
+    "pct": -52.6
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.69,
+   "prev": 4.26,
+   "diff": 0.43,
+   "pct": 10.1
+  },
+  "severity": {
+   "medium": {
+    "cur": 7,
+    "prev": 6,
+    "diff": 1,
+    "pct": 16.7
+   },
+   "low": {
+    "cur": 5,
+    "prev": 16,
+    "diff": -11,
+    "pct": -68.8
+   },
+   "high": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 9,
+    "prev": 24,
+    "diff": -15,
+    "pct": -62.5
+   },
+   "Politicians": {
+    "cur": 4,
+    "prev": 3,
+    "diff": 1,
+    "pct": 33.3
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 7,
+    "prev": 9,
+    "diff": -2,
+    "pct": -22.2
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 4,
+    "prev": 4,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 16,
+    "diff": -15,
+    "pct": -93.8
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 9,
+    "prev": 19,
+    "diff": -10,
+    "pct": -52.6
+   },
+   "freedom-struggle-british": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 2,
+    "prev": 4,
+    "diff": -2,
+    "pct": -50.0
+   },
+   "parallel-deep-state": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "ayodhya-mosques": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "communal-violence": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "flag-constitution": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "hindu-supremacy": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "parallel-deep-state",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "institutions-capture",
+    "cur": 2,
+    "prev": 4,
+    "diff": -2,
+    "pct": -50.0
+   },
+   {
+    "theme": "ayodhya-mosques",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2023-05",
+   "claims": 13
+  },
+  {
+   "period": "2023-06",
+   "claims": 3
+  },
+  {
+   "period": "2023-07",
+   "claims": 0
+  },
+  {
+   "period": "2023-08",
+   "claims": 92
+  },
+  {
+   "period": "2023-09",
+   "claims": 3
+  },
+  {
+   "period": "2023-10",
+   "claims": 50
+  },
+  {
+   "period": "2023-11",
+   "claims": 12
+  },
+  {
+   "period": "2023-12",
+   "claims": 2
+  },
+  {
+   "period": "2024-01",
+   "claims": 19
+  },
+  {
+   "period": "2024-02",
+   "claims": 2
+  },
+  {
+   "period": "2024-03",
+   "claims": 27
+  },
+  {
+   "period": "2024-04",
+   "claims": 13
+  }
+ ],
+ "narrative": null
+}

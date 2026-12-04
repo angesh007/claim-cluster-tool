@@ -1,0 +1,328 @@
+{
+ "type": "monthly",
+ "period": "2022-04",
+ "previous_period": "2022-03",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 23,
+   "documents": 2,
+   "clusters": 1,
+   "unclustered_claims": 22,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.39,
+   "max": 8
+  },
+  "severity": {
+   "low": 4,
+   "medium": 11,
+   "high": 5,
+   "severe": 3
+  },
+  "source_types": {
+   "Academia": 22,
+   "Media": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 13
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 3
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+    "n": 2
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "D28 Guilt by Association",
+    "n": 1
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 16,
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Dehumanization or Hate Speech": 4,
+   "Justification of Harm/Discrimination": 2,
+   "Misrepresentation of RSS": 1,
+   "Guilt by Association": 1,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 22,
+   "anti-muslim-minorities": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00273",
+    "name": "Pandemic used for anti-Muslim agenda",
+    "n": 1,
+    "avg_score": 8.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "“Fight,_Die,_and_If_Required_K",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 22,
+    "doc_score": 10.0
+   },
+   {
+    "title": "India's Brahmins, Baniyas gained from English. BJP-RSS ...",
+    "url": "https://theprint.in/opinion/indias-brahmin-baniya-profited-from-english-bjp-rss-want-to-deny-that-to-dalit-adivasis/911712/",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 5.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 13,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 13,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.38,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 23,
+    "prev": 13,
+    "diff": 10,
+    "pct": 76.9
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 22,
+    "prev": 13,
+    "diff": 9,
+    "pct": 69.2
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.39,
+   "prev": 5.38,
+   "diff": 0.01,
+   "pct": 0.2
+  },
+  "severity": {
+   "medium": {
+    "cur": 11,
+    "prev": 3,
+    "diff": 8,
+    "pct": 266.7
+   },
+   "high": {
+    "cur": 5,
+    "prev": 4,
+    "diff": 1,
+    "pct": 25.0
+   },
+   "low": {
+    "cur": 4,
+    "prev": 4,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "severe": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 22,
+    "prev": 13,
+    "diff": 9,
+    "pct": 69.2
+   },
+   "Media": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 16,
+    "prev": 9,
+    "diff": 7,
+    "pct": 77.8
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 4,
+    "prev": 3,
+    "diff": 1,
+    "pct": 33.3
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 4,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 22,
+    "prev": 13,
+    "diff": 9,
+    "pct": 69.2
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2021-05",
+   "claims": 0
+  },
+  {
+   "period": "2021-06",
+   "claims": 21
+  },
+  {
+   "period": "2021-07",
+   "claims": 53
+  },
+  {
+   "period": "2021-08",
+   "claims": 4
+  },
+  {
+   "period": "2021-09",
+   "claims": 31
+  },
+  {
+   "period": "2021-10",
+   "claims": 21
+  },
+  {
+   "period": "2021-11",
+   "claims": 0
+  },
+  {
+   "period": "2021-12",
+   "claims": 14
+  },
+  {
+   "period": "2022-01",
+   "claims": 5
+  },
+  {
+   "period": "2022-02",
+   "claims": 3
+  },
+  {
+   "period": "2022-03",
+   "claims": 13
+  },
+  {
+   "period": "2022-04",
+   "claims": 23
+  }
+ ],
+ "narrative": null
+}

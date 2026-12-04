@@ -1,0 +1,347 @@
+{
+ "type": "monthly",
+ "period": "2019-04",
+ "previous_period": "2019-03",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 16,
+   "documents": 3,
+   "clusters": 1,
+   "unclustered_claims": 14,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.31,
+   "max": 8
+  },
+  "severity": {
+   "low": 3,
+   "medium": 7,
+   "high": 5,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 16
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 3
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 2
+   },
+   {
+    "method": "A19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "D28 Guilt by Association",
+    "n": 1
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 8,
+   "Fear-Mongering (\"hindutva\")": 7,
+   "Dehumanization or Hate Speech": 3,
+   "Misrepresentation of RSS": 1,
+   "Guilt by Association": 1,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 14,
+   "gandhi-assassination": 2,
+   "nazi-fascist-comparison": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00033",
+    "name": "Gandhi: RSS communal, totalitarian like Nazis",
+    "n": 2,
+    "avg_score": 7.5
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "How coastal Karnataka was saffronised; part 9: Flag wars ...",
+    "url": "https://www.firstpost.com/politics/how-coastal-karnataka-was-saffronised-part-9-flag-wars-hit-dakshina-kannada-port-bunder-shows-how-commerce-trumps-communalism-6424001.html",
+    "source_type": "Media",
+    "claims": 9,
+    "doc_score": 8.0
+   },
+   {
+    "title": "The RSS Stands for Principles That Are in Violation of ...",
+    "url": "https://m.thewire.in/article/communalism/the-rss-stands-for-principles-that-are-in-violation-of-the-indian-constitution",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 6.75
+   },
+   {
+    "title": "Gandhi's wariness of RSS' ideology is clear from his ...",
+    "url": "https://indianexpress.com/article/opinion/columns/mahatama-gandhi-rss-manmohan-vaidya-m-s-golwalkar-5681102/",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 8.5
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 5
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 16,
+    "prev": 1,
+    "diff": 15,
+    "pct": 1500.0
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 14,
+    "prev": 1,
+    "diff": 13,
+    "pct": 1300.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.31,
+   "prev": 5.0,
+   "diff": 0.31,
+   "pct": 6.2
+  },
+  "severity": {
+   "medium": {
+    "cur": 7,
+    "prev": 1,
+    "diff": 6,
+    "pct": 600.0
+   },
+   "high": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 16,
+    "prev": 1,
+    "diff": 15,
+    "pct": 1500.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 8,
+    "prev": 1,
+    "diff": 7,
+    "pct": 700.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 14,
+    "prev": 1,
+    "diff": 13,
+    "pct": 1300.0
+   },
+   "gandhi-assassination": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2018-05",
+   "claims": 12
+  },
+  {
+   "period": "2018-06",
+   "claims": 15
+  },
+  {
+   "period": "2018-07",
+   "claims": 21
+  },
+  {
+   "period": "2018-08",
+   "claims": 3
+  },
+  {
+   "period": "2018-09",
+   "claims": 22
+  },
+  {
+   "period": "2018-10",
+   "claims": 10
+  },
+  {
+   "period": "2018-11",
+   "claims": 0
+  },
+  {
+   "period": "2018-12",
+   "claims": 88
+  },
+  {
+   "period": "2019-01",
+   "claims": 0
+  },
+  {
+   "period": "2019-02",
+   "claims": 2
+  },
+  {
+   "period": "2019-03",
+   "claims": 1
+  },
+  {
+   "period": "2019-04",
+   "claims": 16
+  }
+ ],
+ "narrative": null
+}

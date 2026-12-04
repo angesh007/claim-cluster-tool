@@ -1,0 +1,529 @@
+{
+ "type": "monthly",
+ "period": "2025-09",
+ "previous_period": "2025-08",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 49,
+   "documents": 5,
+   "clusters": 6,
+   "unclustered_claims": 42,
+   "red_flags": 1,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.78,
+   "max": 8
+  },
+  "severity": {
+   "low": 6,
+   "medium": 14,
+   "high": 25,
+   "severe": 4
+  },
+  "source_types": {
+   "Academia": 43,
+   "Media": 6
+  },
+  "sites": [
+   {
+    "site": "m.thewire.in",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 20
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 7
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 2
+   },
+   {
+    "method": "D31 Attribution of All Societal Ills",
+    "n": 2
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 2
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "C18 Denial of Phobia's Existence as a Phobic Act",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 30,
+   "Misrepresentation of RSS": 12,
+   "Fear-Mongering (\"hindutva\")": 8,
+   "Blaming RSS for Societal Problems": 5,
+   "Dehumanization or Hate Speech": 4,
+   "Justification of Harm/Discrimination": 2,
+   "Guilt by Association": 1
+  },
+  "themes": {
+   "unclustered": 42,
+   "diaspora-abroad": 3,
+   "gandhi-assassination": 2,
+   "hindu-supremacy": 1,
+   "victimhood-narrative": 1,
+   "nazi-fascist-comparison": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00001",
+    "name": "Godse was an RSS member",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00141",
+    "name": "Hindutva = Hindu supremacy",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00350",
+    "name": "Hindu and white supremacist alliance",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00172",
+    "name": "HAF funded by Hindu supremacists",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00194",
+    "name": "'Hinduphobia' as false victimhood",
+    "n": 1,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00122",
+    "name": "RSS inspired by fascism",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Hindutva_in_America_An_Ethnon",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 25,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Confronting a pro-hindutva multiracial right with solidarity",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 14,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Rashtriya Swayamsevak Sangh: A look at its origins, ideology and ...",
+    "url": "https://www.thehindu.com/news/national/rashtriya-swayamsevak-sangh-a-look-at-its-origins-ideology-and-rise-1925-1966/article69813925.ece",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 8.0
+   },
+   {
+    "title": "The world’s most powerful volunteers",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 4,
+    "doc_score": 6.75
+   },
+   {
+    "title": "Sangh Patiently Accumulated Power Without a Führer, But Modi Cult ...",
+    "url": "https://m.thewire.in/article/communalism/rss-at-100-sangh-undoing-modi-fuhrer-jaffrelot-varadarajan",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 7.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 27,
+   "documents": 4,
+   "clusters": 6,
+   "unclustered_claims": 13,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 7
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 49,
+    "prev": 27,
+    "diff": 22,
+    "pct": 81.5
+   },
+   "documents": {
+    "cur": 5,
+    "prev": 4,
+    "diff": 1,
+    "pct": 25.0
+   },
+   "clusters": {
+    "cur": 6,
+    "prev": 6,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "unclustered_claims": {
+    "cur": 42,
+    "prev": 13,
+    "diff": 29,
+    "pct": 223.1
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.78,
+   "prev": 5.0,
+   "diff": 0.78,
+   "pct": 15.6
+  },
+  "severity": {
+   "high": {
+    "cur": 25,
+    "prev": 9,
+    "diff": 16,
+    "pct": 177.8
+   },
+   "medium": {
+    "cur": 14,
+    "prev": 11,
+    "diff": 3,
+    "pct": 27.3
+   },
+   "low": {
+    "cur": 6,
+    "prev": 7,
+    "diff": -1,
+    "pct": -14.3
+   },
+   "severe": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 43,
+    "prev": 0,
+    "diff": 43,
+    "pct": null
+   },
+   "Media": {
+    "cur": 6,
+    "prev": 27,
+    "diff": -21,
+    "pct": -77.8
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 30,
+    "prev": 9,
+    "diff": 21,
+    "pct": 233.3
+   },
+   "Misrepresentation of RSS": {
+    "cur": 12,
+    "prev": 13,
+    "diff": -1,
+    "pct": -7.7
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 8,
+    "prev": 5,
+    "diff": 3,
+    "pct": 60.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 5,
+    "prev": 1,
+    "diff": 4,
+    "pct": 400.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 4,
+    "prev": 1,
+    "diff": 3,
+    "pct": 300.0
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 42,
+    "prev": 13,
+    "diff": 29,
+    "pct": 223.1
+   },
+   "diaspora-abroad": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "victimhood-narrative": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "freedom-struggle-british": {
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   },
+   "political-attack": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "diaspora-abroad",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "victimhood-narrative",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   {
+    "theme": "political-attack",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2024-10",
+   "claims": 15
+  },
+  {
+   "period": "2024-11",
+   "claims": 38
+  },
+  {
+   "period": "2024-12",
+   "claims": 9
+  },
+  {
+   "period": "2025-01",
+   "claims": 37
+  },
+  {
+   "period": "2025-02",
+   "claims": 3
+  },
+  {
+   "period": "2025-03",
+   "claims": 7
+  },
+  {
+   "period": "2025-04",
+   "claims": 1
+  },
+  {
+   "period": "2025-05",
+   "claims": 0
+  },
+  {
+   "period": "2025-06",
+   "claims": 12
+  },
+  {
+   "period": "2025-07",
+   "claims": 0
+  },
+  {
+   "period": "2025-08",
+   "claims": 27
+  },
+  {
+   "period": "2025-09",
+   "claims": 49
+  }
+ ],
+ "narrative": {
+  "headline": "Academic sources drove a sharp increase in high-severity claims, framing RSS-linked groups as a transnational threat.",
+  "summary": "September saw a significant escalation in critical narratives, with total claims rising 81.5% to 49. The volume was overwhelmingly driven by academic sources, which produced 43 claims compared to zero in the previous month, while media-sourced claims fell by 77.8%. This shift coincided with a marked increase in severity; the average score rose 15.6% to 5.78, and the number of high and severe claims combined more than tripled from 9 to 29. Thematically, the discourse pivoted away from historical topics like the Indian freedom struggle towards contemporary, transnational concerns. New themes emerged, including the activities of diaspora groups and the alleged weaponization of 'Hinduphobia' as a victimhood narrative to counter criticism. The dominant harm categories were 'Negative Stereotyping' (30 claims) and 'Misrepresentation' (12 claims), often employing unsubstantiated accusations. The narrative landscape became more fragmented, with a 223.1% increase in unique, unclustered claims, suggesting a broadening of critical arguments beyond established talking points.",
+  "key_movements": [
+   {
+    "label": "Shift from Media to Academia",
+    "detail": "Academic sources became the dominant driver of claims, generating 43 new allegations, while media-sourced claims decreased by 77.8% from 27 to 6."
+   },
+   {
+    "label": "Significant Rise in Claim Severity",
+    "detail": "The volume of high and severe claims combined increased from 9 to 29, and the average claim score rose by 15.6% to 5.78."
+   },
+   {
+    "label": "Increase in Unclustered Claims",
+    "detail": "Unique, unclustered claims more than tripled from 13 to 42, indicating a diversification of allegations beyond established narrative clusters."
+   },
+   {
+    "label": "Pivot to Transnational Themes",
+    "detail": "Previously dominant themes like 'freedom-struggle-british' disappeared (from 8 claims to 0), replaced by new themes like 'diaspora-abroad' and 'victimhood-narrative'."
+   }
+  ],
+  "rhetorical_patterns": "The month's rhetoric was characterized by a strategy of transnational threat framing, primarily seen in academic reports. This involved drawing 'simplistic and ahistorical equivalencies' (A3, n=7), such as Prachi Patankar's direct comparison of 'Hinduphobia' claims to the 'reverse racism' arguments of white supremacists. This labeling strategy seeks to align the subject with established Western categories of supremacist ideology. Fear amplification was employed through 'catastrophizing and alarmism' (D29, n=2), with outlets like the Rutgers Center for Security, Race and Rights describing 'significant threats to American social and political life.' This framing serves to justify exclusionary recommendations, such as calls for government sanctions and the cessation of partnerships with targeted groups. The tone is escalatory, using loaded terms like 'weaponizing' and 'transnational murder schemes' to construct a narrative of urgent, tangible danger requiring immediate intervention, moving beyond ideological critique to allegations of direct harm in Western countries.",
+  "watch_next": [
+   "The persistence of academia as the primary source for high-severity claims.",
+   "Further development of the 'diaspora-abroad' theme, particularly allegations of interference in Western education and politics.",
+   "The framing of 'Hinduphobia' as a disingenuous victimhood narrative, and its comparison to other political discourses.",
+   "Any real-world impact or discussion of the policy recommendations for sanctions and blacklisting of groups."
+  ],
+  "input_hash": "ea63d585844723f9",
+  "model": "gemini-2.5-pro",
+  "generated_at": "2026-11-02T14:51:36",
+  "usage": {
+   "calls": 1,
+   "prompt_tokens": 3508,
+   "output_tokens": 836,
+   "thinking_tokens": 1169
+  }
+ }
+}

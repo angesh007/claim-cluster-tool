@@ -1,0 +1,307 @@
+{
+ "type": "monthly",
+ "period": "2018-08",
+ "previous_period": "2018-07",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:48",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 2,
+   "clusters": 1,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 7.33,
+   "max": 8
+  },
+  "severity": {
+   "low": 0,
+   "medium": 0,
+   "high": 2,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 3,
+   "Dehumanization or Hate Speech": 2,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "caste-brahminism": 2,
+   "political-attack": 2,
+   "unclustered": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00203",
+    "name": "RSS ideology is 'poison' for Dalits",
+    "n": 2,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Mallikarjun Kharge says no question of Rahul Gandhi ...",
+    "url": "https://www.firstpost.com/politics/mallikarjun-kharge-says-no-question-of-rahul-gandhi-attending-rss-event-claims-outfits-invite-in-view-of-2019-polls-5074231.html",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 7.25
+   },
+   {
+    "title": "Congress organisation Seva Dal praises RSS in press ...",
+    "url": "https://www.firstpost.com/politics/congress-organisation-seva-dal-praises-rss-in-press-statement-issued-by-mp-unit-later-calls-it-printing-error-5053121.html",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 8.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 21,
+   "documents": 2,
+   "clusters": 1,
+   "unclustered_claims": 19,
+   "red_flags": 0,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 4.76,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 21,
+    "diff": -18,
+    "pct": -85.7
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 19,
+    "diff": -18,
+    "pct": -94.7
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 7.33,
+   "prev": 4.76,
+   "diff": 2.57,
+   "pct": 54.0
+  },
+  "severity": {
+   "high": {
+    "cur": 2,
+    "prev": 6,
+    "diff": -4,
+    "pct": -66.7
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "low": {
+    "cur": 0,
+    "prev": 10,
+    "diff": -10,
+    "pct": -100.0
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 21,
+    "diff": -18,
+    "pct": -85.7
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 17,
+    "diff": -14,
+    "pct": -82.4
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 9,
+    "diff": -7,
+    "pct": -77.8
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 6,
+    "diff": -5,
+    "pct": -83.3
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "caste-brahminism": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 1,
+    "prev": 19,
+    "diff": -18,
+    "pct": -94.7
+   },
+   "extremist-label": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "caste-brahminism",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "extremist-label",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2017-09",
+   "claims": 4
+  },
+  {
+   "period": "2017-10",
+   "claims": 1
+  },
+  {
+   "period": "2017-11",
+   "claims": 0
+  },
+  {
+   "period": "2017-12",
+   "claims": 7
+  },
+  {
+   "period": "2018-01",
+   "claims": 12
+  },
+  {
+   "period": "2018-02",
+   "claims": 4
+  },
+  {
+   "period": "2018-03",
+   "claims": 22
+  },
+  {
+   "period": "2018-04",
+   "claims": 4
+  },
+  {
+   "period": "2018-05",
+   "claims": 12
+  },
+  {
+   "period": "2018-06",
+   "claims": 15
+  },
+  {
+   "period": "2018-07",
+   "claims": 21
+  },
+  {
+   "period": "2018-08",
+   "claims": 3
+  }
+ ],
+ "narrative": null
+}

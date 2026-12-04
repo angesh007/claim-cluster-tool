@@ -1,0 +1,354 @@
+{
+ "type": "monthly",
+ "period": "2020-02",
+ "previous_period": "2020-01",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.67,
+   "max": 5
+  },
+  "severity": {
+   "low": 1,
+   "medium": 2,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+    "n": 2
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 2,
+   "Negative Stereotyping of RSS": 2,
+   "Blaming RSS for Societal Problems": 1,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Maharashtra minister Balasaheb Thorat accuses RSS, BJP ...",
+    "url": "https://www.firstpost.com/politics/maharashtra-minister-balasaheb-thorat-accuses-rss-bjp-of-opposing-reservation-for-backward-sections-blames-them-of-trying-to-do-away-with-st-sc-obc-quota-8037141.html",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 5.5
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 55,
+   "documents": 5,
+   "clusters": 9,
+   "unclustered_claims": 38,
+   "red_flags": 2,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.25,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 55,
+    "diff": -52,
+    "pct": -94.5
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 9,
+    "diff": -9,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 38,
+    "diff": -35,
+    "pct": -92.1
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.67,
+   "prev": 5.25,
+   "diff": -0.58,
+   "pct": -11.0
+  },
+  "severity": {
+   "medium": {
+    "cur": 2,
+    "prev": 13,
+    "diff": -11,
+    "pct": -84.6
+   },
+   "low": {
+    "cur": 1,
+    "prev": 19,
+    "diff": -18,
+    "pct": -94.7
+   },
+   "high": {
+    "cur": 0,
+    "prev": 18,
+    "diff": -18,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 55,
+    "diff": -52,
+    "pct": -94.5
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 16,
+    "diff": -14,
+    "pct": -87.5
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 28,
+    "diff": -26,
+    "pct": -92.9
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 6,
+    "diff": -5,
+    "pct": -83.3
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 6,
+    "diff": -5,
+    "pct": -83.3
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 17,
+    "diff": -17,
+    "pct": -100.0
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 38,
+    "diff": -35,
+    "pct": -92.1
+   },
+   "cow-protection": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "extremist-label": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "golwalkar-savarkar": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "hindu-rashtra": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "institutions-capture": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "media-trolls": {
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "vigilantes-militias": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "media-trolls",
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   },
+   {
+    "theme": "cow-protection",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "hindu-rashtra",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2019-03",
+   "claims": 1
+  },
+  {
+   "period": "2019-04",
+   "claims": 16
+  },
+  {
+   "period": "2019-05",
+   "claims": 20
+  },
+  {
+   "period": "2019-06",
+   "claims": 32
+  },
+  {
+   "period": "2019-07",
+   "claims": 41
+  },
+  {
+   "period": "2019-08",
+   "claims": 111
+  },
+  {
+   "period": "2019-09",
+   "claims": 13
+  },
+  {
+   "period": "2019-10",
+   "claims": 13
+  },
+  {
+   "period": "2019-11",
+   "claims": 0
+  },
+  {
+   "period": "2019-12",
+   "claims": 15
+  },
+  {
+   "period": "2020-01",
+   "claims": 55
+  },
+  {
+   "period": "2020-02",
+   "claims": 3
+  }
+ ],
+ "narrative": null
+}

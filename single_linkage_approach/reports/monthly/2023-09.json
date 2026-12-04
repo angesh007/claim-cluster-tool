@@ -1,0 +1,394 @@
+{
+ "type": "monthly",
+ "period": "2023-09",
+ "previous_period": "2023-08",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 2,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Radhakrishnan's Prescriptive Account of Monolithic ...",
+    "url": "https://m.thewire.in/article/books/radhakrishnan-hinduism-rss-gita-veda-upanishad",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 5.5
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 92,
+   "documents": 5,
+   "clusters": 24,
+   "unclustered_claims": 40,
+   "red_flags": 19,
+   "slurs": 9
+  },
+  "score": {
+   "avg": 5.03,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 92,
+    "diff": -89,
+    "pct": -96.7
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 24,
+    "diff": -24,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 40,
+    "diff": -37,
+    "pct": -92.5
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 19,
+    "diff": -19,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 9,
+    "diff": -9,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 4.0,
+   "prev": 5.03,
+   "diff": -1.03,
+   "pct": -20.5
+  },
+  "severity": {
+   "low": {
+    "cur": 2,
+    "prev": 30,
+    "diff": -28,
+    "pct": -93.3
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 33,
+    "diff": -32,
+    "pct": -97.0
+   },
+   "high": {
+    "cur": 0,
+    "prev": 25,
+    "diff": -25,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 61,
+    "diff": -58,
+    "pct": -95.1
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 31,
+    "diff": -31,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 29,
+    "diff": -28,
+    "pct": -96.6
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 27,
+    "diff": -26,
+    "pct": -96.3
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   },
+   "Contextual Tone": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 27,
+    "diff": -27,
+    "pct": -100.0
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 28,
+    "diff": -28,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 40,
+    "diff": -37,
+    "pct": -92.5
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "caste-brahminism": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "communal-violence": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "extremist-label": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "flag-constitution": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "golwalkar-savarkar": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "gurus-guruship": {
+    "cur": 0,
+    "prev": 35,
+    "diff": -35,
+    "pct": -100.0
+   },
+   "hindu-supremacy": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "media-trolls": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "modi": {
+    "cur": 0,
+    "prev": 11,
+    "diff": -11,
+    "pct": -100.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "victimhood-narrative": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "gurus-guruship",
+    "cur": 0,
+    "prev": 35,
+    "diff": -35,
+    "pct": -100.0
+   },
+   {
+    "theme": "modi",
+    "cur": 0,
+    "prev": 11,
+    "diff": -11,
+    "pct": -100.0
+   },
+   {
+    "theme": "victimhood-narrative",
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2022-10",
+   "claims": 26
+  },
+  {
+   "period": "2022-11",
+   "claims": 0
+  },
+  {
+   "period": "2022-12",
+   "claims": 7
+  },
+  {
+   "period": "2023-01",
+   "claims": 49
+  },
+  {
+   "period": "2023-02",
+   "claims": 16
+  },
+  {
+   "period": "2023-03",
+   "claims": 42
+  },
+  {
+   "period": "2023-04",
+   "claims": 1
+  },
+  {
+   "period": "2023-05",
+   "claims": 13
+  },
+  {
+   "period": "2023-06",
+   "claims": 3
+  },
+  {
+   "period": "2023-07",
+   "claims": 0
+  },
+  {
+   "period": "2023-08",
+   "claims": 92
+  },
+  {
+   "period": "2023-09",
+   "claims": 3
+  }
+ ],
+ "narrative": null
+}

@@ -1,0 +1,422 @@
+{
+ "type": "monthly",
+ "period": "2017-04",
+ "previous_period": "2017-03",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:48",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 33,
+   "documents": 6,
+   "clusters": 2,
+   "unclustered_claims": 30,
+   "red_flags": 1,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 5.33,
+   "max": 8
+  },
+  "severity": {
+   "low": 8,
+   "medium": 9,
+   "high": 15,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 32,
+   "Academia": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 5
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 5
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 3
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 3
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "C23 Weaponizing Internal Dissent",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 15,
+   "Fear-Mongering (\"hindutva\")": 11,
+   "Misrepresentation of RSS": 7,
+   "Dehumanization or Hate Speech": 5,
+   "Guilt by Association": 1,
+   "Contextual Tone": 1,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 30,
+   "gujarat-2002": 2,
+   "modi": 2,
+   "gandhi-assassination": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00027",
+    "name": "US visa ban on Modi over 2002",
+    "n": 2,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00041",
+    "name": "RSS 'poison' led to Gandhi's death",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "History Shows How Patriotic the RSS Really Is",
+    "url": "https://m.thewire.in/article/history/rss-hindutva-nationalism",
+    "source_type": "Media",
+    "claims": 16,
+    "doc_score": 10.0
+   },
+   {
+    "title": "RSS and the revenge on history",
+    "url": "https://indianexpress.com/article/opinion/columns/mohan-bhagwat-rss-and-the-revenge-on-history-4629691/",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 10.0
+   },
+   {
+    "title": "From Holy Sites to Web Sites- Hindu Nationalism, from Sacred Territory to Diasporic Ethnicity",
+    "url": "",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   },
+   {
+    "title": "Lalu's son launches DSS to counter RSS",
+    "url": "https://www.thehindu.com/news/national/lalus-son-launches-dss-to-counter-rss/article17763683.ece",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   },
+   {
+    "title": "From Holy Sites to Web Sites- Hindu Nationalism, from Sacred Territory to Diasporic Ethnicity ",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 1,
+    "doc_score": 6.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.75,
+   "max": 7
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 33,
+    "prev": 4,
+    "diff": 29,
+    "pct": 725.0
+   },
+   "documents": {
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "unclustered_claims": {
+    "cur": 30,
+    "prev": 3,
+    "diff": 27,
+    "pct": 900.0
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.33,
+   "prev": 4.75,
+   "diff": 0.58,
+   "pct": 12.2
+  },
+  "severity": {
+   "high": {
+    "cur": 15,
+    "prev": 1,
+    "diff": 14,
+    "pct": 1400.0
+   },
+   "medium": {
+    "cur": 9,
+    "prev": 1,
+    "diff": 8,
+    "pct": 800.0
+   },
+   "low": {
+    "cur": 8,
+    "prev": 2,
+    "diff": 6,
+    "pct": 300.0
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 32,
+    "prev": 4,
+    "diff": 28,
+    "pct": 700.0
+   },
+   "Academia": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 15,
+    "prev": 4,
+    "diff": 11,
+    "pct": 275.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 7,
+    "prev": 1,
+    "diff": 6,
+    "pct": 600.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 5,
+    "prev": 1,
+    "diff": 4,
+    "pct": 400.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 30,
+    "prev": 3,
+    "diff": 27,
+    "pct": 900.0
+   },
+   "gujarat-2002": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "modi": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "golwalkar-savarkar": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "modi",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "gujarat-2002",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2016-05",
+   "claims": 0
+  },
+  {
+   "period": "2016-06",
+   "claims": 0
+  },
+  {
+   "period": "2016-07",
+   "claims": 10
+  },
+  {
+   "period": "2016-08",
+   "claims": 0
+  },
+  {
+   "period": "2016-09",
+   "claims": 0
+  },
+  {
+   "period": "2016-10",
+   "claims": 13
+  },
+  {
+   "period": "2016-11",
+   "claims": 0
+  },
+  {
+   "period": "2016-12",
+   "claims": 0
+  },
+  {
+   "period": "2017-01",
+   "claims": 0
+  },
+  {
+   "period": "2017-02",
+   "claims": 0
+  },
+  {
+   "period": "2017-03",
+   "claims": 4
+  },
+  {
+   "period": "2017-04",
+   "claims": 33
+  }
+ ],
+ "narrative": null
+}

@@ -1,0 +1,472 @@
+{
+ "type": "monthly",
+ "period": "2019-09",
+ "previous_period": "2019-08",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 13,
+   "documents": 2,
+   "clusters": 1,
+   "unclustered_claims": 12,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.69,
+   "max": 8
+  },
+  "severity": {
+   "low": 1,
+   "medium": 6,
+   "high": 5,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 13
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "D31 Attribution of All Societal Ills",
+    "n": 1
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 6,
+   "Misrepresentation of RSS": 4,
+   "Negative Stereotyping of RSS": 4,
+   "Blaming RSS for Societal Problems": 4,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 12,
+   "extremist-label": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00002",
+    "name": "RSS is extremist / militant",
+    "n": 1,
+    "avg_score": 8.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "The tactical Sangh | Books News",
+    "url": "https://indianexpress.com/article/lifestyle/books/the-ominous-organisation-rss-a-g-noorani-5993684/",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 9.5
+   },
+   {
+    "title": "theintercept.com-How Hindu Nationalist Groups Support Modi in the US",
+    "url": "",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 8.25
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 111,
+   "documents": 7,
+   "clusters": 27,
+   "unclustered_claims": 66,
+   "red_flags": 11,
+   "slurs": 3
+  },
+  "score": {
+   "avg": 5.32,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 13,
+    "prev": 111,
+    "diff": -98,
+    "pct": -88.3
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 7,
+    "diff": -5,
+    "pct": -71.4
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 27,
+    "diff": -26,
+    "pct": -96.3
+   },
+   "unclustered_claims": {
+    "cur": 12,
+    "prev": 66,
+    "diff": -54,
+    "pct": -81.8
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 11,
+    "diff": -11,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 5.69,
+   "prev": 5.32,
+   "diff": 0.37,
+   "pct": 7.0
+  },
+  "severity": {
+   "medium": {
+    "cur": 6,
+    "prev": 37,
+    "diff": -31,
+    "pct": -83.8
+   },
+   "high": {
+    "cur": 5,
+    "prev": 46,
+    "diff": -41,
+    "pct": -89.1
+   },
+   "low": {
+    "cur": 1,
+    "prev": 23,
+    "diff": -22,
+    "pct": -95.7
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 13,
+    "prev": 37,
+    "diff": -24,
+    "pct": -64.9
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 74,
+    "diff": -74,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 6,
+    "prev": 57,
+    "diff": -51,
+    "pct": -89.5
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 4,
+    "prev": 33,
+    "diff": -29,
+    "pct": -87.9
+   },
+   "Misrepresentation of RSS": {
+    "cur": 4,
+    "prev": 14,
+    "diff": -10,
+    "pct": -71.4
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 41,
+    "diff": -37,
+    "pct": -90.2
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 15,
+    "diff": -14,
+    "pct": -93.3
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 12,
+    "prev": 66,
+    "diff": -54,
+    "pct": -81.8
+   },
+   "extremist-label": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   },
+   "communal-violence": {
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   },
+   "conversion": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "cow-protection": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   "electoral-polarisation": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "golwalkar-savarkar": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "gujarat-2002": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "hindu-rashtra": {
+    "cur": 0,
+    "prev": 9,
+    "diff": -9,
+    "pct": -100.0
+   },
+   "hindu-supremacy": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "history-distortion": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "institutions-capture": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "low-value": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "majoritarianism-ethnic-democracy": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "modi": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "parallel-deep-state": {
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   },
+   "political-attack": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "vigilantes-militias": {
+    "cur": 0,
+    "prev": 15,
+    "diff": -15,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "extremist-label",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "vigilantes-militias",
+    "cur": 0,
+    "prev": 15,
+    "diff": -15,
+    "pct": -100.0
+   },
+   {
+    "theme": "hindu-rashtra",
+    "cur": 0,
+    "prev": 9,
+    "diff": -9,
+    "pct": -100.0
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   },
+   {
+    "theme": "parallel-deep-state",
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   },
+   {
+    "theme": "cow-protection",
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2018-10",
+   "claims": 10
+  },
+  {
+   "period": "2018-11",
+   "claims": 0
+  },
+  {
+   "period": "2018-12",
+   "claims": 88
+  },
+  {
+   "period": "2019-01",
+   "claims": 0
+  },
+  {
+   "period": "2019-02",
+   "claims": 2
+  },
+  {
+   "period": "2019-03",
+   "claims": 1
+  },
+  {
+   "period": "2019-04",
+   "claims": 16
+  },
+  {
+   "period": "2019-05",
+   "claims": 20
+  },
+  {
+   "period": "2019-06",
+   "claims": 32
+  },
+  {
+   "period": "2019-07",
+   "claims": 41
+  },
+  {
+   "period": "2019-08",
+   "claims": 111
+  },
+  {
+   "period": "2019-09",
+   "claims": 13
+  }
+ ],
+ "narrative": null
+}

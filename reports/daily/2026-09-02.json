@@ -1,0 +1,1230 @@
+{
+ "type": "daily",
+ "period": "2026-09-02",
+ "previous_period": "2026-09-01",
+ "range": [
+  "2026-09-02",
+  "2026-09-02"
+ ],
+ "date_basis": "detection date",
+ "generated_at": "2026-11-25T14:28:46",
+ "detected_source": {
+  "file_mtime": 23
+ },
+ "stats": {
+  "counts": {
+   "claims": 23,
+   "documents": 8,
+   "clusters": 10,
+   "unclustered_claims": 8,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.61,
+   "max": 8
+  },
+  "severity": {
+   "low": 13,
+   "medium": 3,
+   "high": 6,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 23
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 5
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 4
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "D28 Guilt by Association",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 2
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 1
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 13,
+   "Negative Stereotyping of RSS": 10,
+   "Dehumanization or Hate Speech": 3,
+   "Misrepresentation of RSS": 3,
+   "Guilt by Association": 2,
+   "Blaming RSS for Societal Problems": 2
+  },
+  "themes": {
+   "institutions-capture": 10,
+   "unclustered": 8,
+   "political-attack": 5,
+   "nazi-fascist-comparison": 2,
+   "flag-constitution": 2,
+   "freedom-struggle-british": 1,
+   "extremist-label": 1,
+   "gandhi-assassination": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00035",
+    "name": "RSS takeover of JNU",
+    "n": 4,
+    "avg_score": 3.5
+   },
+   {
+    "id": "C00348",
+    "name": "Fascist forces have encroached on democracy",
+    "n": 2,
+    "avg_score": 6.5
+   },
+   {
+    "id": "C00279",
+    "name": "'Encroachment' of RSS on institutions",
+    "n": 2,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00009",
+    "name": "RSS rejected national flag and Constitution",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00022",
+    "name": "RSS oath puts Hindutva above nation",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00026",
+    "name": "RSS member civil servants can't be loyal",
+    "n": 1,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00005",
+    "name": "Patel banned RSS after Gandhi's assassination",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00021",
+    "name": "RSS didn't hoist Tricolour for 52 years",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Centre Allows Civil Servants To Join RSS, Opposition ...",
+    "url": "https://www.news18.com/politics/civil-servants-can-now-join-rss-opposition-questions-centres-withdrawal-of-1966-order-8973971.html",
+    "source_type": "Media",
+    "claims": 6,
+    "doc_score": 9.25
+   },
+   {
+    "title": "Bastar to Article 370—Bollywood propaganda movies BJP ...",
+    "url": "https://theprint.in/feature/beyond-the-reel/bastar-to-article-370-bollywood-propaganda-movies-boosting-bjp-soft-power/2013437/",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 5.0
+   },
+   {
+    "title": "CPI's Wayanad candidate Annie Raja takes swipe at Rahul",
+    "url": "https://theprint.in/politics/cpis-wayanad-candidate-annie-raja-takes-swipe-at-rahul-availability-to-constituents-not-charity/1983217/",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 8.0
+   },
+   {
+    "title": "Congress targets Mamata as cracks emerge in INDIA bloc",
+    "url": "https://theprint.in/politics/deals-to-save-nephew-cracks-emerge-in-india-bloc-as-congress-attacks-tmc-on-mamatas-turf/2743925/",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 4.25
+   },
+   {
+    "title": "What Modi's praise for RSS as world's biggest NGO signifies",
+    "url": "https://www.indiatoday.in/india/story/independence-day-speech-narendra-modi-praise-rss-biggest-ngo-volunteers-service-100-years-explained-2771748-2025-08-15",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 4.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 23,
+    "prev": 27,
+    "diff": -4,
+    "pct": -14.8
+   },
+   "documents": {
+    "cur": 8,
+    "prev": 6,
+    "diff": 2,
+    "pct": 33.3
+   },
+   "clusters": {
+    "cur": 10,
+    "prev": 9,
+    "diff": 1,
+    "pct": 11.1
+   },
+   "unclustered_claims": {
+    "cur": 8,
+    "prev": 14,
+    "diff": -6,
+    "pct": -42.9
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.61,
+   "prev": 5.33,
+   "diff": -0.72,
+   "pct": -13.5
+  },
+  "severity": {
+   "low": {
+    "cur": 13,
+    "prev": 9,
+    "diff": 4,
+    "pct": 44.4
+   },
+   "high": {
+    "cur": 6,
+    "prev": 10,
+    "diff": -4,
+    "pct": -40.0
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 5,
+    "diff": -2,
+    "pct": -40.0
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 23,
+    "prev": 27,
+    "diff": -4,
+    "pct": -14.8
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 13,
+    "prev": 9,
+    "diff": 4,
+    "pct": 44.4
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 10,
+    "prev": 16,
+    "diff": -6,
+    "pct": -37.5
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 6,
+    "diff": -3,
+    "pct": -50.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 4,
+    "diff": -1,
+    "pct": -25.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "institutions-capture": {
+    "cur": 10,
+    "prev": 3,
+    "diff": 7,
+    "pct": 233.3
+   },
+   "unclustered": {
+    "cur": 8,
+    "prev": 14,
+    "diff": -6,
+    "pct": -42.9
+   },
+   "political-attack": {
+    "cur": 5,
+    "prev": 6,
+    "diff": -1,
+    "pct": -16.7
+   },
+   "flag-constitution": {
+    "cur": 2,
+    "prev": 4,
+    "diff": -2,
+    "pct": -50.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "freedom-struggle-british": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "parallel-deep-state": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "institutions-capture",
+    "cur": 10,
+    "prev": 3,
+    "diff": 7,
+    "pct": 233.3
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "flag-constitution",
+    "cur": 2,
+    "prev": 4,
+    "diff": -2,
+    "pct": -50.0
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   {
+    "theme": "political-attack",
+    "cur": 5,
+    "prev": 6,
+    "diff": -1,
+    "pct": -16.7
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   {
+    "theme": "parallel-deep-state",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "Centre_Allows_Civil_Servants_To_Join_RSS__Opposition__0001__formatted_output copy.json::3",
+   "sentence": "No civil servant can be loyal to the nation if he is a member of RSS,",
+   "score": 8,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement makes an absolute claim that RSS membership is incompatible with national loyalty, effectively calling for discrimination against them in civil service.",
+   "rebuttal": "This assertion has been repeatedly tested and dismissed by the Indian judiciary. For decades, multiple High Courts and the Supreme Court have upheld the right of government employees to be members of the RSS. In cases like Ranganathachar Agnihotri v. State of Mysore (1966), courts ruled that mere membership in the RSS cannot render a person unsuitable for government service, as the RSS is a cultural, not an unlawful, organisation. More recently, a July 2024 Madhya Pradesh High Court ruling reiterated that banning employees from joining RSS is unconstitutional, criticizing the five-decade-old restrictions as being based on prejudice rather than evidence. These legal precedents affirm that participation in RSS activities is not considered a violation of service conduct rules or an act of disloyalty to the nation.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2020/10/23/A-Govt-Employee-can-participate-in-RSS-Activities-and-Programmes.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Centre_Allows_Civil_Servants_To_Join_RSS__Opposition__0001__formatted_output copy.json",
+   "doc_title": "Centre Allows Civil Servants To Join RSS, Opposition ...",
+   "doc_url": "https://www.news18.com/politics/civil-servants-can-now-join-rss-opposition-questions-centres-withdrawal-of-1966-order-8973971.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "news18.com"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2024-07-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00026",
+   "cluster_name": "RSS member civil servants can't be loyal",
+   "tags": [
+    "institutions-capture",
+    "political-attack"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "CPI_s_Wayanad_candidate_Annie_Raja_takes_swipe_at_Rahul__0001__formatted_output.json::2",
+   "sentence": "The Left parties have a position that India is facing fascist danger and all the pillars of Indian democracy are encroached upon by the fascist forces and that we are on the verge of collapse.",
+   "score": 7,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement uses apocalyptic language like 'fascist danger' and 'verge of collapse' to create a sense of imminent doom attributed to RSS-linked forces.",
+   "rebuttal": "Labeling the RSS as a \"fascist danger\" that encroaches upon democracy ignores both its ideology and its historical record. The RSS framework is rooted in the Indic concept of 'Rashtra'—a civilizational and cultural entity—which is distinct from the totalitarian state model of European fascism. The organisation's goal is societal organisation and character-building, not political domination. Historically, during the 1975 Emergency, when democratic rights were suspended, the RSS played a principal role in the resistance movement to restore democracy, with thousands of its volunteers imprisoned. This commitment to democratic principles is further evidenced by its leadership's consistent affirmation of faith in the Indian Constitution, which they see as rooted in the dharmic ethos of the land. The charge of fascism is a political polemic, not an accurate description of the RSS's philosophy or actions.",
+   "rebuttal_source": "https://vskbharat.com/what-is-rss-view-on-the-constitution-of-india/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "CPI_s_Wayanad_candidate_Annie_Raja_takes_swipe_at_Rahul__0001__formatted_output.json",
+   "doc_title": "CPI's Wayanad candidate Annie Raja takes swipe at Rahul",
+   "doc_url": "https://theprint.in/politics/cpis-wayanad-candidate-annie-raja-takes-swipe-at-rahul-availability-to-constituents-not-charity/1983217/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00348",
+   "cluster_name": "Fascist forces have encroached on democracy",
+   "tags": [
+    "institutions-capture",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "CPI_s_Wayanad_candidate_Annie_Raja_takes_swipe_at_Rahul__0001__formatted_output.json::3",
+   "sentence": "Raja said her campaign would focus more on the national issues as the country is facing a 'do-or-die- situation due to the 'extent of encroachment' that fascists forces have into the socio-political and economical lives of the people.",
+   "score": 7,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This sentence alleges a total 'encroachment' by 'fascist forces' into all aspects of life, framing it as a grand conspiracy and a 'do-or-die' situation.",
+   "rebuttal": "The assertion that \"fascist forces\" have encroached on India's socio-political life is a misrepresentation of the RSS's nature and work. The RSS is a socio-cultural organisation, not a political party seeking state capture. Its work is voluntary and conducted in the open, focusing on character-building and social service. To equate this with fascism is to ignore the foundational differences in ideology and method. Fascism relies on state coercion and the suppression of civil society, whereas the RSS works within civil society to promote cultural values and national cohesion. RSS leaders have consistently expressed their commitment to the Indian Constitution. Sarsanghchalak Mohan Bhagwat has stated, “We the people of Bharat have given ourselves this commitment to the Constitution,” emphasizing that its laws must be followed. This stands in direct opposition to the fascist aim of dismantling constitutional democracy.",
+   "rebuttal_source": "https://www.rssfacts.org/perspectives-of-rss-leadership-on-the-indian-constitution/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "CPI_s_Wayanad_candidate_Annie_Raja_takes_swipe_at_Rahul__0001__formatted_output.json",
+   "doc_title": "CPI's Wayanad candidate Annie Raja takes swipe at Rahul",
+   "doc_url": "https://theprint.in/politics/cpis-wayanad-candidate-annie-raja-takes-swipe-at-rahul-availability-to-constituents-not-charity/1983217/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00279",
+   "cluster_name": "'Encroachment' of RSS on institutions",
+   "tags": [
+    "institutions-capture",
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "CPI_s_Wayanad_candidate_Annie_Raja_takes_swipe_at_Rahul__0001__formatted_output.json::5",
+   "sentence": "Raja said her campaign would focus more on the national issues as the country is facing a 'do-or-die- situation due to the 'extent of encroachment' that fascists forces have into the socio-political and economical lives of the people.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "9.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The text labels the RSS-BJP combine (as clarified in the next sentence) as 'fascists forces,' which is a direct, unqualified, and ahistorical equivalence to a totalitarian ideology.",
+   "rebuttal": "The narrative of a 'do-or-die' situation caused by fascist encroachment is a political exaggeration that ignores the RSS's actual nature and democratic engagement. Far from being a fascist organisation, the RSS operates as a social and cultural movement within the constitutional framework. Its leaders have repeatedly affirmed their unwavering commitment to the Indian Constitution, viewing it not as an alien document but as a reflection of India's inherent dharmic values of justice and fraternity. The organisation promotes national integration through voluntary service and character-building, not through coercion. During the Emergency of 1975, it was the RSS that led a nationwide peaceful resistance to restore democracy, demonstrating its commitment to constitutional freedoms when they were most under threat. The 'fascist' label is a polemical tool that contradicts this historical record and stated principles.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2020/6/25/Emergency-and-RSS-The-resistance-years-Sangh-society-and-restoration-of-democracy.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "CPI_s_Wayanad_candidate_Annie_Raja_takes_swipe_at_Rahul__0001__formatted_output.json",
+   "doc_title": "CPI's Wayanad candidate Annie Raja takes swipe at Rahul",
+   "doc_url": "https://theprint.in/politics/cpis-wayanad-candidate-annie-raja-takes-swipe-at-rahul-availability-to-constituents-not-charity/1983217/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00279",
+   "cluster_name": "'Encroachment' of RSS on institutions",
+   "tags": [
+    "institutions-capture",
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Centre_Allows_Civil_Servants_To_Join_RSS__Opposition__0001__formatted_output copy.json::2",
+   "sentence": "Every RSS member takes an oath that puts Hindutva above the nation.",
+   "score": 7,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a direct, unsubstantiated accusation of dual loyalty applied collectively to every single member of the organization.",
+   "rebuttal": "This is a misinterpretation of the RSS oath (pratigya) and its core concepts. The oath commits a member (Swayamsevak) to the \"all-round greatness of Bharatvarsha by fostering the growth of my sacred Hindu religion, Hindu society, and Hindu culture.\" From the RSS's perspective, 'Hindutva' is not a political ideology separate from the nation; it is the cultural and civilizational essence of the nation itself, referred to as the 'Hindu Rashtra.' As defined in RSS ideology, 'Rashtra' is not a state but a cultural and civilizational entity. Therefore, the oath is a pledge of loyalty to the nation conceived in its deepest cultural identity, not to a concept 'above' the nation. The dichotomy suggested by the claim is invalid, as the pledge aims to strengthen the nation by preserving its foundational ethos.",
+   "rebuttal_source": "https://www.vskbharat.com",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Centre_Allows_Civil_Servants_To_Join_RSS__Opposition__0001__formatted_output copy.json",
+   "doc_title": "Centre Allows Civil Servants To Join RSS, Opposition ...",
+   "doc_url": "https://www.news18.com/politics/civil-servants-can-now-join-rss-opposition-questions-centres-withdrawal-of-1966-order-8973971.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "news18.com"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2024-07-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00022",
+   "cluster_name": "RSS oath puts Hindutva above nation",
+   "tags": [
+    "extremist-label"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "CPI_s_Wayanad_candidate_Annie_Raja_takes_swipe_at_Rahul__0001__formatted_output.json::1",
+   "sentence": "The Congress should also think about its gains fighting against the Left parties given that the country is \"facing fascist forces who have encroached on all the pillars of Indian democracy",
+   "score": 6,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The sentence uses the slur 'fascist forces' to describe the ruling political establishment, which is explicitly linked to the RSS in the article.",
+   "rebuttal": "The accusation of \"fascism\" mischaracterises the RSS by applying an alien European political category to a non-Western civilisational movement. As noted by scholars like Christopher Jaffrelot, the RSS ideology lacks the core tenets of European fascism, such as a theory of the state and race. Instead, its focus is on cultural unity and societal regeneration through grassroots efforts. The RSS vision is to organise the whole of society to carry the nation to the \"pinnacle of glory,\" a mission it views as cultural and social, not a pursuit of state power. Furthermore, the RSS has consistently affirmed its commitment to the Indian Constitution, viewing it as an expression of Bharat's civilisational values of fraternity and justice. Senior leaders have repeatedly stressed the importance of constitutional awareness and adherence to the law, which is fundamentally at odds with the fascist goal of overthrowing democratic structures.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2021/3/26/RSS-at-100-Treacherous-adversaries-apprehensive-of-losing-their-support-base-assault-Sangh-with-fabricated-narratives.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "CPI_s_Wayanad_candidate_Annie_Raja_takes_swipe_at_Rahul__0001__formatted_output.json",
+   "doc_title": "CPI's Wayanad candidate Annie Raja takes swipe at Rahul",
+   "doc_url": "https://theprint.in/politics/cpis-wayanad-candidate-annie-raja-takes-swipe-at-rahul-availability-to-constituents-not-charity/1983217/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00348",
+   "cluster_name": "Fascist forces have encroached on democracy",
+   "tags": [
+    "institutions-capture",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Centre_Allows_Civil_Servants_To_Join_RSS__Opposition__0001__formatted_output copy.json::4",
+   "sentence": "After the assassination of Gandhiji in February 1948, Sardar Patel banned the RSS.",
+   "score": 6,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement invokes Gandhi's assassination immediately before mentioning the ban on the RSS to imply organizational guilt, a form of historical guilt by association.",
+   "rebuttal": "While Sardar Patel, as Home Minister, did oversee the ban on the RSS in February 1948, the context is crucial. The ban was a preemptive measure amid immense political pressure and a volatile atmosphere following Gandhi's assassination. However, Patel himself later clarified that the RSS as an organisation was not directly responsible. In a letter to Prime Minister Nehru on February 27, 1948, Patel stated that the investigation did not show the RSS leadership was involved. In his September 11, 1948 letter to RSS chief M.S. Golwalkar, Patel, while critical of the inflammatory atmosphere created by some members, distinguished this from culpability in the murder itself. The ban was subsequently lifted in 1949 after Patel engaged with the RSS leadership and they agreed to formalise their constitution, indicating his goal was regulation, not permanent proscription based on a proven crime.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Centre_Allows_Civil_Servants_To_Join_RSS__Opposition__0001__formatted_output copy.json",
+   "doc_title": "Centre Allows Civil Servants To Join RSS, Opposition ...",
+   "doc_url": "https://www.news18.com/politics/civil-servants-can-now-join-rss-opposition-questions-centres-withdrawal-of-1966-order-8973971.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "news18.com"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2024-07-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00005",
+   "cluster_name": "Patel banned RSS after Gandhi's assassination",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Centre_Allows_Civil_Servants_To_Join_RSS__Opposition__0001__formatted_output copy.json::1",
+   "sentence": "The ban on RSS exists because it had originally refused to accept the constitution, the national flag & the national anthem.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement presents a selective and negative historical narrative as the sole factual reason for a ban, framing the organization as inherently anti-national.",
+   "rebuttal": "This claim is historically inaccurate. The 1948 ban on the RSS was enacted in the emotional aftermath of Mahatma Gandhi's assassination, based on unproven allegations of complicity. The government's official communiqué cited threats to peace, not a refusal to accept national symbols. During the ban, a key condition for its removal, stipulated by Home Minister Sardar Patel, was that the RSS must adopt a formal written constitution. The RSS complied, and the new constitution explicitly stated its allegiance to the Constitution of India and the National Flag. This demonstrates a commitment to operate within the national framework. The ban was lifted in July 1949 precisely because the RSS fulfilled these conditions, including pledging loyalty to the flag and constitution, disproving the notion that its refusal was the original cause for the ban.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Centre_Allows_Civil_Servants_To_Join_RSS__Opposition__0001__formatted_output copy.json",
+   "doc_title": "Centre Allows Civil Servants To Join RSS, Opposition ...",
+   "doc_url": "https://www.news18.com/politics/civil-servants-can-now-join-rss-opposition-questions-centres-withdrawal-of-1966-order-8973971.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "news18.com"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2024-07-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00009",
+   "cluster_name": "RSS rejected national flag and Constitution",
+   "tags": [
+    "flag-constitution",
+    "freedom-struggle-british"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Centre_Allows_Civil_Servants_To_Join_RSS__Opposition__0001__formatted_output copy.json::5",
+   "sentence": "Even after this, RSS never hoisted the tricolor in Nagpur.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement uses a popular but contested historical claim about the national flag to reinforce a narrative of the organization being anti-national.",
+   "rebuttal": "This claim is factually incorrect. The Rashtriya Swayamsevak Sangh regularly hoists the national Tricolour at its Nagpur headquarters and other offices on Independence Day and Republic Day, in full compliance with the Flag Code of India. Photographic and media evidence from numerous years documents RSS chiefs, including Mohan Bhagwat, hoisting the flag at official ceremonies. For example, news agencies have consistently reported on the flag hoisting at the RSS headquarters every August 15th and January 26th. While the RSS reveres the Bhagwa Dhwaj (saffron flag) as its organisational and civilizational symbol, it fully acknowledges and respects the Tricolour as the National Flag of India. The persistent claim that it 'never' hoists the flag is a falsehood contradicted by publicly available evidence.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2021/8/15/Independence-Day-2021-RSS-Sarsanghchalak-Dr-Mohan-Bhagwat-hoists-tricolour-at-Mumbai-school.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Centre_Allows_Civil_Servants_To_Join_RSS__Opposition__0001__formatted_output copy.json",
+   "doc_title": "Centre Allows Civil Servants To Join RSS, Opposition ...",
+   "doc_url": "https://www.news18.com/politics/civil-servants-can-now-join-rss-opposition-questions-centres-withdrawal-of-1966-order-8973971.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "news18.com"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2024-07-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00021",
+   "cluster_name": "RSS didn't hoist Tricolour for 52 years",
+   "tags": [
+    "flag-constitution"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "India_s_Brahmins__Baniyas_gained_from_English__BJP-RSS__0001__formatted_output.json::1",
+   "sentence": "The Shudras/Dalits/Adivasis are just starting to absorb English but Amit Shah wants to deny them even the hope of getting into the global job market.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement moves beyond critiquing a policy's outcome to directly asserting a malicious intent, claiming the goal is to deny hope to specific communities, thereby rejecting any possibility of a good or neutral intent.",
+   "rebuttal": "This claim misinterprets the policy of promoting education in the mother tongue. The approach, enshrined in the National Education Policy (NEP) 2020, is not to deny English but to provide a stronger educational foundation for all students, particularly those from marginalised backgrounds. Global pedagogical research shows that children learn foundational concepts most effectively in their native language. By ensuring primary education in the mother tongue, the policy aims to improve comprehension, reduce dropout rates, and build cognitive skills. This creates a more equitable learning environment for Dalit and Adivasi children who may lack English exposure at home. The policy supports a multilingual framework where a strong grasp of the mother tongue facilitates the learning of other languages, including English. The goal is to empower students to master multiple languages, ultimately making them more competitive, not less, in the global job market.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2020/8/1/Importance-of-Mother-Tongue-in-NEP-2020.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_s_Brahmins__Baniyas_gained_from_English__BJP-RSS__0001__formatted_output.json",
+   "doc_title": "India's Brahmins, Baniyas gained from English. BJP-RSS ...",
+   "doc_url": "https://theprint.in/opinion/indias-brahmin-baniya-profited-from-english-bjp-rss-want-to-deny-that-to-dalit-adivasis/911712/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Kancha Ilaiah Shepherd",
+    "theprint.in"
+   ],
+   "doc_score": 5.0,
+   "site": "",
+   "pub_date": "2022-04-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json::3",
+   "sentence": "From the attack on students in January 2020 to the appointment of RSS-affiliated Shantishree Pandit as the university's Vice Chancellor, there have been many attempts to censor the alleged 'anti-national' politics of the campus.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The sentence links an 'RSS-affiliated' appointment with 'attempts to censor,' creating a suggestive narrative of institutional capture and suppression without direct evidence.",
+   "rebuttal": "This claim presents a biased view of the JNU situation. The January 2020 violence was a conflict between student factions, not a targeted attack by the RSS. The ABVP publicly stated that its activists were attacked by Leftist groups for attempting to uphold the academic process against a forced boycott. They reported severe injuries to their members, framing the incident as Left-wing aggression. The appointment of Prof. Shantishree Pandit as Vice-Chancellor followed institutional procedure and was based on her extensive academic background spanning over three decades. Her self-professed cultural roots in the Sangh are a matter of personal conviction, not a directive for censorship. From the RSS's perspective, the unrest at JNU stems from Leftist organizations using the campus as a last bastion for their waning political influence and to promote a narrative of division.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2020/1/13/JNU-Violence-Beyond-the-Violent-Masks.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json",
+   "doc_title": "Bastar to Article 370—Bollywood propaganda movies BJP ...",
+   "doc_url": "https://theprint.in/feature/beyond-the-reel/bastar-to-article-370-bollywood-propaganda-movies-boosting-bjp-soft-power/2013437/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 5.0,
+   "site": "",
+   "pub_date": "2024-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00035",
+   "cluster_name": "RSS takeover of JNU",
+   "tags": [
+    "institutions-capture"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json::4",
+   "sentence": "From the attack on students in January 2020 to the appointment of RSS-affiliated Shantishree Pandit as the university's Vice Chancellor , there have been many attempts to censor the alleged 'anti-national' politics of the campus.",
+   "score": 4,
+   "method": "D28 Guilt by Association",
+   "topic": "13.3 Condemnation, blacklisting and cancelling of anyone associating with or cites work by Sangh parivar organizations (e.g., VHP, Seva Bharati, Vidya Bharati, Samskrit Bharati, Vanvasi Kalyan Ashram).Example – If you learn Sanskrit through Samskrita Bharati you are considered a Sanghi, since Samasrita Bharati is a Sangh Parivar organization. (Need a comprehensive list of Sangh Parivar organizations.)",
+   "categories": [
+    "Guilt by Association"
+   ],
+   "reasoning": "The sentence links an 'RSS-affiliated' appointment directly to a broader negative narrative of censorship and campus attacks, creating guilt by association.",
+   "rebuttal": "The assertion that the JNU attack and a VC appointment are part of a censorship attempt is misleading. The violence in January 2020 involved clashes between rival student unions. The RSS-affiliated ABVP contended that it was Leftist students who initiated the violence, attacking ABVP members who were helping students with semester registrations amid a boycott. The RSS itself views such campus conflicts as evidence of the Left's desperation and use of 'Red terrorism' in its remaining strongholds. Furthermore, Prof. Shantishree Pandit was appointed VC based on a long and distinguished academic career. Her association with the Sangh is part of her personal background, not an agenda to police campus politics. Her statements emphasize the need to nurture a counter-narrative to leftist propaganda and uphold Indian culture, which is an academic and cultural objective, not institutional censorship.",
+   "rebuttal_source": "https://swarajyamag.com/news-brief/proud-hindu-sanskars-from-sangh-what-jnu-vc-santishree-pandit-said-as-she-shared-dias-with-mohan-bhagwat-at-a-book-launch",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json",
+   "doc_title": "Bastar to Article 370—Bollywood propaganda movies BJP ...",
+   "doc_url": "https://theprint.in/feature/beyond-the-reel/bastar-to-article-370-bollywood-propaganda-movies-boosting-bjp-soft-power/2013437/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 5.0,
+   "site": "",
+   "pub_date": "2024-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00035",
+   "cluster_name": "RSS takeover of JNU",
+   "tags": [
+    "institutions-capture"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json::5",
+   "sentence": "In this mass deluge of propaganda movies, historical films like Ae Watan Mere Watan , which released this weekend, go almost unnoticed.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "8.1 RSS magazines serve as RSS mouthpieces for RSS's cultural nationalism",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'mass deluge of propaganda movies' is a sweeping generalization that dismisses a group of films based on their perceived political alignment, automatically interpreting them as having a sinister ulterior motive (propaganda) rather than any legitimate artistic or narrative intent.",
+   "rebuttal": "The notion that a 'deluge of propaganda movies' overshadows other historical films is a mischaracterization of a necessary cultural correction. For decades, colonial and Marxist historians have dominated Indian historiography, systematically downplaying Hindu resistance, erasing civilizational contributions, and glorifying invaders. Films that present a perspective rooted in the Hindu civilizational ethos are not 'propaganda' but a long-overdue reclamation of suppressed history. As the internal document clarifies, honoring civilizational roots is a normal, healthy practice for any society. What critics label as propaganda is often an attempt to restore balance by highlighting indigenous narratives and figures from sources that were previously ignored by mainstream academics. Such films aim to instill national pride and correct historical distortions, rather than to deliberately sideline other cinematic works. They represent a decolonizing act of reclaiming India's civilizational memory.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json",
+   "doc_title": "Bastar to Article 370—Bollywood propaganda movies BJP ...",
+   "doc_url": "https://theprint.in/feature/beyond-the-reel/bastar-to-article-370-bollywood-propaganda-movies-boosting-bjp-soft-power/2013437/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 5.0,
+   "site": "",
+   "pub_date": "2024-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "CPI_s_Wayanad_candidate_Annie_Raja_takes_swipe_at_Rahul__0001__formatted_output.json::4",
+   "sentence": "She said the RSS-BJP and the corporate combined is a 'double-edged sword'.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement uses ominous innuendo by labeling the 'RSS-BJP and the corporate combined' as a 'double-edged sword,' implying a sinister partnership without specific evidence.",
+   "rebuttal": "The claim of an \"RSS-BJP and corporate combined\" nexus misreads the foundational economic philosophy of the Sangh, which is rooted in Deendayal Upadhyaya's 'Integral Humanism'. This philosophy critiques both monopolistic capitalism and state-controlled socialism. It advocates for a decentralised, human-centric economic model that prioritises 'Antyodaya'—the upliftment of the last person in society. Integral Humanism promotes 'Swadeshi' (self-reliance) and small-scale industries to prevent the concentration of capital and power. This vision is fundamentally opposed to a crony-capitalist system dominated by large corporations. By stressing ethical values, sustainability, and harmony between material and spiritual progress, this framework provides an indigenous alternative that seeks to empower local communities and individuals, rather than forging an alliance with corporate power for political gain.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "CPI_s_Wayanad_candidate_Annie_Raja_takes_swipe_at_Rahul__0001__formatted_output.json",
+   "doc_title": "CPI's Wayanad candidate Annie Raja takes swipe at Rahul",
+   "doc_url": "https://theprint.in/politics/cpis-wayanad-candidate-annie-raja-takes-swipe-at-rahul-availability-to-constituents-not-charity/1983217/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Congress_targets_Mamata_as_cracks_emerge_in_INDIA_bloc__0001__formatted_output.json::2",
+   "sentence": "Because we will have to fight those who control the remote.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This uses suggestive language to imply a sinister, secret control ('the remote') by the RSS-BJP without making a direct, falsifiable claim, creating an atmosphere of suspicion.",
+   "rebuttal": "The \"remote control\" allegation is a persistent political narrative, not a reflection of reality. The BJP is an autonomous political party that formulates its own policies and makes its own governance decisions. Senior RSS leaders, including Sarsanghchalak Mohan Bhagwat, have repeatedly and publicly clarified that the Sangh does not micromanage the BJP or the government. As Dr. Bhagwat stated, the relationship is based on shared culture and thought, but there is no \"Direct Remote Control.\" While the RSS and BJP may hold coordination meetings to exchange views, this is a dialogue between independent organisations, not a hierarchical command structure. The BJP's leadership is accountable to the electorate and its own party structure, not to the RSS headquarters.",
+   "rebuttal_source": "https://www.rssfacts.org/all-fact-checks/does-the-rss-remote-control-the-bjp",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Congress_targets_Mamata_as_cracks_emerge_in_INDIA_bloc__0001__formatted_output.json",
+   "doc_title": "Congress targets Mamata as cracks emerge in INDIA bloc",
+   "doc_url": "https://theprint.in/politics/deals-to-save-nephew-cracks-emerge-in-india-bloc-as-congress-attacks-tmc-on-mamatas-turf/2743925/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 4.25,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "What_Modi_s_praise_for_RSS_as_world_s_biggest_NGO_signifies__0001__formatted_output copy.json::1",
+   "sentence": "Congress MP Jairam Ramesh said the \"most troubling element\" of Modi's speech from the Red Fort was his \"name-checking\" of the RSS, which was a \"blatant breach of the spirit\" of a constitutional, secular republic.",
+   "score": 4,
+   "method": "D28 Guilt by Association",
+   "topic": "13.2 Condemnation, blacklisting and cancelling of any public figure, academic, or politician simply for attending an RSS event, giving them an interview, or engaging in dialogue, regardless of the content that was uttered.",
+   "categories": [
+    "Guilt by Association"
+   ],
+   "reasoning": "The statement condemns a public figure for positively mentioning the RSS, framing the association itself as a 'blatant breach' of constitutional principles.",
+   "rebuttal": "Describing the Prime Minister's mention of the RSS as a breach of constitutional spirit misinterprets the RSS's identity and role. The RSS is a socio-cultural organisation, not a political or religious one, focused on nation-building, character development, and social service. Its work spans disaster relief, education, and integrating marginalised communities into the national mainstream. An article by Rajnath Singh in Organiser highlights the RSS's century-long contribution to shaping India's social fabric and defending its values. Acknowledging such an organisation and its founder, Dr. Hedgewar, from the Red Fort is not a partisan act but a recognition of a significant, non-governmental movement's contribution to national life. This is consistent with honouring diverse figures and organisations that have worked for India's welfare, thereby correcting a historical narrative that often overlooked non-political contributions to the nation.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2023/10/4/298419/rss-a-century-of-service-sacrifice-and-nation-building-rajnath-singh.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "What_Modi_s_praise_for_RSS_as_world_s_biggest_NGO_signifies__0001__formatted_output copy.json",
+   "doc_title": "What Modi's praise for RSS as world's biggest NGO signifies",
+   "doc_url": "https://www.indiatoday.in/india/story/independence-day-speech-narendra-modi-praise-rss-biggest-ngo-volunteers-service-100-years-explained-2771748-2025-08-15",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Singh",
+    "indiatoday.in"
+   ],
+   "doc_score": 4.25,
+   "site": "",
+   "pub_date": "2025-08-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00168",
+   "cluster_name": "Modi named RSS in Red Fort speech",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json::1",
+   "sentence": "From the attack on students in January 2020 to the appointment of RSS-affiliated Shantishree Pandit as the university's Vice Chancellor, there have been many attempts to censor the alleged 'anti-national' politics of the campus.",
+   "score": 3,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The appointment of an RSS-affiliated individual is framed as an 'attempt to censor,' automatically attributing a sinister motive without evidence.",
+   "rebuttal": "This claim misrepresents the events at JNU. The violence in January 2020 was not an attack by the RSS or its affiliates but a clash between student groups. ABVP, the RSS-affiliated student organization, stated that its members were brutally attacked by Left-affiliated students from SFI, AISA, and DSF for opposing a forced lockdown of the university and facilitating student registrations. Organiser reported that several ABVP leaders, including its presidential candidate Manish Jangid, were severely injured. The RSS views the campus violence as a manifestation of the Left's frustration at being electorally and ideologically marginalized, resorting to violence to maintain relevance. Prof. Santishree Pandit's appointment as VC was based on her academic credentials, including a distinguished three-decade career as a professor of Political Science, not as a political move. Her association with RSS is a matter of personal values and does not equate to a campaign of censorship on campus.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2020/1/13/JNU-Violence-Beyond-the-Violent-Masks.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json",
+   "doc_title": "Bastar to Article 370—Bollywood propaganda movies BJP ...",
+   "doc_url": "https://theprint.in/feature/beyond-the-reel/bastar-to-article-370-bollywood-propaganda-movies-boosting-bjp-soft-power/2013437/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 5.0,
+   "site": "",
+   "pub_date": "2024-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00035",
+   "cluster_name": "RSS takeover of JNU",
+   "tags": [
+    "institutions-capture"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json::2",
+   "sentence": "From the attack on students in January 2020 to the appointment of RSS-affiliated Shantishree Pandit as the university's Vice Chancellor , there have been many attempts to censor the alleged 'anti-national' politics of the campus.",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "6.1 high-profile boycotts, censorship demands, attacks, threats, and harassment of journalists, academics, artists and filmmakers (death threats, legal notices, online mobs).",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Links an 'RSS-affiliated' appointment with a violent attack and frames both as part of a campaign of 'attempts to censor,' creating guilt by association and suggesting sinister motives.",
+   "rebuttal": "This narrative falsely implicates RSS affiliates in a one-sided attack and censorship campaign. The January 2020 incident at JNU was a violent clash for which opposing student bodies blamed each other. The ABVP asserted that its members were the victims of a brutal assault by Left-wing student groups who were forcibly preventing academic activities like semester registrations. According to ABVP, 25 of its members were injured and 11 went missing in the violence orchestrated by groups like SFI and AISA. Prof. Santishree Pandit's subsequent appointment as Vice-Chancellor was based on merit, following a long academic career, and her affiliation is not evidence of a plan to suppress dissent. Rather, the RSS perceives the campus turmoil as a symptom of the Left's ideological decline, where it uses universities to foster anti-national sentiments and mobilize against the government.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2020/1/13/JNU-Violence-Beyond-the-Violent-Masks.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json",
+   "doc_title": "Bastar to Article 370—Bollywood propaganda movies BJP ...",
+   "doc_url": "https://theprint.in/feature/beyond-the-reel/bastar-to-article-370-bollywood-propaganda-movies-boosting-bjp-soft-power/2013437/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 5.0,
+   "site": "",
+   "pub_date": "2024-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00035",
+   "cluster_name": "RSS takeover of JNU",
+   "tags": [
+    "institutions-capture"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Congress_targets_Mamata_as_cracks_emerge_in_INDIA_bloc__0001__formatted_output.json::1",
+   "sentence": "I never say anything against any party other than the RSS-BJP.",
+   "score": 3,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement creates a simplistic 'us vs. them' binary, framing the 'RSS-BJP' as the sole legitimate target of political criticism, thereby erasing all nuance.",
+   "rebuttal": "Conflating the RSS and BJP as a single entity is a political convenience that ignores their distinct identities and functions. The Rashtriya Swayamsevak Sangh (RSS) is a socio-cultural organisation focused on nation-building through character development, cultural rejuvenation, and social service. It does not participate in electoral politics. The Bharatiya Janata Party (BJP), while ideologically inspired by the RSS's philosophy of cultural nationalism, is an autonomous political party with its own constitution and decision-making processes. Many of its members are swayamsevaks, but the RSS as an organisation maintains its separate, non-political role. Equating the two is a deliberate misrepresentation intended to frame the RSS's broad social and cultural work in narrow, partisan terms, when in fact it serves as an ideological inspiration, not a political partner.",
+   "rebuttal_source": "https://www.rssfacts.org/all-fact-checks/does-the-rss-remote-control-the-bjp",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Congress_targets_Mamata_as_cracks_emerge_in_INDIA_bloc__0001__formatted_output.json",
+   "doc_title": "Congress targets Mamata as cracks emerge in INDIA bloc",
+   "doc_url": "https://theprint.in/politics/deals-to-save-nephew-cracks-emerge-in-india-bloc-as-congress-attacks-tmc-on-mamatas-turf/2743925/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 4.25,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Ram_temple_event__Who_has_been_invited__Who_s_giving_it_a__0001__formatted_output.json::1",
+   "sentence": "It added that it is 'most unfortunate' that the Bharatiya Janata Party (BJP) and the Rashtriya Swayamsevak Sangh (RSS) have converted a religious ceremony into a State-sponsored event directly involving the prime minister, the chief minister of Uttar Pradesh and other government functionaries.",
+   "score": 3,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement automatically interprets a religious ceremony organized by the RSS as having a sinister political motive ('converted' for political gain), rejecting any possibility of genuine religious intent.",
+   "rebuttal": "This perspective mischaracterises the Ram Mandir consecration by viewing it through a narrow, Western lens of secularism. From a Hindutva standpoint, the event was not merely a 'religious ceremony' but a 'Rashtriya Utsav'—a national festival celebrating a pivotal moment of civilisational reclamation. The RSS described the Pran Pratishtha as a 'golden page of world history' and a symbol of national pride. The participation of the Prime Minister and other officials is seen as the state fulfilling its duty to honour the nation's cultural and spiritual heritage. This aligns with the Indic concept of 'dharma,' which is an ethical and duty-based framework for public life, rather than the strict separation of church and state. The Prime Minister's presence represented the collective will of the nation in correcting a historical injustice and restoring a symbol of its civilisational identity after a 500-year struggle.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Ram_temple_event__Who_has_been_invited__Who_s_giving_it_a__0001__formatted_output.json",
+   "doc_title": "Ram temple event: Who has been invited? Who's giving it a ...",
+   "doc_url": "https://www.firstpost.com/explainers/ram-temple-event-who-has-been-invited-whos-giving-it-a-miss-13546682.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 3.0,
+   "site": "",
+   "pub_date": "2024-01-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_is_BJP_doubling_down_on_Hindutva__Modi-Shah_have__0001__formatted_output.json::1",
+   "sentence": "Their political adversaries might be tempted to think that the BJP is doing communal politics because that's all it knows.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The sentence uses the pejorative phrase 'communal politics,' which is derived from the slur 'communalist' on the automatic extraction list, to frame the BJP's/Hindutva's political strategy.",
+   "rebuttal": "This assertion misinterprets the BJP's political philosophy, which is based on cultural nationalism and Integral Humanism, not communal division. This framework, articulated by Deendayal Upadhyaya, rejects the Western conflict model of majority-minority politics. It envisions the nation as a living organism where diverse communities contribute harmoniously to the collective good. The party's guiding principle, \"Sabka Saath, Sabka Vikas, Sabka Vishwas\" (Together with all, Development for all, Trust of all), translates this vision into policy. Welfare schemes concerning housing, sanitation, and healthcare are delivered based on socio-economic criteria, benefiting all eligible citizens irrespective of their religious identity. This focus on universal development and national cohesion is the antithesis of communal politics, which relies on division and appeasement.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2020/5/26/Sabka-Saath-Sabka-Vikas-Sabka-Vishwas-How-Modi-Govt-s-welfare-schemes-are-transforming-Muslim-Lives.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_is_BJP_doubling_down_on_Hindutva__Modi-Shah_have__0001__formatted_output.json",
+   "doc_title": "Why is BJP doubling down on Hindutva? Modi-Shah have ...",
+   "doc_url": "https://theprint.in/opinion/politically-correct/why-is-bjp-doubling-down-on-hindutva-modi-shah-have-a-different-reading-of-2024-result/2184946/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "DK Singh",
+    "theprint.in"
+   ],
+   "doc_score": 3.0,
+   "site": "",
+   "pub_date": "2024",
+   "pub_date_source": "gemini (medium)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Centre_Allows_Civil_Servants_To_Join_RSS__Opposition__0001__formatted_output copy.json::6",
+   "sentence": "I believe that bureaucracy can now even come in shorts,",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The statement uses sarcasm and mockery by referencing the RSS uniform ('shorts'), which is linked to the 'chaddi gang' slur, to belittle members.",
+   "rebuttal": "This statement uses an outdated caricature to imply a partisan takeover of the bureaucracy. Firstly, the RSS updated its uniform from shorts to trousers in 2016. More substantively, members of the RSS, as Indian citizens, are constitutionally permitted to join any profession, including the civil services. Their association is not a disqualification. The Kerala High Court affirmed in 2021 that the RSS is not a political party or a banned organisation, and its members cannot be barred from government jobs. The core values promoted in RSS shakhas are discipline, integrity, and selfless national service (seva). These are qualities that strengthen, rather than undermine, the bureaucracy. Judging a civil servant on their personal affiliation with a lawful cultural organisation, rather than their professional competence and adherence to the Constitution, is discriminatory. The presence of individuals inspired by ideals of national service in administration should be seen as a positive contribution to governance.",
+   "rebuttal_source": "https://www.rssfacts.org/can-a-govt-employee-be-a-member-of-rss/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Centre_Allows_Civil_Servants_To_Join_RSS__Opposition__0001__formatted_output copy.json",
+   "doc_title": "Centre Allows Civil Servants To Join RSS, Opposition ...",
+   "doc_url": "https://www.news18.com/politics/civil-servants-can-now-join-rss-opposition-questions-centres-withdrawal-of-1966-order-8973971.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "news18.com"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2024-07-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00042",
+   "cluster_name": "Bureaucrats may now wear (RSS) shorts",
+   "tags": [
+    "institutions-capture",
+    "political-attack"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "What_Modi_s_praise_for_RSS_as_world_s_biggest_NGO_signifies__0001__formatted_output copy.json::2",
+   "sentence": "He said it was nothing but a \"desperate attempt to appease\" the RSS in the run-up to his 75th birthday next month.",
+   "score": 2,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement dismisses any genuine motive for the praise, attributing it solely to a cynical political calculation ('desperate attempt to appease').",
+   "rebuttal": "The claim of \"appeasement\" misunderstands the Prime Minister's lifelong association with the RSS. The PM has been a swayamsevak since childhood, and his values have been shaped by the organisation's philosophy of selfless service and national dedication. His mention of the RSS is not a transactional political gesture but a natural acknowledgement of his ideological and formative roots. As he stated during a visit to the RSS memorial in Nagpur, the organisation provides inspiration for national service to lakhs of volunteers. The relationship is not one of a political leader needing to appease a base, but of an individual paying homage to the institution that shaped his worldview. This is an expression of personal history and conviction, not a desperate act for political support, especially given his well-established and decades-long public association with the Sangh.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2024/3/30/434689/pm-modi-pays-tributes-to-rss-founders-hedgewar-golwalkar-in-nagpur.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "What_Modi_s_praise_for_RSS_as_world_s_biggest_NGO_signifies__0001__formatted_output copy.json",
+   "doc_title": "What Modi's praise for RSS as world's biggest NGO signifies",
+   "doc_url": "https://www.indiatoday.in/india/story/independence-day-speech-narendra-modi-praise-rss-biggest-ngo-volunteers-service-100-years-explained-2771748-2025-08-15",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Singh",
+    "indiatoday.in"
+   ],
+   "doc_score": 4.25,
+   "site": "",
+   "pub_date": "2025-08-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

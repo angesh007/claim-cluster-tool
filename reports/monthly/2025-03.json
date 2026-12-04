@@ -1,0 +1,351 @@
+{
+ "type": "monthly",
+ "period": "2025-03",
+ "previous_period": "2025-02",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:25:38",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 7,
+   "documents": 2,
+   "clusters": 2,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.29,
+   "max": 7
+  },
+  "severity": {
+   "low": 1,
+   "medium": 3,
+   "high": 3,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 7
+  },
+  "sites": [
+   {
+    "site": "thehindu.com",
+    "n": 5
+   },
+   {
+    "site": "thewire.in",
+    "n": 2
+   }
+  ],
+  "methods": [
+   {
+    "method": "C29 Catastrophizing and Alarmism",
+    "n": 2
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "A29 Catastrophizing and Alarmism",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Negative Stereotyping of RSS": 2,
+   "Blaming RSS for Societal Problems": 2
+  },
+  "themes": {
+   "unclustered": 5,
+   "institutions-capture": 2,
+   "anti-muslim-minorities": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00091",
+    "name": "RSS destroys education for minorities",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00264",
+    "name": "Most Vice Chancellors are from the RSS",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS wants to destroy India's education system, Rahul tells ...",
+    "url": "https://www.thehindu.com/news/national/rss-wants-to-destroy-indias-education-system-rahul-tells-student-leaders/article69370270.ece",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 8.0
+   },
+   {
+    "title": "'Why Should We Hand Over Sanatan Dharma to the BJP ...",
+    "url": "https://m.thewire.in/article/politics/congress-harish-rawat-interview",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 3.67,
+   "max": 4
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 7,
+    "prev": 3,
+    "diff": 4,
+    "pct": 133.3
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 3,
+    "diff": 2,
+    "pct": 66.7
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.29,
+   "prev": 3.67,
+   "diff": 1.62,
+   "pct": 44.1
+  },
+  "severity": {
+   "high": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 7,
+    "prev": 3,
+    "diff": 4,
+    "pct": 133.3
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 3,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 3,
+    "diff": 2,
+    "pct": 66.7
+   },
+   "institutions-capture": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "institutions-capture",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2024-04",
+   "claims": 13
+  },
+  {
+   "period": "2024-05",
+   "claims": 6
+  },
+  {
+   "period": "2024-06",
+   "claims": 40
+  },
+  {
+   "period": "2024-07",
+   "claims": 51
+  },
+  {
+   "period": "2024-08",
+   "claims": 24
+  },
+  {
+   "period": "2024-09",
+   "claims": 17
+  },
+  {
+   "period": "2024-10",
+   "claims": 15
+  },
+  {
+   "period": "2024-11",
+   "claims": 38
+  },
+  {
+   "period": "2024-12",
+   "claims": 9
+  },
+  {
+   "period": "2025-01",
+   "claims": 37
+  },
+  {
+   "period": "2025-02",
+   "claims": 3
+  },
+  {
+   "period": "2025-03",
+   "claims": 7
+  }
+ ],
+ "narrative": {
+  "headline": "Narratives escalated to severe, alarmist claims of RSS capturing educational institutions and causing national destruction.",
+  "summary": "March 2025 saw a significant escalation in critical narratives against the RSS, with claim volume more than doubling from 3 to 7 and the average severity score increasing by 44.1% to 5.29. The narrative landscape shifted decisively away from low-severity claims, which decreased, to introduce 3 high and 3 medium-severity claims where none existed previously. The dominant new theme was 'institutions-capture,' focusing on allegations, primarily from Rahul Gandhi, that the RSS is taking control of university leadership to destroy the education system, which will in turn destroy the country. This theme was linked to catastrophic outcomes and societal collapse. Other claims, from Harish Rawat, framed the RSS and its affiliates as hollowing out democracy to create a fundamentalist state. All 7 claims identified this month were carried by media sources, with The Hindu and The Wire being the outlets of record. The rhetoric was characterized by alarmism and grand conspiracy theories, marking a sharp increase in the intensity and gravity of the allegations compared to the previous month.",
+  "key_movements": [
+   {
+    "label": "Sharp Rise in Severity",
+    "detail": "The average claim severity score rose by 44.1% to 5.29, driven by the appearance of 6 new medium and high-severity claims where there were none in February."
+   },
+   {
+    "label": "Increased Claim Volume",
+    "detail": "The total number of claims more than doubled from 3 to 7, a 133.3% increase, with all claims originating from Media sources."
+   },
+   {
+    "label": "Emergence of 'Institutional Capture' Theme",
+    "detail": "The 'institutions-capture' theme emerged with 2 new claims this month, specifically alleging RSS control over university Vice-Chancellor appointments."
+   },
+   {
+    "label": "Escalation to Catastrophic Framing",
+    "detail": "Rhetoric intensified through the use of 'Catastrophizing and Alarmism,' which appeared in 2 claims linking alleged RSS actions directly to national destruction."
+   }
+  ],
+  "rhetorical_patterns": "The month's rhetoric was constructed around a central frame of existential threat, positioning the RSS as an entity actively subverting national institutions. This was achieved through a pattern of escalation, moving from specific accusations, such as Rahul Gandhi's claim about RSS influence on Vice-Chancellor appointments, to grand, catastrophic predictions of national destruction. The primary rhetorical methods employed were 'Catastrophizing and Alarmism' and 'Promotion of Grand Conspiracy Theories,' each cited in 2 claims. This approach amplifies fear by linking discrete alleged actions to inevitable, widespread societal collapse. For example, alleged control over the education system is not presented as a policy dispute but as a direct cause for the country being 'finished.' The tone is consistently urgent and alarmist, framing opposition not as a political choice but as a necessary defense of democracy and the constitution itself, as seen in Harish Rawat's statements.",
+  "watch_next": [
+   "The trajectory of the 'institutions-capture' theme, specifically whether it expands beyond education to other state institutions.",
+   "Whether the average severity score continues its sharp upward trend or stabilizes at this new, higher level.",
+   "The persistence of 'Catastrophizing and Alarmism' as a primary rhetorical method in claims from political figures.",
+   "The concentration of claims within a small number of media outlets and political speakers."
+  ],
+  "input_hash": "59973d94156fe30d",
+  "model": "gemini-2.5-pro",
+  "generated_at": "2026-11-25T14:25:38",
+  "usage": {
+   "calls": 1,
+   "prompt_tokens": 1979,
+   "output_tokens": 789,
+   "thinking_tokens": 1264
+  }
+ }
+}

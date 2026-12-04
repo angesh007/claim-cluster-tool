@@ -1,0 +1,508 @@
+{
+ "type": "monthly",
+ "period": "2024-11",
+ "previous_period": "2024-10",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 38,
+   "documents": 4,
+   "clusters": 6,
+   "unclustered_claims": 32,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.0,
+   "max": 8
+  },
+  "severity": {
+   "low": 4,
+   "medium": 8,
+   "high": 21,
+   "severe": 5
+  },
+  "source_types": {
+   "Media": 21,
+   "Academia": 17
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 10
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 6
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 5
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 3
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 3
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   },
+   {
+    "method": "D31 Attribution of All Societal Ills",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 19,
+   "Misrepresentation of RSS": 13,
+   "Fear-Mongering (\"hindutva\")": 10,
+   "Blaming RSS for Societal Problems": 5,
+   "Dehumanization or Hate Speech": 4,
+   "Justification of Harm/Discrimination": 1
+  },
+  "themes": {
+   "unclustered": 32,
+   "anti-muslim-minorities": 2,
+   "nazi-fascist-comparison": 2,
+   "diaspora-abroad": 2,
+   "golwalkar-savarkar": 1,
+   "hindu-supremacy": 1,
+   "victimhood-narrative": 1,
+   "extremist-label": 1,
+   "vigilantes-militias": 1,
+   "hindu-rashtra": 1,
+   "majoritarianism-ethnic-democracy": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00013",
+    "name": "Golwalkar admired Nazi policies on Jews",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00004",
+    "name": "Hindutva = Hindu supremacy",
+    "n": 1,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00223",
+    "name": "HAF funded by Hindu supremacists",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00078",
+    "name": "'Hinduphobia' as false victimhood",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00010",
+    "name": "RSS is an extremist paramilitary organisation",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00018",
+    "name": "RSS wants India to be a Hindu nation",
+    "n": 1,
+    "avg_score": 8.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Hindu Supremacy and the Multiracial U.S. Far Right",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 15,
+    "doc_score": 10.0
+   },
+   {
+    "title": "RSS Chief “Speaks” Peace, Followers Pick Hate and War",
+    "url": "https://frontline.thehindu.com/politics/rss-chief-mohan-bhagwat-harmony-duplicity-gandhi-savarkar-golwalkar-ram-temple-sanatana-dharma-vishwaguru-bharat/article69017916.ece",
+    "source_type": "Media",
+    "claims": 12,
+    "doc_score": 10.0
+   },
+   {
+    "title": "South Asian Communities in Canada Write To Trudeau",
+    "url": "https://m.thewire.in/article/world/list-rss-affiliates-as-hate-groups-south-asian-communities-in-canada-write-to-trudeau",
+    "source_type": "Media",
+    "claims": 9,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Articulating Lynching in India",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 2,
+    "doc_score": 6.25
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 15,
+   "documents": 3,
+   "clusters": 5,
+   "unclustered_claims": 9,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.27,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 38,
+    "prev": 15,
+    "diff": 23,
+    "pct": 153.3
+   },
+   "documents": {
+    "cur": 4,
+    "prev": 3,
+    "diff": 1,
+    "pct": 33.3
+   },
+   "clusters": {
+    "cur": 6,
+    "prev": 5,
+    "diff": 1,
+    "pct": 20.0
+   },
+   "unclustered_claims": {
+    "cur": 32,
+    "prev": 9,
+    "diff": 23,
+    "pct": 255.6
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.0,
+   "prev": 5.27,
+   "diff": 0.73,
+   "pct": 13.9
+  },
+  "severity": {
+   "high": {
+    "cur": 21,
+    "prev": 4,
+    "diff": 17,
+    "pct": 425.0
+   },
+   "medium": {
+    "cur": 8,
+    "prev": 3,
+    "diff": 5,
+    "pct": 166.7
+   },
+   "severe": {
+    "cur": 5,
+    "prev": 2,
+    "diff": 3,
+    "pct": 150.0
+   },
+   "low": {
+    "cur": 4,
+    "prev": 6,
+    "diff": -2,
+    "pct": -33.3
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 21,
+    "prev": 15,
+    "diff": 6,
+    "pct": 40.0
+   },
+   "Academia": {
+    "cur": 17,
+    "prev": 0,
+    "diff": 17,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 19,
+    "prev": 5,
+    "diff": 14,
+    "pct": 280.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 13,
+    "prev": 3,
+    "diff": 10,
+    "pct": 333.3
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 10,
+    "prev": 6,
+    "diff": 4,
+    "pct": 66.7
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 5,
+    "prev": 1,
+    "diff": 4,
+    "pct": 400.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 4,
+    "prev": 2,
+    "diff": 2,
+    "pct": 100.0
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "Contextual Tone": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 32,
+    "prev": 9,
+    "diff": 23,
+    "pct": 255.6
+   },
+   "anti-muslim-minorities": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "diaspora-abroad": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "extremist-label": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "hindu-supremacy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "majoritarianism-ethnic-democracy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "victimhood-narrative": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "vigilantes-militias": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "political-attack": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "vigilantes-militias",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "majoritarianism-ethnic-democracy",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2023-12",
+   "claims": 2
+  },
+  {
+   "period": "2024-01",
+   "claims": 19
+  },
+  {
+   "period": "2024-02",
+   "claims": 2
+  },
+  {
+   "period": "2024-03",
+   "claims": 27
+  },
+  {
+   "period": "2024-04",
+   "claims": 13
+  },
+  {
+   "period": "2024-05",
+   "claims": 6
+  },
+  {
+   "period": "2024-06",
+   "claims": 40
+  },
+  {
+   "period": "2024-07",
+   "claims": 51
+  },
+  {
+   "period": "2024-08",
+   "claims": 24
+  },
+  {
+   "period": "2024-09",
+   "claims": 17
+  },
+  {
+   "period": "2024-10",
+   "claims": 15
+  },
+  {
+   "period": "2024-11",
+   "claims": 38
+  }
+ ],
+ "narrative": null
+}

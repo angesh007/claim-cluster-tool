@@ -1,0 +1,413 @@
+{
+ "type": "monthly",
+ "period": "2021-08",
+ "previous_period": "2021-07",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 2,
+   "clusters": 1,
+   "unclustered_claims": 3,
+   "red_flags": 1,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 5.5,
+   "max": 7
+  },
+  "severity": {
+   "low": 1,
+   "medium": 1,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 4
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "C6 Creation of a False Dichotomy",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Blaming RSS for Societal Problems": 1,
+   "Fear-Mongering (\"hindutva\")": 1,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 3,
+   "gujarat-2002": 1,
+   "modi": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00015",
+    "name": "Modi as 'Emperor of Hindu Hearts' after 2002",
+    "n": 1,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Could BAMCEF be the needed answer to RSS?",
+    "url": "https://indianexpress.com/article/opinion/columns/could-bamcef-be-the-needed-answer-to-rss-7464849/",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   },
+   {
+    "title": "How Narendra Modi Transformed From an RSS Pracharak ...",
+    "url": "https://thewire.in/politics/narendra-modi-rss-pracharak-politician",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 7.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 53,
+   "documents": 8,
+   "clusters": 12,
+   "unclustered_claims": 33,
+   "red_flags": 5,
+   "slurs": 2
+  },
+  "score": {
+   "avg": 5.51,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 53,
+    "diff": -49,
+    "pct": -92.5
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 8,
+    "diff": -6,
+    "pct": -75.0
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 12,
+    "diff": -11,
+    "pct": -91.7
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 33,
+    "diff": -30,
+    "pct": -90.9
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   }
+  },
+  "avg_score": {
+   "cur": 5.5,
+   "prev": 5.51,
+   "diff": -0.01,
+   "pct": -0.2
+  },
+  "severity": {
+   "high": {
+    "cur": 2,
+    "prev": 24,
+    "diff": -22,
+    "pct": -91.7
+   },
+   "low": {
+    "cur": 1,
+    "prev": 11,
+    "diff": -10,
+    "pct": -90.9
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 16,
+    "diff": -15,
+    "pct": -93.8
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 4,
+    "prev": 52,
+    "diff": -48,
+    "pct": -92.3
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 21,
+    "diff": -19,
+    "pct": -90.5
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 6,
+    "diff": -5,
+    "pct": -83.3
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 6,
+    "diff": -5,
+    "pct": -83.3
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 21,
+    "diff": -20,
+    "pct": -95.2
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 33,
+    "diff": -30,
+    "pct": -90.9
+   },
+   "gujarat-2002": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "modi": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   "communal-violence": {
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   },
+   "cow-protection": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "diaspora-abroad": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "electoral-polarisation": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "gandhi-assassination": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "hindu-supremacy": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "institutions-capture": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "vigilantes-militias": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   {
+    "theme": "vigilantes-militias",
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2020-09",
+   "claims": 9
+  },
+  {
+   "period": "2020-10",
+   "claims": 14
+  },
+  {
+   "period": "2020-11",
+   "claims": 3
+  },
+  {
+   "period": "2020-12",
+   "claims": 0
+  },
+  {
+   "period": "2021-01",
+   "claims": 1
+  },
+  {
+   "period": "2021-02",
+   "claims": 19
+  },
+  {
+   "period": "2021-03",
+   "claims": 0
+  },
+  {
+   "period": "2021-04",
+   "claims": 11
+  },
+  {
+   "period": "2021-05",
+   "claims": 0
+  },
+  {
+   "period": "2021-06",
+   "claims": 21
+  },
+  {
+   "period": "2021-07",
+   "claims": 53
+  },
+  {
+   "period": "2021-08",
+   "claims": 4
+  }
+ ],
+ "narrative": null
+}

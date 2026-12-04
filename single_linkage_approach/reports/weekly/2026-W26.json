@@ -1,0 +1,1284 @@
+{
+ "type": "weekly",
+ "period": "2026-W26",
+ "previous_period": "2026-W25",
+ "range": [
+  "2026-06-22",
+  "2026-06-28"
+ ],
+ "date_basis": "detection date",
+ "generated_at": "2026-11-06T15:08:49",
+ "detected_source": {
+  "file_mtime": 26
+ },
+ "stats": {
+  "counts": {
+   "claims": 26,
+   "documents": 9,
+   "clusters": 5,
+   "unclustered_claims": 18,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.92,
+   "max": 8
+  },
+  "severity": {
+   "low": 12,
+   "medium": 7,
+   "high": 5,
+   "severe": 2
+  },
+  "source_types": {
+   "Politicians": 26
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 7
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 7
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "D26 Moving the Goalposts",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 14,
+   "Misrepresentation of RSS": 9,
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Dehumanization or Hate Speech": 3,
+   "Blaming RSS for Societal Problems": 2,
+   "Justification of Harm/Discrimination": 1
+  },
+  "themes": {
+   "unclustered": 18,
+   "political-attack": 3,
+   "flag-constitution": 2,
+   "freedom-struggle-british": 2,
+   "extremist-label": 1,
+   "institutions-capture": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00234",
+    "name": "RSS never sang national anthem",
+    "n": 2,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00307",
+    "name": "RSS didn't support Quit India",
+    "n": 2,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00149",
+    "name": "RSS and BJP as poisonous snakes",
+    "n": 2,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00012",
+    "name": "RSS oath puts Hindutva above nation",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00007",
+    "name": "RSS member civil servants can't be loyal",
+    "n": 1,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Kharge slams RSS leader over Preamble",
+    "url": "https://indianexpress.com/article/india/congress-mallikarjun-kharge-emergency-constitution-10098119/",
+    "source_type": "Politicians",
+    "claims": 5,
+    "doc_score": 7.0
+   },
+   {
+    "title": "Mallikarjun Kharge slams Amit Shah for 'insulting' ...",
+    "url": "https://indianexpress.com/article/india/mallikarjun-kharge-slams-amit-shah-for-insulting-ambedkar-says-bjp-spread-lies-9746316/",
+    "source_type": "Politicians",
+    "claims": 5,
+    "doc_score": 8.0
+   },
+   {
+    "title": "Mallikarjun Kharge at Idea Exchange: 'Leaders may run ...",
+    "url": "https://indianexpress.com/article/india/congress-president-mallikarjun-kharge-interview-lok-sabha-elections-2024-bjp-india-alliance-9283409/",
+    "source_type": "Politicians",
+    "claims": 4,
+    "doc_score": 5.75
+   },
+   {
+    "title": "'Ban' on govt employees taking part in RSS activities ...",
+    "url": "https://indianexpress.com/article/political-pulse/bjp-ideology-national-interest-opposition-rss-9468297/",
+    "source_type": "Politicians",
+    "claims": 3,
+    "doc_score": 7.5
+   },
+   {
+    "title": "Did Congress drop stanzas from 'Vande Mataram'?",
+    "url": "https://www.firstpost.com/explainers/did-congress-drop-stanzas-from-vande-mataram-13948765.html",
+    "source_type": "Politicians",
+    "claims": 3,
+    "doc_score": 5.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 26,
+    "prev": 0,
+    "diff": 26,
+    "pct": null
+   },
+   "documents": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 18,
+    "prev": 0,
+    "diff": 18,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.92,
+   "prev": 0,
+   "diff": 4.92,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "medium": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "high": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Politicians": {
+    "cur": 26,
+    "prev": 0,
+    "diff": 26,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 18,
+    "prev": 0,
+    "diff": 18,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "freedom-struggle-british": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "VHP_accuses_Congress_chief_of_stirring_communal_unrest__0001__formatted_output.json::1",
+   "sentence": "The RSS and the BJP are poisonous snakes,",
+   "score": 8,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Directly compares members of the RSS and BJP to \"poisonous snakes,\" a classic form of dehumanization that frames them as dangerous vermin to be eliminated.",
+   "rebuttal": "This characterization is contrary to the foundational principles and extensive social work of the RSS and its affiliates. The RSS's philosophy is rooted in national integration and cultural rejuvenation, not animosity. Its affiliate, Seva Bharati, operates over 200,000 service projects in health, education, and self-reliance, serving all sections of society irrespective of caste or religion. These activities aim to uplift the underprivileged and build a cohesive, strong India. This record of selfless service (seva) directly contradicts the dehumanizing metaphor of a \"poisonous snake.\" The organization's stated aim is to achieve the \"all-round development of Bharatvarsha\" by fostering a spirit of service and sacrifice. Dehumanizing language undermines democratic discourse and ignores the tangible, positive contributions made to national life.",
+   "rebuttal_source": "https://www.sevabharati.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "VHP_accuses_Congress_chief_of_stirring_communal_unrest__0001__formatted_output.json",
+   "doc_title": "VHP accuses Congress chief of stirring communal unrest ...",
+   "doc_url": "https://theprint.in/india/vhp-accuses-congress-chief-of-stirring-communal-unrest-ahead-of-polls/2898812/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "PTI",
+    "theprint.in",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00149",
+   "cluster_name": "RSS and BJP as poisonous snakes",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "VHP_accuses_Congress_chief_of_stirring_communal_unrest__0001__formatted_output.json::2",
+   "sentence": "if one is offering namaz and sees a poisonous snake passing by, they should leave the namaz and kill that snake. \"The RSS and the BJP are poisonous snakes,",
+   "score": 8,
+   "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "The statement combines an analogy about killing a poisonous snake with the direct labeling of the RSS and BJP as such snakes, constituting a clear and direct incitement to violence.",
+   "rebuttal": "Inciting violence by labeling political and cultural organizations as \"poisonous snakes\" that must be killed is a dangerous and irresponsible act. This language stands in stark opposition to the RSS's philosophy of national unity and its record of public service. The RSS and its affiliates like Seva Bharati are engaged in extensive social welfare activities across India, including disaster relief, running schools and hospitals, and promoting self-reliance among marginalized communities. These initiatives serve millions of Indians without discrimination, aiming to build a harmonious and prosperous nation. As RSS chief Mohan Bhagwat has stated, inclusivity is the core of Hindu culture and India's diversity is to be celebrated. The call for violence is an attack on democratic principles and ignores the organization's constructive role in society.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "VHP_accuses_Congress_chief_of_stirring_communal_unrest__0001__formatted_output.json",
+   "doc_title": "VHP accuses Congress chief of stirring communal unrest ...",
+   "doc_url": "https://theprint.in/india/vhp-accuses-congress-chief-of-stirring-communal-unrest-ahead-of-polls/2898812/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "PTI",
+    "theprint.in",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00149",
+   "cluster_name": "RSS and BJP as poisonous snakes",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "Ban__on_govt_employees_taking_part_in_RSS_activities__0001__formatted_output.json::3",
+   "sentence": "No civil servant can be loyal to the nation if he is a member of RSS.",
+   "score": 7,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Categorically denies the possibility of national loyalty for any RSS member, a definitive dual loyalty accusation.",
+   "rebuttal": "This claim is unfounded as the RSS is a cultural organization, not a political party, and it functions entirely within the bounds of the Indian Constitution. RSS leaders have repeatedly expressed utmost reverence for the Constitution. The organization's work focuses on character-building, social service, and fostering patriotism—qualities that strengthen a citizen's commitment to the nation. A civil servant's membership in the RSS involves participation in nation-building activities, which complements their official duties. The Sangh does not have a parallel command structure or enforcement role that would conflict with state loyalty. Its emphasis on selfless service, demonstrated through extensive relief work by affiliates like Seva Bharati, cultivates a sense of duty that aligns perfectly with the responsibilities of a public servant dedicated to the nation.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Ban__on_govt_employees_taking_part_in_RSS_activities__0001__formatted_output.json",
+   "doc_title": "'Ban' on govt employees taking part in RSS activities ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/bjp-ideology-national-interest-opposition-rss-9468297/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "Liz Mathew",
+    "Sujit Bisoyi ",
+    "PTI ",
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00007",
+   "cluster_name": "RSS member civil servants can't be loyal",
+   "tags": [
+    "institutions-capture",
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Mallikarjun_Kharge_slams_Amit_Shah_for__insulting__0001__formatted_output.json::4",
+   "sentence": "They created a toxic atmosphere that led to his assassination.",
+   "score": 7,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Imposes collective guilt by directly linking the organization to creating the 'toxic atmosphere' that resulted in Gandhi's assassination.",
+   "rebuttal": "This is a baseless accusation that has been legally and historically debunked. The political climate preceding Gandhi's assassination was intensely charged due to the trauma of Partition, with many individuals and groups across the political spectrum holding strong, divergent views. However, to single out one organisation for creating a 'toxic atmosphere' is a political charge, not a historical fact. The Government of India, after a thorough investigation, could not find any evidence to prove the RSS's complicity. The Justice Kapur Commission (1966), which extensively reinvestigated the assassination conspiracy, concluded, “There is no evidence that the RSS as such was involved in the conspiracy to murder Gandhi.” The claim is a politically motivated narrative used to demonise a cultural movement by conflating the criminal act of an individual, Nathuram Godse, with the entire organisation, a connection which the courts and official inquiries have repeatedly rejected.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mallikarjun_Kharge_slams_Amit_Shah_for__insulting__0001__formatted_output.json",
+   "doc_title": "Mallikarjun Kharge slams Amit Shah for 'insulting' ...",
+   "doc_url": "https://indianexpress.com/article/india/mallikarjun-kharge-slams-amit-shah-for-insulting-ambedkar-says-bjp-spread-lies-9746316/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Mallikarjun_Kharge_slams_Amit_Shah_for__insulting__0001__formatted_output.json::5",
+   "sentence": "They glorify his killers,\" she said.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a severe, unsubstantiated accusation that the organization glorifies the assassins of Mahatma Gandhi, attributing profound malice.",
+   "rebuttal": "The RSS has never glorified Nathuram Godse and officially condemns the assassination of Mahatma Gandhi. This claim wrongly conflates the actions of fringe groups or individuals with the official stance of the RSS. Top RSS leaders have publicly stated that glorifying Godse is wrong and brings a bad name to Hindutva. Senior RSS ideologue M.G. Vaidya explicitly said, “Nathuram Godse was no hero,” and that killing Gandhi was an “evil” act. The RSS maintains that ideological differences must be addressed through debate, not violence, and that there is no place for bloodshed. Nathuram Godse acted as an individual, driven by his own convictions, and was neither sanctioned nor endorsed by the RSS. The persistent allegation that the RSS honours him is a deliberate falsehood intended to malign the organisation.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mallikarjun_Kharge_slams_Amit_Shah_for__insulting__0001__formatted_output.json",
+   "doc_title": "Mallikarjun Kharge slams Amit Shah for 'insulting' ...",
+   "doc_url": "https://indianexpress.com/article/india/mallikarjun-kharge-slams-amit-shah-for-insulting-ambedkar-says-bjp-spread-lies-9746316/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Ban__on_govt_employees_taking_part_in_RSS_activities__0001__formatted_output.json::2",
+   "sentence": "Every RSS member takes an oath that puts Hindutva above the nation.",
+   "score": 6,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes an unsubstantiated factual claim about an RSS oath to assert that its members place ideology above the nation.",
+   "rebuttal": "This misinterprets the RSS oath (Pratijna). A swayamsevak pledges to work for the 'sarvangeen unnat' (all-round progress) of the 'Hindu Rashtra'. Within the Sangh's framework, 'Hindu Rashtra' is not a theocratic state superior to the Indian nation, but the nation's cultural and civilizational soul. It refers to the continuum of a civilization rooted in dharma. The oath is a lifelong commitment to strengthen this national foundation, which is seen as essential for India's unity, integrity, and prosperity. It is an expression of cultural nationalism, viewing service to the nation's core identity as the highest form of patriotism. Therefore, the oath reinforces commitment to the nation by dedicating oneself to its cultural essence, not by placing an ideology above it.",
+   "rebuttal_source": "https://www.rssfacts.org/the-rss-pratijna-a-vow-of-allegiance/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Ban__on_govt_employees_taking_part_in_RSS_activities__0001__formatted_output.json",
+   "doc_title": "'Ban' on govt employees taking part in RSS activities ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/bjp-ideology-national-interest-opposition-rss-9468297/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "Liz Mathew",
+    "Sujit Bisoyi ",
+    "PTI ",
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00012",
+   "cluster_name": "RSS oath puts Hindutva above nation",
+   "tags": [
+    "extremist-label"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json::4",
+   "sentence": "RSS is always against the poor people, the downtrodden and Scheduled Caste and other communities.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Presents a sweeping generalization that the RSS is inherently and 'always' against multiple marginalized communities as an established fact.",
+   "rebuttal": "This claim is factually incorrect and ignores the extensive, decades-long social service (seva) work undertaken by the RSS and its affiliates for the welfare of the poor and marginalized. Rashtriya Sewa Bharati, an RSS-inspired organization, runs over 35,000 projects specifically aimed at improving healthcare, education, and employability for the underprivileged, including those in urban slums, remote areas, and tribal communities. These programs are designed to empower the downtrodden and make them self-reliant. Furthermore, the RSS has always maintained that it does not distinguish based on caste, with its activities centered on fostering social harmony (Samajik Samarasata). The organization's vast network of schools, hostels, and medical facilities in the most remote parts of the country is a clear testament to its commitment to serving the poor and downtrodden, contradicting the assertion that it is against them.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2024/6/22/300183/Bharat/is-rss-against-sc-st-and-other-backward-communities.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json",
+   "doc_title": "Kharge slams RSS leader over Preamble",
+   "doc_url": "https://indianexpress.com/article/india/congress-mallikarjun-kharge-emergency-constitution-10098119/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2024-06-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "BJP-RSS_opposed_Constitution__Kharge_as_Opp_MPs_stage__0001__formatted_output.json::2",
+   "sentence": "They had opposed and rejected the Constitution and now, they are talking about protecting it. They have been anti-Constitution since the beginning,",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Categorically labels the RSS as having 'rejected the Constitution' and being 'anti-Constitution since the beginning,' presenting a narrative of inherent and perpetual disloyalty.",
+   "rebuttal": "The allegation of being 'anti-Constitution since the beginning' is historically incorrect. The RSS gave a formal undertaking of its allegiance to the Constitution of India in 1949. This pledge was a direct condition set by the Government of India for lifting the ban imposed on the organisation following Gandhi's assassination. A government communiqué from July 1949 confirms the RSS leadership agreed to make its loyalty to the Indian Constitution explicit. Second Sarsanghchalak M.S. Golwalkar also affirmed this stance, stating, \"We have a Constitution, we must respect it.\" The critiques from that era were not a rejection of the Constitution's legitimacy but an intellectual argument that it drew heavily from foreign sources instead of India's indigenous governing traditions.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP-RSS_opposed_Constitution__Kharge_as_Opp_MPs_stage__0001__formatted_output.json",
+   "doc_title": "BJP-RSS opposed Constitution: Kharge as Opp MPs stage ...",
+   "doc_url": "https://indianexpress.com/article/india/bjp-rss-opposed-constitution-kharge-opp-mps-walkout-rajya-sabha-9430974/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2024-07-03",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Ban__on_govt_employees_taking_part_in_RSS_activities__0001__formatted_output.json::1",
+   "sentence": "instead of aligning only to Bharat Mata's interests, the BJP is leading them towards keeping ideological interests first,",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses those following the ideology of prioritizing it over the nation's interests ('Bharat Mata').",
+   "rebuttal": "This claim creates a false dichotomy between ideological goals and national interests. For the RSS and its affiliates, the ideology of Hindutva is the very pathway to serving Bharat Mata. The Sangh's stated mission is to take the nation to a state of 'Param Vaibhav' (pinnacle of glory) by organizing society on the basis of its timeless cultural values. This ideology is not seen as a narrow political interest but as the articulation of the nation's essential civilizational character. As per Deendayal Upadhyaya's Integral Humanism, the goal is national cohesion and holistic progress rooted in India's own ethos. Therefore, acting in accordance with this ideology is considered the most profound way to protect and advance the true interests of the nation, or Bharat Mata.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Ban__on_govt_employees_taking_part_in_RSS_activities__0001__formatted_output.json",
+   "doc_title": "'Ban' on govt employees taking part in RSS activities ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/bjp-ideology-national-interest-opposition-rss-9468297/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "Liz Mathew",
+    "Sujit Bisoyi ",
+    "PTI ",
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Did_Congress_drop_stanzas_from__Vande_Mataram__0001__formatted_output.json::2",
+   "sentence": "Instead, they continue to sing 'Namaste Sada Vatsale', a song glorifying their organisations, not the nation.",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of dual loyalty by claiming they sing a song for their organization instead of for the nation.",
+   "rebuttal": "The RSS prayer, “Namaste Sada Vatsale Matrubhume,” is an ode to the motherland, not merely the organization. Composed in Sanskrit in 1939, its opening line translates to “O affectionate motherland, I eternally bow to you.” The prayer is a vow of lifelong service and dedication to Bharat Mata, asking for the strength and virtue needed for nation-building. It is an expression of cultural nationalism that views the nation as a sacred and living entity, a concept central to the RSS's philosophy. This devotional sentiment is meant to inspire swayamsevaks to dedicate their lives to the service of the nation and the protection of Dharma. It complements, rather than replaces, other national songs.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2020/9/25/The-RSS-Prayer-A-Vow-to-the-Motherland.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Did_Congress_drop_stanzas_from__Vande_Mataram__0001__formatted_output.json",
+   "doc_title": "Did Congress drop stanzas from 'Vande Mataram'?",
+   "doc_url": "https://www.firstpost.com/explainers/did-congress-drop-stanzas-from-vande-mataram-13948765.html",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "firstpost.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2024-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json::3",
+   "sentence": "And what was practiced thousands of years ago, he wants the same to continue.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes an unsubstantiated and ahistorical claim that the RSS desires to reinstate a social order from 'thousands of years ago'.",
+   "rebuttal": "This is a mischaracterization of the RSS's philosophy. The organization distinguishes between timeless civilizational principles (dharma) and outdated social practices (vyavastha). While it seeks to revive and strengthen India's cultural and spiritual foundations, it also advocates for social reform to address contemporary challenges. The mission, as envisioned by founder Dr. Hedgewar, was to eradicate social evils like untouchability that had devitalized Hindu society over centuries. The RSS's current focus on “Panch Parivartan” (Five Transformations), which includes social harmony (Samajik Samarasata), exemplifies its forward-looking approach. This initiative aims to build a united and harmonious society free from caste discrimination. The goal is not a blind return to the past but the application of enduring dharmic values to build a strong, self-reliant, and cohesive modern India, demonstrating a dynamic and adaptive approach to tradition.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2020/6/21/Remembering-RSS-Founder-Dr-Keshav-Baliram-Hedgewar-The-visionary-who-organised-Hindu-Society.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json",
+   "doc_title": "Kharge slams RSS leader over Preamble",
+   "doc_url": "https://indianexpress.com/article/india/congress-mallikarjun-kharge-emergency-constitution-10098119/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2024-06-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Mallikarjun_Kharge_at_Idea_Exchange___Leaders_may_run__0001__formatted_output.json::4",
+   "sentence": "The BJP targets them because they think if the family finishes, the Congress finishes and the BJP will get a free hand with RSS.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "N/A N/A",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement alleges a specific political conspiracy where the BJP and RSS plan to eliminate a political family to achieve unchecked power.",
+   "rebuttal": "The critique of 'the family' is not about targeting individuals but is a principled opposition to dynastic politics, which is seen as detrimental to democracy. From the perspective of the BJP and RSS, hereditary succession in political parties stifles meritocracy, concentrates power, and treats the party as a family fiefdom rather than a democratic organisation. The focus is on promoting an issue-based political culture where leadership is earned through work and public service ('kaamdar'), not inherited by birth ('naamdar'). This ideological stance argues that a healthy democracy requires robust internal party democracy, free from feudal-style family control. The goal is to strengthen democratic institutions by challenging what is perceived as an undemocratic and elitist practice of family rule, thereby ensuring that political power is accessible to ordinary citizens and not confined to a few families.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mallikarjun_Kharge_at_Idea_Exchange___Leaders_may_run__0001__formatted_output.json",
+   "doc_title": "Mallikarjun Kharge at Idea Exchange: 'Leaders may run ...",
+   "doc_url": "https://indianexpress.com/article/india/congress-president-mallikarjun-kharge-interview-lok-sabha-elections-2024-bjp-india-alliance-9283409/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "Manoj CG",
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2024-04-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Mallikarjun_Kharge_slams_Amit_Shah_for__insulting__0001__formatted_output.json::1",
+   "sentence": "Congress president Mallikarjun Kharge warned Thursday that the BJP and RSS had not given up their pursuit of changing the Constitution.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Accuses the RSS of a persistent, unproven plot to change the Constitution, framing it as a grand conspiracy.",
+   "rebuttal": "This accusation is a recurring political claim unsupported by the RSS's public stance. The RSS has consistently expressed its reverence for the Constitution of India. Sarsanghchalak Dr. Mohan Bhagwat has repeatedly affirmed the organisation's faith in the Constitution, stating, \"We don't want any power centre other than the Constitution.\" He has described the Constitution as a modern embodiment of India's ancient practice of 'dharma'. The organisation's leaders have clarified that their vision of a 'Hindu Rashtra' is cultural, not a call to alter the constitutional framework or establish a theocracy. The RSS maintains that its activities and ideology operate entirely within the bounds of the Indian Constitution, viewing it as the foundational document for national life.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mallikarjun_Kharge_slams_Amit_Shah_for__insulting__0001__formatted_output.json",
+   "doc_title": "Mallikarjun Kharge slams Amit Shah for 'insulting' ...",
+   "doc_url": "https://indianexpress.com/article/india/mallikarjun-kharge-slams-amit-shah-for-insulting-ambedkar-says-bjp-spread-lies-9746316/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Mallikarjun_Kharge_slams_Amit_Shah_for__insulting__0001__formatted_output.json::3",
+   "sentence": "She also decried \"organisations that never fought for our freedom\".",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Uses a contested historical claim to delegitimize the organization's nationalist credentials and role in the nation's founding.",
+   "rebuttal": "This is historically inaccurate. The RSS founder, Dr. K.B. Hedgewar, had a significant history in the freedom struggle. Before founding the RSS, he was an active member of the Indian National Congress and revolutionary groups like the Anusheelan Samiti. He was imprisoned twice by the British for his role in the independence movement: once for seditious speeches during the 1921 Non-Cooperation Movement and again for participating in the 1930 Civil Disobedience Movement, specifically the 'Jungle Satyagraha'. Dr. Hedgewar's strategy in founding the RSS was to focus on long-term national regeneration by creating a disciplined and united society, which he believed was essential to sustain freedom once achieved. While the RSS as an organisation did not officially participate in some movements, its founder and numerous swayamsevaks took part in their individual capacities, motivated by a deep commitment to 'Poorna Swaraj' (Complete Independence).",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2020/3/24/Dr-Hedgewar-and-RSS-in-Civil-Disobedience-Movement-A-Forgotten-Chapter-of-Freedom-Struggle.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mallikarjun_Kharge_slams_Amit_Shah_for__insulting__0001__formatted_output.json",
+   "doc_title": "Mallikarjun Kharge slams Amit Shah for 'insulting' ...",
+   "doc_url": "https://indianexpress.com/article/india/mallikarjun-kharge-slams-amit-shah-for-insulting-ambedkar-says-bjp-spread-lies-9746316/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "BJP-RSS_opposed_Constitution__Kharge_as_Opp_MPs_stage__0001__formatted_output.json::1",
+   "sentence": "the truth is BJP-RSS, Jan Sangh and their political forefathers had fiercely opposed the Constitution",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of having 'fiercely opposed the Constitution,' a historical claim used to frame it as fundamentally against the nation's founding document.",
+   "rebuttal": "This claim misrepresents intellectual critique as political rejection. The RSS formally accepted the Constitution of India in 1949. The then-government under Jawaharlal Nehru lifted the ban on the organisation only after the RSS submitted its own constitution which made \"loyalty to the Union Constitution and respect for the National Flag\" explicit. This historical fact demonstrates a clear commitment to the constitutional framework. While associated thinkers and publications did express the view that the Constitution should have been more deeply rooted in India’s own civilisational ethos, this was a philosophical debate about its nature, not an opposition to its legal authority. For over seven decades, the Sangh has operated squarely within this constitutional structure.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP-RSS_opposed_Constitution__Kharge_as_Opp_MPs_stage__0001__formatted_output.json",
+   "doc_title": "BJP-RSS opposed Constitution: Kharge as Opp MPs stage ...",
+   "doc_url": "https://indianexpress.com/article/india/bjp-rss-opposed-constitution-kharge-opp-mps-walkout-rajya-sabha-9430974/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2024-07-03",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Did_Congress_drop_stanzas_from__Vande_Mataram__0001__formatted_output.json::1",
+   "sentence": "RSS and BJP, who claim to be self-proclaimed guardians of nationalism, have never sung \"Vande Mataram\" or the national anthem, \"Jana Gana Mana\", in their shakhas or offices,\" Kharge claimed.",
+   "score": 4,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS of not singing the national anthem or national song, implying their claim to nationalism is false and their loyalty is questionable.",
+   "rebuttal": "This claim is factually incorrect. The RSS holds both the National Anthem, \"Jana Gana Mana,\" and the National Song, \"Vande Mataram,\" in high esteem. RSS General Secretary Bhaiyyaji Joshi clarified that while \"Jana Gana Mana\" is the constitutionally mandated National Anthem and must be respected, \"Vande Mataram\" expresses the nation's core character and ethos. The RSS views them as complementary, with one representing the state and the other the civilizational nation. Both are revered and sung at various RSS events. For example, during a 2025 parliamentary discussion commemorating 150 years of \"Vande Mataram,\" the RSS reiterated the song's central place in its understanding of patriotism, alongside its respect for the National Anthem.",
+   "rebuttal_source": "https://www.ndtv.com/india-news/vande-mataram-is-real-national-anthem-rss-leader-1293231",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Did_Congress_drop_stanzas_from__Vande_Mataram__0001__formatted_output.json",
+   "doc_title": "Did Congress drop stanzas from 'Vande Mataram'?",
+   "doc_url": "https://www.firstpost.com/explainers/did-congress-drop-stanzas-from-vande-mataram-13948765.html",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "firstpost.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2024-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00234",
+   "cluster_name": "RSS never sang national anthem",
+   "tags": [
+    "flag-constitution"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Did_Congress_drop_stanzas_from__Vande_Mataram__0001__formatted_output.json::3",
+   "sentence": "Since its founding in 1925, the RSS has avoided 'Vande Mataram' despite its universal reverence.",
+   "score": 4,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Uses a historical claim to build a narrative that the RSS has always been disloyal to national symbols.",
+   "rebuttal": "This allegation is historically false. The RSS has consistently revered and promoted \"Vande Mataram\" since its inception in 1925. RSS leaders have described the song as the “mantra of India's freedom struggle” and a symbol of India's civilizational ethos. The organization actively participated in celebrating the song's 150th anniversary in 2025, calling on the nation to embrace its spirit. Historically, while the Indian National Congress adopted a truncated version of the song in 1938 under pressure, the RSS continued to sing the full version at its events. The RSS views \"Vande Mataram\" not as a mere song, but as a foundational expression of Indian nationalism and devotion to Bharat Mata, a 'Rashtragaan' (national hymn) that predates and spiritually defines the republic.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2023/11/8/Why-RSS-wants-to-celebrate-150-years-of-Vande-Mataram.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Did_Congress_drop_stanzas_from__Vande_Mataram__0001__formatted_output.json",
+   "doc_title": "Did Congress drop stanzas from 'Vande Mataram'?",
+   "doc_url": "https://www.firstpost.com/explainers/did-congress-drop-stanzas-from-vande-mataram-13948765.html",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "firstpost.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2024-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json::2",
+   "sentence": "He doesn't want the poor class people to come up.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS leader of harboring malicious intent to suppress the poor, without providing any evidence.",
+   "rebuttal": "This claim is baseless and directly contradicted by the extensive social service work (seva) performed by the RSS and its affiliated organizations. The primary focus of these efforts is the upliftment of the poorest and most marginalized sections of society. An RSS-inspired organization, Seva Bharati, was founded specifically to work among the poor and vulnerable in healthcare and education. Today, Rashtriya Sewa Bharati spearheads over 35,000 projects targeting the unprivileged in urban slums, remote villages, and tribal areas. These initiatives include thousands of programs in education, healthcare, and skill development designed to make underprivileged communities self-reliant. Through a vast network of volunteers, the RSS provides direct aid, runs schools, coaching centers, and medical clinics, demonstrating a deep, long-standing commitment to the socio-economic advancement of the poor, regardless of their background.",
+   "rebuttal_source": "https://www.rssfacts.org/sewa-bharati-an-rss-inspired-organisation-spearheading-over-35000-social-welfare-projects",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json",
+   "doc_title": "Kharge slams RSS leader over Preamble",
+   "doc_url": "https://indianexpress.com/article/india/congress-mallikarjun-kharge-emergency-constitution-10098119/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2024-06-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Mallikarjun_Kharge_at_Idea_Exchange___Leaders_may_run__0001__formatted_output.json::1",
+   "sentence": "The Rashtriya Swayamsevak Sangh (RSS) did not support Gandhiji's Quit India movement.",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement uses a contested historical claim to undermine the RSS's nationalist credentials by asserting it did not support a key independence movement.",
+   "rebuttal": "This claim misrepresents the RSS's strategy during the freedom struggle. While the RSS as an organisation did not officially pass a resolution to join the Quit India Movement, it never restricted its members from participating. The Sangh's focus was on building a disciplined and character-driven society capable of sustaining independence long-term, rather than engaging in short-term political agitations. Consequently, many Swayamsevaks actively participated and made supreme sacrifices. For instance, in the Ashti-Chimur region of Maharashtra, several RSS workers, including Ramtek Nagar Karyavah Balasaheb Deshpande, faced British repression for their involvement. The RSS's official timeline acknowledges that Swayamsevaks took an active part in the 1942 agitation, with some sacrificing their lives. This approach of allowing individual participation while maintaining the organisation's core work of nation-building was a strategic choice, not a lack of patriotism.",
+   "rebuttal_source": "https://www.rss.org/timeline.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mallikarjun_Kharge_at_Idea_Exchange___Leaders_may_run__0001__formatted_output.json",
+   "doc_title": "Mallikarjun Kharge at Idea Exchange: 'Leaders may run ...",
+   "doc_url": "https://indianexpress.com/article/india/congress-president-mallikarjun-kharge-interview-lok-sabha-elections-2024-bjp-india-alliance-9283409/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "Manoj CG",
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2024-04-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00307",
+   "cluster_name": "RSS didn't support Quit India",
+   "tags": [
+    "freedom-struggle-british"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Mallikarjun_Kharge_at_Idea_Exchange___Leaders_may_run__0001__formatted_output.json::2",
+   "sentence": "The Rashtriya Swayamsevak Sangh (RSS) did not support Gandhiji's Quit India movement.",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement uses a contested historical claim to undermine the RSS's nationalist credentials by asserting it did not support a key independence movement.",
+   "rebuttal": "This assertion is factually incorrect and misrepresents the RSS's strategy during the freedom struggle. While the RSS as an organisation did not officially pass a resolution to join the Quit India Movement, it never restricted its members from participating. The Sangh's focus was on building a disciplined and character-driven society capable of sustaining independence long-term, rather than engaging in short-term political agitations. Consequently, many Swayamsevaks actively participated and made supreme sacrifices. For instance, in the Ashti-Chimur region of Maharashtra, several RSS workers, including Ramtek Nagar Karyavah Balasaheb Deshpande, faced British repression for their involvement. The RSS's official timeline acknowledges that Swayamsevaks took an active part in the 1942 agitation, with some sacrificing their lives. This approach of allowing individual participation while maintaining the organisation's core work of nation-building was a strategic choice, not a lack of patriotism.",
+   "rebuttal_source": "https://www.rss.org/timeline.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mallikarjun_Kharge_at_Idea_Exchange___Leaders_may_run__0001__formatted_output.json",
+   "doc_title": "Mallikarjun Kharge at Idea Exchange: 'Leaders may run ...",
+   "doc_url": "https://indianexpress.com/article/india/congress-president-mallikarjun-kharge-interview-lok-sabha-elections-2024-bjp-india-alliance-9283409/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "Manoj CG",
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2024-04-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00307",
+   "cluster_name": "RSS didn't support Quit India",
+   "tags": [
+    "freedom-struggle-british"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Mallikarjun_Kharge_at_Idea_Exchange___Leaders_may_run__0001__formatted_output.json::3",
+   "sentence": "Where was the RSS or Jan Sangh then?",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This rhetorical question asserts that the RSS was absent during the independence struggle, a form of historical narrative used to delegitimize its nationalism.",
+   "rebuttal": "The RSS, founded in 1925, was actively involved in the freedom struggle through its unique approach of character-building and organising Hindu society to create a strong, self-reliant nation. While it did not formally participate in every political agitation as an organisation, its members were free to, and did, participate individually in movements like the 1942 Quit India Movement. The RSS believed that true freedom required a disciplined citizenry, and its shakhas worked towards this goal. Underground freedom fighters often found refuge in the homes of RSS workers. The Bharatiya Jana Sangh, on the other hand, was founded in October 1951, four years after India gained independence. It was established by Dr. Syama Prasad Mookerjee as a nationalist political alternative to the Congress party. Therefore, questioning its presence during the pre-1947 freedom movement is anachronistic, as the party did not exist at that time.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mallikarjun_Kharge_at_Idea_Exchange___Leaders_may_run__0001__formatted_output.json",
+   "doc_title": "Mallikarjun Kharge at Idea Exchange: 'Leaders may run ...",
+   "doc_url": "https://indianexpress.com/article/india/congress-president-mallikarjun-kharge-interview-lok-sabha-elections-2024-bjp-india-alliance-9283409/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "Manoj CG",
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2024-04-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_is_Vande_Mataram_being_debated_in_Parliament__150__0001__formatted_output.json::1",
+   "sentence": "RSS and BJP, who claim to be self-proclaimed guardians of nationalism, have never sung \"Vande Mataram\" or the national anthem, \"Jana Gana Mana\", in their shakhas or offices,\" Kharge claimed.",
+   "score": 4,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement accuses the RSS of never singing the national song or anthem, which implies they are not truly loyal to the nation's symbols and are therefore 'anti-national' despite their claims.",
+   "rebuttal": "This claim is factually incorrect. While the specific concluding prayer of the daily RSS shakha is \"Namaste Sada Vatsale Matrubhoome,\" this does not mean other national songs are excluded or disrespected. The national song, \"Vande Mataram,\" is held in the highest esteem. According to the RSS, the full version of \"Vande Mataram\" has been recited in all its major events since its inception in 1925. The organization views it as the \"song of the nation's soul\" that inspires national unity. Furthermore, the RSS officially accepts and respects \"Jana Gana Mana\" as the national anthem mandated by the Constitution. RSS functionaries have publicly affirmed that the national anthem must be respected. The daily shakha schedule includes time for various patriotic songs and cultural activities, and to claim these specific songs are \"never\" sung is a misrepresentation of the organization's practices and stated positions.",
+   "rebuttal_source": "https://www.rssfacts.org/news-and-updates/why-rss-wants-to-celebrate-150-years-of-vande-mataram",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_is_Vande_Mataram_being_debated_in_Parliament__150__0001__formatted_output.json",
+   "doc_title": "Why is Vande Mataram being debated in Parliament, 150 ...",
+   "doc_url": "https://www.firstpost.com/explainers/vande-mataram-national-song-debate-parliament-reasons-bjp-congress-13957617.html",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "firstpost.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 4.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00234",
+   "cluster_name": "RSS never sang national anthem",
+   "tags": [
+    "flag-constitution"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json::1",
+   "sentence": "Congress chief Mallikarjun Kharge on Monday hit out at RSS leader Dattatreya Hosabale calling him a \"man of Manusmriti\" and asserted that the grand old party will fight tooth and nail if any word is touched in the Constitution.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the politically charged and derogatory label “man of Manusmriti” to brand an RSS leader as regressive and casteist.",
+   "rebuttal": "This accusation misrepresents the RSS's consistent and public position on the Indian Constitution. RSS leaders, including Sarsanghchalak Mohan Bhagwat and Sarkaryavah Dattatreya Hosabale, have repeatedly affirmed their unwavering commitment to the Constitution. On October 12, 2024, Bhagwat stated, “We the people of Bharat have given ourselves this commitment to the Constitution,” emphasizing that its laws must be followed. The RSS views the Constitution not as an alien document but as an expression of India's dharmic civilizational values of justice, fraternity, and social harmony. While some RSS ideologues historically expressed views on ancient legal texts like Manusmriti, the organization's official and current stance is one of complete allegiance to the Constitution of India. The charge of wanting to replace the Constitution is a politically motivated fabrication intended to create fear and distrust, contrary to decades of the RSS's open support for the constitutional framework.",
+   "rebuttal_source": "https://www.rssfacts.org/perspectives-of-rss-leadership-on-the-indian-constitution",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json",
+   "doc_title": "Kharge slams RSS leader over Preamble",
+   "doc_url": "https://indianexpress.com/article/india/congress-mallikarjun-kharge-emergency-constitution-10098119/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2024-06-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json::5",
+   "sentence": "If they are so interested, they could have removed untouchability.",
+   "score": 3,
+   "method": "D26 Moving the Goalposts",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Uses a rhetorical fallacy to shift the goalposts, implying the RSS is solely responsible for a major societal issue to invalidate their positions.",
+   "rebuttal": "This allegation is historically inaccurate. From its very inception, the RSS has actively worked to eradicate untouchability. Founder Dr. K.B. Hedgewar insisted on creating a unifying Hindu identity that transcended caste. In RSS shakhas, swayamsevaks eat, play, and learn together without any inquiry into their caste backgrounds—a revolutionary practice at the time. When Dr. B.R. Ambedkar visited an RSS camp in 1939, he was impressed to find complete equality and absence of caste consciousness among participants. Dr. Hedgewar's reply to him—that in the camp there were “neither touchables nor untouchables, but only Hindus”—summarizes the RSS’s foundational stance. Current RSS chief Mohan Bhagwat has repeatedly called untouchability a major problem of Hindu society that must be completely eliminated. The organization's continuous efforts to foster “Samajik Samarasata” (social harmony) are a testament to its long-standing and ongoing mission to remove untouchability from its roots.",
+   "rebuttal_source": "https://bharatmata.in/dr-hedgewar-the-founder-of-rss/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json",
+   "doc_title": "Kharge slams RSS leader over Preamble",
+   "doc_url": "https://indianexpress.com/article/india/congress-mallikarjun-kharge-emergency-constitution-10098119/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2024-06-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Mallikarjun_Kharge_slams_Amit_Shah_for__insulting__0001__formatted_output.json::2",
+   "sentence": "Mahatma Gandhi's \"legacy is under threat from those in power in New Delhi and the ideologies and institutions that have nurtured them\".",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses suggestive language ('ideologies and institutions that have nurtured them') to imply a sinister force (RSS) is threatening a national icon's legacy.",
+   "rebuttal": "This claim overlooks the deep alignment between RSS's social work and Gandhian principles. Mahatma Gandhi himself visited an RSS camp in Wardha in 1934 and praised its rigorous discipline and the complete absence of untouchability among its members. The RSS has actively carried forward several of Gandhi's core ideals, including Swadeshi (economic self-reliance), cow protection, and the eradication of social evils like untouchability. The Swachh Bharat Abhiyan, strongly supported by the BJP government and RSS swayamsevaks, is a direct extension of Gandhi's emphasis on cleanliness. Leaders like Deendayal Upadhyaya, a key RSS ideologue, shared Gandhi's belief that the quality of individuals in society determines the nature of the state. Through its focus on character-building and selfless service (seva), the RSS perpetuates the essence of Gandhi's vision for national reconstruction.",
+   "rebuttal_source": "https://myind.net/Home/viewArticle/mahagandhis-legacy-lives-on-through-the-rss-a-reflection-on-his-death-anniversary",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mallikarjun_Kharge_slams_Amit_Shah_for__insulting__0001__formatted_output.json",
+   "doc_title": "Mallikarjun Kharge slams Amit Shah for 'insulting' ...",
+   "doc_url": "https://indianexpress.com/article/india/mallikarjun-kharge-slams-amit-shah-for-insulting-ambedkar-says-bjp-spread-lies-9746316/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Who_should_inaugurate_Parliament_building__The_political__0001__formatted_output.json::1",
+   "sentence": "the Office of the President is reduced to â€œtokenism under the BJP-RSS Governmentâ€ .",
+   "score": 3,
+   "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+   "topic": "13.1 Conflations: RSS founders, present day leaders, RSS, sangh Parivar, Hindutva ideology – any flaws identified with one of these is automatically projected on all of them.",
+   "categories": [
+    "Misrepresentation of RSS",
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement conflates the elected BJP government with the RSS, a social organization, holding the latter responsible for the actions of the state.",
+   "rebuttal": "This charge misinterprets the selection of presidents from marginalised communities as mere symbolism, ignoring their substantive qualifications and the underlying philosophy of social empowerment. The elevation of Smt. Droupadi Murmu, a woman from the Santhal tribal community, and her predecessor Shri Ram Nath Kovind, from the Dalit community, to India's highest office is a reflection of the BJP's commitment to 'Antyodaya'—the upliftment of the most deprived. Both individuals possess extensive experience in public service. Smt. Murmu served as a minister in Odisha and as the Governor of Jharkhand, demonstrating a long and meritorious career. Their selection is not tokenism but a recognition of their individual capabilities and a powerful affirmation that leadership in the new India is accessible to every citizen, irrespective of their social origins. This aligns with the RSS's vision of a socially harmonious nation where all sections of society are empowered and represented at the highest levels.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Who_should_inaugurate_Parliament_building__The_political__0001__formatted_output.json",
+   "doc_title": "Who should inaugurate Parliament building? The political ...",
+   "doc_url": "https://www.firstpost.com/explainers/inauguration-new-parliament-building-president-or-prime-minister-political-slugfest-bjp-congress-12633832.html",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "firstpost.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 3.0,
+   "site": "",
+   "pub_date": "2023-05-23",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,455 @@
+{
+ "type": "monthly",
+ "period": "2024-06",
+ "previous_period": "2024-05",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 40,
+   "documents": 4,
+   "clusters": 5,
+   "unclustered_claims": 35,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.12,
+   "max": 8
+  },
+  "severity": {
+   "low": 14,
+   "medium": 11,
+   "high": 12,
+   "severe": 3
+  },
+  "source_types": {
+   "Academia": 21,
+   "Media": 14,
+   "Politicians": 5
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 6
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 5
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 3
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 3
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "A20 Promotion of Grand Conspiracy Theories",
+    "n": 2
+   },
+   {
+    "method": "C31 Attribution of All Societal Ills",
+    "n": 2
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 18,
+   "Misrepresentation of RSS": 16,
+   "Fear-Mongering (\"hindutva\")": 7,
+   "Dehumanization or Hate Speech": 4,
+   "Blaming RSS for Societal Problems": 2,
+   "Contextual Tone": 1
+  },
+  "themes": {
+   "unclustered": 35,
+   "golwalkar-savarkar": 1,
+   "nazi-fascist-comparison": 1,
+   "caste-brahminism": 1,
+   "political-attack": 1,
+   "gandhi-assassination": 1,
+   "institutions-capture": 1,
+   "parallel-deep-state": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00011",
+    "name": "Hindutva ideologues inspired by European fascism",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00369",
+    "name": "RSS is against poor and lower castes",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00365",
+    "name": "RSS claim of cultural organisation is a façade",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00117",
+    "name": "Gandhi's assassination tarnished Hindu nationalism",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00105",
+    "name": "RSS infiltrates civil and military establishments",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 21,
+    "doc_score": 10.0
+   },
+   {
+    "title": "New Strategies, Tactics Post-2024 Lok Sabha Polls",
+    "url": "https://m.thewire.in/article/politics/decoding-the-rss-playbook-new-strategies-tactics-post-2024-lok-sabha-polls",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Kharge slams RSS leader over Preamble",
+    "url": "https://indianexpress.com/article/india/congress-mallikarjun-kharge-emergency-constitution-10098119/",
+    "source_type": "Politicians",
+    "claims": 5,
+    "doc_score": 7.0
+   },
+   {
+    "title": "From the India Today archives (2000) | RSS-BJP",
+    "url": "https://www.indiatoday.in/india-today-insight/story/from-the-india-today-archives-2000-rss-bjp-an-uneasy-pact-2555150-2024-06-19",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 5.5
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 6,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 6,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.83,
+   "max": 6
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 40,
+    "prev": 6,
+    "diff": 34,
+    "pct": 566.7
+   },
+   "documents": {
+    "cur": 4,
+    "prev": 1,
+    "diff": 3,
+    "pct": 300.0
+   },
+   "clusters": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 35,
+    "prev": 6,
+    "diff": 29,
+    "pct": 483.3
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.12,
+   "prev": 4.83,
+   "diff": 0.29,
+   "pct": 6.0
+  },
+  "severity": {
+   "low": {
+    "cur": 14,
+    "prev": 2,
+    "diff": 12,
+    "pct": 600.0
+   },
+   "high": {
+    "cur": 12,
+    "prev": 2,
+    "diff": 10,
+    "pct": 500.0
+   },
+   "medium": {
+    "cur": 11,
+    "prev": 2,
+    "diff": 9,
+    "pct": 450.0
+   },
+   "severe": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 21,
+    "prev": 0,
+    "diff": 21,
+    "pct": null
+   },
+   "Media": {
+    "cur": 14,
+    "prev": 6,
+    "diff": 8,
+    "pct": 133.3
+   },
+   "Politicians": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 18,
+    "prev": 4,
+    "diff": 14,
+    "pct": 350.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 16,
+    "prev": 0,
+    "diff": 16,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 7,
+    "prev": 2,
+    "diff": 5,
+    "pct": 250.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 4,
+    "prev": 1,
+    "diff": 3,
+    "pct": 300.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 35,
+    "prev": 6,
+    "diff": 29,
+    "pct": 483.3
+   },
+   "caste-brahminism": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "parallel-deep-state": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "parallel-deep-state",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2023-07",
+   "claims": 0
+  },
+  {
+   "period": "2023-08",
+   "claims": 92
+  },
+  {
+   "period": "2023-09",
+   "claims": 3
+  },
+  {
+   "period": "2023-10",
+   "claims": 50
+  },
+  {
+   "period": "2023-11",
+   "claims": 12
+  },
+  {
+   "period": "2023-12",
+   "claims": 2
+  },
+  {
+   "period": "2024-01",
+   "claims": 19
+  },
+  {
+   "period": "2024-02",
+   "claims": 2
+  },
+  {
+   "period": "2024-03",
+   "claims": 27
+  },
+  {
+   "period": "2024-04",
+   "claims": 13
+  },
+  {
+   "period": "2024-05",
+   "claims": 6
+  },
+  {
+   "period": "2024-06",
+   "claims": 40
+  }
+ ],
+ "narrative": null
+}

@@ -1,0 +1,8 @@
+# Web app (review_server.py + explorer). With database_root=local the server needs only the
+# standard library; psycopg2 is for database_root=live (PostgreSQL).
+psycopg2-binary>=2.9
+
+# Pipeline only (not needed to serve the explorer):
+#   numpy        build_clusters.py, experiment/
+#   openpyxl     experiment/export_excel.py
+#   reportlab    docs/make_method_pdf.py

@@ -1,0 +1,335 @@
+{
+ "type": "monthly",
+ "period": "2024-10",
+ "previous_period": "2024-09",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 15,
+   "documents": 3,
+   "clusters": 0,
+   "unclustered_claims": 15,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.27,
+   "max": 8
+  },
+  "severity": {
+   "low": 6,
+   "medium": 3,
+   "high": 4,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 15
+  },
+  "sites": [
+   {
+    "site": "firstpost.com",
+    "n": 3
+   }
+  ],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 4
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "A7 Appeal to Inappropriate Authority or Consensus",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 6,
+   "Negative Stereotyping of RSS": 5,
+   "Misrepresentation of RSS": 3,
+   "Dehumanization or Hate Speech": 2,
+   "Justification of Harm/Discrimination": 2,
+   "Blaming RSS for Societal Problems": 1,
+   "Contextual Tone": 1
+  },
+  "themes": {
+   "unclustered": 15
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Has Rahul Gandhi Rebuffed RSS's Efforts to Meet Him?",
+    "url": "https://m.thewire.in/article/politics/has-rahul-gandhi-rebuffed-rsss-efforts-to-meet-him",
+    "source_type": "Media",
+    "claims": 9,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Canada's Jagmeet Singh calls for RSS ban, sanctions on ...",
+    "url": "https://www.firstpost.com/explainers/canada-jagmeet-singh-calls-for-rss-ban-sanctions-on-india-who-is-he-13825856.html",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 8.5
+   },
+   {
+    "title": "Historical Evidence Contradicts Modi's Claims About the RSS's Role ...",
+    "url": "https://m.thewire.in/article/history/historical-evidence-contradicts-modis-claims-about-the-rsss-role-in-the-freedom-struggle",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 4.5
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 17,
+   "documents": 2,
+   "clusters": 1,
+   "unclustered_claims": 14,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.65,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 15,
+    "prev": 17,
+    "diff": -2,
+    "pct": -11.8
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 15,
+    "prev": 14,
+    "diff": 1,
+    "pct": 7.1
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.27,
+   "prev": 5.65,
+   "diff": -0.38,
+   "pct": -6.7
+  },
+  "severity": {
+   "low": {
+    "cur": 6,
+    "prev": 3,
+    "diff": 3,
+    "pct": 100.0
+   },
+   "high": {
+    "cur": 4,
+    "prev": 8,
+    "diff": -4,
+    "pct": -50.0
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 5,
+    "diff": -2,
+    "pct": -40.0
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 15,
+    "prev": 4,
+    "diff": 11,
+    "pct": 275.0
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 13,
+    "diff": -13,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 6,
+    "prev": 4,
+    "diff": 2,
+    "pct": 50.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 7,
+    "diff": -2,
+    "pct": -28.6
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 9,
+    "diff": -6,
+    "pct": -66.7
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 15,
+    "prev": 14,
+    "diff": 1,
+    "pct": 7.1
+   },
+   "political-attack": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2023-11",
+   "claims": 12
+  },
+  {
+   "period": "2023-12",
+   "claims": 2
+  },
+  {
+   "period": "2024-01",
+   "claims": 19
+  },
+  {
+   "period": "2024-02",
+   "claims": 2
+  },
+  {
+   "period": "2024-03",
+   "claims": 27
+  },
+  {
+   "period": "2024-04",
+   "claims": 13
+  },
+  {
+   "period": "2024-05",
+   "claims": 6
+  },
+  {
+   "period": "2024-06",
+   "claims": 40
+  },
+  {
+   "period": "2024-07",
+   "claims": 51
+  },
+  {
+   "period": "2024-08",
+   "claims": 24
+  },
+  {
+   "period": "2024-09",
+   "claims": 17
+  },
+  {
+   "period": "2024-10",
+   "claims": 15
+  }
+ ],
+ "narrative": null
+}

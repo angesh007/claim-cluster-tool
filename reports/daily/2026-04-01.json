@@ -1,0 +1,746 @@
+{
+ "type": "daily",
+ "period": "2026-04-01",
+ "previous_period": "2026-03-31",
+ "range": [
+  "2026-04-01",
+  "2026-04-01"
+ ],
+ "date_basis": "detection date",
+ "generated_at": "2026-11-25T14:28:46",
+ "detected_source": {
+  "file_mtime": 11
+ },
+ "stats": {
+  "counts": {
+   "claims": 11,
+   "documents": 2,
+   "clusters": 6,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.64,
+   "max": 6
+  },
+  "severity": {
+   "low": 5,
+   "medium": 4,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 11
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 2
+   },
+   {
+    "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+    "n": 1
+   },
+   {
+    "method": "C27 Refusal to Acknowledge Nuance, Evolution, or Internal Debate",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "K61 Declaring Complete Media Capture",
+    "n": 1
+   },
+   {
+    "method": "A29 Catastrophizing and Alarmism",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 4,
+   "Dehumanization or Hate Speech": 3,
+   "Misrepresentation of RSS": 2,
+   "Blaming RSS for Societal Problems": 2,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 5,
+   "extremist-label": 2,
+   "media-trolls": 2,
+   "cow-protection": 1,
+   "vigilantes-militias": 1,
+   "hindu-rashtra": 1,
+   "institutions-capture": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00002",
+    "name": "RSS is extremist / militant",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00244",
+    "name": "Jobless youths join Bajrang Dal",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00200",
+    "name": "Hindu nationalism unchanged in 100 years",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00089",
+    "name": "Hindu Rashtra with unequal Indians",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00122",
+    "name": "Big business, holograms and troll armies",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00263",
+    "name": "Media owners can't antagonise government",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+    "url": "",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 8.25
+   },
+   {
+    "title": "thewire.in-How Tamashas Like Wembley are Part of Modis Strategy for the Next Election",
+    "url": "",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 4.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.64,
+   "prev": 0,
+   "diff": 4.64,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "medium": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "media-trolls": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "cow-protection": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "vigilantes-militias": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "media-trolls",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "vigilantes-militias",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "hindu-rashtra",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "cow-protection",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::5",
+   "sentence": "the objective - a Hindu Rashtra where some Indians will be more equal than others - is the same.",
+   "score": 6,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement deliberately misrepresents the concept of 'Hindu Rashtra' as an inherently unequal state, distorting the ideology to present a sinister and discriminatory objective as fact.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00089",
+   "cluster_name": "Hindu Rashtra with unequal Indians",
+   "tags": [
+    "hindu-rashtra"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::9",
+   "sentence": "most of TV channels and newspapers belong to businessmen who cannot afford to antagonise the government to get licences - or to escape IT raids!",
+   "score": 6,
+   "method": "K61 Declaring Complete Media Capture",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "This statement asserts that the mainstream media has been effectively captured, not through argument, but through fear of government reprisal, presenting a conspiracy of institutional takeover as fact.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00263",
+   "cluster_name": "Media owners can't antagonise government",
+   "tags": [
+    "institutions-capture",
+    "media-trolls"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::2",
+   "sentence": "Jobless plebeians joined Bajrang Dal and other similar lumpen organisations and started to get a sense of identity by fighting for the cow.",
+   "score": 5,
+   "method": "C22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This statement pathologizes members of an RSS-affiliated group as 'jobless plebeians' and labels the organizations 'lumpen', attributing their motives to a psychological need for identity rather than genuine belief.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00244",
+   "cluster_name": "Jobless youths join Bajrang Dal",
+   "tags": [
+    "cow-protection",
+    "vigilantes-militias"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::4",
+   "sentence": "I do not think that Hindu nationalism has fundamentally changed over time, since its creation one hundred years ago.",
+   "score": 5,
+   "method": "C27 Refusal to Acknowledge Nuance, Evolution, or Internal Debate",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "The statement explicitly denies any possibility of evolution or change within Hindu nationalism over a century, presenting it as a monolithic, unchanging entity.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00200",
+   "cluster_name": "Hindu nationalism unchanged in 100 years",
+   "tags": [
+    "extremist-label"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::8",
+   "sentence": "holograms and armies of social media trolls are requested to saturate the public space",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "8.4 RSS is close to BJP’s IT cell which produces and shares disinformation.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This promotes a conspiracy theory of a centrally controlled 'army of trolls' being deployed to 'saturate the public space,' implying a secret plot to control information.",
+   "rebuttal": "The RSS focuses on 'vyakti nirman' (man-making) and long-term social transformation, distinct from the electoral tactics of political parties. While there is ideological alignment on civilizational issues, attributing the specific operational strategies of a political party's IT cell to the RSS conflates a cultural organization with a political machine.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00122",
+   "cluster_name": "Big business, holograms and troll armies",
+   "tags": [
+    "media-trolls"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::10",
+   "sentence": "This difference of degree may become a difference of nature, and India a security state, like Israel, only if external threats intensified.",
+   "score": 5,
+   "method": "A29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [],
+   "reasoning": "This statement uses alarmist language to suggest India is on a path to becoming a 'security state,' a catastrophic outcome, and uses a simplistic equivalency with Israel to evoke a specific negative image.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "thewire.in-How Tamashas Like Wembley are Part of Modis Strategy for the Next Election__formatted_output.json::1",
+   "sentence": "the Hindu chauvinist Rashtriya Swayamsevak Sangh (RSS)",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The author uses the unsubstantiated pejorative 'chauvinist' to describe the RSS, presenting an accusation of bigotry as an established fact.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-How Tamashas Like Wembley are Part of Modis Strategy for the Next Election__formatted_output.json",
+   "doc_title": "thewire.in-How Tamashas Like Wembley are Part of Modis Strategy for the Next Election",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Dilip Hiro",
+    "The Wire"
+   ],
+   "doc_score": 4.0,
+   "site": "",
+   "pub_date": "2015-11-21",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00002",
+   "cluster_name": "RSS is extremist / militant",
+   "tags": [
+    "extremist-label"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::1",
+   "sentence": "Modi 2.0 has gone about implementing the Rashtriya Swayamsevak Sangh's core articles of faith.",
+   "score": 4,
+   "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Misrepresentation of RSS",
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement directly conflates the actions of the elected Indian government with the RSS's ideology, presenting government policy as a mere implementation of the RSS agenda.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::3",
+   "sentence": "ethno-nationalists who claim that they embody the people, as well as its unity - and who do not tolerate dissent anyway.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "7.2 Swayamsevaks taught that obedience trumps autonomy, duties trump rights.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This makes a blanket accusation that 'ethno-nationalists' (a term applied to the Hindutva movement) inherently 'do not tolerate dissent,' attributing malicious intent without specific evidence.",
+   "rebuttal": "The training emphasizes 'Vṛddha Vyavasthā' (established protocols) and discipline, which are viewed not as blind obedience, but as the cultivation of self-restraint necessary for social service. In a Dharmic framework, duty (Dharma) towards the collective is the prerequisite for a sustainable society, prioritizing the health of the 'social organism' over hyper-individualism.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::6",
+   "sentence": "The terrorist attacks of the 2000s has exacerbated some latent form of Islamophobia, while was becoming pervasive in the rest of the world after 9/11.",
+   "score": 4,
+   "method": "C22 Pathologizing Members",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This statement pathologizes the Hindu response to terrorism as a 'latent form of Islamophobia,' treating a political reaction as a psychological defect or irrational hatred.",
+   "rebuttal": "The RSS ideology is rooted in 'Integral Humanism' and 'cultural nationalism,' which emphasize social harmony and 'mutual respect.' Charges of intolerance are projections of Western exclusionary histories onto a Dharmic framework that accepts pluralism ('Sarva Dharma Sambhava'). Furthermore, the organization actively promotes the role of women through parallel structures like the Rashtra Sevika Samiti.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::7",
+   "sentence": "Secondly, his populist style has fostered the plebeianisation process I've just mentioned.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'plebeianisation' is used as a pejorative to frame the movement's growing mass appeal in a derogatory, classist manner, substituting analysis with a loaded term.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

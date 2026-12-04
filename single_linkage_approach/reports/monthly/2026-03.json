@@ -1,0 +1,377 @@
+{
+ "type": "monthly",
+ "period": "2026-03",
+ "previous_period": "2026-02",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 19,
+   "documents": 3,
+   "clusters": 1,
+   "unclustered_claims": 18,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.63,
+   "max": 8
+  },
+  "severity": {
+   "low": 9,
+   "medium": 5,
+   "high": 4,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 19
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 5
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 3
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 8,
+   "Misrepresentation of RSS": 6,
+   "Negative Stereotyping of RSS": 6,
+   "Dehumanization or Hate Speech": 4,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 18,
+   "history-distortion": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00075",
+    "name": "Hindutva distorts history",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Cobbling together a Bharatiya Bhasha Parivar",
+    "url": "",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 10.0
+   },
+   {
+    "title": "RSS: Mapping the saffron network shaping India's politics - The Hindu",
+    "url": "https://www.thehindu.com/infographics/2026-03-12/saffron-empire/index.html",
+    "source_type": "Media",
+    "claims": 8,
+    "doc_score": 8.75
+   },
+   {
+    "title": "Kharge hits out at RSS after being 'thanked' for route march row",
+    "url": "https://www.thehindu.com/news/national/karnataka/kharge-hits-out-at-rss-after-being-thanked-for-route-march-row/article70769913.ece",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 3.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 11,
+   "documents": 2,
+   "clusters": 4,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 2
+  },
+  "score": {
+   "avg": 6.27,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 19,
+    "prev": 11,
+    "diff": 8,
+    "pct": 72.7
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 4,
+    "diff": -3,
+    "pct": -75.0
+   },
+   "unclustered_claims": {
+    "cur": 18,
+    "prev": 3,
+    "diff": 15,
+    "pct": 500.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 4.63,
+   "prev": 6.27,
+   "diff": -1.64,
+   "pct": -26.2
+  },
+  "severity": {
+   "low": {
+    "cur": 9,
+    "prev": 1,
+    "diff": 8,
+    "pct": 800.0
+   },
+   "medium": {
+    "cur": 5,
+    "prev": 2,
+    "diff": 3,
+    "pct": 150.0
+   },
+   "high": {
+    "cur": 4,
+    "prev": 6,
+    "diff": -2,
+    "pct": -33.3
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 19,
+    "prev": 11,
+    "diff": 8,
+    "pct": 72.7
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 8,
+    "prev": 1,
+    "diff": 7,
+    "pct": 700.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 6,
+    "prev": 9,
+    "diff": -3,
+    "pct": -33.3
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 4,
+    "prev": 5,
+    "diff": -1,
+    "pct": -20.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 18,
+    "prev": 3,
+    "diff": 15,
+    "pct": 500.0
+   },
+   "history-distortion": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "history-distortion",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2025-04",
+   "claims": 1
+  },
+  {
+   "period": "2025-05",
+   "claims": 0
+  },
+  {
+   "period": "2025-06",
+   "claims": 12
+  },
+  {
+   "period": "2025-07",
+   "claims": 0
+  },
+  {
+   "period": "2025-08",
+   "claims": 27
+  },
+  {
+   "period": "2025-09",
+   "claims": 49
+  },
+  {
+   "period": "2025-10",
+   "claims": 87
+  },
+  {
+   "period": "2025-11",
+   "claims": 15
+  },
+  {
+   "period": "2025-12",
+   "claims": 92
+  },
+  {
+   "period": "2026-01",
+   "claims": 2
+  },
+  {
+   "period": "2026-02",
+   "claims": 11
+  },
+  {
+   "period": "2026-03",
+   "claims": 19
+  }
+ ],
+ "narrative": {
+  "headline": "Narratives shifted from severe political attacks to more diffuse, lower-severity claims of misrepresentation and fear-mongering.",
+  "summary": "March 2026 saw a significant shift in critical narratives about the RSS. While the total volume of claims increased by 72.7% (from 11 to 19), the average severity score dropped by 26.2%. High and severe-rated claims decreased, while low and medium-severity claims rose by 800% and 150% respectively. All claims originated from media sources. Thematically, there was a complete pivot away from the previous month's focus on 'political-attack', which dropped from 8 claims to zero. Instead, narratives became highly fragmented, with unclustered claims increasing by 500% (from 3 to 18). The dominant harm categories were 'Fear-Mongering (\"hindutva\")', which grew by 700%, and 'Misrepresentation of RSS', which emerged with 6 new claims. Representative claims, primarily from a single author (GN Devy), accused 'Hindutva' ideology of seeking to 'purge' populations and distort history, while another outlet (The Hindu) linked an affiliate to hate speech and bomb attacks. The month was characterized by a broader, less focused, and less severe set of accusations compared to February.",
+  "key_movements": [
+   {
+    "label": "Volume Growth with Lower Severity",
+    "detail": "Total claims rose by 72.7% (from 11 to 19), while the average severity score fell by 26.2% as high-severity claims dropped by 33.3%."
+   },
+   {
+    "label": "Shift from Coordinated to Diffuse Narratives",
+    "detail": "The number of unclustered claims grew by 500% (from 3 to 18), while claims in thematic clusters fell from 4 to just 1, indicating a loss of narrative focus."
+   },
+   {
+    "label": "Thematic Pivot to Fear-Mongering",
+    "detail": "The 'political-attack' theme disappeared (from 8 claims to 0), while the 'Fear-Mongering (\"hindutva\")' harm category increased by 700% (from 1 to 8 claims)."
+   },
+   {
+    "label": "Emergence of Misrepresentation Claims",
+    "detail": "The 'Misrepresentation of RSS' harm category emerged as a significant new vector, accounting for 6 claims this month compared to zero previously."
+   }
+  ],
+  "rhetorical_patterns": "The month's rhetoric was characterized by fear amplification and the attribution of nefarious intent. The term 'Hindutva' was used as a framing device to invoke existential threats, with one author (GN Devy) linking it to a desire to 'purge the population' and 'cleanse' society. This aligns with the top rhetorical method, 'Rejection of Any Possibility of Good Intent' (n=5). Narratives escalated from ideological critique to accusations of tangible, violent harm, as when The Hindu Visual Storytelling Team connected an affiliate to 'hate speech, as well as bomb attacks'. The construction of history was a key battleground, with claims that the RSS must 'distort history' and 'invent evidence', a pattern reflected in the use of the 'Historical Falsification' method (n=3). The overall tone was declarative, using 'Ominous Innuendo' (n=2) and 'Catastrophizing and Alarmism' (n=1) to present interpretations of ideological goals as inevitable, harmful outcomes, such as depriving scholars of a 'modern scientific perspective'.",
+  "watch_next": [
+   "Monitor whether the high volume of unclustered claims begins to consolidate into new, coherent narrative clusters.",
+   "Track the 'history-distortion' theme to see if it gains volume and becomes a more established narrative line.",
+   "Observe if the average severity score rebounds, or if the trend toward lower-severity claims continues.",
+   "Note any changes in source composition, as all claims this month originated exclusively from media outlets."
+  ],
+  "input_hash": "d6fec149aa6b3b42",
+  "model": "gemini-2.5-pro",
+  "generated_at": "2026-11-02T14:53:20",
+  "usage": {
+   "calls": 1,
+   "prompt_tokens": 2562,
+   "output_tokens": 917,
+   "thinking_tokens": 1441
+  }
+ }
+}

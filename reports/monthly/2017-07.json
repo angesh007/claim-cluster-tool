@@ -1,0 +1,473 @@
+{
+ "type": "monthly",
+ "period": "2017-07",
+ "previous_period": "2017-06",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 65,
+   "documents": 4,
+   "clusters": 11,
+   "unclustered_claims": 20,
+   "red_flags": 8,
+   "slurs": 4
+  },
+  "score": {
+   "avg": 5.06,
+   "max": 8
+  },
+  "severity": {
+   "low": 18,
+   "medium": 25,
+   "high": 21,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 37,
+   "Academia": 28
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 15
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 11
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 9
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 5
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 4
+   },
+   {
+    "method": "A19 Rejection of Any Possibility of Good Intent",
+    "n": 3
+   },
+   {
+    "method": "A20 Promotion of Grand Conspiracy Theories",
+    "n": 2
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 35,
+   "Dehumanization or Hate Speech": 22,
+   "Misrepresentation of RSS": 15,
+   "Fear-Mongering (\"hindutva\")": 9,
+   "Justification of Harm/Discrimination": 3,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "vigilantes-militias": 29,
+   "unclustered": 20,
+   "anti-muslim-minorities": 13,
+   "cow-protection": 8,
+   "adityanath-up": 6,
+   "majoritarianism-ethnic-democracy": 6,
+   "gujarat-2002": 4,
+   "diaspora-abroad": 4,
+   "love-jihad": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00003",
+    "name": "Vigilantes' cultural policing of minorities",
+    "n": 9,
+    "avg_score": 5.11
+   },
+   {
+    "id": "C00014",
+    "name": "2002 Gujarat pogrom under BJP rule",
+    "n": 4,
+    "avg_score": 6.5
+   },
+   {
+    "id": "C00050",
+    "name": "RSS formed vigilante groups since 1980s",
+    "n": 4,
+    "avg_score": 5.75
+   },
+   {
+    "id": "C00054",
+    "name": "Bajrang Dal as best-known militia",
+    "n": 4,
+    "avg_score": 4.25
+   },
+   {
+    "id": "C00044",
+    "name": "Cow protection militias (Gau Raksha Dal)",
+    "n": 4,
+    "avg_score": 5.25
+   },
+   {
+    "id": "C00043",
+    "name": "States outsourced beef ban to militias",
+    "n": 4,
+    "avg_score": 5.25
+   },
+   {
+    "id": "C00032",
+    "name": "Adityanath founded Hindu Yuva Vahini militia",
+    "n": 4,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00051",
+    "name": "Hindu diaspora tolerates anti-Muslim rhetoric",
+    "n": 4,
+    "avg_score": 5.75
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "India's_Democracy_at_70_Towar",
+    "url": "",
+    "source_type": "Media",
+    "claims": 26,
+    "doc_score": 10.0
+   },
+   {
+    "title": "India's_Democracy_at_70_Towar",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 15,
+    "doc_score": 10.0
+   },
+   {
+    "title": "CJ- towards a hindu state",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 13,
+    "doc_score": 10.0
+   },
+   {
+    "title": "CJ- towards a hindu state",
+    "url": "",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 8.5
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 0,
+   "documents": 0,
+   "clusters": 0,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": null,
+   "max": null
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 65,
+    "prev": 0,
+    "diff": 65,
+    "pct": null
+   },
+   "documents": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 20,
+    "prev": 0,
+    "diff": 20,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.06,
+   "prev": 0,
+   "diff": 5.06,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 25,
+    "prev": 0,
+    "diff": 25,
+    "pct": null
+   },
+   "high": {
+    "cur": 21,
+    "prev": 0,
+    "diff": 21,
+    "pct": null
+   },
+   "low": {
+    "cur": 18,
+    "prev": 0,
+    "diff": 18,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 37,
+    "prev": 0,
+    "diff": 37,
+    "pct": null
+   },
+   "Academia": {
+    "cur": 28,
+    "prev": 0,
+    "diff": 28,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 35,
+    "prev": 0,
+    "diff": 35,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 22,
+    "prev": 0,
+    "diff": 22,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "vigilantes-militias": {
+    "cur": 29,
+    "prev": 0,
+    "diff": 29,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 20,
+    "prev": 0,
+    "diff": 20,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 13,
+    "prev": 0,
+    "diff": 13,
+    "pct": null
+   },
+   "cow-protection": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "adityanath-up": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "majoritarianism-ethnic-democracy": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "diaspora-abroad": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "gujarat-2002": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "love-jihad": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "vigilantes-militias",
+    "cur": 29,
+    "prev": 0,
+    "diff": 29,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 13,
+    "prev": 0,
+    "diff": 13,
+    "pct": null
+   },
+   {
+    "theme": "cow-protection",
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   {
+    "theme": "majoritarianism-ethnic-democracy",
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   {
+    "theme": "adityanath-up",
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   {
+    "theme": "gujarat-2002",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2016-08",
+   "claims": 0
+  },
+  {
+   "period": "2016-09",
+   "claims": 0
+  },
+  {
+   "period": "2016-10",
+   "claims": 13
+  },
+  {
+   "period": "2016-11",
+   "claims": 0
+  },
+  {
+   "period": "2016-12",
+   "claims": 0
+  },
+  {
+   "period": "2017-01",
+   "claims": 0
+  },
+  {
+   "period": "2017-02",
+   "claims": 0
+  },
+  {
+   "period": "2017-03",
+   "claims": 4
+  },
+  {
+   "period": "2017-04",
+   "claims": 33
+  },
+  {
+   "period": "2017-05",
+   "claims": 17
+  },
+  {
+   "period": "2017-06",
+   "claims": 0
+  },
+  {
+   "period": "2017-07",
+   "claims": 65
+  }
+ ],
+ "narrative": null
+}

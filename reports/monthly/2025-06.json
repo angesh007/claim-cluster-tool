@@ -1,0 +1,395 @@
+{
+ "type": "monthly",
+ "period": "2025-06",
+ "previous_period": "2025-05",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:25:59",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 12,
+   "documents": 3,
+   "clusters": 3,
+   "unclustered_claims": 7,
+   "red_flags": 1,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 4.75,
+   "max": 6
+  },
+  "severity": {
+   "low": 3,
+   "medium": 6,
+   "high": 3,
+   "severe": 0
+  },
+  "source_types": {
+   "Academia": 8,
+   "Media": 4
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 3
+   },
+   {
+    "site": "indiatoday.in",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 5
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 10,
+   "Dehumanization or Hate Speech": 3,
+   "Misrepresentation of RSS": 2
+  },
+  "themes": {
+   "unclustered": 7,
+   "flag-constitution": 3,
+   "anti-muslim-minorities": 1,
+   "history-distortion": 1,
+   "electoral-polarisation": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00029",
+    "name": "RSS never accepted the Constitution",
+    "n": 3,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00108",
+    "name": "BJP distorts history to demonize Muslims",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00158",
+    "name": "RSS-BJP consolidates position with communal agenda",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Rewriting the Nation -Historical Revisionism ",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 8,
+    "doc_score": 7.75
+   },
+   {
+    "title": "'RSS never accepted Constitution': Congress slams ...",
+    "url": "https://indianexpress.com/article/india/rss-constitution-congress-dattatreya-hosabale-10092269/",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   },
+   {
+    "title": "Why debate to drop socialist, secular from Preamble is ...",
+    "url": "https://www.indiatoday.in/india/story/why-debate-to-drop-socialist-secular-from-preamble-of-indian-constitution-is-needless-noise-2747245-2025-06-27",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 5.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 0,
+   "documents": 0,
+   "clusters": 0,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": null,
+   "max": null
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.75,
+   "prev": 0,
+   "diff": 4.75,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "high": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "Media": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "history-distortion": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "flag-constitution",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "history-distortion",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2024-07",
+   "claims": 51
+  },
+  {
+   "period": "2024-08",
+   "claims": 24
+  },
+  {
+   "period": "2024-09",
+   "claims": 17
+  },
+  {
+   "period": "2024-10",
+   "claims": 15
+  },
+  {
+   "period": "2024-11",
+   "claims": 38
+  },
+  {
+   "period": "2024-12",
+   "claims": 9
+  },
+  {
+   "period": "2025-01",
+   "claims": 37
+  },
+  {
+   "period": "2025-02",
+   "claims": 3
+  },
+  {
+   "period": "2025-03",
+   "claims": 7
+  },
+  {
+   "period": "2025-04",
+   "claims": 1
+  },
+  {
+   "period": "2025-05",
+   "claims": 0
+  },
+  {
+   "period": "2025-06",
+   "claims": 12
+  }
+ ],
+ "narrative": {
+  "headline": "June narratives emerged linking the RSS to constitutional disloyalty and exclusionary historical revisionism, driven by academic sources.",
+  "summary": "June 2025 saw the emergence of 12 new critical claims against the RSS, a significant increase from zero in the previous month. Narratives were primarily driven by academic sources, which accounted for 8 claims, with media sources contributing the remaining 4. The dominant thematic cluster, C00029, asserted that the RSS has never accepted the Indian Constitution, a theme echoed by Jairam Ramesh. Other significant claims, many of which were unclustered, focused on themes of historical revisionism, alleging a 'saffronisation of education' and the marginalization of Muslim and Dalit contributions to Indian history. The severity of claims was mixed, with 6 rated as medium and 3 as high, resulting in an average severity score of 4.75. Harm categories were led by 'Negative Stereotyping' (10 claims) and 'Dehumanization or Hate Speech' (3 claims). Rhetorical methods frequently involved unsubstantiated accusations of malice or criminality (5 instances) and treason (2 instances). The small absolute volume of claims indicates this is an emerging but notable narrative development.",
+  "key_movements": [
+   {
+    "label": "New Narrative Emergence",
+    "detail": "Claim volume rose from zero in May to 12 in June across 3 documents, marking the appearance of new critical narratives."
+   },
+   {
+    "label": "Academic Source Dominance",
+    "detail": "Academic sources originated the majority of content, accounting for 8 of the 12 total claims recorded for the month."
+   },
+   {
+    "label": "Constitutional Loyalty Challenged",
+    "detail": "A new narrative cluster (C00029) emerged with 3 claims, asserting that the 'RSS never accepted the Constitution'."
+   },
+   {
+    "label": "High-Severity Accusations",
+    "detail": "The month's claims included 3 rated as high-severity and 6 as medium, contributing to an average severity score of 4.75."
+   }
+  ],
+  "rhetorical_patterns": "The month's rhetoric was constructed primarily through framing and unsubstantiated accusations. Framing strategies included labeling the RSS with terms like 'Manuvad' (Manickam Tagore) and its alleged educational agenda as 'Saffronisation of Education' to connote a partisan, exclusionary project. The most frequent rhetorical method was 'Unsubstantiated Accusations of Malice, Bigotry, or Criminality' (5 instances). A pattern of escalation was visible, moving from claims about historical revisionism to accusations of posing a 'threat to the democratic values of inclusivity and tolerance.' This amplifies fear by linking the group's alleged ideology directly to national-level harm. The use of 'Unsubstantiated Accusations of Treason / Dual Loyalty' (2 instances), particularly in the context of constitutional acceptance, represents a severe form of delegitimization. The overall tone is accusatory, framing the subject as a fundamental threat to the state's secular and democratic fabric.",
+  "watch_next": [
+   "The growth and sourcing of the 'flag-constitution' narrative cluster (C00029).",
+   "Whether the high proportion of claims from academic sources continues or expands to other source types.",
+   "The potential consolidation of the 7 unclustered claims into new, distinct thematic clusters.",
+   "The frequency of accusations related to treason or constitutional disloyalty."
+  ],
+  "input_hash": "2f9323b25cb511fd",
+  "model": "gemini-2.5-pro",
+  "generated_at": "2026-11-25T14:25:59",
+  "usage": {
+   "calls": 1,
+   "prompt_tokens": 2318,
+   "output_tokens": 782,
+   "thinking_tokens": 1427
+  }
+ }
+}

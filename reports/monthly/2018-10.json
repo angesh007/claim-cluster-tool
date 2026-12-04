@@ -1,0 +1,373 @@
+{
+ "type": "monthly",
+ "period": "2018-10",
+ "previous_period": "2018-09",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 10,
+   "documents": 4,
+   "clusters": 2,
+   "unclustered_claims": 8,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.9,
+   "max": 6
+  },
+  "severity": {
+   "low": 3,
+   "medium": 5,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 7,
+   "Academia": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 3
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "B8 Misappropriation of Symbols and Practices",
+    "n": 1
+   },
+   {
+    "method": "C24 Denial of Agency and Self-Interpretation",
+    "n": 1
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   },
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 5,
+   "Negative Stereotyping of RSS": 4,
+   "Fear-Mongering (\"hindutva\")": 1,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 8,
+   "freedom-struggle-british": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00020",
+    "name": "RSS had no role in freedom struggle",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00019",
+    "name": "RSS sided with the British",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 3,
+    "doc_score": 6.5
+   },
+   {
+    "title": "Netaji was ideological enemy of BJP's ancestors: Congress",
+    "url": "https://www.thehindu.com/news/national/netaji-was-ideological-enemy-of-bjps-ancestors-congress/article25279976.ece",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   },
+   {
+    "title": "Pinarayi Vijayan claims RSS using Sabarimala issue to ...",
+    "url": "https://www.firstpost.com/politics/pinarayi-vijayan-claims-rss-using-sabarimala-issue-to-gain-political-mileage-accuses-it-of-dividing-people-police-on-communal-lines-5429431.html",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 5.5
+   },
+   {
+    "title": "When Sardar Patel Took on the 'Forces of Hate' and ...",
+    "url": "https://thewire.in/history/sardar-patel-rss-ban-1948",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 5.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 22,
+   "documents": 4,
+   "clusters": 2,
+   "unclustered_claims": 20,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.32,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 10,
+    "prev": 22,
+    "diff": -12,
+    "pct": -54.5
+   },
+   "documents": {
+    "cur": 4,
+    "prev": 4,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "unclustered_claims": {
+    "cur": 8,
+    "prev": 20,
+    "diff": -12,
+    "pct": -60.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.9,
+   "prev": 5.32,
+   "diff": -0.42,
+   "pct": -7.9
+  },
+  "severity": {
+   "medium": {
+    "cur": 5,
+    "prev": 8,
+    "diff": -3,
+    "pct": -37.5
+   },
+   "low": {
+    "cur": 3,
+    "prev": 5,
+    "diff": -2,
+    "pct": -40.0
+   },
+   "high": {
+    "cur": 2,
+    "prev": 8,
+    "diff": -6,
+    "pct": -75.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 7,
+    "prev": 22,
+    "diff": -15,
+    "pct": -68.2
+   },
+   "Academia": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 5,
+    "prev": 5,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 12,
+    "diff": -8,
+    "pct": -66.7
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 6,
+    "diff": -5,
+    "pct": -83.3
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 8,
+    "prev": 20,
+    "diff": -12,
+    "pct": -60.0
+   },
+   "freedom-struggle-british": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "communal-violence": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "flag-constitution": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2017-11",
+   "claims": 0
+  },
+  {
+   "period": "2017-12",
+   "claims": 7
+  },
+  {
+   "period": "2018-01",
+   "claims": 12
+  },
+  {
+   "period": "2018-02",
+   "claims": 4
+  },
+  {
+   "period": "2018-03",
+   "claims": 22
+  },
+  {
+   "period": "2018-04",
+   "claims": 4
+  },
+  {
+   "period": "2018-05",
+   "claims": 12
+  },
+  {
+   "period": "2018-06",
+   "claims": 15
+  },
+  {
+   "period": "2018-07",
+   "claims": 21
+  },
+  {
+   "period": "2018-08",
+   "claims": 3
+  },
+  {
+   "period": "2018-09",
+   "claims": 22
+  },
+  {
+   "period": "2018-10",
+   "claims": 10
+  }
+ ],
+ "narrative": null
+}

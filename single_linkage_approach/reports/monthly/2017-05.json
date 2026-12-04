@@ -1,0 +1,359 @@
+{
+ "type": "monthly",
+ "period": "2017-05",
+ "previous_period": "2017-04",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:48",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 17,
+   "documents": 2,
+   "clusters": 0,
+   "unclustered_claims": 17,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.24,
+   "max": 8
+  },
+  "severity": {
+   "low": 5,
+   "medium": 6,
+   "high": 4,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 17
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 9
+   }
+  ],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 3
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality:*",
+    "n": 1
+   },
+   {
+    "method": "D27 Refusal to Acknowledge Nuance, Evolution, or Internal Debate",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "A19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 9,
+   "Misrepresentation of RSS": 8,
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Dehumanization or Hate Speech": 3
+  },
+  "themes": {
+   "unclustered": 17
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "RSS' custom babies and Hindutva theory of Aryans as the ' ...",
+    "url": "https://indianexpress.com/article/opinion/web-edits/rss-custom-babies-and-their-theory-of-aryans-as-the-original-hindus/",
+    "source_type": "Media",
+    "claims": 9,
+    "doc_score": 9.0
+   },
+   {
+    "title": "Yet another falsity - Frontline - The Hindu",
+    "url": "https://frontline.thehindu.com/the-nation/yet-another-falsity/article9688239.ece",
+    "source_type": "Media",
+    "claims": 8,
+    "doc_score": 9.75
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 33,
+   "documents": 6,
+   "clusters": 2,
+   "unclustered_claims": 30,
+   "red_flags": 1,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 5.33,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 17,
+    "prev": 33,
+    "diff": -16,
+    "pct": -48.5
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 6,
+    "diff": -4,
+    "pct": -66.7
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 17,
+    "prev": 30,
+    "diff": -13,
+    "pct": -43.3
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 5.24,
+   "prev": 5.33,
+   "diff": -0.09,
+   "pct": -1.7
+  },
+  "severity": {
+   "medium": {
+    "cur": 6,
+    "prev": 9,
+    "diff": -3,
+    "pct": -33.3
+   },
+   "low": {
+    "cur": 5,
+    "prev": 8,
+    "diff": -3,
+    "pct": -37.5
+   },
+   "high": {
+    "cur": 4,
+    "prev": 15,
+    "diff": -11,
+    "pct": -73.3
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 17,
+    "prev": 32,
+    "diff": -15,
+    "pct": -46.9
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 9,
+    "prev": 15,
+    "diff": -6,
+    "pct": -40.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 8,
+    "prev": 7,
+    "diff": 1,
+    "pct": 14.3
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 5,
+    "diff": -2,
+    "pct": -40.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 11,
+    "diff": -8,
+    "pct": -72.7
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Contextual Tone": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 17,
+    "prev": 30,
+    "diff": -13,
+    "pct": -43.3
+   },
+   "gandhi-assassination": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "gujarat-2002": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "modi": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "gujarat-2002",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "modi",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2016-06",
+   "claims": 0
+  },
+  {
+   "period": "2016-07",
+   "claims": 10
+  },
+  {
+   "period": "2016-08",
+   "claims": 0
+  },
+  {
+   "period": "2016-09",
+   "claims": 0
+  },
+  {
+   "period": "2016-10",
+   "claims": 13
+  },
+  {
+   "period": "2016-11",
+   "claims": 0
+  },
+  {
+   "period": "2016-12",
+   "claims": 0
+  },
+  {
+   "period": "2017-01",
+   "claims": 0
+  },
+  {
+   "period": "2017-02",
+   "claims": 0
+  },
+  {
+   "period": "2017-03",
+   "claims": 4
+  },
+  {
+   "period": "2017-04",
+   "claims": 33
+  },
+  {
+   "period": "2017-05",
+   "claims": 17
+  }
+ ],
+ "narrative": null
+}

@@ -1,0 +1,531 @@
+{
+ "type": "monthly",
+ "period": "2023-08",
+ "previous_period": "2023-07",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 92,
+   "documents": 5,
+   "clusters": 24,
+   "unclustered_claims": 40,
+   "red_flags": 19,
+   "slurs": 9
+  },
+  "score": {
+   "avg": 5.03,
+   "max": 8
+  },
+  "severity": {
+   "low": 30,
+   "medium": 33,
+   "high": 25,
+   "severe": 4
+  },
+  "source_types": {
+   "Media": 61,
+   "Academia": 31
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 3
+   },
+   {
+    "site": "indianexpress.com",
+    "n": 2
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 10
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 8
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 7
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 7
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 7
+   },
+   {
+    "method": "L63 Fractal Guruship as Totalizing System",
+    "n": 4
+   },
+   {
+    "method": "E40 Pathologizing Guruship and Hindu Spiritual Authority",
+    "n": 4
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 4
+   },
+   {
+    "method": "E47 Selective Criminalization of Religious Authority",
+    "n": 4
+   },
+   {
+    "method": "C17 Strategic Mislabeling to Silence and Invert Victimhood",
+    "n": 4
+   }
+  ],
+  "harm_categories": {
+   "Dehumanization or Hate Speech": 29,
+   "Misrepresentation of RSS": 28,
+   "Fear-Mongering (\"hindutva\")": 27,
+   "Negative Stereotyping of RSS": 27,
+   "Blaming RSS for Societal Problems": 5,
+   "Justification of Harm/Discrimination": 2,
+   "Guilt by Association": 1,
+   "Contextual Tone": 1
+  },
+  "themes": {
+   "unclustered": 40,
+   "gurus-guruship": 35,
+   "modi": 11,
+   "victimhood-narrative": 6,
+   "extremist-label": 4,
+   "golwalkar-savarkar": 4,
+   "communal-violence": 3,
+   "nazi-fascist-comparison": 3,
+   "hindu-supremacy": 2,
+   "anti-muslim-minorities": 2,
+   "media-trolls": 2,
+   "caste-brahminism": 2,
+   "flag-constitution": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00015",
+    "name": "Hindutva as 'fractal guruship'",
+    "n": 4,
+    "avg_score": 4.5
+   },
+   {
+    "id": "C00038",
+    "name": "Modi's authoritarian guruship and bhakts",
+    "n": 3,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00036",
+    "name": "Nazi-inspired nation; violence as means",
+    "n": 3,
+    "avg_score": 7.67
+   },
+   {
+    "id": "C00365",
+    "name": "Gurus and cruel optimism",
+    "n": 2,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00204",
+    "name": "Fiction of guru infallibility",
+    "n": 2,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00341",
+    "name": "Hindu nation, race, civilisation supremacy",
+    "n": 2,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00109",
+    "name": "Hindutva gurus called for rape of Muslims",
+    "n": 2,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00257",
+    "name": "Intimidating critics via social media",
+    "n": 2,
+    "avg_score": 5.5
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Hindu_Nationalism,_Gurus_and_M",
+    "url": "",
+    "source_type": "Media",
+    "claims": 37,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Hindu_Nationalism,_Gurus_and_M",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 31,
+    "doc_score": 10.0
+   },
+   {
+    "title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+    "url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+    "source_type": "Media",
+    "claims": 19,
+    "doc_score": 10.0
+   },
+   {
+    "title": "How a 150-Year-Old Ploy to Incite Religious Violence Is ...",
+    "url": "https://m.thewire.in/article/communalism/how-a-150-year-old-ploy-to-incite-religious-violence-is-still-used-in-india",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 8.5
+   },
+   {
+    "title": "Kharge sends BJP poll message, tears into PM Modi",
+    "url": "https://indianexpress.com/article/political-pulse/mallikarjun-kharge-bjp-poll-pm-modi-chhattisgarh-8891060/",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 6.25
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 0,
+   "documents": 0,
+   "clusters": 0,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": null,
+   "max": null
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 92,
+    "prev": 0,
+    "diff": 92,
+    "pct": null
+   },
+   "documents": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 24,
+    "prev": 0,
+    "diff": 24,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 40,
+    "prev": 0,
+    "diff": 40,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 19,
+    "prev": 0,
+    "diff": 19,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.03,
+   "prev": 0,
+   "diff": 5.03,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 33,
+    "prev": 0,
+    "diff": 33,
+    "pct": null
+   },
+   "low": {
+    "cur": 30,
+    "prev": 0,
+    "diff": 30,
+    "pct": null
+   },
+   "high": {
+    "cur": 25,
+    "prev": 0,
+    "diff": 25,
+    "pct": null
+   },
+   "severe": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 61,
+    "prev": 0,
+    "diff": 61,
+    "pct": null
+   },
+   "Academia": {
+    "cur": 31,
+    "prev": 0,
+    "diff": 31,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 29,
+    "prev": 0,
+    "diff": 29,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 28,
+    "prev": 0,
+    "diff": 28,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 27,
+    "prev": 0,
+    "diff": 27,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 27,
+    "prev": 0,
+    "diff": 27,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 40,
+    "prev": 0,
+    "diff": 40,
+    "pct": null
+   },
+   "gurus-guruship": {
+    "cur": 35,
+    "prev": 0,
+    "diff": 35,
+    "pct": null
+   },
+   "modi": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "victimhood-narrative": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "caste-brahminism": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "media-trolls": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "gurus-guruship",
+    "cur": 35,
+    "prev": 0,
+    "diff": 35,
+    "pct": null
+   },
+   {
+    "theme": "modi",
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   {
+    "theme": "victimhood-narrative",
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2022-09",
+   "claims": 3
+  },
+  {
+   "period": "2022-10",
+   "claims": 26
+  },
+  {
+   "period": "2022-11",
+   "claims": 0
+  },
+  {
+   "period": "2022-12",
+   "claims": 7
+  },
+  {
+   "period": "2023-01",
+   "claims": 49
+  },
+  {
+   "period": "2023-02",
+   "claims": 16
+  },
+  {
+   "period": "2023-03",
+   "claims": 42
+  },
+  {
+   "period": "2023-04",
+   "claims": 1
+  },
+  {
+   "period": "2023-05",
+   "claims": 13
+  },
+  {
+   "period": "2023-06",
+   "claims": 3
+  },
+  {
+   "period": "2023-07",
+   "claims": 0
+  },
+  {
+   "period": "2023-08",
+   "claims": 92
+  }
+ ],
+ "narrative": null
+}

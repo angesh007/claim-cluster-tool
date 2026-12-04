@@ -1,0 +1,479 @@
+{
+ "type": "monthly",
+ "period": "2019-06",
+ "previous_period": "2019-05",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 32,
+   "documents": 1,
+   "clusters": 7,
+   "unclustered_claims": 22,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.34,
+   "max": 8
+  },
+  "severity": {
+   "low": 8,
+   "medium": 11,
+   "high": 9,
+   "severe": 4
+  },
+  "source_types": {
+   "Academia": 32
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 6
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 5
+   },
+   {
+    "method": "C23 Weaponizing Internal Dissent",
+    "n": 3
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   },
+   {
+    "method": "B8 Misappropriation of Symbols and Practices",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 2
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 15,
+   "Fear-Mongering (\"hindutva\")": 6,
+   "Negative Stereotyping of RSS": 6,
+   "Contextual Tone": 4,
+   "Dehumanization or Hate Speech": 3,
+   "Guilt by Association": 3,
+   "Justification of Harm/Discrimination": 1
+  },
+  "themes": {
+   "unclustered": 22,
+   "history-distortion": 4,
+   "anti-muslim-minorities": 3,
+   "electoral-polarisation": 2,
+   "victimhood-narrative": 2,
+   "gandhi-assassination": 1,
+   "golwalkar-savarkar": 1,
+   "nazi-fascist-comparison": 1,
+   "cow-protection": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00070",
+    "name": "Muslim era as endless war on temples",
+    "n": 3,
+    "avg_score": 5.67
+   },
+   {
+    "id": "C00023",
+    "name": "RSS exploits Hindu sentiments for politics",
+    "n": 2,
+    "avg_score": 4.5
+   },
+   {
+    "id": "C00001",
+    "name": "Godse was an RSS member",
+    "n": 1,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00012",
+    "name": "RSS is anti-Muslim / anti-minority",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00007",
+    "name": "Golwalkar admired Hitler's treatment of minorities",
+    "n": 1,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00296",
+    "name": "Killing Muslims for cow slaughter is sacred duty",
+    "n": 1,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00157",
+    "name": "Students learn fabricated history",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Religious Extremism in Contemporary India- A Study on Hindutva Ideology and Its Impacts on Hindu Muslim Relations",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 32,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 20,
+   "documents": 5,
+   "clusters": 1,
+   "unclustered_claims": 19,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.55,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 32,
+    "prev": 20,
+    "diff": 12,
+    "pct": 60.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "clusters": {
+    "cur": 7,
+    "prev": 1,
+    "diff": 6,
+    "pct": 600.0
+   },
+   "unclustered_claims": {
+    "cur": 22,
+    "prev": 19,
+    "diff": 3,
+    "pct": 15.8
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.34,
+   "prev": 5.55,
+   "diff": -0.21,
+   "pct": -3.8
+  },
+  "severity": {
+   "medium": {
+    "cur": 11,
+    "prev": 7,
+    "diff": 4,
+    "pct": 57.1
+   },
+   "high": {
+    "cur": 9,
+    "prev": 8,
+    "diff": 1,
+    "pct": 12.5
+   },
+   "low": {
+    "cur": 8,
+    "prev": 3,
+    "diff": 5,
+    "pct": 166.7
+   },
+   "severe": {
+    "cur": 4,
+    "prev": 2,
+    "diff": 2,
+    "pct": 100.0
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 32,
+    "prev": 0,
+    "diff": 32,
+    "pct": null
+   },
+   "Media": {
+    "cur": 0,
+    "prev": 20,
+    "diff": -20,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 15,
+    "prev": 4,
+    "diff": 11,
+    "pct": 275.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 6,
+    "prev": 4,
+    "diff": 2,
+    "pct": 50.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 6,
+    "prev": 10,
+    "diff": -4,
+    "pct": -40.0
+   },
+   "Contextual Tone": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 5,
+    "diff": -2,
+    "pct": -40.0
+   },
+   "Guilt by Association": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 22,
+    "prev": 19,
+    "diff": 3,
+    "pct": 15.8
+   },
+   "history-distortion": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "victimhood-narrative": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "cow-protection": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "institutions-capture": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "history-distortion",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "victimhood-narrative",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "hindu-rashtra",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2018-07",
+   "claims": 21
+  },
+  {
+   "period": "2018-08",
+   "claims": 3
+  },
+  {
+   "period": "2018-09",
+   "claims": 22
+  },
+  {
+   "period": "2018-10",
+   "claims": 10
+  },
+  {
+   "period": "2018-11",
+   "claims": 0
+  },
+  {
+   "period": "2018-12",
+   "claims": 88
+  },
+  {
+   "period": "2019-01",
+   "claims": 0
+  },
+  {
+   "period": "2019-02",
+   "claims": 2
+  },
+  {
+   "period": "2019-03",
+   "claims": 1
+  },
+  {
+   "period": "2019-04",
+   "claims": 16
+  },
+  {
+   "period": "2019-05",
+   "claims": 20
+  },
+  {
+   "period": "2019-06",
+   "claims": 32
+  }
+ ],
+ "narrative": null
+}

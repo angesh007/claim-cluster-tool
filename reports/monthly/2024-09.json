@@ -1,0 +1,428 @@
+{
+ "type": "monthly",
+ "period": "2024-09",
+ "previous_period": "2024-08",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 17,
+   "documents": 2,
+   "clusters": 3,
+   "unclustered_claims": 12,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.65,
+   "max": 8
+  },
+  "severity": {
+   "low": 3,
+   "medium": 5,
+   "high": 8,
+   "severe": 1
+  },
+  "source_types": {
+   "Academia": 13,
+   "Media": 4
+  },
+  "sites": [
+   {
+    "site": "indiatoday.in",
+    "n": 4
+   }
+  ],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 4
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 3
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "A7 Appeal to Inappropriate Authority or Consensus",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 9,
+   "Negative Stereotyping of RSS": 7,
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Blaming RSS for Societal Problems": 3,
+   "Contextual Tone": 1
+  },
+  "themes": {
+   "unclustered": 12,
+   "political-attack": 3,
+   "golwalkar-savarkar": 1,
+   "nazi-fascist-comparison": 1,
+   "ayodhya-mosques": 1,
+   "communal-violence": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00101",
+    "name": "RSS sees some states / languages as inferior",
+    "n": 3,
+    "avg_score": 5.33
+   },
+   {
+    "id": "C00011",
+    "name": "Hindutva ideologues inspired by European fascism",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00006",
+    "name": "RSS demolished Babri Masjid in 1992",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 13,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Rahul Gandhi's swipe at PM, RSS again at US event",
+    "url": "https://www.indiatoday.in/india/story/pm-modis-fear-tactics-vanished-instantly-after-elections-says-rahul-gandhi-in-us-2596843-2024-09-10",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 6.75
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 24,
+   "documents": 2,
+   "clusters": 2,
+   "unclustered_claims": 22,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.38,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 17,
+    "prev": 24,
+    "diff": -7,
+    "pct": -29.2
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   },
+   "unclustered_claims": {
+    "cur": 12,
+    "prev": 22,
+    "diff": -10,
+    "pct": -45.5
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.65,
+   "prev": 5.38,
+   "diff": 0.27,
+   "pct": 5.0
+  },
+  "severity": {
+   "high": {
+    "cur": 8,
+    "prev": 9,
+    "diff": -1,
+    "pct": -11.1
+   },
+   "medium": {
+    "cur": 5,
+    "prev": 7,
+    "diff": -2,
+    "pct": -28.6
+   },
+   "low": {
+    "cur": 3,
+    "prev": 6,
+    "diff": -3,
+    "pct": -50.0
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 13,
+    "prev": 0,
+    "diff": 13,
+    "pct": null
+   },
+   "Media": {
+    "cur": 4,
+    "prev": 24,
+    "diff": -20,
+    "pct": -83.3
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 9,
+    "prev": 7,
+    "diff": 2,
+    "pct": 28.6
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 7,
+    "prev": 13,
+    "diff": -6,
+    "pct": -46.2
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 10,
+    "diff": -6,
+    "pct": -60.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 3,
+    "prev": 5,
+    "diff": -2,
+    "pct": -40.0
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 12,
+    "prev": 22,
+    "diff": -10,
+    "pct": -45.5
+   },
+   "political-attack": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "ayodhya-mosques": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "diaspora-abroad": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "parallel-deep-state": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "ayodhya-mosques",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "diaspora-abroad",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "parallel-deep-state",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2023-10",
+   "claims": 50
+  },
+  {
+   "period": "2023-11",
+   "claims": 12
+  },
+  {
+   "period": "2023-12",
+   "claims": 2
+  },
+  {
+   "period": "2024-01",
+   "claims": 19
+  },
+  {
+   "period": "2024-02",
+   "claims": 2
+  },
+  {
+   "period": "2024-03",
+   "claims": 27
+  },
+  {
+   "period": "2024-04",
+   "claims": 13
+  },
+  {
+   "period": "2024-05",
+   "claims": 6
+  },
+  {
+   "period": "2024-06",
+   "claims": 40
+  },
+  {
+   "period": "2024-07",
+   "claims": 51
+  },
+  {
+   "period": "2024-08",
+   "claims": 24
+  },
+  {
+   "period": "2024-09",
+   "claims": 17
+  }
+ ],
+ "narrative": null
+}

@@ -1,0 +1,332 @@
+{
+ "type": "monthly",
+ "period": "2016-01",
+ "previous_period": "2015-12",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:48",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 17,
+   "documents": 2,
+   "clusters": 3,
+   "unclustered_claims": 11,
+   "red_flags": 2,
+   "slurs": 2
+  },
+  "score": {
+   "avg": 5.41,
+   "max": 8
+  },
+  "severity": {
+   "low": 5,
+   "medium": 2,
+   "high": 9,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 9,
+   "Academia": 8
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 9
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 3
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Dehumanization or Hate Speech": 14,
+   "Negative Stereotyping of RSS": 12,
+   "Fear-Mongering (\"hindutva\")": 2
+  },
+  "themes": {
+   "unclustered": 11,
+   "gujarat-2002": 4,
+   "anti-muslim-minorities": 2,
+   "electoral-polarisation": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00334",
+    "name": "Hindu nationalism by stigmatising the Other",
+    "n": 2,
+    "avg_score": 4.5
+   },
+   {
+    "id": "C00306",
+    "name": "Pogrom felt as relief by Hindus",
+    "n": 2,
+    "avg_score": 4.5
+   },
+   {
+    "id": "C00374",
+    "name": "BJP needed polarisation after 2002",
+    "n": 2,
+    "avg_score": 4.5
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+    "url": "",
+    "source_type": "Media",
+    "claims": 9,
+    "doc_score": 10.0
+   },
+   {
+    "title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 8,
+    "doc_score": 7.75
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 0,
+   "documents": 0,
+   "clusters": 0,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": null,
+   "max": null
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 17,
+    "prev": 0,
+    "diff": 17,
+    "pct": null
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.41,
+   "prev": 0,
+   "diff": 5.41,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "low": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "Academia": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "gujarat-2002": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "gujarat-2002",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2015-02",
+   "claims": 0
+  },
+  {
+   "period": "2015-03",
+   "claims": 0
+  },
+  {
+   "period": "2015-04",
+   "claims": 0
+  },
+  {
+   "period": "2015-05",
+   "claims": 0
+  },
+  {
+   "period": "2015-06",
+   "claims": 0
+  },
+  {
+   "period": "2015-07",
+   "claims": 0
+  },
+  {
+   "period": "2015-08",
+   "claims": 0
+  },
+  {
+   "period": "2015-09",
+   "claims": 0
+  },
+  {
+   "period": "2015-10",
+   "claims": 0
+  },
+  {
+   "period": "2015-11",
+   "claims": 1
+  },
+  {
+   "period": "2015-12",
+   "claims": 0
+  },
+  {
+   "period": "2016-01",
+   "claims": 17
+  }
+ ],
+ "narrative": null
+}

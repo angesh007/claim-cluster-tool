@@ -1,0 +1,1203 @@
+{
+ "type": "daily",
+ "period": "2026-04-13",
+ "previous_period": "2026-04-12",
+ "range": [
+  "2026-04-13",
+  "2026-04-13"
+ ],
+ "date_basis": "detection date",
+ "generated_at": "2026-11-25T14:28:46",
+ "detected_source": {
+  "file_mtime": 25
+ },
+ "stats": {
+  "counts": {
+   "claims": 25,
+   "documents": 2,
+   "clusters": 4,
+   "unclustered_claims": 21,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.64,
+   "max": 8
+  },
+  "severity": {
+   "low": 5,
+   "medium": 7,
+   "high": 10,
+   "severe": 3
+  },
+  "source_types": {
+   "Academia": 15,
+   "Media": 10
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 7
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 4
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 3
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 2
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "D34 Imposing a Singular, Negative Definition on \"Hindutva\"",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 11,
+   "Misrepresentation of RSS": 7,
+   "Fear-Mongering (\"hindutva\")": 6,
+   "Dehumanization or Hate Speech": 5,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 21,
+   "hindu-supremacy": 1,
+   "victimhood-narrative": 1,
+   "anti-muslim-minorities": 1,
+   "communal-violence": 1,
+   "electoral-polarisation": 1,
+   "history-distortion": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00004",
+    "name": "Hindutva = Hindu supremacy",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00388",
+    "name": "Majoritarian inferiority complex led to Hindu identity",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00027",
+    "name": "BJP and RSS demonise Muslims as 'others'",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00031",
+    "name": "Hindutva distorts history",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Chosenness-Myth-Trauma  in India",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 15,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Cobbling together a Bharatiya Bhasha Parivar",
+    "url": "",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 25,
+    "prev": 0,
+    "diff": 25,
+    "pct": null
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 21,
+    "prev": 0,
+    "diff": 21,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.64,
+   "prev": 0,
+   "diff": 5.64,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "medium": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "low": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "severe": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   },
+   "Media": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 21,
+    "prev": 0,
+    "diff": 21,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "history-distortion": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "victimhood-narrative": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "victimhood-narrative",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "history-distortion",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json::9",
+   "sentence": "As the BJP formed government in Gujrat in 2001, with Narendra Modi as its Chief Minister, violence against minorities, especially Muslims, turned out to be the most reliable method to forge a Hindu identity.",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes the severe accusation that violence against minorities was deliberately used as the 'most reliable method' for political identity formation.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json",
+   "doc_title": "Chosenness-Myth-Trauma  in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Muhammad Kumail Mehdi",
+    "Muhammad Nadeem Mirza"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json::15",
+   "sentence": "This paper, thus, by applying the CMT approach described how intrinsically Hindutva is a violent ideology which leads to mayhem and violence.",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The paper's final conclusion states that Hindutva is 'intrinsically' violent, the most severe form of demonization, denying any possibility of a non-violent form.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json",
+   "doc_title": "Chosenness-Myth-Trauma  in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Muhammad Kumail Mehdi",
+    "Muhammad Nadeem Mirza"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json::4",
+   "sentence": "The first is to purge the population of those whose Punya Bhumi happens to be outside India, which has found expression in the rampant occurrence of ghar wapasi-conversions meant to \"return\" adherents of other religions to the Hindu fold- lynchings, attacks of Muslim and Christian places of worship, constantly evoking the fear of \"infiltrators,\" the Special Intensive Revision meant to purge \"suspect\" voters and cast doubt on their citizenship status, calls to unleash mass violence against Muslims, and other such measures.",
+   "score": 8,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the extreme term 'purge the population' and directly attributes the most severe criminal acts (lynchings, mass violence) to the core ideology.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json",
+   "doc_title": "Cobbling together a Bharatiya Bhasha Parivar",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "/ GN DEVY"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2026-03-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json::4",
+   "sentence": "While pursuing qualitative process tracing methodology, this study hypothesises that Hindutva, by nature, is a violent ideology that created the distinction between us and them, which culminated in violence against minorities.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The author's own hypothesis explicitly defines Hindutva as being 'by nature, a violent ideology,' a severe and unsubstantiated claim of inherent malice.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json",
+   "doc_title": "Chosenness-Myth-Trauma  in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Muhammad Kumail Mehdi",
+    "Muhammad Nadeem Mirza"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json::10",
+   "sentence": "Gujrat pogroms of 2002 and the politics of fear and anger found in a spate of fake encounters when numerous Muslims were gunned down are a testament to this fact.",
+   "score": 7,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the highly charged and legally contested term 'pogroms' as an established fact, which functions as a slur to imply state-sponsored massacre.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json",
+   "doc_title": "Chosenness-Myth-Trauma  in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Muhammad Kumail Mehdi",
+    "Muhammad Nadeem Mirza"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json::12",
+   "sentence": "In 1966, the RSS established the Vishwa Hindu Parishad (VHP) which spearheaded the RSS drive to desecrate the Babri Masjid.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a direct and severe accusation that the RSS orchestrated a 'drive to desecrate' a place of worship, implying criminal and malicious intent.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json",
+   "doc_title": "Chosenness-Myth-Trauma  in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Muhammad Kumail Mehdi",
+    "Muhammad Nadeem Mirza"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json::7",
+   "sentence": "The political ideology of Hindutva is keen on cleansing Indian society of all \"outside\" influences.",
+   "score": 7,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the vituperative and loaded term 'cleansing' to describe the ideology's goal, evoking images of ethnic cleansing.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json",
+   "doc_title": "Cobbling together a Bharatiya Bhasha Parivar",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "/ GN DEVY"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2026-03-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json::1",
+   "sentence": "Since Modi has been a member of the Rashtriya Swayamsevak Sangh (RSS), he successfully implemented its agenda of labelling minorities as 'others' resulting in the rise of anger that ultimately simmered into violence against minorities.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly attributes a malicious agenda of labeling minorities and causing violence to the RSS as an organization.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json",
+   "doc_title": "Chosenness-Myth-Trauma  in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Muhammad Kumail Mehdi",
+    "Muhammad Nadeem Mirza"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json::6",
+   "sentence": "To keep this thought reviving and mobilising Hindu people, Rashtriya Swayamsevak Sangh (RSS) was established in 1925.",
+   "score": 6,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "1.1 RSS’s Golwalkar criticised for architecting RSS from cultural reform org to a political purpose; Golwalkar defended varna.(note: varna not same as caste)",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Frames the very founding of the RSS as a tool to implement the preceding extremist views attributed to Savarkar, creating a narrative of malicious origin.",
+   "rebuttal": "The RSS focused on consolidating Hindu society to ensure that once the British left, India would not be fragmented again. The strategy was to preserve organizational strength for the protection of society during the chaotic transition of power (Partition) rather than courting immediate arrest as an entity. This was a defensive cultural response to ensure survival and continuity against colonial forces.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json",
+   "doc_title": "Chosenness-Myth-Trauma  in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Muhammad Kumail Mehdi",
+    "Muhammad Nadeem Mirza"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json::8",
+   "sentence": "Since the 1980s, in connection with the Shah Bano case, it has been a potent strategy of the RSS and BJP to enrage Hindus by portraying Muslims as foes to their norms and values and the ones who are enjoying special protection from the government.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS of a deliberate 'strategy to enrage Hindus' and cast Muslims as 'foes,' a direct claim of malicious incitement.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json",
+   "doc_title": "Chosenness-Myth-Trauma  in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Muhammad Kumail Mehdi",
+    "Muhammad Nadeem Mirza"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json::11",
+   "sentence": "In that period the RSS, lacking political power started to gather support by depicting Muslims as others, thus, sowing the seeds of violence.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of a deliberate strategy of 'sowing the seeds of violence' to gain political support.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json",
+   "doc_title": "Chosenness-Myth-Trauma  in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Muhammad Kumail Mehdi",
+    "Muhammad Nadeem Mirza"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json::14",
+   "sentence": "After the otherisation, the BJP and its cadres intentionally made Hindus angry by depicting a traumatic past under the rule of the Muslims, specifically the Mughals.",
+   "score": 6,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "16.4 Arguing that “the plan” of Hindutva is to **retain social hierarchies**, divert Dalit/OBC mobilisation, and make Muslims the main “enemy,” so that Hindus “close ranks,” thereby portraying Hindutva as a conspiratorial architecture of permanent caste supremacy and minority exclusion.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Accuses the BJP of a deliberate and malicious strategy of emotional manipulation ('intentionally made Hindus angry') to achieve political goals.",
+   "rebuttal": "Deendayal Upadhyaya's 'Integral Humanism' envisions the nation as a 'living organism' where all parts contribute to the whole, explicitly rejecting class or caste conflict. The goal is 'Samrasta' (social harmony) to dismantle rigid colonial identities. The focus is on integrating all communities into a shared national life, not preserving hierarchy or creating enemies.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json",
+   "doc_title": "Chosenness-Myth-Trauma  in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Muhammad Kumail Mehdi",
+    "Muhammad Nadeem Mirza"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00027",
+   "cluster_name": "BJP and RSS demonise Muslims as 'others'",
+   "tags": [
+    "anti-muslim-minorities",
+    "communal-violence",
+    "electoral-polarisation"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json::8",
+   "sentence": "It is, therefore, ready to use myth or invent evidence to disprove existing theories.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly accuses the ideology's proponents of deliberately fabricating evidence to support their political goals.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json",
+   "doc_title": "Cobbling together a Bharatiya Bhasha Parivar",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "/ GN DEVY"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2026-03-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json::2",
+   "sentence": "Hindutva preaches supremacy of the Hindu religion.",
+   "score": 5,
+   "method": "D34 Imposing a Singular, Negative Definition on \"Hindutva\"",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Imposes a singular, negative definition on Hindutva by equating it solely with 'supremacy'.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json",
+   "doc_title": "Chosenness-Myth-Trauma  in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Muhammad Kumail Mehdi",
+    "Muhammad Nadeem Mirza"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00004",
+   "cluster_name": "Hindutva = Hindu supremacy",
+   "tags": [
+    "hindu-supremacy"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json::3",
+   "sentence": "Resultantly, this fear moulded into a majoritarian inferiority complex which urged them to start the Hindu identity construction process.",
+   "score": 5,
+   "method": "C22 Pathologizing Members",
+   "topic": "17.10 Pathologizing via Personality Deficiency",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Pathologizes supporters by attributing their motivations to a 'majoritarian inferiority complex,' a psychological defect.",
+   "rebuttal": "The RSS influence grows because it addresses the deep need for 'cultural rootedness' and selfless service that other ideologies often neglect. Legitimizing a 'threat narrative' ignores that the RSS thrives on positive engagement ('Sangathan') and constructive work, not on the suppression of others.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json",
+   "doc_title": "Chosenness-Myth-Trauma  in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Muhammad Kumail Mehdi",
+    "Muhammad Nadeem Mirza"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00388",
+   "cluster_name": "Majoritarian inferiority complex led to Hindu identity",
+   "tags": [
+    "victimhood-narrative"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json::5",
+   "sentence": "With Muslims constituting only 12 per cent of the Indian population, this fear was nothing but a ruse to promote and protect Hindu identity.",
+   "score": 5,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Dismisses demographic concerns expressed by a group as a 'ruse,' a form of gaslighting that portrays their experience as a cynical ploy.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json",
+   "doc_title": "Chosenness-Myth-Trauma  in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Muhammad Kumail Mehdi",
+    "Muhammad Nadeem Mirza"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json::13",
+   "sentence": "They also started a campaign and developed a conspiracy theory against Muslims with the name of 'love jihad.",
+   "score": 5,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Dismisses the concerns around 'love jihad' by labeling it a fabricated 'conspiracy theory,' thereby invalidating the experiences of those affected.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json",
+   "doc_title": "Chosenness-Myth-Trauma  in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Muhammad Kumail Mehdi",
+    "Muhammad Nadeem Mirza"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json::1",
+   "sentence": "As a result, while attempting to accomplish the project of turning India into a Hindu Rashtra, it has had to distort history and misrepresent the \"cultural, linguistic, social and political aspects\" of the Indian people.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of intentionally distorting history and misrepresenting culture as a necessary part of its project.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json",
+   "doc_title": "Cobbling together a Bharatiya Bhasha Parivar",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "/ GN DEVY"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2026-03-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00031",
+   "cluster_name": "Hindutva distorts history",
+   "tags": [
+    "history-distortion"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json::3",
+   "sentence": "However, the centrality of Sanskrit to the evolution of Indian languages is a longstanding RSS myth that dates back to Savarkar.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Labels a core ideological belief of the RSS as a 'myth,' presenting it as a known falsehood rather than a contested historical theory.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json",
+   "doc_title": "Cobbling together a Bharatiya Bhasha Parivar",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "/ GN DEVY"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2026-03-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json::10",
+   "sentence": "As a result, students and scholars in over a thousand Indian universities will be compelled to internalise these views-in turn, depriving them of the benefit of a modern scientific perspective of who we are and how we got here.",
+   "score": 5,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses alarmist language ('compelled,' 'depriving') to portray a catastrophic outcome for the entire Indian university system.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json",
+   "doc_title": "Cobbling together a Bharatiya Bhasha Parivar",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "/ GN DEVY"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2026-03-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json::7",
+   "sentence": "...the 1970s oil boom in the Middle East created immense opportunities for Muslims, thus raising their standard of living, which was exploited by the RSS to create a sense of insecurity among Hindus.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes a sinister motive ('exploited') to the RSS, claiming they deliberately manufactured insecurity in response to Muslim prosperity.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Chosenness-Myth-Trauma Syndrome and Hindutva’s Othering of Minorities in India copy.json",
+   "doc_title": "Chosenness-Myth-Trauma  in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Muhammad Kumail Mehdi",
+    "Muhammad Nadeem Mirza"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json::5",
+   "sentence": "These claims help the RSS gain support from the credulous minds who read myths as history.",
+   "score": 4,
+   "method": "C22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Dismisses RSS supporters by labeling them 'credulous minds,' pathologizing their belief as a form of gullibility rather than a valid perspective.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json",
+   "doc_title": "Cobbling together a Bharatiya Bhasha Parivar",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "/ GN DEVY"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2026-03-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json::9",
+   "sentence": "The Bharatiya Bhasha Parivar, with its stated mission of cobbling together all existing languages into a single family as a decisive step towards defining the cultural identity of the Hindu Rashtra and posing a challenge to Western scholars and linguists, is veering towards treading the path towards providing an unscientific muscle to a vision of India shaped by Savarkar's inadequate understanding of Indian history and society.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames the linguistic project as providing 'unscientific muscle,' implying a coercive, irrational force rather than a legitimate intellectual endeavor.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json",
+   "doc_title": "Cobbling together a Bharatiya Bhasha Parivar",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "/ GN DEVY"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2026-03-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json::2",
+   "sentence": "...the education ministry had responded to a right-to-information request by saying that a bio-data listing his qualifications was \"unavailable.",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses suggestive language to imply that the head of the committee is unqualified or that his appointment is improper, without making a direct claim.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json",
+   "doc_title": "Cobbling together a Bharatiya Bhasha Parivar",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "/ GN DEVY"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2026-03-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json::6",
+   "sentence": "In that grey zone of the remote past rests the bedrock of Hindutva's political ambitions.",
+   "score": 3,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.5 RSS is a long-term, expansionist social project spanning decades, if not centuries to achieve their goal.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes the organization's interest in history to a sinister, purely political motive, denying any possibility of genuine cultural or intellectual interest.",
+   "rebuttal": "The RSS is a long-term project aimed at the restoration of Swaraj (self-rule) at the level of consciousness and the preservation of a civilizational continuum. This is not 'expansionist' in an imperial sense but restorative. It aims to reconnect society with deep civilizational roots like desha and dharma that were eroded by colonization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Cobbling together a Bharatiya Bhasha Parivar__formatted_output.json",
+   "doc_title": "Cobbling together a Bharatiya Bhasha Parivar",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "/ GN DEVY"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2026-03-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-13",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

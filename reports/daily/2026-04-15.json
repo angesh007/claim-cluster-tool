@@ -1,0 +1,2152 @@
+{
+ "type": "daily",
+ "period": "2026-04-15",
+ "previous_period": "2026-04-14",
+ "range": [
+  "2026-04-15",
+  "2026-04-15"
+ ],
+ "date_basis": "detection date",
+ "generated_at": "2026-11-25T14:28:46",
+ "detected_source": {
+  "file_mtime": 47
+ },
+ "stats": {
+  "counts": {
+   "claims": 47,
+   "documents": 3,
+   "clusters": 38,
+   "unclustered_claims": 8,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.51,
+   "max": 8
+  },
+  "severity": {
+   "low": 10,
+   "medium": 13,
+   "high": 21,
+   "severe": 3
+  },
+  "source_types": {
+   "Academia": 46,
+   "Media": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 8
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 6
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 4
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 4
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 3
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 3
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 3
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 2
+   },
+   {
+    "method": "A20 Promotion of Grand Conspiracy Theories",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 19,
+   "Negative Stereotyping of RSS": 18,
+   "Blaming RSS for Societal Problems": 13,
+   "Misrepresentation of RSS": 8,
+   "Dehumanization or Hate Speech": 4
+  },
+  "themes": {
+   "anti-muslim-minorities": 12,
+   "vigilantes-militias": 9,
+   "unclustered": 8,
+   "majoritarianism-ethnic-democracy": 5,
+   "cow-protection": 4,
+   "parallel-deep-state": 3,
+   "diaspora-abroad": 2,
+   "media-trolls": 2,
+   "hindu-rashtra": 2,
+   "electoral-polarisation": 2,
+   "islamist-comparison": 2,
+   "institutions-capture": 2,
+   "communal-violence": 2,
+   "gujarat-2002": 1,
+   "adityanath-up": 1,
+   "caste-brahminism": 1,
+   "victimhood-narrative": 1,
+   "extremist-label": 1,
+   "love-jihad": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00003",
+    "name": "Vigilantes' cultural policing of minorities",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00014",
+    "name": "2002 Gujarat pogrom under BJP rule",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00050",
+    "name": "RSS formed vigilante groups since 1980s",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00054",
+    "name": "Bajrang Dal as best-known militia",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00044",
+    "name": "Cow protection militias (Gau Raksha Dal)",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00043",
+    "name": "States outsourced beef ban to militias",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00032",
+    "name": "Adityanath founded Hindu Yuva Vahini militia",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00051",
+    "name": "Hindu diaspora tolerates anti-Muslim rhetoric",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 33,
+    "doc_score": 10.0
+   },
+   {
+    "title": "CJ- towards a hindu state",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 13,
+    "doc_score": 10.0
+   },
+   {
+    "title": "‘Trishul vs Cross’- Hindutva, Church, and the politics of secularism in Christian-majority states of North-east India",
+    "url": "",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 2.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 47,
+    "prev": 0,
+    "diff": 47,
+    "pct": null
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 38,
+    "prev": 0,
+    "diff": 38,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.51,
+   "prev": 0,
+   "diff": 5.51,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 21,
+    "prev": 0,
+    "diff": 21,
+    "pct": null
+   },
+   "medium": {
+    "cur": 13,
+    "prev": 0,
+    "diff": 13,
+    "pct": null
+   },
+   "low": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "severe": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 46,
+    "prev": 0,
+    "diff": 46,
+    "pct": null
+   },
+   "Media": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 19,
+    "prev": 0,
+    "diff": 19,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 18,
+    "prev": 0,
+    "diff": 18,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 13,
+    "prev": 0,
+    "diff": 13,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "themes": {
+   "anti-muslim-minorities": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "vigilantes-militias": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "majoritarianism-ethnic-democracy": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "cow-protection": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "parallel-deep-state": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "diaspora-abroad": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "islamist-comparison": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "media-trolls": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "adityanath-up": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "caste-brahminism": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "gujarat-2002": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "love-jihad": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "victimhood-narrative": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   {
+    "theme": "vigilantes-militias",
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   {
+    "theme": "majoritarianism-ethnic-democracy",
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   {
+    "theme": "cow-protection",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "parallel-deep-state",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "media-trolls",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::11",
+   "sentence": "When the jihadists started to strike India, Hindu nationalists indulged in terrorism too",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a direct, unsubstantiated, and severe accusation of criminality by stating that 'Hindu nationalists indulged in terrorism'.",
+   "rebuttal": "This claim creates a false equivalence between the defensive cultural response of Hindu society and the offensive, ideologically-driven nature of jihadist terrorism. Hindu philosophy, unlike Abrahamic traditions of conquest, does not contain theological sanctions for violence against non-believers. The internal document clarifies this, stating that the projection of violent Abrahamic histories onto Hindutva is a fundamental error (A.8). The RSS and its affiliates have consistently condemned all forms of terrorism. For instance, the Muslim Rashtriya Manch, an RSS-affiliated organization, has strongly condemned terrorist groups like Hamas, Al-Qaeda, and ISIS, emphasizing that conflicts should be resolved through peaceful dialogue, not violence. This stance reflects the core Hindu principle of respecting multiple paths to truth, which is antithetical to the exclusivist ideology that fuels religious terrorism. Any violence by individuals is disavowed and is not representative of the organizational ideology.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2023/10/13/356501.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00433",
+   "cluster_name": "Hindu nationalist terrorism",
+   "tags": [
+    "extremist-label",
+    "islamist-comparison"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::20",
+   "sentence": "In both states, the Sangh Parivar has contributed to the multiplication of communal riots which have prepared the ground for electoral polarisation and the rise of the BJP - like in UP before 2017.",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a severe and unsubstantiated accusation of criminality, claiming the Sangh Parivar intentionally caused communal riots for electoral gain.",
+   "rebuttal": "This claim reverses cause and effect, portraying the Sangh Parivar as instigators of riots for electoral gain, a narrative the RSS has consistently refuted. The organization's official stance is that it does not support any form of violence. In many instances of communal unrest, RSS and its affiliates have been involved in relief efforts for victims, particularly Hindus, and have framed their role as defensive rather than provocative. The RSS contends that communal tensions are often ignited by radical or separatist elements, and political rivals exploit these incidents to polarize society and blame nationalist organizations. From the RSS perspective, its growing influence is a consequence of its grassroots social and cultural work, which consolidates Hindu society, not a product of orchestrated violence. Any involvement of individuals in violence is not sanctioned by the organization, which officially advocates for communal harmony and national unity.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00209",
+   "cluster_name": "Sangh riots prepared electoral polarisation",
+   "tags": [
+    "communal-violence",
+    "electoral-polarisation"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::31",
+   "sentence": "Minorities will retain some rights but, de facto, they will be second-class citizens.",
+   "score": 8,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This is a severe, fear-mongering claim that directly predicts minorities will be relegated to 'second-class citizens,' a statement designed to create maximum alarm.",
+   "rebuttal": "This claim misrepresents the foundational principles of Hindutva, which defines Indian identity in civilizational, not religious, terms. The RSS posits that all people of India share common ancestry and are part of the same national fabric. The term 'Hindu' is used to denote a cultural and civilizational identity, inclusive of all who consider India their motherland. RSS Sarsanghchalak Mohan Bhagwat has stated that a Hindu Rashtra is impossible without Muslims, emphasizing their integral role. This vision is rooted in the Indic ethos of \"sarva panth samabhav\" (equal respect for all faiths), not in creating a theocratic state with tiered citizenship. The internal document clarifies that Hindutva rejects the Western majority-minority dichotomy, instead advocating for a harmony of diversity where all communities contribute to the national life. The focus is on mutual respect and national-civilizational alignment, not religious identity, ensuring equal rights for all citizens.",
+   "rebuttal_source": "https://www.indianexpress.com/article/opinion/columns/mohan-bhagwat-rss-lecture-series-hindu-rashtra-bunch-of-thoughts-5372588/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00256",
+   "cluster_name": "Minorities as second-class citizens",
+   "tags": [
+    "majoritarianism-ethnic-democracy"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "CJ- towards a hindu state__formatted_output.json::1",
+   "sentence": "Its watch, however, did see the outbreak of an anti-Muslim pogrom in Gujarat in 2002.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The term 'pogrom' is a highly charged slur that accuses the BJP government of orchestrating or condoning organized mass violence, a severe criminal accusation presented as fact.",
+   "rebuttal": "This claim misrepresents the role of Sangh-affiliated organisations during the 2002 Gujarat riots. The violence erupted following the burning of a train carriage carrying Hindu pilgrims in Godhra, an act which triggered a wider societal reaction. The RSS has consistently condemned all forms of violence. While critics attempt to assign responsibility for the ensuing turmoil to Hindu organisations, this narrative overlooks the initial trigger and the widespread nature of the unrest. RSS-inspired organisations were primarily involved in relief and rehabilitation efforts for all victims, irrespective of their community. Their focus was on restoring peace and providing essential aid, including food, shelter, and medical assistance, through networks like Seva Bharati. The accusation of orchestrating a 'pogrom' is a politically motivated charge that ignores the sequence of events and the extensive social service work undertaken by swayamsevaks to pacify the situation and help victims rebuild their lives.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "CJ- towards a hindu state__formatted_output.json",
+   "doc_title": "CJ- towards a hindu state",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2017-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00014",
+   "cluster_name": "2002 Gujarat pogrom under BJP rule",
+   "tags": [
+    "gujarat-2002"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "CJ- towards a hindu state__formatted_output.json::7",
+   "sentence": "In Maharashtra and Haryana, the state governments outsourced implementation of the beef ban to these militias.",
+   "score": 7,
+   "method": "A20 Promotion of Grand Conspiracy Theories",
+   "topic": "16.16 Claiming vigilantes act with legitimacy under Hindutva even when illegal, with state protection (\"joint ventures with vigilantes and police\").",
+   "categories": [],
+   "reasoning": "The claim that state governments 'outsourced' law implementation to 'militias' suggests a secret, illegal pact between the state and vigilantes, fitting the 'deeper state' conspiracy model.",
+   "rebuttal": "The allegation that state governments 'outsourced' the implementation of beef bans to militias is a gross mischaracterization of policy. In states like Haryana, the government established official, state-controlled bodies such as the Gau Seva Aayog and a dedicated police Task Force to enforce cow protection laws. These legal entities operate under the state's authority, and law enforcement powers of search, seizure, and arrest remain exclusively with the police. The policy allows for citizens, including members of cow protection groups, to provide information to the police, which is a standard feature of community-police cooperation worldwide. This is fundamentally different from outsourcing sovereign law enforcement functions to private militias. The framework ensures that while community input is valued, the legal authority and accountability for enforcement actions rest solely with official government agencies, not with non-state actors or vigilante groups.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "CJ- towards a hindu state__formatted_output.json",
+   "doc_title": "CJ- towards a hindu state",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2017-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00043",
+   "cluster_name": "States outsourced beef ban to militias",
+   "tags": [
+    "cow-protection",
+    "vigilantes-militias"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::2",
+   "sentence": "Let me emphasise the role of the army of trolls the Sangh Parivar is paying for: they indulge in such abusive language and intimidation that the atmosphere they create prepares the ground in a banal manner for physical attacks, including lynchings.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the Sangh Parivar of paying for an 'army of trolls' whose actions prepare the ground for physical violence and lynchings, an unsubstantiated claim of criminality.",
+   "rebuttal": "The RSS has consistently disavowed online abuse and does not fund or operate any 'paid troll army'. Senior RSS leaders, including the Sarsanghchalak, have repeatedly called for dignified, constructive, and fact-based discourse. The organisation's official position is that individuals engaging in abusive language or intimidation on social media act in their personal capacity and do not represent the RSS or its ideology. Attributing the uncoordinated actions of millions of social media users to a centrally-directed Sangh Parivar strategy is a baseless claim. The RSS maintains that its focus is on character-building and social service, not orchestrating online campaigns. It frames such accusations as attempts to delegitimise a broad cultural movement by holding it responsible for the conduct of anonymous online actors.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00248",
+   "cluster_name": "Sangh-paid troll army",
+   "tags": [
+    "media-trolls"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::5",
+   "sentence": "But now, with gau rakshaks, a parallel police is becoming legitimate across India, not only because it has the blessing of the state (we have seen many gau rakshaks using police jeeps or policemen looking at these people lynching others without intervening), but also the blessing of BJP MLAs, MPs, Ministers, who even, sometimes, garland them.",
+   "score": 7,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "16.16 Claiming vigilantes act with legitimacy under Hindutva even when illegal, with state protection ('joint ventures with vigilantes and police').",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Claims the existence of a 'parallel police' legitimized by the state and politicians, a core element of a grand conspiracy theory.",
+   "rebuttal": "This claim conflates the cultural value of ‘Gau Raksha’ (cow protection) with the criminal acts of violent vigilantism. The RSS and BJP support cow protection through legal and constitutional means, not violence. RSS Sarsanghchalak Dr. Mohan Bhagwat has clearly differentiated between genuine cow protectors and those who use violence, stating that such acts are unacceptable and bring disrepute to the cause. He has insisted that the work of cow protection must be done within the framework of the law. Any instance of a political leader garlanding an individual accused of violence is an isolated aberration, not a reflection of official party or RSS policy. The consistent public stance of the leadership has been to condemn violence and uphold the rule of law, not to legitimize any form of 'parallel police'.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2017/4/10/Gau-Raksha-must-be-done-within-the-ambit-of-law-Mohan-Bhagwat.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00152",
+   "cluster_name": "Gau rakshaks as parallel police",
+   "tags": [
+    "cow-protection",
+    "parallel-deep-state"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::12",
+   "sentence": "The Hindu Rashtra could one day be a mirror image of Pakistan, cow protection being a functional equivalent of the anti-blasphemy law and the RSS a variant of the 'deep state'.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "16.6 Describing vigilante campaigns against “love jihad,” “land jihad,” “reconversion,” or cow slaughter as components of a “deeper state” or parallel enforcement apparatus that operates beneath or above the formal law to terrorize minorities.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Creates a simplistic and demonizing equivalence by comparing the 'Hindu Rashtra' to Pakistan and labeling the RSS a 'deep state'.",
+   "rebuttal": "The comparison of a prospective Hindu Rashtra to Pakistan is fundamentally flawed. The concept of Hindu Rashtra is cultural and civilizational, not theocratic. As senior ideologues have clarified, it is an 'adjective of the nation, not an objective' and is contradictory to a theocratic state. V. D. Savarkar himself distinguished Hindutva as a cultural-national concept from Hinduism as a religious one, explicitly rejecting a state governed by religious law (internal doc A.5). Cow protection is an expression of civilizational reverence, rooted in India's agrarian ethos, and is not a punitive instrument like an anti-blasphemy law. Furthermore, the RSS is a public, voluntary, socio-cultural organization focused on community service and character building, which is the antithesis of a secretive 'deep state' that manipulates state power from behind the scenes (internal doc C).",
+   "rebuttal_source": "https://bharatmata.in/A-Hindu-Rashtra-is-not-a-theocracy-Rakesh-Sinha",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00340",
+   "cluster_name": "Hindu Rashtra as mirror of Pakistan",
+   "tags": [
+    "hindu-rashtra",
+    "islamist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::26",
+   "sentence": "And from demonisation to dehumanisation there is only one step, that is crossed by lynchers and rioters in the ﬁrst place.",
+   "score": 7,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The text creates a direct and inevitable causal link from the alleged 'demonisation' by Hindutva to 'dehumanisation' and extreme violence like lynching, which is a form of alarmism.",
+   "rebuttal": "This claim projects concepts of religious demonization, foreign to dharmic traditions, onto Hindutva. The RSS framework is rooted in dharma, which accepts multiple paths to truth and contains no scriptural call for violence against non-believers. The internal document clarifies that Hindutva's aim is “national cohesion” and not “hatred or suppression,” as stated by M.S. Golwalkar. RSS leaders have consistently condemned vigilantism and mob violence, stating that such acts are unacceptable and that law and order must be maintained by the state. The RSS's official position, articulated by its senior leaders like Dattatreya Hosabale, is that no one has the right to take the law into their own hands. The critique is directed at political ideologies promoting separatism or foreign allegiance, not at entire communities, making the charge of systematic demonization leading to violence a misrepresentation of the organization's philosophy and stated positions.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2019/7/15/No-one-has-the-right-to-take-the-law-into-their-own-hands-Dattatreya-Hosabale.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00123",
+   "cluster_name": "Demonisation leads to lynching",
+   "tags": [
+    "anti-muslim-minorities",
+    "communal-violence"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::32",
+   "sentence": "Democratic institutions will continue to exist on paper, but they will be badly aﬀected by the concentration of power, that will result in the weakening of alternative power centres, including the judiciary, the states, the Election Commission.",
+   "score": 7,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement promotes a grand conspiracy theory that all key democratic institutions, including the judiciary and Election Commission, will be systematically weakened and captured.",
+   "rebuttal": "This allegation is contrary to the RSS's repeatedly stated commitment to the Constitution of India and its democratic framework. RSS Sarsanghchalak Mohan Bhagwat has consistently affirmed the organization's respect for the Constitution, referring to it as a social discipline that all citizens have given to themselves. In his 2024 Vijayadashami address, he emphasized that \"We the people of Bharat have given ourselves this commitment to the constitution,\" and that its laws must be followed in letter and spirit. Furthermore, he has invoked Dr. B.R. Ambedkar's warnings against unconstitutional methods, calling for all political and social objectives to be pursued through democratic means. The RSS views the Constitution not as a foreign imposition but as an expression of India's inherent civilizational values of liberty, equality, and fraternity. This commitment to the constitutional and democratic process is a core tenet of the organization's public position, directly opposing the charge that it seeks to weaken democratic institutions.",
+   "rebuttal_source": "https://www.rssfacts.org/perspectives-of-rss-leadership-on-the-indian-constitution/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00171",
+   "cluster_name": "Democratic institutions weakened",
+   "tags": [
+    "institutions-capture"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "CJ- towards a hindu state__formatted_output.json::3",
+   "sentence": "Since the 1980s, the RSS has formed vigilante groups to enforce its understanding of Hindu traditions.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of forming 'vigilante groups,' which implies creating extra-legal criminal forces, and presents this as an established fact without evidence.",
+   "rebuttal": "This statement mischaracterises the formation and purpose of groups like the Bajrang Dal. The Bajrang Dal was established by the Vishwa Hindu Parishad (VHP) on October 8, 1984, in Ayodhya. Its creation was a direct response to the refusal of the Uttar Pradesh government to provide security for the 'Shri Ram Janaki Rath Yatra.' When anti-Hindu elements threatened the procession, holy saints called upon the youth to protect the Rath. This group of volunteers was named the Bajrang Dal. Its initial objective was localised and defensive: to ensure the safety of a religious procession and involve youth in the Ram Janmabhoomi movement. Its purpose was not to act as a generic 'vigilante group' but to provide security for a specific cultural and religious cause when the state failed to do so. Its subsequent activities have focused on national service, security, and cultural preservation (Seva, Suraksha, Sanskar).",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2023/5/7/371987.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "CJ- towards a hindu state__formatted_output.json",
+   "doc_title": "CJ- towards a hindu state",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2017-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00050",
+   "cluster_name": "RSS formed vigilante groups since 1980s",
+   "tags": [
+    "vigilantes-militias"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "CJ- towards a hindu state__formatted_output.json::6",
+   "sentence": "In the heated atmosphere that Hindu-nationalist rhetoric has created, militias and an umbrella movement known as Gau Raksha Dal (GRD or Cow Protection Organization) have sprung up to take the law into their own hands.",
+   "score": 6,
+   "method": "A31 Attribution of All Societal Ills",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [],
+   "reasoning": "This statement directly blames 'Hindu-nationalist rhetoric' as the cause for the creation of illegal 'militias', attributing a societal problem to the ideology.",
+   "rebuttal": "This claim conflates the cultural reverence for cows with criminal vigilantism. Mainstream Hindu nationalist organizations like the RSS and VHP advocate for cow protection through legal and constitutional means, not violence. RSS chief Mohan Bhagwat has repeatedly stated that any violence in the name of cow protection is unacceptable and defames the cause, urging activists to operate strictly within the law. The VHP has also condemned such violence, stating that a true \"protector can never be a killer.\" These organizations distinguish between peaceful, law-abiding activists and fringe anti-social elements who engage in violence. They attribute vigilantism to these rogue actors, not to any organizational directive or the broader Hindu-nationalist movement, which seeks to protect cows through policy, persuasion, and the establishment of shelters (gaushalas), not by taking the law into their own hands.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "CJ- towards a hindu state__formatted_output.json",
+   "doc_title": "CJ- towards a hindu state",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2017-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00044",
+   "cluster_name": "Cow protection militias (Gau Raksha Dal)",
+   "tags": [
+    "cow-protection",
+    "vigilantes-militias"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "CJ- towards a hindu state__formatted_output.json::11",
+   "sentence": "they have stood by while Hindu militias have imposed novel types of brutal cultural policing on Muslims and Christians.",
+   "score": 6,
+   "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement holds the country's 'rulers' directly responsible for the actions of 'Hindu militias', implying state complicity and misattributing fringe actions to the government.",
+   "rebuttal": "This claim mischaracterizes the foundational ethos and activities of Sangh-affiliated organizations. The RSS and its affiliates, such as Sevā Bharati, are engaged in extensive, non-discriminatory social service across India, providing disaster relief, education, and healthcare to all communities, irrespective of religion. This work is guided by the principle of national cohesion, not communal division. The RSS has consistently condemned violence and does not endorse any form of extralegal \"cultural policing.\" When tragic violence occurs against minorities in neighboring countries like Bangladesh, the RSS has been a vocal critic, demanding protection for Hindu and other minority communities and appealing for international intervention. Allegations of condoning violence are contrary to the organization's core mission of social upliftment and cultural integration for all sections of Indian society.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "CJ- towards a hindu state__formatted_output.json",
+   "doc_title": "CJ- towards a hindu state",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2017-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00003",
+   "cluster_name": "Vigilantes' cultural policing of minorities",
+   "tags": [
+    "anti-muslim-minorities",
+    "vigilantes-militias"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "CJ- towards a hindu state__formatted_output.json::12",
+   "sentence": "Some Hindutva activists condemn India's Muslim minority in particular as a \"fifth column\" for Pakistan, and a large section of the Hindu diaspora backs or at least tolerates their anti-Muslim rhetoric.",
+   "score": 6,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "2.3 Exclusion of members of other Indian religious groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The author presents the treasonous accusation of Muslims being a 'fifth column' as a characteristic of 'Hindutva activists' and a 'large section' of the diaspora, making an unsubstantiated generalization.",
+   "rebuttal": "This misrepresents the Hindutva perspective, which distinguishes between national loyalty and separatist ideologies, not between religious communities. The term \"fifth column\" is not directed at India's Muslim minority but at any ideology, regardless of its source, that prioritizes foreign or pan-Islamic allegiance over India's civilizational and national integrity. The RSS view, articulated by leaders like M.S. Golwalkar, is that Indian Muslims are \"blood brothers\" who share common ancestry with Hindus. The focus is on civilizational belonging, not religious identity. To foster this integration, the RSS established the Muslim Rashtriya Manch (MRM) in 2002. The MRM works to bridge communal gaps by emphasizing shared heritage and promoting slogans like \"Hindustan First, Hindustani Best,\" thereby directly countering separatist narratives and reinforcing the idea of a unified national family.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "CJ- towards a hindu state__formatted_output.json",
+   "doc_title": "CJ- towards a hindu state",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2017-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00051",
+   "cluster_name": "Hindu diaspora tolerates anti-Muslim rhetoric",
+   "tags": [
+    "anti-muslim-minorities",
+    "diaspora-abroad"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "CJ- towards a hindu state__formatted_output.json::13",
+   "sentence": "What they do not favor is the nondemotic side of democracy, the side which insists that individual and minority rights must remain sacrosanct, with no majority allowed to trample them, ever.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This makes a blanket accusation that Hindu nationalists are fundamentally opposed to individual and minority rights, attributing a malicious anti-democratic intent to the entire movement.",
+   "rebuttal": "This claim imposes a Western political framework that is alien to the Indian context. The Hindutva vision, particularly as articulated in Deendayal Upadhyaya's philosophy of 'Integral Humanism,' explicitly rejects the Western conflict model of majority versus minority rights. Instead, it conceives of the nation as a living, organic whole where diverse communities are harmonized, and each part contributes to the collective good. This model is based on the Indic concept of *dharma* (moral duty and order), not on a numbers-based contest for power. It promotes *sarva dharma samabhava* (equal respect for all paths), a principle of pluralism inherent to Indian civilization that predates Western secularism. The goal is national cohesion and cultural reciprocity, where minority rights are secure within a framework of mutual respect and shared civilizational identity, not as a concession from a dominant majority.",
+   "rebuttal_source": "https://swarajyamag.com/politics/explained-what-integral-humanism-is-and-why-india-needs-it",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "CJ- towards a hindu state__formatted_output.json",
+   "doc_title": "CJ- towards a hindu state",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2017-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00060",
+   "cluster_name": "Hindu nationalists reject minority rights",
+   "tags": [
+    "majoritarianism-ethnic-democracy"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::3",
+   "sentence": "...they were not targeted by the state apparatus, but by vigilantes who are part of the new power structure: the oﬃcial face of this structure is not misbehaving, but it let others intimidate the deviant.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "16.6 Describing vigilante campaigns against “love jihad,” “land jihad,” “reconversion,” or cow slaughter as components of a “deeper state” or parallel enforcement apparatus that operates beneath or above the formal law to terrorize minorities.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Promotes a conspiracy theory of a 'deeper state' by claiming vigilantes are part of the 'new power structure' and that the state knowingly allows them to intimidate people.",
+   "rebuttal": "This claim wrongly equates criminal acts by individuals with a sanctioned 'power structure'. The RSS leadership has been unequivocal in its condemnation of vigilantism and any form of violence. RSS Sarsanghchalak Dr. Mohan Bhagwat has publicly stated that violence and mob-lynching are unacceptable, go against Indian culture, and that anyone who breaks the law must face punishment as per the Constitution. The organisation's official stand is that the rule of law is paramount, and there is no sanction for extra-legal intimidation. To label isolated criminal incidents as part of a state-endorsed 'structure' is a political narrative designed to discredit the government and affiliated organisations by conflating them with the unlawful actions of a few individuals.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2018/10/18/Violence-in-any-form-is-unacceptable-says-RSS-chief-Dr-Mohan-Bhagwat-in-Vijaya-Dashami-Utsav.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00106",
+   "cluster_name": "Vigilantes part of new power structure",
+   "tags": [
+    "parallel-deep-state",
+    "vigilantes-militias"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::4",
+   "sentence": "But it has gained momentum in 2014 when it became clear to the vigilante groups that the new rulers would not ask the police to intervene against them - at least not as much as before.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "16.16 Claiming vigilantes act with legitimacy under Hindutva even when illegal, with state protection ('joint ventures with vigilantes and police').",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Accuses the government of complicity in vigilantism by claiming rulers deliberately choose not to have the police intervene, supporting a 'deeper state' narrative.",
+   "rebuttal": "The assertion that vigilante groups were emboldened by perceived state inaction after 2014 is contradicted by public directives from the highest levels of government. Prime Minister Narendra Modi has strongly and repeatedly condemned vigilantism, particularly in the name of cow protection. He has instructed state governments to take the strictest action against anyone breaking the law and has publicly stated that many such individuals are anti-social elements masquerading as protectors. Furthermore, the RSS leadership has consistently affirmed that all citizens must operate within the legal framework and that no one has the right to take the law into their own hands. The official policy has been to empower law enforcement to act decisively against vigilantism, contrary to the narrative of tacit approval.",
+   "rebuttal_source": "https://swarajyamag.com/insta/strict-action-against-cow-vigilantes-pm-modi-asks-states",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00151",
+   "cluster_name": "Vigilantes emboldened after 2014",
+   "tags": [
+    "vigilantes-militias"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::6",
+   "sentence": "A parallel state structure is taking place, and therefore the Hindu Rashtra (Nation) is materialising.",
+   "score": 6,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "16.14 Describing 'vigilantes' as creating a 'deeper state' that operates 'at the societal level,' conducting 'intrusive media surveillance' and enforcing 'cultural policy' (preventing Muslim-Hindu interaction, land sales to Muslims), creating de facto Hindu Rashtra.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses alarmist language to claim that a 'parallel state structure' is causing the 'Hindu Rashtra' to materialize, framing it as an imminent catastrophe.",
+   "rebuttal": "The concept of 'Hindu Rashtra' is not a political blueprint for a parallel state but a call for national-cultural rejuvenation. RSS Sarsanghchalak Mohan Bhagwat has clarified that Hindu Rashtra is not a concept that can be defined by Western parameters of a nation-state and is not about politics or power. It does not mean excluding anyone or differentiating on the basis of religion. Rather than a theocratic state, which the RSS considers an alien concept, it envisions a nation whose policies reflect the Hindu civilisational ethos of inclusivity and pluralism. As articulated by Deendayal Upadhyaya, the nation is a “living organism rooted in dharma,” where all communities contribute harmoniously. The aim is to foster a shared cultural identity rooted in common ancestry and values, where, as Bhagwat states, the “DNA of all Indians is the same.” This is a project of cultural consciousness, not an attempt to supplant the Indian state's administrative or legal structures.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00008",
+   "cluster_name": "Hindu Rashtra forming via parallel state",
+   "tags": [
+    "hindu-rashtra",
+    "parallel-deep-state"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::13",
+   "sentence": "They rely more on gau rakshaks than on the police for protecting cows - but they need the blessing of the police; they rely more on the Bajrang Dal than on the courts (and the police) for dissuading Hindu girls to marry Muslim men, but again they need the state apparatus",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "16.16 Claiming vigilantes act with legitimacy under Hindutva even when illegal, with state protection ('joint ventures with vigilantes and police').",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Promotes a conspiracy of state complicity, alleging that the Sangh Parivar uses vigilante groups with the 'blessing' and need of the state apparatus to enforce its agenda outside the law.",
+   "rebuttal": "This mischaracterizes the role of affiliated organizations as extra-judicial bodies supplanting state institutions. The RSS and its affiliates consistently affirm their commitment to the rule of law. Senior BJP leaders and the Prime Minister have strongly condemned vigilantism, stating that those who commit violence in the name of cow protection are anti-social elements and must face legal action. Organizations like the Bajrang Dal and VHP see their role as raising social awareness about issues they deem critical, such as cow smuggling or inter-faith marriages they believe involve coercion. Their aim is to encourage community vigilance and the use of legal channels, not to operate as a parallel police or judiciary. Their activities are intended to complement and inform the state apparatus by highlighting societal concerns, not to override it with force. Any individual acting outside the law does so in their personal capacity.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00397",
+   "cluster_name": "Gau rakshaks over police",
+   "tags": [
+    "cow-protection",
+    "love-jihad"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::18",
+   "sentence": "But the RSS has also inﬁltrated the judiciary and beneﬁted from state patronage too.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Makes a direct, unsubstantiated claim that the RSS has 'infiltrated the judiciary,' a classic element of a grand conspiracy theory about institutional capture.",
+   "rebuttal": "The allegation of 'infiltrating' the judiciary is a politically charged claim without factual basis. It presumes that individuals with a nationalist perspective are barred from participating in public institutions. The RSS is a cultural organization, and its members (swayamsevaks) are free citizens who enter various professions, including law and the judiciary, based on their own merit and qualifications. Their presence in these fields does not constitute an organized 'infiltration' or a conspiracy to subvert judicial independence. Such accusations are often used to delegitimize individuals and institutions that do not align with a specific political viewpoint. The RSS maintains that it is a cultural body focused on character-building and does not control the professional lives of its volunteers or dictate judicial appointments. The claim is a political narrative, not a documented institutional strategy.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00154",
+   "cluster_name": "RSS infiltrated judiciary",
+   "tags": [
+    "institutions-capture"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::19",
+   "sentence": "What is Israel if not an 'ethnic democracy' to use the concept of an Israeli political scientist, Sammy Smooha (2002): it has a rather independent judiciary, rather free and fair elections, a rather free press, but some citizens are more equal than others because of their religion. All that is there in India now, de facto if not de jure like in Israel.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.2 Similarities between Zionism and RSS ideology: ethno nationalistic common bloodline - Hindu race are sons of sacred soil. Common Hindu culture is like Nazi ‘Volk’. 'Hindu Rashtra' conflates religion cultural homogeneity (Punya Bhoomi) to marginalize non-Hindus.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct and unqualified comparison of India to Israel as an 'ethnic democracy,' using a false analogy to assign guilt by association.",
+   "rebuttal": "This comparison fundamentally misunderstands the RSS's concept of 'Rashtra' by equating it with the Western notion of an 'ethnic' state. The Indic concept of Rashtra is civilizational and cultural, not ethnic or racial. As the internal document clarifies, it is based on a shared dharma (civilizational order) and sanskriti (culture), which are integrative and spiritual, unlike the exclusionary basis of 'ethnos'. RSS chief Mohan Bhagwat has explicitly stated that the idea of a Hindu Rashtra does not mean excluding anyone and that all Indians share a common DNA. It is a cultural-civilizational matrix, inclusive of all who see themselves as part of India's continuum. This vision rejects the Western dichotomy of majority vs. minority in favor of harmony. Therefore, applying the 'ethnic democracy' label is a category error, imposing a Western political framework on a distinct, non-Western civilizational concept.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2021/8/22/The-Integral-Humanism-and-the-RSS.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00430",
+   "cluster_name": "Israel as ethnic democracy model",
+   "tags": [
+    "majoritarianism-ethnic-democracy"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::22",
+   "sentence": "For Hindu nationalists too, their coreligionists belong to the nation (the way they deﬁne it) even when they live abroad - whereas Muslims and Christians who were born in India may not, if they do not look at this land as their punyabhoomi (sacred land), to use Savarkar's words.",
+   "score": 6,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "2.3 Exclusion of members of other Indian religious groups",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The statement misrepresents a historical text (Savarkar's concept of punyabhoomi) to claim that Hindu nationalism inherently excludes Indian-born Muslims and Christians from the nation.",
+   "rebuttal": "This is a misinterpretation of V.D. Savarkar’s concept. While Hindutva does emphasize India as both *pitrubhumi* (ancestral land) and *punyabhumi* (sacred land), it does not exclude non-Hindus. The foundational RSS position is that all communities in India, including Muslims and Christians, share common ancestry. RSS chief Mohan Bhagwat has repeatedly affirmed that the DNA of all Indians is the same and that Muslims are not different from Hindus by ancestry. The call for acknowledging India as a sacred land is an invitation to all citizens to connect with the nation's ancient civilizational heritage, which predates the arrival of foreign religions. It is a matter of cultural alignment and national loyalty, not a religious litmus test for citizenship. The aim is to unify all communities under a shared civilizational ethos, not to exclude those who follow different faiths.",
+   "rebuttal_source": "https://www.sevabharati.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00180",
+   "cluster_name": "Muslims and Christians not of the nation",
+   "tags": [
+    "anti-muslim-minorities"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::24",
+   "sentence": "the banalisation of Hindutva ﬁnds expression in the marginalisation of the minorities: it's 'normal' not to let Muslims pray outdoors in Gurgaon, not to rent a ﬂat to Muslims, not to call Muslims for a job interview (but someone else with the same CV) because his name has betrayed his religion.",
+   "score": 6,
+   "method": "D31 Attribution of All Societal Ills",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "The text attributes complex societal problems like housing and employment discrimination directly and entirely to the 'banalisation of Hindutva'.",
+   "rebuttal": "The philosophy of Hindutva does not sanction or promote social and economic discrimination against any community. The RSS officially rejects such practices, instead advocating for social harmony (*samajik samarasata*) and the principle of *sarva panth samadar* (equal respect for all paths). RSS Sarsanghchalak Mohan Bhagwat has publicly stated that \"if a Hindu says that no Muslim should live here, then that person is not Hindu.\" He has also stressed that all Indians share the same DNA, irrespective of their religion. This vision is put into practice by affiliated organizations like Seva Bharati, which runs lakhs of service projects in education, health, and disaster relief across India. These services are provided to all sections of society without any discrimination based on religion, caste, or creed, directly contradicting the claim that Hindutva fosters systemic marginalisation.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00271",
+   "cluster_name": "Normalised marginalisation of Muslims",
+   "tags": [
+    "anti-muslim-minorities"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::30",
+   "sentence": "India will probably replicate structurally some of the features of an 'ethnic democracy'.",
+   "score": 6,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement makes a catastrophic and unsubstantiated prediction that India will become an 'ethnic democracy,' a model associated with systemic discrimination.",
+   "rebuttal": "The ‘ethnic democracy’ model is inapplicable as it rests on the false premise that Hindutva is an ethnic ideology. Hindutva, as defined by thinkers like V.D. Savarkar, is based on a shared civilization (sanskriti), nation (rashtra), and culture, not on ethnicity or race (jati). The internal document clarifies that the Hindu Rashtra concept is not an ethnic state but a cultural-civilizational matrix inclusive of all who identify with India's heritage and sacred geography. The RSS position affirms that Indian Muslims and Christians are indigenous, sharing common ancestry with Hindus. The emphasis is on civilizational loyalty, not ethnic purity. Therefore, the framework promotes a 'civilizational state' that is inherently pluralistic, seeking cultural integration of all communities, which is fundamentally different from an exclusionary 'ethnic democracy'.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00225",
+   "cluster_name": "India becoming an ethnic democracy",
+   "tags": [
+    "majoritarianism-ethnic-democracy"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "CJ- towards a hindu state__formatted_output.json::2",
+   "sentence": "vigilantes acting on behalf of Hindutva have subjected citizens from minority groups to acts of ruthless cultural policing, with physical violence not seldom involved.",
+   "score": 5,
+   "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement attributes the actions of 'vigilantes' to the entire ideology of 'Hindutva', misattributing fringe actions to the mainstream movement.",
+   "rebuttal": "The RSS does not endorse or engage in 'ruthless cultural policing' or any form of unauthorised violence. The organisation's official stance is clear: it does not support violence, and the law must take its course against anyone involved in illegal activities. RSS Akhil Bharatiya Prachar Pramukh Manmohan Vaidya has publicly stated, “Sangh does not support any kind of violence.” He has clarified that while cow protection is a legitimate and long-standing movement, any violence associated with it is wrong, and it is incorrect to connect such criminal acts to the RSS. The organisation's work focuses on social and cultural upliftment through constructive means. Actions by individuals, even if they claim affiliation, that involve unlawful violence are not sanctioned by the RSS. Such acts contradict the organisation's core philosophy of national cohesion and peaceful, democratic means of expression.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "CJ- towards a hindu state__formatted_output.json",
+   "doc_title": "CJ- towards a hindu state",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2017-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00003",
+   "cluster_name": "Vigilantes' cultural policing of minorities",
+   "tags": [
+    "anti-muslim-minorities",
+    "vigilantes-militias"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "CJ- towards a hindu state__formatted_output.json::4",
+   "sentence": "The most widely known among these militias is the Bajrang Dal.",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The use of the term 'militias' is vituperative, framing a social-political group as an illegitimate, violent paramilitary organization.",
+   "rebuttal": "Labelling the Bajrang Dal a 'militia' is an inaccurate and politically charged description. A militia implies a private military force engaged in armed combat or usurping state functions, which does not reflect the Bajrang Dal's nature. It is the youth wing of the Vishva Hindu Parishad (VHP) and was formed to protect the Ram Janaki Rath Yatra in 1984 when the government refused security. Its stated motto is 'Seva, Suraksha, Sanskar' (Service, Security, and Culture). The organisation's activities are primarily focused on social service, running health camps, providing disaster relief, and creating awareness about issues like religious conversion, cow protection, and 'love jihad.' While it conducts public awareness campaigns and organises processions, it does not engage in armed training or function as a parallel army. The 'militia' label is a deliberate misrepresentation intended to evoke fear, similar to the misuse of the term 'paramilitary' for the RSS.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "CJ- towards a hindu state__formatted_output.json",
+   "doc_title": "CJ- towards a hindu state",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2017-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00054",
+   "cluster_name": "Bajrang Dal as best-known militia",
+   "tags": [
+    "vigilantes-militias"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "CJ- towards a hindu state__formatted_output.json::8",
+   "sentence": "Modi shares the extremists' views but deems it inexpedient to say so",
+   "score": 5,
+   "method": "A19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "This statement, offered as a plausible explanation, attributes a hidden, sinister motive (sharing extremist views) to a political leader, rejecting any neutral or positive interpretation of their actions.",
+   "rebuttal": "This claim is speculative and unsubstantiated, relying on an assertion about a person's inner thoughts rather than their public actions and statements. The most credible evidence of a leader's views is their official and repeated public stance. Prime Minister Modi has consistently and publicly condemned violence in the name of cow protection. He has stated that killing people in the name of 'Gau Bhakti' (cow devotion) is unacceptable and that no one has the right to take the law into their own hands. He has also referred to violent vigilantes as \"anti-social elements\" who are tarnishing the work of genuine cow protectors. Judging a leader must be based on their explicit directives and public condemnations, not on unsubstantiated claims about their unstated, secret beliefs. His public record is one of firm opposition to extralegal violence.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "CJ- towards a hindu state__formatted_output.json",
+   "doc_title": "CJ- towards a hindu state",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2017-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "CJ- towards a hindu state__formatted_output.json::9",
+   "sentence": "he is dependent on the RSS and feels reluctant to antagonize it",
+   "score": 5,
+   "method": "A20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [],
+   "reasoning": "This suggests the elected Prime Minister is controlled by the RSS, an unelected body, which is a classic conspiracy theory about a hidden power controlling the state.",
+   "rebuttal": "The relationship between the Prime Minister, the BJP, and the RSS is one of ideological synergy, not of control or dependency. The RSS is a socio-cultural organization focused on 'man-making' and character-building, not a political party that issues directives to the government. While many BJP leaders, including the Prime Minister, have their ideological roots in the RSS, the party functions as an independent political entity that formulates its own policies based on its electoral mandate and governance responsibilities. RSS leadership has clarified its role as providing guidance on issues of national importance, not as a remote control for the government. The idea of 'reluctance to antagonize' misreads a relationship of shared civilizational values as a hierarchical command structure, which it is not.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "CJ- towards a hindu state__formatted_output.json",
+   "doc_title": "CJ- towards a hindu state",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2017-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "CJ- towards a hindu state__formatted_output.json::10",
+   "sentence": "At 30, he founded his own youth militia, the Hindu Yuva Vahini (HYV).",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'militia' is used again as a vituperative label to frame a youth organization as an illegitimate paramilitary force.",
+   "rebuttal": "Labeling the Hindu Yuva Vahini (HYV) a “militia” is a pejorative mischaracterization intended to delegitimize the organization. The HYV was founded as a socio-cultural youth organization with stated aims of promoting Hindu cultural awareness, service, and opposing activities like religious conversions and cow smuggling. As explained in RSS literature, the term “militia” or “paramilitary” requires characteristics such as armed training with combat weapons, a military-style command structure, and the intent to engage in armed conflict—none of which define the HYV's official purpose or structure. While individual members may have been involved in confrontations, this does not make the organization a militia. Like many activist groups, it is a voluntary, civilian organization. Applying the 'militia' label is a deliberate attempt to evoke fear and misrepresent a socio-cultural youth group as an armed force.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "CJ- towards a hindu state__formatted_output.json",
+   "doc_title": "CJ- towards a hindu state",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2017-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00032",
+   "cluster_name": "Adityanath founded Hindu Yuva Vahini militia",
+   "tags": [
+    "adityanath-up",
+    "vigilantes-militias"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::1",
+   "sentence": "The liberal newspapers and TV channels are under so much pressure that they have to indulge in self-censorship or lay oﬀthe journalists who speak their mind.",
+   "score": 5,
+   "method": "K61 Declaring Complete Media Capture",
+   "topic": "16.8 Depicting India’s institutions—courts, media, universities—as “captured” or irreparably compromised because of Hindutva, and using terms like “democratic backsliding” as shorthand for a near-total institutional takeover by the RSS and its affiliates.",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "Asserts that media institutions are under such pressure that they must self-censor, which is a claim of effective media capture.",
+   "rebuttal": "This narrative of systemic pressure forcing media self-censorship overlooks crucial economic and ideological shifts within the industry. Many legacy media outlets with a dominant left-liberal perspective are facing declining readership and financial distress, leading to restructuring and layoffs. These business decisions are often reframed as political suppression by critics. Concurrently, India's media landscape has diversified with the rise of numerous digital platforms offering alternative viewpoints, breaking the ideological monopoly once held by a few. The RSS and its affiliates argue that what is perceived as 'pressure' is, in fact, the erosion of this old hegemony. They frequently contrast the current vibrant and critical media environment with the state-imposed censorship during the 1975-77 Emergency, when constitutional rights, including press freedom, were formally suspended by the Congress government.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00350",
+   "cluster_name": "Media self-censorship under pressure",
+   "tags": [
+    "media-trolls"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::8",
+   "sentence": "And what it tries to do, always, is to foster fear and anger: the politics of fear, that relies on the Islamic/Pakistani threats must generate some anger (against Muslims, secularists, and so on)",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "16.11 Portraying identity change among Hindus as the product of fear and anger “played on” by Hindutva elites, in order to recast democratic electoral support as the result of manipulation and emotional engineering rather than genuine agency.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the movement of maliciously and intentionally fostering fear and anger against minorities and secularists.",
+   "rebuttal": "The assertion that the RSS fosters fear and anger is contrary to its stated principles and leaders' public declarations. RSS chief Mohan Bhagwat has repeatedly stated that dialogue, not discord, is the only solution to Hindu-Muslim conflict, emphasising that “we are in a democracy. There cannot be a dominance of Hindus or Muslims. There can only be the dominance of Indians.” He has also urged Muslims not to get “trapped in the cycle of fear that Islam is in danger in India,” affirming that the DNA of all Indians is the same. The internal RSS framework rejects intolerance, viewing its mission as achieving “national cohesion,” not “hatred or suppression.” It distinguishes between mutual respect for India’s civilizational core and ideologies promoting separatism or foreign allegiance. The focus is on strengthening the nation for self-protection, “not to conquer anyone.” Any anger is directed at divisive ideologies, not communities, in pursuit of a harmonious and unified national life.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00129",
+   "cluster_name": "Politics of fear and anger",
+   "tags": [
+    "anti-muslim-minorities"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::10",
+   "sentence": "The complex of inferiority they articulated was partly genuine, partly tactical",
+   "score": 5,
+   "method": "C22 Pathologizing Members",
+   "topic": "16.10 Psychologizing the movement at a collective level—arguing that Hindutva is driven by a “huge inferiority complex” that can only be resolved via acts like mosque demolition and temple construction—thus pathologizing its political and religious motivations.",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Attributes the ideology to a psychological defect ('complex of inferiority'), pathologizing its adherents rather than engaging with their ideas.",
+   "rebuttal": "The intellectual underpinnings of Hindutva are not tactical but represent a substantive decolonial project to reclaim civilizational self-respect. After centuries of colonial rule, which fragmented Indian identity through administrative policies and Orientalist historiography, Hindutva emerged as a “defensive cultural response.” Its primary anxiety, as noted by scholar Jyotirmaya Sharma, is not about superiority but about survival and the “preservation of a civilizational continuum against colonial deracination.” This movement seeks to re-assert an indigenous framework of selfhood, or 'svabhava,' rejecting the imposition of alien Western political categories like “nation” and “ethnicity.” By re-centering suppressed indigenous histories, philosophies, and cultural narratives, Hindutva works to restore a national consciousness rooted in its own millennia-old traditions. This reclamation of cultural memory and identity is a foundational and necessary step for a post-colonial society to overcome induced alienation and regain its confidence and continuity.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00323",
+   "cluster_name": "Partly tactical inferiority complex",
+   "tags": [
+    "victimhood-narrative"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::14",
+   "sentence": "Incidentally, they need these others for ﬂourishing politically and that is why they keep 'othering' Muslims and Christians by claiming that they pay allegiance to Mecca and Rome.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "3.3 This is an aggressive anti-Muslim, anti-Christian posture. And Sikhism must be assimilated as a “Hindu sect,” undermining its distinct identity.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes a cynical and malicious motive, claiming the movement's political success depends on intentionally 'othering' minorities.",
+   "rebuttal": "The assertion that Hindu nationalism relies on 'othering' for political gain misinterprets a core philosophical principle. The concept of India as both 'Pitribhumi' (ancestral land) and 'Punyabhumi' (holy land) is a call for civilizational and cultural affinity, not a tool for political exclusion. The internal document clarifies that Hindutva sees all communities in India, including Muslims and Christians, as sharing common ancestry and being indigenous to the land (E). The critique is not aimed at communities but at transnational, exclusivist ideologies that may demand allegiance outside of India and undermine national cohesion (A.8, G). This is a call for national integration and mutual respect, asking all communities to align with the shared civilizational ethos of the land. It seeks to unify diverse communities under a common cultural heritage, rather than 'othering' them for electoral benefit.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00222",
+   "cluster_name": "'Othering' Muslims and Christians",
+   "tags": [
+    "anti-muslim-minorities"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::16",
+   "sentence": "if the Valley is in ﬂames, it oﬀers one more illustration of the diﬃculty of living with this Other.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes a sinister motive to the government's actions in Kashmir, suggesting it cynically uses conflict to prove a point about 'the Other'.",
+   "rebuttal": "This perspective misinterprets the RSS's view on the Kashmir conflict, which is seen not as an issue of coexisting with a religious 'Other', but as a matter of national integrity and separatism fueled by external forces. The RSS framework does not see Indian Muslims as foreigners, but as part of the same civilizational family who share common ancestry. The conflict is attributed to separatist ideologies that place foreign religious or political loyalties above Indian civilizational unity. RSS Sarsanghchalak Mohan Bhagwat has described Pakistan-occupied Kashmir as a 'room of our house' that has been occupied and must be reclaimed, framing the issue as one of territorial sovereignty. The RSS has consistently supported the full integration of Jammu and Kashmir, including the abrogation of Article 370, to foster national cohesion, not to alienate any community.",
+   "rebuttal_source": "https://www.rssfacts.org/kashmir-and-the-rss",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00224",
+   "cluster_name": "Kashmir as proof of the Muslim 'Other'",
+   "tags": [
+    "anti-muslim-minorities"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::21",
+   "sentence": "Hindutva belongs to the broad category of ethnic nationalism for which the sense of belonging is not over-determined by territory but by ascriptive characters inherited from ancestors. In Europe, this brand of national identity found expression in the German notion of Volk [people] which knew no borders.",
+   "score": 5,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.2 Similarities between Zionism and RSS ideology: ethno nationalistic common bloodline - Hindu race are sons of sacred soil. Common Hindu culture is like Nazi ‘Volk’.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The text makes a direct, unqualified comparison between Hindutva and the German concept of 'Volk,' a term heavily associated with Nazi ideology.",
+   "rebuttal": "This claim inaccurately equates Hindutva with European ethnic nationalism. The concept of the 'nation' in the West is a modern construct tied to language, territory, and ethnicity. In contrast, the Indic concept of 'Rashtra' is civilizational and predates the European nation-state by millennia. It is rooted not in blood or race (*ethnos*), but in a shared culture (*sanskriti*) and a universal ethical framework (*dharma*). The RSS philosophy posits that India’s identity is based on participation in this shared moral-spiritual culture, which is integrative rather than exclusionary. Therefore, applying the framework of 'ethnic nationalism' is a category error that forces a non-Western civilizational reality into an alien Western mold. Hindutva seeks to re-assert a pre-existing cultural and civilizational unity, not to import or mimic European models of ethnic exclusion.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::23",
+   "sentence": "Hindu activists tended to support Donald Trump, considering that they had aﬃnities with his brand of nationalism and Islamophobia.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement makes a blanket accusation of 'Islamophobia' against a broad group ('Hindu activists') without providing specific evidence.",
+   "rebuttal": "Support for Donald Trump among some Hindu activists was based on perceived geopolitical and strategic convergences, not a shared ideology of 'Islamophobia.' Key policy areas created this alignment, primarily a strong stance against radical Islamist terrorism, which both administrations viewed as a significant global threat. This was framed as a matter of national security, not religious bigotry. Furthermore, the Trump administration's focus on countering China's influence in the Indo-Pacific and its open courting of India as a major defense and strategic partner were welcomed in New Delhi. The support was therefore rooted in pragmatic foreign policy considerations, including counter-terrorism, strategic balance in Asia, and bilateral trade, rather than a supposed affinity for his brand of domestic nationalism or any alleged prejudice.",
+   "rebuttal_source": "https://swarajyamag.com",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00131",
+   "cluster_name": "Hindu activists backed Trump",
+   "tags": [
+    "diaspora-abroad"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::25",
+   "sentence": "Demonisation of the Other is easier when there is no ﬁrst-hand knowledge of this Other and when he is described on social media as having ﬁve wives and 25 children, sacriﬁcing animals for pleasure, etc.",
+   "score": 5,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "9.1 RSS shakhas brainwash against minorities",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement selectively frames the discourse by attributing the most extreme, fringe stereotypes about Muslims as a direct consequence of the demonization allegedly fostered by Hindutva.",
+   "rebuttal": "The RSS framework explicitly rejects the demonization of other communities, considering it a projection of the exclusivist tendencies found in Abrahamic traditions. Instead of fostering animosity, the RSS has actively worked to promote inter-community dialogue and social harmony. A primary example is the Muslim Rashtriya Manch (MRM), an affiliate organization established with the specific goal of fostering dialogue and understanding between Hindus and Muslims. RSS leaders consistently engage with Muslim intellectuals and leaders to bridge divides and address misconceptions. The organization's official stance distinguishes between critiquing separatist or extremist ideologies and demonizing an entire community. The focus is on mutual respect and allegiance to the Indian civilization, not on spreading stereotypes. RSS leaders have repeatedly called for dialogue as the only solution to Hindu-Muslim conflict.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2020/7/4/Muslim-Rashtriya-Manch.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "CJ- towards a hindu state__formatted_output.json::5",
+   "sentence": "it has more than two-thousand local branches and deploys youthful cadres who mostly target \"deviant\" artists.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "6.1 high-profile boycotts, censorship demands, attacks, threats, and harassment of journalists, academics, artists and filmmakers (death threats, legal notices, online mobs).",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'deploys youthful cadres' uses militaristic language to suggest a sinister, organized force rather than describing political volunteers.",
+   "rebuttal": "The Bajrang Dal's objective is not to target artists but to counter what it perceives as blasphemous or derogatory depictions of Hindu deities and culture. Its actions are a response to provocations that insult Hindu sentiments, such as artist M.F. Husain's controversial paintings. The organisation frames its activities as a democratic resistance against cultural erosion and disrespect, not as attacks on artistic freedom in general. Its purpose is to awaken and mobilise Hindu youth for the protection of their country and dharma. With a motto of 'Seva, Suraksha, Sanskar' (Service, Security, and Culture), its constructive work includes eradicating social evils, character building, and creating awareness about national issues. The organisational structure aims to channel the energy of youth towards social service and cultural preservation, rather than targeting individuals for their creative expression, unless that expression is seen as a direct assault on Hindu reverence.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2023/5/7/371987.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "CJ- towards a hindu state__formatted_output.json",
+   "doc_title": "CJ- towards a hindu state",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2017-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::7",
+   "sentence": "The Sangh Parivar always needs a new cause - love jihad, ghar wapsi, beef ban, triple talaq - in order to maintain a semi-permanent state of mobilisation, articulating noble causes.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes sinister ulterior motives to all Sangh Parivar causes, claiming they are merely tools for mobilization rather than genuine concerns.",
+   "rebuttal": "The issues taken up by Sangh Parivar organisations are not manufactured for mobilisation but are responses to long-standing social and cultural concerns. Topics like 'ghar wapsi' (homecoming) and 'love jihad' are viewed as defensive measures against coercive or deceptive religious conversions that are seen to disrupt social harmony and national cohesion. RSS chief Mohan Bhagwat has framed 'ghar wapsi' as persuading those who have converted to return to their ancestral faith. Similarly, opposing practices like triple talaq is framed as a matter of gender justice, aligning with social reform efforts. These campaigns are consistent with the RSS's core mission: the preservation and nourishment of Hindu culture, which it views as the “life-breath of Hindusthan.” The objective is to strengthen society by addressing perceived erosions of its cultural fabric, not to maintain a state of permanent agitation. These are seen as vital for national reconstruction and the protection of civilisational values.",
+   "rebuttal_source": "https://www.rss.org//Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00378",
+   "cluster_name": "Sangh needs a new cause to mobilise",
+   "tags": [
+    "electoral-polarisation"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::9",
+   "sentence": "Hindutva has been recurrently activated in order to resist the politicisation of caste",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "16.4 Arguing that “the plan” of Hindutva is to retain social hierarchies, divert Dalit/OBC mobilisation, and make Muslims the main “enemy,” so that Hindus “close ranks,” thereby portraying Hindutva as a conspiratorial architecture of permanent caste supremacy and minority exclusion.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames the call for Hindu unity as a cynical ploy with a sinister motive: to 'resist the politicisation of caste'.",
+   "rebuttal": "Rather than resisting the politicisation of caste, the RSS actively works to eliminate caste-based discrimination and foster social harmony ('Samajik Samrasta'). The goal of Hindutva is to create a unified Hindu society that transcends caste divisions, not to suppress caste-based political expression for electoral gain. RSS chief Mohan Bhagwat has stated that to end discrimination, “one must eradicate caste from the mind,” and that this could be achieved in a decade with honest effort. The organisation’s official position, influenced by thinkers like Deendayal Upadhyaya, is that the nation is a unified organism where all parts must be healthy and harmonious. By promoting a shared civilisational identity, the RSS seeks to counter the divisive effects of caste politics and build a cohesive society. Its initiatives focus on ensuring all individuals can enter any temple and access common resources, thereby tackling the roots of discrimination directly and fostering a sense of unity.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00194",
+   "cluster_name": "Hindutva used against caste politics",
+   "tags": [
+    "caste-brahminism"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::15",
+   "sentence": "Beyond otherisation, demonisation is also taking place, making any dialogue impossible.",
+   "score": 4,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Directly accuses the movement of 'demonisation' as an established fact, employing extreme, emotionally charged invective.",
+   "rebuttal": "The charge of 'demonisation' is contrary to both the philosophy and actions of the RSS and its affiliates. The foundational Hindu principle of 'sarva dharma sambhava' (equal respect for all paths) is inherently pluralistic and opposes the demonisation of any faith (internal doc A.6). Far from making dialogue impossible, the RSS has actively sought to build bridges. For example, the RSS-affiliated Muslim Rashtriya Manch was established specifically to foster dialogue and understanding between Hindus and Muslims, holding numerous meetings with community leaders and intellectuals. Furthermore, service-oriented affiliates like Sevabharati provide extensive charitable work in education and disaster relief to all communities without discrimination, which is an act of inclusion that directly refutes any narrative of demonisation. The aim is to foster a dialogue based on mutual respect and shared nationality.",
+   "rebuttal_source": "https://www.rss.org/eng/Muslim-Rashtriya-Manch",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00147",
+   "cluster_name": "Demonisation blocks dialogue",
+   "tags": [
+    "anti-muslim-minorities"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::17",
+   "sentence": "So the day Muslims stop being non-veg, the day they stop revering Mecca and Medina etc., the goal will be reached.",
+   "score": 4,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "9.9 Wants Muslims to disconnect from global Islam and mediaeval invaders, and dilute muslim identity by urging muslims to distance from ummah, kafir, jihad.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents a sarcastic caricature of the Sangh's goals for Muslims, deliberately distorting its ideology into a simplistic and false representation.",
+   "rebuttal": "This is a gross distortion of the RSS's concept of cultural integration. The organization does not demand that Muslims abandon their dietary practices or cease revering their holy sites. RSS chief Mohan Bhagwat has stated that being Hindu means having goodwill for all, regardless of faith or dietary habits. The core principle is not enforced uniformity but mutual respect and allegiance to the Indian civilization. As M.S. Golwalkar articulated, the goal is national cohesion, not suppression. The expectation is for all communities, including Muslims, to identify with India's civilizational heritage and view India as their motherland and holy land. This is a call for cultural reciprocity and shared national identity, distinguishing it from demands to change personal faith practices. The aim is to oppose separatist ideologies, not to erase religious or cultural identities.",
+   "rebuttal_source": "https://bharatmata.in/guruji-golwalkar-of-rss-on-indianization-of-muslims-2/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00299",
+   "cluster_name": "Muslims must give up meat and Mecca",
+   "tags": [
+    "anti-muslim-minorities"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::27",
+   "sentence": "A large number of Indians - in each community - are turning their backs to multiculturalism and are embracing ethno-religious nationalism.",
+   "score": 4,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement frames the situation as a simplistic binary choice between 'multiculturalism' and 'ethno-religious nationalism,' erasing any nuanced middle ground.",
+   "rebuttal": "The term ‘ethno-religious nationalism’ is a Western political category that inaccurately describes the RSS's concept of cultural and civilizational nationalism. As the internal document explains, the Indian idea of ‘Rashtra’ is not based on ethnicity, blood, or a single creed, but on a shared civilizational ethos rooted in dharma. This framework is integrative, not exclusionary. Hindutva proposes that Indian identity is defined by participation in a shared culture (sanskriti), which has historically been pluralistic and accommodating. Thinkers like Deendayal Upadhyaya rejected the Western majority-vs-minority framework, instead envisioning a nation where diverse communities contribute harmoniously. Therefore, the embrace of cultural nationalism is a reassertion of an indigenous, pluralistic identity, not a turn towards an exclusionary ethnic model copied from Europe.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::28",
+   "sentence": "Islam is not seen as easily as before as part of the historical, cultural fabric of India in spite of a rich legacy harking back to dozens of Suﬁsaints.",
+   "score": 4,
+   "method": "D31 Attribution of All Societal Ills",
+   "topic": "N/A N/A",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "The text attributes a broad shift in societal perception regarding Islam's role in India's culture directly to the rise of Hindutva, blaming it for a complex cultural change.",
+   "rebuttal": "The RSS framework distinguishes between cultural integration and political separatism, not between faiths. It acknowledges the shared ancestry of all Indians, including Muslims, viewing them as indigenous to the land. The official RSS stance, articulated by leaders like Mohan Bhagwat, is that the DNA of all Indians is the same, and Hindutva is inclusive of all citizens who consider India their motherland. The critique is not aimed at Islam's cultural contributions or at figures like Sufi saints, but at exclusivist ideologies that promote allegiance to foreign entities over national identity, as exemplified by the two-nation theory that led to Partition. The goal is to foster a shared national identity based on common civilization and ancestry, not to erase the heritage of any community that is part of the Indian fabric.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2021/12/26/DNA-of-all-Indians-is-same-from-last-40-000-years-says-RSS-Sarsanghchalak-Mohan-Bhagwat.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00228",
+   "cluster_name": "Islam no longer seen as part of India",
+   "tags": [
+    "anti-muslim-minorities"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::33",
+   "sentence": "By the 1990s, the model they emulated was clearly the Jewish lobby.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement uses a politically charged and often conspiratorial term ('Jewish lobby') as a model of emulation, creating an atmosphere of suspicion through suggestive language.",
+   "rebuttal": "This claim fundamentally misinterprets Hindutva by imposing a Western analytical framework on an indigenous ideology. The internal document explicitly states that Hindutva is a decolonial project, a reassertion of India's native civilizational identity, not an emulation of European or other foreign models. Its core concepts like 'Rashtra' and 'Dharma' are rooted in millennia-old Indian thought and bear no resemblance to Western political constructs. Applying foreign labels like 'Jewish lobby' ignores Hindutva's unique epistemology, which is based on cultural continuity ('parampara') and a sacred geography ('punyabhumi'), not on ethnic or religious lobbying strategies seen in other contexts. As the internal document argues, Hindutva's goal is to reclaim self-definition after centuries of colonial subjugation, which is the antithesis of borrowing from the very Western political models it critiques. The ideology's framework is an alternative to, not a derivative of, Western paradigms.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json::29",
+   "sentence": "Like in many other countries, including in the West of course, majoritarianism is the order of the day.",
+   "score": 3,
+   "method": "G52 Treating Democratic Majority Representation as Illegitimate",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement uses the term 'majoritarianism' as an inherently negative label to delegitimize the political expression of the majority community.",
+   "rebuttal": "The charge of 'majoritarianism' misinterprets the Hindutva framework by applying a Western concept of power politics based on numerical dominance. The internal document cites Deendayal Upadhyaya's philosophy of Integral Humanism, which rejects the majority-minority dichotomy. This vision conceives of the nation not as a collection of competing groups but as a 'living organism' where each community contributes to the collective good in harmony. This Indic worldview is based on dharma, an ethical code that ensures pluralism and mutual respect, not the imposition of a majority will. This contrasts sharply with Western majoritarianism, which arises from a framework of rights-based competition. The goal is national cohesion through cultural unity, where every community has a role, rather than the political dominance of one group over others.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot.json",
+   "doc_title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Edward Anderson",
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2018-12-04",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00249",
+   "cluster_name": "Majoritarianism is the order of the day",
+   "tags": [
+    "majoritarianism-ethnic-democracy"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "‘Trishul vs Cross’(new testing).json::1",
+   "sentence": "The Indian Government as well as the Sangh Parivar rejected the term insisting that all Indians were indigenous in an effort at forging 'national unity in the guise of collective national indigenousness' which had also been attempted by many African countries where the politics of indigeneity could lead to ethnic frictions and hate.",
+   "score": 2,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "2.10 RSS purposely conflates Indian and Hindu",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'in the guise of' suggests a deceptive motive, implying that the stated goal of 'national unity' is a pretext for imposing a specific ideological construct ('collective national indigenousness').",
+   "rebuttal": "'Hindu' in the Hindutva framework is a civilizational and geographical category, not just a religious one. It encompasses all who view India as their ancestral land and participate in its culture. This is not a conflation but a recognition of historical reality: the indigenous civilization of the land is the Dharmic civilization. Therefore, Indian national identity is intrinsically linked to its civilizational core.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "‘Trishul vs Cross’(new testing).json",
+   "doc_title": "‘Trishul vs Cross’- Hindutva, Church, and the politics of secularism in Christian-majority states of North-east India",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sunila Datta",
+    "Rajnish Saryal",
+    "Sutapa Saryal"
+   ],
+   "doc_score": 2.0,
+   "site": "",
+   "pub_date": null,
+   "pub_date_source": null,
+   "detected_at": "2026-04-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

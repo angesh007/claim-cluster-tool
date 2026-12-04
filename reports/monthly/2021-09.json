@@ -1,0 +1,512 @@
+{
+ "type": "monthly",
+ "period": "2021-09",
+ "previous_period": "2021-08",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 31,
+   "documents": 7,
+   "clusters": 9,
+   "unclustered_claims": 21,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.32,
+   "max": 8
+  },
+  "severity": {
+   "low": 7,
+   "medium": 12,
+   "high": 11,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 24,
+   "Academia": 7
+  },
+  "sites": [
+   {
+    "site": "news18.com",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 8
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 4
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 3
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 3
+   },
+   {
+    "method": "D34 Imposing a Singular, Negative Definition on \"Hindutva\"",
+    "n": 2
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 2
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 1
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 1
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 12,
+   "Negative Stereotyping of RSS": 11,
+   "Fear-Mongering (\"hindutva\")": 6,
+   "Dehumanization or Hate Speech": 3
+  },
+  "themes": {
+   "unclustered": 21,
+   "anti-muslim-minorities": 4,
+   "hindu-supremacy": 2,
+   "modi": 2,
+   "gandhi-assassination": 1,
+   "majoritarianism-ethnic-democracy": 1,
+   "caste-brahminism": 1,
+   "electoral-polarisation": 1,
+   "freedom-struggle-british": 1,
+   "diaspora-abroad": 1,
+   "media-trolls": 1,
+   "extremist-label": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00226",
+    "name": "BJP advances discriminatory Hindu nationalist policies",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00004",
+    "name": "Hindutva = Hindu supremacy",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00001",
+    "name": "Godse was an RSS member",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00025",
+    "name": "Hindutva excludes non-Hindus from nationhood",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00214",
+    "name": "Islamophobia galvanizes Hindus across caste lines",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00019",
+    "name": "RSS sided with the British",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00058",
+    "name": "RSS divides people by religion",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00281",
+    "name": "Hindu right-wingers attack academics",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Why the RSS is wrong to denigrate the Mappila rebellion",
+    "url": "https://indianexpress.com/article/opinion/columns/mappila-rebellion-british-rss-7493043/",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 8.25
+   },
+   {
+    "title": "Islamophobia in Indian Media",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 7,
+    "doc_score": 7.5
+   },
+   {
+    "title": "Scroll - Audrey Truschke_ What the myth of love jihad tells us about the Hindu Right",
+    "url": "",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 7.75
+   },
+   {
+    "title": "theguardian.com-Death threats sent to participants of US conference on Hindu nationalism",
+    "url": "",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 8.75
+   },
+   {
+    "title": "pen.org-Threats to Participants in Hindu Nationalism Conference Risk Silencing Academic Freedom",
+    "url": "",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 7.5
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 4,
+   "documents": 2,
+   "clusters": 1,
+   "unclustered_claims": 3,
+   "red_flags": 1,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 5.5,
+   "max": 7
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 31,
+    "prev": 4,
+    "diff": 27,
+    "pct": 675.0
+   },
+   "documents": {
+    "cur": 7,
+    "prev": 2,
+    "diff": 5,
+    "pct": 250.0
+   },
+   "clusters": {
+    "cur": 9,
+    "prev": 1,
+    "diff": 8,
+    "pct": 800.0
+   },
+   "unclustered_claims": {
+    "cur": 21,
+    "prev": 3,
+    "diff": 18,
+    "pct": 600.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 5.32,
+   "prev": 5.5,
+   "diff": -0.18,
+   "pct": -3.3
+  },
+  "severity": {
+   "medium": {
+    "cur": 12,
+    "prev": 1,
+    "diff": 11,
+    "pct": 1100.0
+   },
+   "high": {
+    "cur": 11,
+    "prev": 2,
+    "diff": 9,
+    "pct": 450.0
+   },
+   "low": {
+    "cur": 7,
+    "prev": 1,
+    "diff": 6,
+    "pct": 600.0
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 24,
+    "prev": 4,
+    "diff": 20,
+    "pct": 500.0
+   },
+   "Academia": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 11,
+    "prev": 2,
+    "diff": 9,
+    "pct": 450.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 21,
+    "prev": 3,
+    "diff": 18,
+    "pct": 600.0
+   },
+   "anti-muslim-minorities": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "modi": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "caste-brahminism": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "diaspora-abroad": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "freedom-struggle-british": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "majoritarianism-ethnic-democracy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "media-trolls": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "gujarat-2002": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "media-trolls",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "majoritarianism-ethnic-democracy",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "gujarat-2002",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2020-10",
+   "claims": 14
+  },
+  {
+   "period": "2020-11",
+   "claims": 3
+  },
+  {
+   "period": "2020-12",
+   "claims": 0
+  },
+  {
+   "period": "2021-01",
+   "claims": 1
+  },
+  {
+   "period": "2021-02",
+   "claims": 19
+  },
+  {
+   "period": "2021-03",
+   "claims": 0
+  },
+  {
+   "period": "2021-04",
+   "claims": 11
+  },
+  {
+   "period": "2021-05",
+   "claims": 0
+  },
+  {
+   "period": "2021-06",
+   "claims": 21
+  },
+  {
+   "period": "2021-07",
+   "claims": 53
+  },
+  {
+   "period": "2021-08",
+   "claims": 4
+  },
+  {
+   "period": "2021-09",
+   "claims": 31
+  }
+ ],
+ "narrative": null
+}

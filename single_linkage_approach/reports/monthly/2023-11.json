@@ -1,0 +1,291 @@
+{
+ "type": "monthly",
+ "period": "2023-11",
+ "previous_period": "2023-10",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 12,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 12,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.42,
+   "max": 7
+  },
+  "severity": {
+   "low": 3,
+   "medium": 3,
+   "high": 6,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 12
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 6
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "B8 Misappropriation of Symbols and Practices",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 7,
+   "Misrepresentation of RSS": 3,
+   "Negative Stereotyping of RSS": 2,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 12
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Mohan Bhagwat May Quote Ambedkar, But RSS Is Polar ...",
+    "url": "https://m.thewire.in/article/history/mohan-bhagwat-ambedkar-rss-polar-opposite-ideology",
+    "source_type": "Media",
+    "claims": 12,
+    "doc_score": 9.75
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 50,
+   "documents": 6,
+   "clusters": 0,
+   "unclustered_claims": 50,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.18,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 12,
+    "prev": 50,
+    "diff": -38,
+    "pct": -76.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 6,
+    "diff": -5,
+    "pct": -83.3
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 12,
+    "prev": 50,
+    "diff": -38,
+    "pct": -76.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.42,
+   "prev": 5.18,
+   "diff": 0.24,
+   "pct": 4.6
+  },
+  "severity": {
+   "high": {
+    "cur": 6,
+    "prev": 14,
+    "diff": -8,
+    "pct": -57.1
+   },
+   "low": {
+    "cur": 3,
+    "prev": 15,
+    "diff": -12,
+    "pct": -80.0
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 18,
+    "diff": -15,
+    "pct": -83.3
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 12,
+    "prev": 39,
+    "diff": -27,
+    "pct": -69.2
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 11,
+    "diff": -11,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 7,
+    "prev": 14,
+    "diff": -7,
+    "pct": -50.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 9,
+    "diff": -6,
+    "pct": -66.7
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 22,
+    "diff": -20,
+    "pct": -90.9
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "Contextual Tone": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 12,
+    "prev": 50,
+    "diff": -38,
+    "pct": -76.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2022-12",
+   "claims": 7
+  },
+  {
+   "period": "2023-01",
+   "claims": 49
+  },
+  {
+   "period": "2023-02",
+   "claims": 16
+  },
+  {
+   "period": "2023-03",
+   "claims": 42
+  },
+  {
+   "period": "2023-04",
+   "claims": 1
+  },
+  {
+   "period": "2023-05",
+   "claims": 13
+  },
+  {
+   "period": "2023-06",
+   "claims": 3
+  },
+  {
+   "period": "2023-07",
+   "claims": 0
+  },
+  {
+   "period": "2023-08",
+   "claims": 92
+  },
+  {
+   "period": "2023-09",
+   "claims": 3
+  },
+  {
+   "period": "2023-10",
+   "claims": 50
+  },
+  {
+   "period": "2023-11",
+   "claims": 12
+  }
+ ],
+ "narrative": null
+}

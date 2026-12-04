@@ -1,0 +1,638 @@
+{
+ "type": "monthly",
+ "period": "2025-10",
+ "previous_period": "2025-09",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:26:54",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 87,
+   "documents": 7,
+   "clusters": 14,
+   "unclustered_claims": 69,
+   "red_flags": 3,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 5.1,
+   "max": 8
+  },
+  "severity": {
+   "low": 30,
+   "medium": 30,
+   "high": 20,
+   "severe": 7
+  },
+  "source_types": {
+   "Media": 75,
+   "Academia": 12
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 17
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 8
+   },
+   {
+    "method": "7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 7
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 7
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 6
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 6
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 5
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 5
+   },
+   {
+    "method": "19 Rejection of Any Possibility of Good Intent",
+    "n": 4
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 4
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 4
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 36,
+   "Fear-Mongering (\"hindutva\")": 29,
+   "Misrepresentation of RSS": 26,
+   "Dehumanization or Hate Speech": 14,
+   "Blaming RSS for Societal Problems": 9,
+   "Contextual Tone": 3,
+   "Justification of Harm/Discrimination": 1,
+   "Guilt by Association": 1
+  },
+  "themes": {
+   "unclustered": 69,
+   "caste-brahminism": 4,
+   "gandhi-assassination": 4,
+   "freedom-struggle-british": 4,
+   "nazi-fascist-comparison": 3,
+   "hindu-rashtra": 2,
+   "extremist-label": 1,
+   "parallel-deep-state": 1,
+   "electoral-polarisation": 1,
+   "victimhood-narrative": 1,
+   "flag-constitution": 1,
+   "anti-muslim-minorities": 1,
+   "hindu-supremacy": 1,
+   "low-value": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00001",
+    "name": "Godse was an RSS member",
+    "n": 3,
+    "avg_score": 5.33
+   },
+   {
+    "id": "C00414",
+    "name": "RSS rests on Brahminical supremacy",
+    "n": 2,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00413",
+    "name": "Non-Brahmins cannot be true nationals in Hindu nation",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00090",
+    "name": "RSS: longest-running fascist movement",
+    "n": 1,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00037",
+    "name": "RSS is a totalitarian organisation",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00102",
+    "name": "Sangh Parivar as a 'deeper state'",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00020",
+    "name": "RSS had no role in freedom struggle",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00023",
+    "name": "RSS exploits Hindu sentiments for politics",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+    "url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+    "source_type": "Media",
+    "claims": 21,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Full Text | RSS at 100: How the Sangh Both Aligns With—and Differs ...",
+    "url": "https://m.thewire.in/article/history/full-text-rss-at-100-its-fuhrer-principle-and-narendra-modi",
+    "source_type": "Media",
+    "claims": 17,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Politic | Even the RSS Is Not Happy With the Modi Model - The Wire",
+    "url": "https://m.thewire.in/article/politics/politic-even-the-rss-is-not-happy-with-the-modi-model",
+    "source_type": "Media",
+    "claims": 14,
+    "doc_score": 9.25
+   },
+   {
+    "title": "On its 100th Year, RSS Emerges with Extra Shine Thanks to Media's ...",
+    "url": "https://m.thewire.in/article/media/backstory-rss-extra-shine-media-polish",
+    "source_type": "Media",
+    "claims": 12,
+    "doc_score": 10.0
+   },
+   {
+    "title": "The RSS and Hindu Mahasabha Played No role in the Struggle for ...",
+    "url": "https://m.thewire.in/article/communalism/the-rss-and-hindu-mahasabha-played-no-role-in-the-struggle-for-freedom",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 49,
+   "documents": 5,
+   "clusters": 15,
+   "unclustered_claims": 28,
+   "red_flags": 1,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.78,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 87,
+    "prev": 49,
+    "diff": 38,
+    "pct": 77.6
+   },
+   "documents": {
+    "cur": 7,
+    "prev": 5,
+    "diff": 2,
+    "pct": 40.0
+   },
+   "clusters": {
+    "cur": 14,
+    "prev": 15,
+    "diff": -1,
+    "pct": -6.7
+   },
+   "unclustered_claims": {
+    "cur": 69,
+    "prev": 28,
+    "diff": 41,
+    "pct": 146.4
+   },
+   "red_flags": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.1,
+   "prev": 5.78,
+   "diff": -0.68,
+   "pct": -11.8
+  },
+  "severity": {
+   "low": {
+    "cur": 30,
+    "prev": 6,
+    "diff": 24,
+    "pct": 400.0
+   },
+   "medium": {
+    "cur": 30,
+    "prev": 14,
+    "diff": 16,
+    "pct": 114.3
+   },
+   "high": {
+    "cur": 20,
+    "prev": 25,
+    "diff": -5,
+    "pct": -20.0
+   },
+   "severe": {
+    "cur": 7,
+    "prev": 4,
+    "diff": 3,
+    "pct": 75.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 75,
+    "prev": 6,
+    "diff": 69,
+    "pct": 1150.0
+   },
+   "Academia": {
+    "cur": 12,
+    "prev": 43,
+    "diff": -31,
+    "pct": -72.1
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 36,
+    "prev": 30,
+    "diff": 6,
+    "pct": 20.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 29,
+    "prev": 8,
+    "diff": 21,
+    "pct": 262.5
+   },
+   "Misrepresentation of RSS": {
+    "cur": 26,
+    "prev": 12,
+    "diff": 14,
+    "pct": 116.7
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 14,
+    "prev": 4,
+    "diff": 10,
+    "pct": 250.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 9,
+    "prev": 5,
+    "diff": 4,
+    "pct": 80.0
+   },
+   "Contextual Tone": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 69,
+    "prev": 28,
+    "diff": 41,
+    "pct": 146.4
+   },
+   "caste-brahminism": {
+    "cur": 4,
+    "prev": 3,
+    "diff": 1,
+    "pct": 33.3
+   },
+   "freedom-struggle-british": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 4,
+    "prev": 2,
+    "diff": 2,
+    "pct": 100.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "hindu-rashtra": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 4,
+    "diff": -3,
+    "pct": -75.0
+   },
+   "electoral-polarisation": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "hindu-supremacy": {
+    "cur": 1,
+    "prev": 4,
+    "diff": -3,
+    "pct": -75.0
+   },
+   "low-value": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "parallel-deep-state": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "victimhood-narrative": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "citizenship-caa": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "diaspora-abroad": {
+    "cur": 0,
+    "prev": 12,
+    "diff": -12,
+    "pct": -100.0
+   },
+   "history-distortion": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "majoritarianism-ethnic-democracy": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 4,
+    "prev": 2,
+    "diff": 2,
+    "pct": 100.0
+   },
+   {
+    "theme": "parallel-deep-state",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "low-value",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "diaspora-abroad",
+    "cur": 0,
+    "prev": 12,
+    "diff": -12,
+    "pct": -100.0
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 4,
+    "diff": -3,
+    "pct": -75.0
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 1,
+    "prev": 4,
+    "diff": -3,
+    "pct": -75.0
+   },
+   {
+    "theme": "majoritarianism-ethnic-democracy",
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   {
+    "theme": "history-distortion",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "victimhood-narrative",
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2024-11",
+   "claims": 38
+  },
+  {
+   "period": "2024-12",
+   "claims": 9
+  },
+  {
+   "period": "2025-01",
+   "claims": 37
+  },
+  {
+   "period": "2025-02",
+   "claims": 3
+  },
+  {
+   "period": "2025-03",
+   "claims": 7
+  },
+  {
+   "period": "2025-04",
+   "claims": 1
+  },
+  {
+   "period": "2025-05",
+   "claims": 0
+  },
+  {
+   "period": "2025-06",
+   "claims": 12
+  },
+  {
+   "period": "2025-07",
+   "claims": 0
+  },
+  {
+   "period": "2025-08",
+   "claims": 27
+  },
+  {
+   "period": "2025-09",
+   "claims": 49
+  },
+  {
+   "period": "2025-10",
+   "claims": 87
+  }
+ ],
+ "narrative": {
+  "headline": "Critical narratives surged in October, driven by media sources and a renewed focus on historical and fascist analogies.",
+  "summary": "October 2025 saw a significant escalation in the volume of critical claims against the RSS, with total claims rising 77.6% to 87 from 49 in the previous month. This increase was overwhelmingly driven by media sources, which accounted for 75 claims, a 1150% increase from September, while academic sources declined by 72.1%. The overall average severity score of claims decreased slightly, but this masks a major shift in distribution: low-severity claims grew by 400% and medium-severity by 114.3%, while high-severity claims fell by 20%. Thematic focus shifted towards historical narratives, with notable increases in claims related to the freedom struggle, Gandhi's assassination, and comparisons to Nazism and fascism. Concurrently, themes concerning the diaspora and specific anti-minority accusations saw a marked decline. A large portion of the month's volume (69 claims) consisted of unique, unclustered allegations, suggesting a diversification of specific charges. Harm categories like 'Fear-Mongering' (+262.5%) and 'Dehumanization or Hate Speech' (+250%) saw substantial growth, reflecting a more intense rhetorical tone in the discourse.",
+  "key_movements": [
+   {
+    "label": "Shift to Media-Driven Narratives",
+    "detail": "Claims originating from media sources exploded by 1150% (from 6 to 75), while academic claims fell by 72.1%, making media the dominant carrier of the month's narratives."
+   },
+   {
+    "label": "Broadening of Lower-Severity Claims",
+    "detail": "The 77.6% growth in total claims was fueled by a 400% increase in low-severity and a 114.3% increase in medium-severity claims, even as high-severity claims decreased by 20%."
+   },
+   {
+    "label": "Rise of Historical Analogies",
+    "detail": "Historical themes gained prominence, with claims about the freedom struggle rising from 0 to 4, Gandhi's assassination from 2 to 4, and Nazi/fascist comparisons from 1 to 3."
+   },
+   {
+    "label": "Proliferation of Unique Allegations",
+    "detail": "The number of unclustered, non-repeating claims increased by 146.4% (from 28 to 69), indicating a wider range of disparate accusations rather than a focus on a few core narratives."
+   }
+  ],
+  "rhetorical_patterns": "October's rhetoric was characterized by historical framing and fear amplification. Narratives frequently employed simplistic and ahistorical equivalencies, as seen in claims by Shivasundar and Siddharth Varadarajan directly labeling the RSS as a 'fascist movement' or comparing its actions to Hitler's. This framing strategy seeks to associate the subject with universally condemned ideologies. Fear amplification was evident in the significant rise in 'Fear-Mongering' (+262.5%) and 'Dehumanization' (+250%) harm categories. Claims constructed causal links between the organization's core ideology and extreme negative outcomes, such as The Wire's Ombudsperson connecting the 'man-making' project to a 'vicious, casteist' act. The tone was often severe and accusatory, utilizing loaded language like 'hate rampages' to escalate the perceived threat. This pattern of using historical accusations and unsubstantiated claims of malice, a top method this month, serves to frame the organization as an inherent and existential danger, justifying its exclusion from the political mainstream.",
+  "watch_next": [
+   "Sustainability of media volume: Monitor whether the massive spike in media-sourced claims is sustained in the next period or if it represents a short-term reaction to a specific event.",
+   "Evolution of historical themes: Track if the focus on historical analogies (fascism, freedom struggle) continues to grow and solidify as a primary narrative framework.",
+   "Potential for new clusters: Observe if the high number of unclustered claims begins to consolidate into new, recurring narrative themes in the coming months.",
+   "Severity trend: Watch whether the growth in low and medium severity claims continues, which could indicate an attempt to broaden the narrative's reach to a wider audience."
+  ],
+  "input_hash": "72f07e3df9157acf",
+  "model": "gemini-2.5-pro",
+  "generated_at": "2026-11-25T14:26:54",
+  "usage": {
+   "calls": 1,
+   "prompt_tokens": 4225,
+   "output_tokens": 976,
+   "thinking_tokens": 1177
+  }
+ }
+}

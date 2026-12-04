@@ -1,0 +1,2666 @@
+{
+ "type": "daily",
+ "period": "2026-10-14",
+ "previous_period": "2026-10-13",
+ "range": [
+  "2026-10-14",
+  "2026-10-14"
+ ],
+ "date_basis": "detection date",
+ "generated_at": "2026-11-25T14:28:46",
+ "detected_source": {
+  "file_mtime": 60
+ },
+ "stats": {
+  "counts": {
+   "claims": 60,
+   "documents": 14,
+   "clusters": 14,
+   "unclustered_claims": 35,
+   "red_flags": 6,
+   "slurs": 2
+  },
+  "score": {
+   "avg": 5.3,
+   "max": 8
+  },
+  "severity": {
+   "low": 11,
+   "medium": 25,
+   "high": 23,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 60
+  },
+  "sites": [
+   {
+    "site": "indiatoday.in",
+    "n": 23
+   },
+   {
+    "site": "thewire.in",
+    "n": 15
+   },
+   {
+    "site": "indianexpress.com",
+    "n": 13
+   },
+   {
+    "site": "thehindu.com",
+    "n": 5
+   },
+   {
+    "site": "firstpost.com",
+    "n": 3
+   },
+   {
+    "site": "news18.com",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 15
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 12
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 5
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 4
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 3
+   },
+   {
+    "method": "C29 Catastrophizing and Alarmism",
+    "n": 3
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 2
+   },
+   {
+    "method": "A29 Catastrophizing and Alarmism",
+    "n": 2
+   },
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 30,
+   "Fear-Mongering (\"hindutva\")": 22,
+   "Blaming RSS for Societal Problems": 15,
+   "Misrepresentation of RSS": 10,
+   "Dehumanization or Hate Speech": 6,
+   "Contextual Tone": 1
+  },
+  "themes": {
+   "unclustered": 35,
+   "institutions-capture": 11,
+   "political-attack": 8,
+   "nazi-fascist-comparison": 6,
+   "anti-muslim-minorities": 4,
+   "islamist-comparison": 4,
+   "electoral-polarisation": 3,
+   "parallel-deep-state": 2,
+   "modi": 2,
+   "low-value": 2,
+   "flag-constitution": 1,
+   "hindu-rashtra": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00046",
+    "name": "Fascist RSS captured all institutions",
+    "n": 3,
+    "avg_score": 6.33
+   },
+   {
+    "id": "C00101",
+    "name": "RSS sees some states / languages as inferior",
+    "n": 3,
+    "avg_score": 5.33
+   },
+   {
+    "id": "C00264",
+    "name": "Most Vice Chancellors are from the RSS",
+    "n": 2,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00419",
+    "name": "RSS infiltrates and captures institutions",
+    "n": 2,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00047",
+    "name": "BJP-RSS attack the right to vote",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00053",
+    "name": "RSS spreads fear and division",
+    "n": 2,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00317",
+    "name": "BJP and RSS attacked convoy in Gujarat",
+    "n": 2,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00324",
+    "name": "RSS compared to Muslim Brotherhood",
+    "n": 2,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "'RSS built on lines of Muslim brotherhood': History of Rahul ...",
+    "url": "https://www.indiatoday.in/india/story/history-of-rahul-gandhi-attacks-on-rss-2343647-2023-03-07",
+    "source_type": "Media",
+    "claims": 15,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Why Rahul Gandhi Calls Mohan Bhagwat's 1947 Remark ' ...",
+    "url": "https://m.thewire.in/article/politics/why-rahul-gandhi-calls-mohan-bhagwats-1947-remark-treason",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 10.0
+   },
+   {
+    "title": "'We will come looking for you': In Lok Sabha, Rahul Gandhi ...",
+    "url": "https://indianexpress.com/article/india/lok-sabha-rahul-gandhi-law-pertaining-ec-will-be-changed-10411226/",
+    "source_type": "Media",
+    "claims": 7,
+    "doc_score": 8.5
+   },
+   {
+    "title": "RSS wants to destroy India's education system, Rahul tells ...",
+    "url": "https://www.thehindu.com/news/national/rss-wants-to-destroy-indias-education-system-rahul-tells-student-leaders/article69370270.ece",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 8.0
+   },
+   {
+    "title": "Central agencies not personal property of PM Modi",
+    "url": "https://www.indiatoday.in/india/story/rahul-gandhi-coimbatore-tamil-nadu-lok-sabha-elections-india-bloc-congress-dmk-stalin-2526615-2024-04-12",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 6.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 60,
+    "prev": 0,
+    "diff": 60,
+    "pct": null
+   },
+   "documents": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 35,
+    "prev": 0,
+    "diff": 35,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.3,
+   "prev": 0,
+   "diff": 5.3,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 25,
+    "prev": 0,
+    "diff": 25,
+    "pct": null
+   },
+   "high": {
+    "cur": 23,
+    "prev": 0,
+    "diff": 23,
+    "pct": null
+   },
+   "low": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 60,
+    "prev": 0,
+    "diff": 60,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 30,
+    "prev": 0,
+    "diff": 30,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 22,
+    "prev": 0,
+    "diff": 22,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 35,
+    "prev": 0,
+    "diff": 35,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "islamist-comparison": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "low-value": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "modi": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "parallel-deep-state": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "institutions-capture",
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   {
+    "theme": "political-attack",
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   {
+    "theme": "islamist-comparison",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json::4",
+   "sentence": "Nationalism grounded in religion is the language spoken by ISIS and Boko Haram.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.0 Just like Nazism / Zionism / Taliban / other extremist groups.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly equates the RSS's perceived ideology with that of violent terrorist organizations ISIS and Boko Haram.",
+   "rebuttal": "The claim equating nationalism grounded in religion with the ideology of ISIS or Boko Haram misrepresents the foundational concepts of the RSS. This argument conflates the Western notion of 'religion' with the broader Indic concept of 'Dharma'. As articulated by RSS leaders and in its foundational texts, Dharma is not a creed based on a single book or prophet but an ethical and cosmic order that sustains society. RSS Sarsanghchalak Mohan Bhagwat has stated that 'Hindu sanskriti or Bharatiya Sanskriti' is the identity that binds the nation together. This cultural nationalism is based on 'sanskriti' (culture) and Dharma, not on an exclusionary theology. Unlike the violent, theocratic ideologies of groups like ISIS, which demand absolute conformity and seek to destroy other cultures, the RSS's framework is presented as pluralistic and civilizational.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2016/2/9/Hindu-or-Bharatiya-Sanskriti-is-our-identity-Sarsanghachalak-Mohanji-Bhagwat-at-Bengaluru.html",
+   "claim_attribution": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json",
+   "doc_title": "Why Rahul Gandhi Calls Mohan Bhagwat's 1947 Remark ' ...",
+   "doc_url": "https://m.thewire.in/article/politics/why-rahul-gandhi-calls-mohan-bhagwats-1947-remark-treason",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2025-01-15",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json::1",
+   "sentence": "Congress leader Rahul Gandhi called it a \"fascist organisation",
+   "score": 7,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'fascist organisation' is a derogatory slur and a simplistic equivalency used to demonize.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi, labelling the RSS as a \"fascist organisation,\" is a misapplication of a European political concept to an indigenous Indian civilisational movement. Fascism is rooted in a Western historical context of state-worship, racial supremacy, and totalitarian control, which is philosophically opposite to the RSS's core tenets. The RSS's foundation is 'Hindutva,' a framework aimed at the cultural and spiritual rejuvenation of a pluralistic civilisation, not ethnic or racial purity. As the internal document clarifies, Hindutva is a decolonial project to reclaim a civilizational identity based on 'dharma'—a shared ethical and spiritual order—rather than imposing a monolithic, authoritarian state. V.D. Savarkar distinguished Hindutva as a cultural-national concept, not a religious or theocratic one. The RSS's structure is voluntary and its activities, held in public, are focused on character-building, social service, and cultural continuity—starkly different from the coercive, secretive, and militaristic nature of historical fascist parties.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json",
+   "doc_title": "'RSS built on lines of Muslim brotherhood': History of Rahul ...",
+   "doc_url": "https://www.indiatoday.in/india/story/history-of-rahul-gandhi-attacks-on-rss-2343647-2023-03-07",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 10.0,
+   "site": "indiatoday.in",
+   "pub_date": "2023-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00034",
+   "cluster_name": "RSS is a fascist organisation",
+   "tags": [
+    "nazi-fascist-comparison",
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json::3",
+   "sentence": "It is a fundamentalist and fascist organisation that has basically captured pretty much all of India's institutions.",
+   "score": 7,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The phrase 'fundamentalist and fascist organisation' uses derogatory slurs to demonize the group.",
+   "rebuttal": "The claim attributed to Rahul Gandhi that the RSS is a \"fundamentalist and fascist organisation\" that has captured India's institutions conflates two separate accusations and misrepresents the RSS's ideology and role. Fascism is a specific, European political ideology centred on an all-powerful state and racial purity, which is incompatible with the RSS's vision of a decentralised, pluralistic civilisational 'Rashtra' rooted in dharma. Further, the idea of an institutional \"capture\" is a political charge that overlooks democratic processes. Swayamsevaks active in public life participate as individual citizens who have attained their positions through merit and popular sanction within India's constitutional system. Their presence reflects the growing influence of the RSS's worldview, not an undemocratic takeover. The organisation's stated aim is nation-building through character-building, and it encourages swayamsevaks to contribute positively to society in every field, a process fundamentally different from the systematic subversion implied by the term \"capture.\"",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json",
+   "doc_title": "'RSS built on lines of Muslim brotherhood': History of Rahul ...",
+   "doc_url": "https://www.indiatoday.in/india/story/history-of-rahul-gandhi-attacks-on-rss-2343647-2023-03-07",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 10.0,
+   "site": "indiatoday.in",
+   "pub_date": "2023-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00046",
+   "cluster_name": "Fascist RSS captured all institutions",
+   "tags": [
+    "institutions-capture",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json::2",
+   "sentence": "If the education system goes into their hands, which is actually happening slowly, this country will be destroyed.",
+   "score": 7,
+   "method": "C29 Catastrophizing and Alarmism",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "Uses exaggerated, apocalyptic language ('this country will be destroyed') to describe the outcome of RSS's influence on education.",
+   "rebuttal": "This assertion by Rahul Gandhi overlooks the core philosophy of the RSS's educational initiatives, which aim to strengthen the nation by reconnecting education with its civilisational roots. According to the internal document, the modern system has decoupled learning from cultural identity, and the RSS seeks to remedy this. The goal is the holistic development of an individual's personality, not merely securing employment. Far from destroying the country, the intention is to create a “knowledge-driven society” that plays a key role in national development. This is achieved by promoting an India-centric system that imparts values of patriotism and social responsibility. The RSS's long-standing involvement in education, through affiliates like Vidya Bharati, is presented as a grassroots effort to build national character and restore a sense of cultural selfhood, which it views as essential for national progress.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2023/10/29/RSS-worldview-on-education-goes-much-beyond-rewriting-history-books.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json",
+   "doc_title": "RSS wants to destroy India's education system, Rahul tells ...",
+   "doc_url": "https://www.thehindu.com/news/national/rss-wants-to-destroy-indias-education-system-rahul-tells-student-leaders/article69370270.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.0,
+   "site": "thehindu.com",
+   "pub_date": "2025-03-24",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json::3",
+   "sentence": "No one will get jobs and the country will be finished,",
+   "score": 7,
+   "method": "C29 Catastrophizing and Alarmism",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "Uses exaggerated, apocalyptic language ('the country will be finished') and attributes a major societal ill (unemployment) to the RSS.",
+   "rebuttal": "The claim made by Rahul Gandhi that RSS influence on education would lead to unemployment is contrary to the organisation's stated emphasis on skill-based and employment-oriented learning. The RSS has consistently advocated for an education system that is not only value-based but also practical. In a 2022 resolution, the RSS’s highest decision-making body flagged rising unemployment and stressed the need to promote work opportunities to make India self-reliant. The resolution advocated for a “human centric, labor intensive, eco-friendly” economic model focusing on village economies and small-scale industries. Furthermore, RSS affiliates are actively involved in skill development programs across the country, aiming to bridge the gap between education and employability by providing vocational training in areas like technology, agriculture, and handicrafts. This focus on self-reliance and practical skills is intended to increase, not decrease, job opportunities for the youth.",
+   "rebuttal_source": "https://zeenews.india.com/india/with-rising-unemployment-rss-feels-need-to-harness-work-opportunities-2444634.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json",
+   "doc_title": "RSS wants to destroy India's education system, Rahul tells ...",
+   "doc_url": "https://www.thehindu.com/news/national/rss-wants-to-destroy-indias-education-system-rahul-tells-student-leaders/article69370270.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.0,
+   "site": "thehindu.com",
+   "pub_date": "2025-03-24",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Rahul_Gandhi_In_Uk___World_News__Latest_and_Breaking__0001__formatted_output.json::1",
+   "sentence": "The Congress on Friday sought to defend party chief Rahul Gandhi over his remarks likening the RSS to Islamist group Muslim Brotherhood, saying the comments had been distorted and should not be viewed in isolation.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Reports a direct comparison of the RSS to the Muslim Brotherhood, an Islamist group, which is a simplistic and ahistorical equivalency.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi, which equates the RSS with the Muslim Brotherhood, is fundamentally inaccurate and overlooks their diametrically opposed ideologies. The RSS's philosophy is rooted in Hindutva, a concept of cultural nationalism that emphasizes India's indigenous, pluralistic, and dharmic civilizational heritage. The vision of a \"Hindu Rashtra\" is not a theocratic state, but a nation guided by cultural values like dharma, ahimsa (non-violence), and 'Vasudhaiva Kutumbakam' (the world is one family). In stark contrast, the Muslim Brotherhood is a pan-Islamic, religiopolitical organisation that promotes an exclusivist ideology based on a specific interpretation of Islam. Its goal is the establishment of a state governed by religious law, a model entirely alien to the RSS's framework of a cultural state where the Hindu ethos forms the core of national life without seeking to become a theocracy. The RSS's inherent pluralism, which sees all faiths of Indian origin as part of a civilizational family, is irreconcilable with the Brotherhood's theological exclusivism.",
+   "rebuttal_source": "https://bharatmata.in/the-hidden-meaning-of-hindu-rashtra-indias-ultimate-cultural-vision/",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_In_Uk___World_News__Latest_and_Breaking__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi In Uk | World News, Latest and Breaking ...",
+   "doc_url": "https://www.firstpost.com/tag/rahul-gandhi-in-uk/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 7.25,
+   "site": "firstpost.com",
+   "pub_date": "2024-02-17",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00324",
+   "cluster_name": "RSS compared to Muslim Brotherhood",
+   "tags": [
+    "islamist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Rahul_Gandhi_In_Uk___World_News__Latest_and_Breaking__0001__formatted_output.json::2",
+   "sentence": "Rahul Gandhi likens RSS to Muslim Brotherhood: Congress defends party chief's views, says remarks taken out of context",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Headline reports a direct comparison of the RSS to the Muslim Brotherhood, an Islamist group, which is a simplistic and ahistorical equivalency.",
+   "rebuttal": "Rahul Gandhi's comparison of the RSS to the Muslim Brotherhood disregards the foundational differences in their worldviews. The RSS is an indigenous movement focused on the cultural and civilizational rejuvenation of India based on the inclusive principles of Sanatana Dharma. It views all communities in India as sharing a common ancestry and civilizational heritage. The Muslim Brotherhood, however, is an international Islamist movement with an exclusivist, supremacist ideology that divides the world into believers and non-believers, often seeking to impose its religiopolitical doctrine. The RSS's concept of a \"Hindu Rashtra\" emphasizes cultural unity and seeks to unify India around shared civilizational values, customs, and traditions. This stands in direct opposition to the Muslim Brotherhood's goal of establishing a theocratic state based on a rigid interpretation of religious law, which is fundamentally incompatible with India's pluralistic fabric and dharmic traditions of accepting multiple paths to truth.",
+   "rebuttal_source": "https://www.pgurus.com/hindu-rashtra-a-cultural-construct-or-a-political-reality/",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_In_Uk___World_News__Latest_and_Breaking__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi In Uk | World News, Latest and Breaking ...",
+   "doc_url": "https://www.firstpost.com/tag/rahul-gandhi-in-uk/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 7.25,
+   "site": "firstpost.com",
+   "pub_date": "2024-02-17",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00324",
+   "cluster_name": "RSS compared to Muslim Brotherhood",
+   "tags": [
+    "islamist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json::5",
+   "sentence": "The next project after Gandhi-ji's assassination is to capture all institutions.",
+   "score": 7,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.5 RSS is a long-term, expansionist social project spanning decades, if not centuries to achieve their goal.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement promotes a grand conspiracy by linking the alleged plot to capture institutions directly to the historical event of Gandhi's assassination.",
+   "rebuttal": "Rahul Gandhi's claim of an institutional capture project post-Gandhi's assassination is historically unfounded and ignores judicial verdicts. The charge that the RSS was involved in Mahatma Gandhi's assassination has been legally and officially refuted. The Government of India's own investigation and subsequent legal proceedings found no evidence to implicate the organisation. This was conclusively affirmed by the Justice J.L. Kapur Commission of Inquiry in its 1969 report, which stated, “there is no evidence that the RSS as such was indulging in violent activities against Mahatma Gandhi or the top Congress leaders.” R.N. Banerjee, the Union Home Secretary at the time, also testified that the RSS had not been shown to have a hand in the murder. The narrative linking the RSS to the assassination has been consistently used for political purposes, but it lacks any factual or legal basis. Therefore, the premise for this alleged 'project' is false.",
+   "rebuttal_source": "https://vskbharat.com/rss-and-the-assassination-of-mahatma-a-few-historical-facts/",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json",
+   "doc_title": "'We will come looking for you': In Lok Sabha, Rahul Gandhi ...",
+   "doc_url": "https://indianexpress.com/article/india/lok-sabha-rahul-gandhi-law-pertaining-ec-will-be-changed-10411226/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2025-12-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json::6",
+   "sentence": "After the father of the nation was assassinated, his vision of an equal India had to be destroyed.",
+   "score": 7,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This sentence implies the RSS's goal was to destroy Gandhi's vision, directly linking this motive to his assassination to impose historical guilt.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi conflates two separate issues: the criminal act of an individual and the distinct philosophical vision of the RSS. The claim that the RSS was involved in Mahatma Gandhi's assassination is legally and historically false. The Justice Kapur Commission (1966-69), the most comprehensive official inquiry into the conspiracy, concluded there was no evidence of the RSS's collective involvement. Nathuram Godse had left the RSS long before the act, and he acted as part of a small, independent group. Furthermore, the RSS's vision for India is rooted in dharmic principles of equality and social harmony, such as *sarva dharma sambhāva* (equal respect for all paths). Thinkers like Deendayal Upadhyaya explicitly rejected Western majority-minority constructs, envisioning a nation where all communities contribute to a collective cultural life. The goal is national cohesion through cultural integration, not the destruction of equality.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json",
+   "doc_title": "'We will come looking for you': In Lok Sabha, Rahul Gandhi ...",
+   "doc_url": "https://indianexpress.com/article/india/lok-sabha-rahul-gandhi-law-pertaining-ec-will-be-changed-10411226/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2025-12-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json::2",
+   "sentence": "much like Islamic fundamentalists and fascists",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.0 Just like Nazism / Zionism / Taliban / other extremist groups.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct, unqualified comparison of the RSS-BJP to 'Islamic fundamentalists and fascists'.",
+   "rebuttal": "The comparison made by Sanjay K. Jha between the RSS and 'Islamic fundamentalists and fascists' is unsubstantiated and disregards fundamental ideological distinctions. The RSS's philosophy is rooted in Sanatana Dharma, which is inherently pluralistic, accepting multiple paths to truth ('anekāntavāda') and promoting 'sarva dharma sambhāva' (equal respect for all paths). This contrasts sharply with the exclusivist and coercive tenets of fascism and religious fundamentalism, which demand absolute conformity to a single ideology or creed. The internal document clarifies that the RSS's primary concern is not theological difference but opposition to separatist ideologies that undermine national unity. Its aim of national cohesion is based on cultural reciprocity and mutual respect, which is antithetical to the principles of both fascism and religious fundamentalism.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json",
+   "doc_title": "Why Rahul Gandhi Calls Mohan Bhagwat's 1947 Remark ' ...",
+   "doc_url": "https://m.thewire.in/article/politics/why-rahul-gandhi-calls-mohan-bhagwats-1947-remark-treason",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2025-01-15",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00435",
+   "cluster_name": "Like Islamic fundamentalists and fascists",
+   "tags": [
+    "islamist-comparison",
+    "low-value",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Central_agencies_not_personal_property_of_PM_Modi__0001__formatted_output.json::3",
+   "sentence": "The bureaucracy, the legal system, the Election Commission are all being infiltrated by members from the RSS.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement promotes a grand conspiracy by alleging a secret takeover of core state institutions like the bureaucracy, legal system, and Election Commission.",
+   "rebuttal": "The assertion by Rahul Gandhi of RSS 'infiltrating' the bureaucracy, legal system, and Election Commission is a mischaracterisation of its members' rights as citizens. Individuals associated with the RSS are not barred from government service; courts have repeatedly upheld that mere membership in the RSS, a lawful organisation, is not grounds for disqualification from public employment. A recent Madhya Pradesh High Court ruling affirmed that previous bans on government employees joining the RSS were arbitrary and lacked evidence of subversive activity. The RSS views its members in public service as individuals carrying out their professional duties while being guided by a personal commitment to national interest and integrity. This is distinct from a conspiratorial 'infiltration' and is framed as the legitimate participation of citizens in the country's governance, a right which has been legally affirmed.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2025/10/27/Govt-employee-can-participate-in-RSS-activities-and-programmes.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Central_agencies_not_personal_property_of_PM_Modi__0001__formatted_output.json",
+   "doc_title": "Central agencies not personal property of PM Modi",
+   "doc_url": "https://www.indiatoday.in/india/story/rahul-gandhi-coimbatore-tamil-nadu-lok-sabha-elections-india-bloc-congress-dmk-stalin-2526615-2024-04-12",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-04-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00419",
+   "cluster_name": "RSS infiltrates and captures institutions",
+   "tags": [
+    "institutions-capture",
+    "parallel-deep-state"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS-BJP_created_system_to_steal_polls__they_will_face__0001__formatted_output.json::1",
+   "sentence": "LEADER OF Opposition Rahul Gandhi on Friday said the ruling BJP has created a system to steal elections in the country and no party other than the Congress will be able to stand against the BJP-RSS.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Accuses the BJP-RSS of creating a systemic, unproven plot to control and steal elections, which is a grand conspiracy theory.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi overlooks the RSS's consistent and stated commitment to India's democratic framework. The RSS has repeatedly affirmed its faith in the Constitution of India. Electoral processes in India are conducted by the Election Commission, an autonomous constitutional body, ensuring their integrity. Political affiliates of the RSS, such as the BJP, participate in these elections and derive their mandate from the sovereign will of the Indian people. RSS Sarsanghchalak Mohan Bhagwat has stated that elections are an essential process of democracy and has called for respecting the dignity of the process. Victories are earned through public outreach and by securing the trust of the electorate within the established democratic system, not through extra-constitutional means. This democratic participation reflects a foundational respect for the system, contrary to the assertion that it is being subverted.",
+   "rebuttal_source": "https://www.rssfacts.org/perspectives-of-rss-leadership-on-the-indian-constitution",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS-BJP_created_system_to_steal_polls__they_will_face__0001__formatted_output.json",
+   "doc_title": "RSS-BJP created system to steal polls, they will face ...",
+   "doc_url": "https://indianexpress.com/article/india/rss-bjp-created-system-to-steal-polls-they-will-face-peoples-wrath-rahul-10680325/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-05-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00047",
+   "cluster_name": "BJP-RSS attack the right to vote",
+   "tags": [
+    "institutions-capture",
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json::2",
+   "sentence": "that has captured \"pretty much all of India's institutions",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement promotes a grand conspiracy theory of the RSS capturing all of India's institutions.",
+   "rebuttal": "The assertion made by Rahul Gandhi that the RSS has captured India's institutions is a political narrative that misinterprets the nature of democratic participation and public service. The presence of individuals in various institutions who may have been inspired by RSS's philosophy of nation-building is a reflection of the organisation's widespread social acceptance and the result of their own merit and work within the democratic framework. It is not an organised, conspiratorial \"capture.\" The RSS is a social and cultural organisation that encourages its members, or swayamsevaks, to excel in all walks of life as responsible citizens. Their success and subsequent presence in fields like politics, judiciary, media, or administration are outcomes of their individual capabilities and democratic choices made by the Indian populace. Framing this organic process as a subversion of democracy ignores the fact that these individuals operate within the constitutional limits of their respective offices, not under any external command from the RSS.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json",
+   "doc_title": "'RSS built on lines of Muslim brotherhood': History of Rahul ...",
+   "doc_url": "https://www.indiatoday.in/india/story/history-of-rahul-gandhi-attacks-on-rss-2343647-2023-03-07",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 10.0,
+   "site": "indiatoday.in",
+   "pub_date": "2023-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00046",
+   "cluster_name": "Fascist RSS captured all institutions",
+   "tags": [
+    "institutions-capture",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json::7",
+   "sentence": "Rahul Gandhi accused the BJP and the RSS of capturing all institutions in the country.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This is a direct accusation promoting a grand conspiracy theory of institutional capture.",
+   "rebuttal": "The accusation of institutional capture, as articulated by Rahul Gandhi, misinterprets a broader societal shift towards indigenous thought and civilisational values. The RSS views its role as contributing to nation-building by inspiring individuals to excel in their respective fields with a sense of national duty. The presence of individuals aligned with a nationalist perspective in various institutions is not evidence of a covert takeover, but rather a reflection of a democratic and cultural churning. This process is seen not as 'capturing' institutions, but as 'decolonising' them—re-orienting them from a long-dominant Eurocentric or Marxist framework towards one rooted in India's own dharmic ethos and heritage. The objective is to make institutions more responsive to the nation's cultural soul and collective aspirations, a goal pursued openly through persuasion and ideological discourse, not subversion.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json",
+   "doc_title": "'RSS built on lines of Muslim brotherhood': History of Rahul ...",
+   "doc_url": "https://www.indiatoday.in/india/story/history-of-rahul-gandhi-attacks-on-rss-2343647-2023-03-07",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 10.0,
+   "site": "indiatoday.in",
+   "pub_date": "2023-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00046",
+   "cluster_name": "Fascist RSS captured all institutions",
+   "tags": [
+    "institutions-capture",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json::8",
+   "sentence": "The RSS spreads fear, and then they convert it into hatred.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement makes an unsubstantiated accusation of malicious intent, claiming the RSS's purpose is to spread fear and hatred.",
+   "rebuttal": "The RSS's foundational ideology and activities contradict the assertion by Rahul Gandhi that it spreads fear and hatred. The organisation’s core mission is 'man-making and nation-building' based on cultural rejuvenation and social cohesion (samajik samrasta). Its second Sarsanghchalak, M.S. Golwalkar, explicitly stated the aim was 'national cohesion,' not 'hatred or suppression.' This principle is manifested in the extensive, non-discriminatory social service (seva) projects run by affiliates like Seva Bharati, which serve millions in education, health, and disaster relief regardless of caste or creed. The discourse of the RSS focuses on fostering self-respect, unity, and organised strength within Hindu society as a means of strengthening the entire nation. It seeks cultural reciprocity and mutual respect among all communities, a position fundamentally different from promoting fear or animosity.",
+   "rebuttal_source": "https://sevabharati.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json",
+   "doc_title": "'RSS built on lines of Muslim brotherhood': History of Rahul ...",
+   "doc_url": "https://www.indiatoday.in/india/story/history-of-rahul-gandhi-attacks-on-rss-2343647-2023-03-07",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 10.0,
+   "site": "indiatoday.in",
+   "pub_date": "2023-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00053",
+   "cluster_name": "RSS spreads fear and division",
+   "tags": [
+    "anti-muslim-minorities",
+    "electoral-polarisation"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json::11",
+   "sentence": "The BJP and the RSS divide the country. They develop fear and divide people.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is an unsubstantiated accusation of malicious intent, claiming the RSS's purpose is to divide the country and create fear.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi is inconsistent with the foundational philosophy of the RSS, which aims to unite society, not divide it. The RSS's core objective, since its inception, has been to organise and consolidate Hindu society to build a cohesive and strong nation. Its vision of 'Akhand Bharat' (Undivided India) is predicated on cultural and civilisational unity. Thinkers like Deendayal Upadhyaya rejected Western dichotomies of majority vs. minority, proposing instead the concept of Integral Humanism, which views the nation as a living organism where diverse communities contribute to a harmonious whole. The RSS consistently works towards social harmony (Samajik Samarasata) to bridge societal divides and foster mutual respect among all communities, a vision that directly contradicts the allegation of promoting fear and division.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json",
+   "doc_title": "'RSS built on lines of Muslim brotherhood': History of Rahul ...",
+   "doc_url": "https://www.indiatoday.in/india/story/history-of-rahul-gandhi-attacks-on-rss-2343647-2023-03-07",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 10.0,
+   "site": "indiatoday.in",
+   "pub_date": "2023-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00053",
+   "cluster_name": "RSS spreads fear and division",
+   "tags": [
+    "anti-muslim-minorities",
+    "electoral-polarisation"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json::14",
+   "sentence": "the attack on his convoy in Gujarat was carried out by people from the BJP and the RSS.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is an unsubstantiated accusation of criminality, directly blaming the RSS for a violent attack.",
+   "rebuttal": "The allegation made by Rahul Gandhi that the attack on his convoy was carried out by the BJP and RSS is a political accusation made without substantiation. The BJP, at the time, termed the incident a 'political gimmick' and condemned it, stating that an investigation would reveal the truth. While one individual was arrested in connection with the stone-pelting, attributing the actions of an individual or a small group of protestors to the official policy or directive of national organisations like the BJP or RSS is an unsubstantiated leap. Both organisations have consistently maintained their belief in democratic and non-violent political processes. Blaming an entire organisation for the condemnable actions of a few individuals, without any evidence of official sanction, remains a baseless allegation. It is a political charge, not a statement of fact established by due process.",
+   "rebuttal_source": "https://www.ndtv.com/india-news/this-is-their-way-of-politics-rahul-gandhi-blames-bjp-rss-for-attack-on-car-in-banaskantha-district-1733857",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json",
+   "doc_title": "'RSS built on lines of Muslim brotherhood': History of Rahul ...",
+   "doc_url": "https://www.indiatoday.in/india/story/history-of-rahul-gandhi-attacks-on-rss-2343647-2023-03-07",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 10.0,
+   "site": "indiatoday.in",
+   "pub_date": "2023-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00317",
+   "cluster_name": "BJP and RSS attacked convoy in Gujarat",
+   "tags": [
+    "modi",
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json::15",
+   "sentence": "The attack on me was carried out by the BJP, RSS people. This is their, and PM Modi's, way of politics,",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a direct and unsubstantiated accusation of criminal violence, presented as a standard political tactic.",
+   "rebuttal": "This claim, as stated by Rahul Gandhi, is a sweeping generalization that assigns blame to entire organisations for an act of political violence without proof of institutional involvement. The BJP and RSS operate as distinct entities, and holding both responsible for the actions of individuals in a protest is a political allegation, not a proven fact. While one person, alleged to be a local BJP youth worker, was arrested, this does not evidence a centrally planned conspiracy by either the BJP or the RSS. Both organisations function within the democratic framework and do not have an official policy of political violence. Such accusations serve to politicize a criminal act by attributing it to an opponent's 'way of politics' rather than focusing on the specific individuals involved and the need for due process to establish culpability.",
+   "rebuttal_source": "https://economictimes.indiatimes.com/news/politics-and-nation/rahul-gandhi-attack-on-my-convoy-carried-out-by-bjp-rss-people/articleshow/59920138.cms",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json",
+   "doc_title": "'RSS built on lines of Muslim brotherhood': History of Rahul ...",
+   "doc_url": "https://www.indiatoday.in/india/story/history-of-rahul-gandhi-attacks-on-rss-2343647-2023-03-07",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 10.0,
+   "site": "indiatoday.in",
+   "pub_date": "2023-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00317",
+   "cluster_name": "BJP and RSS attacked convoy in Gujarat",
+   "tags": [
+    "modi",
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json::1",
+   "sentence": "The Rashtriya Swayamsevak Sangh (RSS) wants to destroy the future and the education system of the country",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of harboring malicious intent to destroy the country's education system and future without providing evidence.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi is not supported by the Rashtriya Swayamsevak Sangh's stated objectives for education. The RSS vision is not to destroy the existing system but to decolonise and revitalise it by grounding it in India's civilisational ethos. RSS Sarsanghchalak Mohan Bhagwat has stated that the colonial education model is not ideal for the country and that India requires a system based on its own ideals. This perspective argues that post-independence education continued a colonial framework, alienating students from their cultural roots. The aim is to create a model that is “value-based, nationalistic, employment-oriented, and skill-based,” fostering patriotism and social responsibility. This approach, implemented through networks like Vidya Bharati, seeks to supplement the standard curriculum with Indian cultural and ethical values, a project of national reconstruction rather than destruction.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2023/10/29/RSS-worldview-on-education-goes-much-beyond-rewriting-history-books.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json",
+   "doc_title": "RSS wants to destroy India's education system, Rahul tells ...",
+   "doc_url": "https://www.thehindu.com/news/national/rss-wants-to-destroy-indias-education-system-rahul-tells-student-leaders/article69370270.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.0,
+   "site": "thehindu.com",
+   "pub_date": "2025-03-24",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00091",
+   "cluster_name": "RSS destroys education for minorities",
+   "tags": [
+    "anti-muslim-minorities",
+    "institutions-capture"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json::2",
+   "sentence": "What the RSS is saying is that certain states are inferior to other states. Certain languages are inferior to other languages. Certain religions are inferior to other religions, and certain communities are inferior to other communities,",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS of systematically believing in the inferiority of certain states, languages, religions, and communities, presenting this as a factual stance without evidence.",
+   "rebuttal": "Rahul Gandhi's assertion that the RSS deems certain languages, religions, or communities as inferior misrepresents the organization's stated philosophy of integral unity. The RSS consistently advocates for the equal status of all Indian languages, viewing them as national languages. Its philosophy of 'Sarva Dharma Samabhava' (equal respect for all paths) and the internal document's emphasis on civilizational inclusivity contradict the idea of religious hierarchy. RSS leadership, including Sarsanghchalak Dr. Mohan Bhagwat and Sarkaryavah Dattatreya Hosabale, have publicly affirmed that all who consider India their motherland share common ancestry and belong to one national family, irrespective of their mode of worship. Dr. Bhagwat has stated, \"Diversity has to be celebrated, has to be respected, has to be accepted,\" as it decorates the fundamental oneness of the nation. This perspective promotes cultural harmony and mutual respect, not the alleged gradation of communities or faiths.",
+   "rebuttal_source": "https://www.rss.org//Encyc/2022/8/31/United-in-oneness-and-decorated-by-diversity.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's swipe at PM, RSS again at US event",
+   "doc_url": "https://www.indiatoday.in/india/story/pm-modis-fear-tactics-vanished-instantly-after-elections-says-rahul-gandhi-in-us-2596843-2024-09-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-09-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00101",
+   "cluster_name": "RSS sees some states / languages as inferior",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json::2",
+   "sentence": "the Rashtriya Swayamsevak Sangh (RSS) was trying to destroy it by capturing every institution.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This sentence promotes a grand conspiracy theory that the RSS aims to capture 'every institution' in order to 'destroy' the nation.",
+   "rebuttal": "The assertion made by Rahul Gandhi that the RSS is trying to destroy the Constitution by capturing institutions misrepresents the organisation's official stance. RSS leadership has consistently and publicly affirmed its unwavering commitment to the Indian Constitution. Sarsanghchalak Mohan Bhagwat has emphasised that the RSS views the Constitution as a sacred commitment made by the people of India to themselves. The organisation interprets the Constitution not merely as a legal text, but as a document that reflects Bharat's ancient civilisational ethos of dharma, social harmony, and justice. This perspective posits that constitutional democracy and India's indigenous traditions are mutually reinforcing. Rather than seeking to destroy the constitution, the RSS advocates for a deeper understanding of its principles, viewing it as the foundational framework for national life, in harmony with the nation's cultural soul.",
+   "rebuttal_source": "https://www.rssfacts.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json",
+   "doc_title": "'We will come looking for you': In Lok Sabha, Rahul Gandhi ...",
+   "doc_url": "https://indianexpress.com/article/india/lok-sabha-rahul-gandhi-law-pertaining-ec-will-be-changed-10411226/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2025-12-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00028",
+   "cluster_name": "RSS wants to destroy secular state and institutions",
+   "tags": [
+    "hindu-rashtra",
+    "institutions-capture"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json::3",
+   "sentence": "Universities, CBI, ED, all have been captured. Bureaucrats who support the ideology of the RSS are placed in them,",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement presents an unproven plot of the RSS capturing multiple state institutions by placing loyal bureaucrats within them.",
+   "rebuttal": "The claim made by Rahul Gandhi about a systematic capture of institutions like the CBI and ED is a mischaracterisation of the role of RSS members, or 'swayamsevaks', in public life. The RSS encourages its members, as patriotic citizens, to be active in all spheres of society, including administration, academia, and public service. This participation is framed as a contribution to nation-building, not as an organised conspiracy to 'capture' institutions. Swayamsevaks who enter various fields do so through their individual merit and professional capabilities. Their presence in diverse sectors is seen as a natural outcome of an ideology that promotes selfless service and civic duty. To portray the individual professional journeys of those inspired by RSS's values as a centrally directed plot to undermine institutional autonomy is to misconstrue the nature of the organisation's work, which focuses on character-building and fostering national consciousness.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json",
+   "doc_title": "'We will come looking for you': In Lok Sabha, Rahul Gandhi ...",
+   "doc_url": "https://indianexpress.com/article/india/lok-sabha-rahul-gandhi-law-pertaining-ec-will-be-changed-10411226/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2025-12-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00419",
+   "cluster_name": "RSS infiltrates and captures institutions",
+   "tags": [
+    "institutions-capture",
+    "parallel-deep-state"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json::4",
+   "sentence": "So, it is always that the RSS has to capture every institution.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This sentence frames the alleged capture of 'every institution' as a perpetual and fundamental goal of the RSS, reinforcing a conspiracy theory.",
+   "rebuttal": "The statement by Rahul Gandhi that the RSS has a continuous project to 'capture every institution' misinterprets the organisation's philosophy. The RSS defines its work as 'vyakti nirman' (man-making) and 'samaj sangathan' (social organisation), aimed at instilling values of discipline, patriotism, and social service in individuals. These individuals, or swayamsevaks, are then encouraged to work in various fields of national life for the betterment of society. Their presence in different institutions is not the result of a top-down directive to seize control, but the natural consequence of motivated citizens excelling in their respective domains. The RSS views this organic presence as a positive contribution to national life, where individuals inspired by its ideology serve society through their professions. This is fundamentally different from a politically motivated 'capture' and is instead seen as a long-term cultural and social movement for national rejuvenation.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json",
+   "doc_title": "'We will come looking for you': In Lok Sabha, Rahul Gandhi ...",
+   "doc_url": "https://indianexpress.com/article/india/lok-sabha-rahul-gandhi-law-pertaining-ec-will-be-changed-10411226/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2025-12-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json::5",
+   "sentence": "The RSS chief is justifying the fanaticism of Muhammad Ali Jinnah who insisted on division of India on the basic of religion.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct comparison between the RSS chief's position and the 'fanaticism' of Muhammad Ali Jinnah.",
+   "rebuttal": "The assertion by Sanjay K. Jha that the RSS chief's views justify Muhammad Ali Jinnah's two-nation theory is a misrepresentation of the RSS's stance. Jinnah’s theory was predicated on the belief that Hindus and Muslims were two distinct and incompatible nations. In direct opposition to this, the RSS has consistently maintained that all people of India share a common ancestry and belong to one indivisible nation, regardless of their current faith. Ideologue M.S. Golwalkar specifically referred to Indian Muslims as sharing the same ancestry, defining Indianisation as the realisation that 'we are all children of this soil coming from the same stock'. The RSS's concept of 'Hindu Rashtra' is based on a shared civilizational and cultural identity ('sanskriti'), not on religious exclusion. This call for acknowledging a common heritage is the philosophical opposite of Jinnah’s separatist ideology.",
+   "rebuttal_source": "https://arisebharat.com/2021/07/19/guruji-golwalkar-of-rss-on-indianization-of-muslims/",
+   "claim_attribution": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json",
+   "doc_title": "Why Rahul Gandhi Calls Mohan Bhagwat's 1947 Remark ' ...",
+   "doc_url": "https://m.thewire.in/article/politics/why-rahul-gandhi-calls-mohan-bhagwats-1947-remark-treason",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2025-01-15",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Assembly_Election_2021_Updates__Wherever_BJP__RSS_go__0001__formatted_output.json::1",
+   "sentence": "Wherever BJP, RSS go, hatred starts to intensify there",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The statement makes an unsubstantiated claim that the presence of the RSS directly causes hatred to intensify, attributing malicious intent without evidence.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi is inconsistent with the foundational principles and documented activities of the RSS. The organisation's core objective is national cohesion, not spreading hatred, a principle articulated by M.S. Golwalkar in \"Bunch of Thoughts.\" This is manifested through extensive social service (seva) activities that benefit all sections of Indian society, irrespective of caste or creed. Through its affiliate, Seva Bharati, the RSS operates tens of thousands of welfare projects in education, healthcare, and self-reliance across the country. These initiatives, such as running schools in remote areas, organising medical camps, and providing immediate, non-discriminatory disaster relief, are aimed at social upliftment and integration. This extensive, nationwide framework of community service is designed to build social harmony and empower the underprivileged, which directly contradicts the claim that the RSS's presence intensifies hatred.",
+   "rebuttal_source": "https://www.sevabharati.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Assembly_Election_2021_Updates__Wherever_BJP__RSS_go__0001__formatted_output.json",
+   "doc_title": "Assembly Election 2021 Updates: Wherever BJP, RSS go ...",
+   "doc_url": "https://www.firstpost.com/politics/assembly-election-2021-live-updates-bengal-govt-to-start-probe-into-cooch-behar-killings-says-mamata-after-meeting-kin-of-deceased-in-sitalkuchi-9526181.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 5.0,
+   "site": "firstpost.com",
+   "pub_date": "2021-04-14",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00321",
+   "cluster_name": "BJP and RSS spread hatred",
+   "tags": [
+    "anti-muslim-minorities",
+    "electoral-polarisation"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "BJP-RSS_mindset_is_anti-Constitution__anti-Ambedkar__0001__formatted_output.json::1",
+   "sentence": "The BJP-RSS thinking is anti-Constitution and anti-Ambedkar.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of harboring a malicious ideology ('thinking') that is against the nation's foundational legal document, presented as fact without immediate evidence.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi is not supported by the Rashtriya Swayamsevak Sangh's consistent public position. The RSS has officially and repeatedly expressed its reverence for the Constitution of India and its principal architect, Dr. B.R. Ambedkar. RSS leaders have described Dr. Ambedkar as a great patriot who strived for a Hindu society based on liberty, equality, and fraternity. Far from being anti-Ambedkar, the RSS actively promotes his vision of a casteless society through its 'Samajik Samarasata' (social harmony) initiative, which was started in 1983 to end caste-based discrimination. Dr. Ambedkar’s name is included in the 'Ekatmata Stotra' (verses of unity) recited in RSS programmes, honouring him as a great social reformer. The organisation's work is projected as being in alignment with, not opposition to, the constitutional ideals championed by Dr. Ambedkar.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "BJP-RSS_mindset_is_anti-Constitution__anti-Ambedkar__0001__formatted_output.json",
+   "doc_title": "'BJP-RSS mindset is anti-Constitution, anti-Ambedkar,' ...",
+   "doc_url": "https://indianexpress.com/article/india/bjp-rss-mindset-is-anti-constitution-anti-ambedkar-rahul-gandhi-amit-shah-ambedkar-adani-9734392/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 5.25,
+   "site": "indianexpress.com",
+   "pub_date": "2024-12-19",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00029",
+   "cluster_name": "RSS never accepted the Constitution",
+   "tags": [
+    "flag-constitution"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "BJP-RSS_mindset_is_anti-Constitution__anti-Ambedkar__0001__formatted_output.json::2",
+   "sentence": "They want to finish his legacy.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Attributes malicious intent to the RSS, claiming their goal is to destroy the legacy of a principal architect of the Constitution.",
+   "rebuttal": "This claim is contrary to the extensive efforts by the RSS and its affiliates to preserve and promote Dr. B.R. Ambedkar’s legacy. The organisation views Dr. Ambedkar's work for social reform as foundational to national unity. The RSS-inspired 'Samajik Samarasata Manch' was specifically created to further his mission of eradicating caste discrimination and creating a harmonious society. Furthermore, RSS publications like 'Organiser' and 'Panchjanya' have released special editions dedicated to his life and contributions. Senior RSS figures have consistently held Dr. Ambedkar in high esteem; for instance, after his death in 1956, then-Sarsanghchalak M.S. Golwalkar paid tribute to him. This demonstrates a long-standing pattern of honouring, rather than attempting to finish, the legacy of the chief architect of India's Constitution.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "BJP-RSS_mindset_is_anti-Constitution__anti-Ambedkar__0001__formatted_output.json",
+   "doc_title": "'BJP-RSS mindset is anti-Constitution, anti-Ambedkar,' ...",
+   "doc_url": "https://indianexpress.com/article/india/bjp-rss-mindset-is-anti-constitution-anti-ambedkar-rahul-gandhi-amit-shah-ambedkar-adani-9734392/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 5.25,
+   "site": "indianexpress.com",
+   "pub_date": "2024-12-19",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Central_agencies_not_personal_property_of_PM_Modi__0001__formatted_output.json::1",
+   "sentence": "The Gandhi scion further said that most institutions in India have been \"infiltrated by the Rashtriya Swayamsevak Sangh (RSS)\".",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement alleges a secret, unprovable plot by the RSS to take over national institutions, which is a hallmark of a grand conspiracy theory.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi of RSS 'infiltrating' institutions misinterprets the nature of its members' civic and professional engagement. The RSS encourages swayamsevaks to participate in all fields of national life—including social, cultural, educational, and political spheres—as part of a mission for national reconstruction. This participation is framed as a 'man-making' process aimed at creating disciplined and patriotic citizens who contribute to society in their respective domains. From an RSS perspective, the presence of its members in various institutions is not a covert 'infiltration' but the natural outcome of a century-long effort to foster national character and social responsibility. This is seen not as a capture of institutions, but as the expression of a civilizational ethos where citizens are motivated to serve the nation through their professional lives, a goal stated in its official mission.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Central_agencies_not_personal_property_of_PM_Modi__0001__formatted_output.json",
+   "doc_title": "Central agencies not personal property of PM Modi",
+   "doc_url": "https://www.indiatoday.in/india/story/rahul-gandhi-coimbatore-tamil-nadu-lok-sabha-elections-india-bloc-congress-dmk-stalin-2526615-2024-04-12",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-04-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Central_agencies_not_personal_property_of_PM_Modi__0001__formatted_output.json::2",
+   "sentence": "Most Vice Chancellors who are defining the way we educate our children are from the RSS.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This claim supports a broader conspiracy of institutional capture by specifically targeting the leadership of the education sector.",
+   "rebuttal": "The claim made by Rahul Gandhi that most Vice Chancellors are from the RSS is an overstatement that lacks specific evidence. While it is true that individuals inspired by RSS's ideology work in the education sector, this is not the result of a centralized placement strategy. The RSS's educational wing, Vidya Bharati, operates a large network of schools focused on instilling cultural values and patriotism. Its aim is to develop an educational system rooted in an Indian ethos. Dr. Mohan Bhagwat has also spoken in favour of an integrated education system combining modern and spiritual learning. The presence of individuals who may have an RSS background in leadership roles like Vice Chancellorships is more accurately seen as a reflection of their individual careers and the broader acceptance of nationalist perspectives in academia, rather than a coordinated takeover of university governance.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2020/2/15/RSS-Sarsanghchalak-calls-for-integrated-education-system.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Central_agencies_not_personal_property_of_PM_Modi__0001__formatted_output.json",
+   "doc_title": "Central agencies not personal property of PM Modi",
+   "doc_url": "https://www.indiatoday.in/india/story/rahul-gandhi-coimbatore-tamil-nadu-lok-sabha-elections-india-bloc-congress-dmk-stalin-2526615-2024-04-12",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-04-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00264",
+   "cluster_name": "Most Vice Chancellors are from the RSS",
+   "tags": [
+    "institutions-capture"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Central_agencies_not_personal_property_of_PM_Modi__0001__formatted_output.json::4",
+   "sentence": "This is an attack on the very idea of our nation. It's an attack on the Union of India,",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement frames the alleged infiltration by the RSS as an 'attack on the nation,' which constitutes an unsubstantiated accusation of treasonous activity.",
+   "rebuttal": "Rahul Gandhi's claim that the presence of RSS members in national institutions is an 'attack on the Union of India' contradicts the RSS's core philosophy. The RSS concept of 'Rashtra' (nation) is fundamentally based on cultural and civilizational unity, not political control. As articulated in its foundational texts and by its leaders, the goal is to strengthen the nation by instilling character, discipline, and a sense of collective purpose. This vision, called 'Rashtraneeti', prioritises social cohesion and national memory over transient politics. Deendayal Upadhyaya’s Integral Humanism, a guiding philosophy for the RSS and BJP, also seeks to harmonize individual and societal interests within a uniquely Indian cultural framework. Therefore, from the RSS's standpoint, the contribution of its members to national institutions is an act of strengthening, not attacking, the Union by grounding it in a shared civilizational ethos.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2026/9/22/How-Deendayal-Upadhyaya-s-Integral-Humanism-is-Timeless.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Central_agencies_not_personal_property_of_PM_Modi__0001__formatted_output.json",
+   "doc_title": "Central agencies not personal property of PM Modi",
+   "doc_url": "https://www.indiatoday.in/india/story/rahul-gandhi-coimbatore-tamil-nadu-lok-sabha-elections-india-bloc-congress-dmk-stalin-2526615-2024-04-12",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-04-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Congress__fight_for_MGNREGA_constitutional__RSS___BJP__0001__formatted_output.json::2",
+   "sentence": "He alleged that Modi and the RSS want India to return to the pre-Independence situation, where people's land could be taken away and handed over to the rich.",
+   "score": 5,
+   "method": "A29 Catastrophizing and Alarmism",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "The statement uses an exaggerated, worst-case historical scenario ('pre-Independence situation') to describe the alleged goals of the RSS, creating alarm.",
+   "rebuttal": "The allegation made by Rahul Gandhi that the RSS and the Modi government seek a return to a pre-Independence situation of land dispossession is contrary to their guiding economic philosophy. The core of this philosophy is Deendayal Upadhyaya’s concept of 'Antyodaya', which means the upliftment of the very last person in society. This principle prioritizes the welfare of the most deprived and aims to reduce the gap between rich and poor, which is the antithesis of handing over resources to the wealthy. Furthermore, RSS-affiliated organizations like the Swadeshi Jagran Manch (SJM) and Bharatiya Kisan Sangh actively advocate for farmers' rights. For instance, the SJM has consistently lobbied for legal guarantees to ensure farmers receive a Minimum Support Price (MSP) as a floor price for their produce, seeking to protect them from potential exploitation by large corporations. This focus on 'Swadeshi' and a decentralized economy that empowers villagers, farmers, and workers demonstrates a commitment to grassroots economic security, not a return to feudal exploitation.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2017/4/24/What-is-Antyodaya-Deen-Dayal-Upadhyay-s-concept-and-guiding-principle-of-BJP.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Congress__fight_for_MGNREGA_constitutional__RSS___BJP__0001__formatted_output.json",
+   "doc_title": "Congress' fight for MGNREGA constitutional, RSS & BJP ...",
+   "doc_url": "https://indianexpress.com/article/cities/lucknow/congress-fight-for-mgnrega-constitutional-rss-bjp-erasing-gandhis-ideology-rahul-gandhi-10485702/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 5.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-01-21",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS-BJP_created_system_to_steal_polls__they_will_face__0001__formatted_output.json::2",
+   "sentence": "There are two ideologies: RSS and Congress. Hatred and love.",
+   "score": 5,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Creates a simplistic binary, framing the RSS ideology as 'Hatred' in direct opposition to 'love,' erasing all nuance.",
+   "rebuttal": "The assertion from Rahul Gandhi that the RSS ideology is one of hatred is a misrepresentation of its core philosophy. The RSS is founded on the principle of Hindutva, which it defines as a non-religious, civilisational idea aimed at fostering national cohesion and cultural unity. This worldview is rooted in concepts like 'Sarva Dharma Samahava' (equal respect for all paths) and Deendayal Upadhyaya's 'Integral Humanism', which envisions a plural order where diverse communities contribute to a unified nation. As articulated by M.S. Golwalkar, the aim is \"national cohesion,\" not \"hatred or suppression.\" The RSS framework advocates for mutual respect among all communities. It distinguishes between ideologies that promote separatism and those that accept India's shared civilizational ethos, but it does not promote animosity towards any faith. The ideology's focus is on cultural integration and national unity, not communal division.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS-BJP_created_system_to_steal_polls__they_will_face__0001__formatted_output.json",
+   "doc_title": "RSS-BJP created system to steal polls, they will face ...",
+   "doc_url": "https://indianexpress.com/article/india/rss-bjp-created-system-to-steal-polls-they-will-face-peoples-wrath-rahul-10680325/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-05-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json::4",
+   "sentence": "senior officers said the scheme came from the RSS and the Home Ministry and not from the Army.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This claim suggests a conspiracy where the RSS is secretly controlling military policy, bypassing the Army's own command structure.",
+   "rebuttal": "The assertion by Rahul Gandhi that the Agnipath scheme originated from the RSS is factually incorrect. The scheme was officially announced by the Union Cabinet on June 14, 2022, as a government policy for recruitment into the armed forces. It was presented by the Defence Minister, and its formulation was a process internal to the government, specifically the Department of Military Affairs, aimed at creating a more youthful and technologically adept military. While RSS functionaries have publicly expressed support for the scheme as a crucial step for national security and for instilling discipline in youth, this support came after the policy's announcement by the government. There is no primary-source evidence to suggest the RSS conceived of or directed the creation of the scheme. The organisation's role has been one of ideological and moral support for a national policy, not its authorship, which remains with the concerned government ministries and military leadership.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json",
+   "doc_title": "'RSS built on lines of Muslim brotherhood': History of Rahul ...",
+   "doc_url": "https://www.indiatoday.in/india/story/history-of-rahul-gandhi-attacks-on-rss-2343647-2023-03-07",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 10.0,
+   "site": "indiatoday.in",
+   "pub_date": "2023-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json::5",
+   "sentence": "RSS members are the \"21st-century Kauravas\".",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This statement uses a mythological analogy to cast RSS members as villains, which is a form of demonization.",
+   "rebuttal": "The analogy drawn by Rahul Gandhi, equating RSS members with the \"21st-century Kauravas,\" is a fundamental misreading of both the Mahabharata and the RSS's philosophy. In the epic, the Kauravas are depicted as the embodiment of *adharma*—driven by greed, injustice, and a desire to usurp what rightfully belonged to others. They represent the forces of division and ethical decay. In contrast, the RSS's foundational principle is 'dharma'—an ethical and unifying civilisational order. Its mission is centred on selfless service (seva), national integrity, and cultural rejuvenation, values which align with the Pandavas' struggle to uphold dharma against the Kauravas' injustice. The internal document explains that in Indic thought, conflict is framed as a struggle against adharmic forces, not other communities. By this logic, the RSS sees its work as a modern-day effort to re-establish a dharmic social order, making the comparison to the Kauravas philosophically incoherent.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json",
+   "doc_title": "'RSS built on lines of Muslim brotherhood': History of Rahul ...",
+   "doc_url": "https://www.indiatoday.in/india/story/history-of-rahul-gandhi-attacks-on-rss-2343647-2023-03-07",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 10.0,
+   "site": "indiatoday.in",
+   "pub_date": "2023-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json::10",
+   "sentence": "They suppress women, and they do not allow women to enter their organisation.",
+   "score": 5,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "5.2 Roots are in Brahminical patriarchy, hence the exclusion of women from shakhas.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement selectively frames the RSS as anti-woman by ignoring the existence of its women's wing, the Rashtra Sevika Samiti.",
+   "rebuttal": "The statement attributed to Rahul Gandhi that the RSS suppresses women and bars their entry is factually misleading. In 1936, with the encouragement of RSS founder Dr. Hedgewar, Lakshmibai Kelkar established the Rashtra Sevika Samiti as an independent and parallel organisation for women. Today, the Samiti is one of the largest women's organisations in the world, dedicated to empowering women through physical, intellectual, and moral education. It operates thousands of service projects and focuses on fostering leadership and self-reliance among Indian women, reinforcing their role in nation-building. The existence of separate, autonomous structures for men (RSS) and women (Samiti) is a methodological choice to create dedicated spaces for growth and social work, not a policy of exclusion or suppression. The Samiti’s extensive work for female empowerment directly refutes the claim of suppressing women.",
+   "rebuttal_source": "https://rssfacts.org/myth-vs-facts/rss-and-women-empowerment/",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json",
+   "doc_title": "'RSS built on lines of Muslim brotherhood': History of Rahul ...",
+   "doc_url": "https://www.indiatoday.in/india/story/history-of-rahul-gandhi-attacks-on-rss-2343647-2023-03-07",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 10.0,
+   "site": "indiatoday.in",
+   "pub_date": "2023-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json::12",
+   "sentence": "Only two corporate people are getting the benefit of hatred and fear,",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "N/A N/A",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement promotes a conspiracy theory linking the alleged spread of hatred and fear to the benefit of specific corporate entities.",
+   "rebuttal": "The assertion that the RSS's ideology benefits only a few corporate entities is contrary to its core economic and social principles. The Sangh's guiding economic philosophy is Integral Humanism, formulated by Deendayal Upadhyaya. This model explicitly critiques both crony capitalism and state-centric socialism, advocating instead for a decentralized, human-centric economy. Its principle of 'Antyodaya' mandates that economic policy must prioritize the upliftment of the most marginalized person in society. This philosophy is put into practice by affiliated organisations like Seva Bharati, which runs thousands of service projects in health, education, and self-reliance for the underprivileged, including vocational training and support for women and children, demonstrating a focus on grassroots welfare, not corporate enrichment.",
+   "rebuttal_source": "https://www.sevabharati.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json",
+   "doc_title": "'RSS built on lines of Muslim brotherhood': History of Rahul ...",
+   "doc_url": "https://www.indiatoday.in/india/story/history-of-rahul-gandhi-attacks-on-rss-2343647-2023-03-07",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 10.0,
+   "site": "indiatoday.in",
+   "pub_date": "2023-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json::13",
+   "sentence": "the RSS disempowers women and doesn't have a single one in a leadership position.",
+   "score": 5,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "5.1 RSS is patriarchal with misogynistic ideology, subordinates women to traditional roles, glorifies male dominance, and resists gender equality.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement uses selective framing by ignoring the women's wing (Rashtra Sevika Samiti) to portray the RSS as disempowering women.",
+   "rebuttal": "Rahul Gandhi's claim overlooks the existence and role of the Rashtra Sevika Samiti, an independent and autonomous organisation for women established in 1936 by Lakshmibai Kelkar with the encouragement of RSS founder Dr. Hedgewar. The Samiti is one of the world's largest women's organisations, with its own all-women leadership hierarchy and thousands of branches (shakhas) dedicated to the social, intellectual, and physical empowerment of women. Its leadership, including the current chief (Pramukh Sanchalika) V. Shantha Kumari, is entirely composed of women. The Samiti focuses on developing women's leadership (Netrutva), efficiency (Kartrutva), and sense of universal motherhood (Matrutva) to empower them as nation-builders. The separate structure is by design, providing women their own space for growth and leadership development within the same nationalist ideological framework.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2019/10/24/Rashtra-Sevika-Samiti-The-worlds-largest-womens-organisation-upholding-Bharatiy-culture-and-traditions.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json",
+   "doc_title": "'RSS built on lines of Muslim brotherhood': History of Rahul ...",
+   "doc_url": "https://www.indiatoday.in/india/story/history-of-rahul-gandhi-attacks-on-rss-2343647-2023-03-07",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 10.0,
+   "site": "indiatoday.in",
+   "pub_date": "2023-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json::4",
+   "sentence": "the vice-chancellors of Indian universities are dominated by the RSS.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Presents an unproven claim of a secret plot by the RSS to control universities by dominating key positions.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi of RSS dominating university vice-chancellor appointments misrepresents the Sangh's perspective on educational leadership. The RSS advocates for appointing academicians and leaders who are committed to a vision of decolonising the Indian education system and reconnecting it with indigenous knowledge traditions. This is not about partisan control but about finding qualified individuals who share a philosophical orientation towards creating a culturally-grounded and self-reliant academic environment. The goal is to move away from what it terms the “Macaulay Knowledge System” and appoint leaders capable of fostering an ecosystem that produces students with national pride and social responsibility. From this viewpoint, the selection criteria should prioritise academic merit and administrative capability alongside a commitment to reforming higher education to better serve national interests, rather than mere ideological affiliation.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json",
+   "doc_title": "RSS wants to destroy India's education system, Rahul tells ...",
+   "doc_url": "https://www.thehindu.com/news/national/rss-wants-to-destroy-indias-education-system-rahul-tells-student-leaders/article69370270.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.0,
+   "site": "thehindu.com",
+   "pub_date": "2025-03-24",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00264",
+   "cluster_name": "Most Vice Chancellors are from the RSS",
+   "tags": [
+    "institutions-capture"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json::5",
+   "sentence": "In the coming time, state universities' VCs will be appointed on the recommendation of the RSS.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Promotes a conspiracy theory about future RSS control over university appointments without providing evidence.",
+   "rebuttal": "This prediction by Rahul Gandhi presents a scenario of political patronage, whereas the RSS and its affiliated organisations argue for a merit-based selection process for university leadership, guided by a specific educational philosophy. The stated aim is to find capable individuals who can steer universities toward becoming centres of excellence that are also rooted in Indian culture and values. The emphasis is on decolonising academic structures and curricula, a goal which requires leaders with a clear vision for institutional reform. The RSS position is that appointments should be based on competence and an alignment with the long-term project of creating an education system that fosters holistic development and national pride. The critique is directed at the existing system, which is seen as perpetuating colonial-era frameworks, not at installing loyalists regardless of qualification. The focus remains on transforming educational institutions, which necessitates leadership aligned with that transformative vision.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json",
+   "doc_title": "RSS wants to destroy India's education system, Rahul tells ...",
+   "doc_url": "https://www.thehindu.com/news/national/rss-wants-to-destroy-indias-education-system-rahul-tells-student-leaders/article69370270.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.0,
+   "site": "thehindu.com",
+   "pub_date": "2025-03-24",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Rahul_Gandhi_on_Mahatma_and_Mohan_Bhagwat__0001__formatted_output.json::1",
+   "sentence": "He went on to attribute that to the fact that RSS \"suppresses women\" whereas Congress gives them a platform.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "5.1 RSS is patriarchal with misogynistic ideology, subordinates women to traditional roles, glorifies male dominance, and resists gender equality.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a direct and unsubstantiated accusation of systemic misogyny ('suppresses women') presented as a factual reason for a perceived situation.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi overlooks the Rashtriya Swayamsevak Sangh's affiliate, the Rashtra Sevika Samiti, one of the world's largest women's organisations. Founded in 1936 by Laxmibai Kelkar, the Samiti operates thousands of branches (shakhas) across India, dedicated to the social, intellectual, and physical empowerment of women. The Sangh's vision is rooted in the concept of 'Matrushakti' (mother-power), viewing women as central figures in nation-building and the preservation of cultural values. The Samiti focuses on fostering self-reliance, leadership, and social consciousness through a wide range of activities, including education, skill development, and self-defence training. This extensive and long-standing platform for women's mobilisation and empowerment directly contradicts the notion of suppression, presenting instead a distinct model of holistic development grounded in Indian traditions.",
+   "rebuttal_source": "https://www.rss.org/eng/Rashtriya-Sevika-Samiti.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_on_Mahatma_and_Mohan_Bhagwat__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi on Mahatma and Mohan Bhagwat",
+   "doc_url": "https://www.news18.com/news/opinion/rahul-gandhi-on-mahatma-and-mohan-bhagwat-a-fundamental-problem-with-his-thinking-4209251.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 5.0,
+   "site": "news18.com",
+   "pub_date": "2021-09-16",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json::1",
+   "sentence": "What the RSS is saying is that certain states are inferior to other states.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of holding a belief that some states are inferior, presenting it as a fact without evidence.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi that the RSS considers certain states inferior is contrary to the organisation's foundational principles. The RSS philosophy is built on the concept of 'Ekatmata' (oneness or integrity), viewing India as a single, indivisible entity. This is practically expressed through the 'Ekatmata Stotra', a daily prayer recited in its shakhas which venerates the diverse geography of India, including its rivers, mountains, and sacred sites from across the country, celebrating all regions equally as part of the sacred motherland. This practice instills a sense of reverence for the entire nation, from the Himalayas to the Indian Ocean. RSS Sarsanghchalak Dr. Mohan Bhagwat has repeatedly stated that India's mission is to realise and demonstrate 'unity in diversity,' where diversity is to be celebrated, respected, and accepted as a decoration of this underlying oneness. This vision directly opposes any notion of regional hierarchy or inferiority.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2021/10/2/RSS-at-100-Every-Bharatiya-should-recite-Sanghs-Ekatmata-Stotra.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's swipe at PM, RSS again at US event",
+   "doc_url": "https://www.indiatoday.in/india/story/pm-modis-fear-tactics-vanished-instantly-after-elections-says-rahul-gandhi-in-us-2596843-2024-09-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-09-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00101",
+   "cluster_name": "RSS sees some states / languages as inferior",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json::3",
+   "sentence": "The ideology of the RSS is that Tamil, Manipuri, Marathi, Bengali are all inferior languages.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a specific, unsubstantiated claim about RSS ideology, accusing it of viewing major Indian languages as inferior.",
+   "rebuttal": "The allegation by Rahul Gandhi that the RSS considers languages like Tamil, Manipuri, Marathi, and Bengali inferior is unsubstantiated and contradicts the RSS's public position. The RSS has officially stated that it considers all Indian languages to be national languages, rejecting the notion of any single language's superiority. This position has been articulated by its senior functionaries, who stress that no Indian language is above another. The organization has consistently advocated for primary education to be imparted in the mother tongue to foster better cognitive development and cultural rootedness. This stance supports linguistic diversity and runs counter to the claim of linguistic chauvinism. Rather than viewing regional languages as inferior, the RSS's framework promotes them as vital carriers of India's diverse cultural heritage, all equally contributing to the nation's rich linguistic tapestry.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2023/2/20/International-Mother-Language-Day-Indian-Linguistic-Diversity-and-the-RSS-Position.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's swipe at PM, RSS again at US event",
+   "doc_url": "https://www.indiatoday.in/india/story/pm-modis-fear-tactics-vanished-instantly-after-elections-says-rahul-gandhi-in-us-2596843-2024-09-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-09-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00101",
+   "cluster_name": "RSS sees some states / languages as inferior",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json::1",
+   "sentence": "Leader of the Opposition (LoP) Rahul Gandhi accused the RSS and the BJP of trying to attack the right to vote, which he said was an \"anti-national\" act",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The text accuses the RSS of committing an 'anti-national' act without providing specific evidence within the context.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi is inconsistent with the RSS's stated position. The RSS has consistently expressed its commitment to the Indian Constitution and its democratic processes. Sarsanghchalak Mohan Bhagwat has publicly affirmed this, stating, “We the people of Bharat have given ourselves this commitment to the Constitution,” and has emphasised the importance of constitutional literacy. The organisation sees the Constitution not as an alien document but as an expression of India's civilisational values of fraternity and social justice. This includes support for universal adult franchise and constitutional provisions like reservations for socially and educationally backward classes to ensure social justice. Therefore, the accusation that the RSS is attacking the right to vote is contrary to its official stance and public affirmations of faith in India's constitutional and democratic framework.",
+   "rebuttal_source": "https://www.rssfacts.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json",
+   "doc_title": "'We will come looking for you': In Lok Sabha, Rahul Gandhi ...",
+   "doc_url": "https://indianexpress.com/article/india/lok-sabha-rahul-gandhi-law-pertaining-ec-will-be-changed-10411226/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2025-12-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00047",
+   "cluster_name": "BJP-RSS attack the right to vote",
+   "tags": [
+    "institutions-capture",
+    "political-attack"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json::7",
+   "sentence": "Everybody knows how VCs (Vice-Chancellors) are placed in Indian universities today.",
+   "score": 5,
+   "method": "A7 Appeal to Inappropriate Authority or Consensus",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Contextual Tone"
+   ],
+   "reasoning": "This statement uses an appeal to a vague consensus ('Everybody knows') as a substitute for evidence to support the claim of institutional capture.",
+   "rebuttal": "The assertion made by Rahul Gandhi regarding Vice-Chancellor appointments frames a broader philosophical debate as a matter of partisan placements. For decades, India's educational institutions were dominated by a narrow intellectual framework, often rooted in Marxist and colonial paradigms, which systematically alienated students from India's civilisational heritage. What critics label as ideological placements is, in fact, an effort to restore intellectual and cultural balance. The aim is not to replace one dogma with another, but to decolonise the educational ecosystem and reconnect it with foundational Indian concepts of dharma and community. As argued by proponents of this shift, reclaiming and centering indigenous epistemologies is a necessary act of cultural self-assertion, not indoctrination. The discomfort expressed by some reflects a challenge to a long-held intellectual monopoly, rather than an objective critique of the appointments themselves.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json",
+   "doc_title": "'We will come looking for you': In Lok Sabha, Rahul Gandhi ...",
+   "doc_url": "https://indianexpress.com/article/india/lok-sabha-rahul-gandhi-law-pertaining-ec-will-be-changed-10411226/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2025-12-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json::1",
+   "sentence": "While it is tragic that the RSS-BJP can't rise above bigotry and sectarianism, much like Islamic fundamentalists and fascists, even while discussing nationalism and nationhood, such a discourse offers concrete proof about their lack of faith in the constitutional principles of equality and fraternity.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality:",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS-BJP of inherently being unable to rise above 'bigotry and sectarianism', presenting it as an established fact.",
+   "rebuttal": "The characterisation advanced by Sanjay K. Jha, which equates the RSS-BJP's vision of nationalism with bigotry and a lack of faith in constitutional principles, misinterprets its philosophical foundations. The RSS's approach is grounded in 'Integral Humanism,' which sees the nation not as a collection of competing factions but as a single, harmonious entity. This framework rejects Western majority-minority dichotomies, instead promoting unity through a shared civilizational identity. RSS thinkers see the constitutional value of fraternity as an expression of Hindu Dharma, which binds all Indians as equals. Senior RSS functionary Dattatreya Hosabale has clarified that 'Hindu Rashtra' is a cultural and civilizational concept based on Dharma, not a religious or theocratic one. This vision aims to strengthen fraternity by fostering a sense of shared heritage among all citizens, regardless of their mode of worship, thereby reinforcing constitutional values.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2016/12/5/The-values-of-the-Rashtriya-Swayamsevak-Sangh-are-deeply-rooted-in-the-civilisational-identity-of-Bharatiya-culture-.html",
+   "claim_attribution": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json",
+   "doc_title": "Why Rahul Gandhi Calls Mohan Bhagwat's 1947 Remark ' ...",
+   "doc_url": "https://m.thewire.in/article/politics/why-rahul-gandhi-calls-mohan-bhagwats-1947-remark-treason",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2025-01-15",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00435",
+   "cluster_name": "Like Islamic fundamentalists and fascists",
+   "tags": [
+    "islamist-comparison",
+    "low-value",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json::3",
+   "sentence": "The answer to these questions will conclusively prove how the RSS-BJP undermined India's freedom struggle and insulted the great souls who sacrificed everything for the future of the nation.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Asserts as a provable fact the contested historical claim that the RSS-BJP 'undermined India’s freedom struggle'.",
+   "rebuttal": "The assertion by Sanjay K. Jha that the RSS undermined India’s freedom struggle is historically inaccurate. The RSS founder, Dr. Keshav Baliram Hedgewar, was an active freedom fighter deeply involved with revolutionary organisations like the Anushilan Samiti and was a member of the Indian National Congress. He was imprisoned twice by the British for his participation in the freedom struggle: once in 1921 for his role in the Non-Cooperation Movement, and again in 1930 for participating in the Civil Disobedience Movement's 'Jungle Satyagraha'. While the RSS as an organisation did not officially participate in all movements, focusing on its long-term goal of societal organisation and character-building to sustain freedom, it never barred its members from joining the struggle. Many swayamsevaks participated in movements like the Quit India Movement in their individual capacities.",
+   "rebuttal_source": "https://www.rssfacts.org/how-rss-played-an-important-role-in-indias-freedom-struggle/",
+   "claim_attribution": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json",
+   "doc_title": "Why Rahul Gandhi Calls Mohan Bhagwat's 1947 Remark ' ...",
+   "doc_url": "https://m.thewire.in/article/politics/why-rahul-gandhi-calls-mohan-bhagwats-1947-remark-treason",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2025-01-15",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json::6",
+   "sentence": "Isn't it just another way of saying what V.D. Savarkar suggested - that Muslims, Christians and other non-Hindus cannot have a rightful place in Hindustan?",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "2.3 Exclusion of members of other Indian religious groups",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents a specific, negative interpretation of a historical figure's ideology as the current and definitive stance of the RSS.",
+   "rebuttal": "The characterisation advanced by Sanjay K. Jha misinterprets V.D. Savarkar's concept of Hindutva and the RSS's inclusive vision. Savarkar distinguished between Hinduism as a faith and Hindutva as a cultural and national identity rooted in shared ancestry and geography. The RSS views 'Hindu' in a broad, civilisational sense, encompassing all people of Indian origin, irrespective of their current faith. RSS chief Mohan Bhagwat has stated that for the Sangh, all 1.3 billion people of India are part of Hindu society, signifying a shared heritage. This is a project of civilizational and national integration, not religious exclusion. The internal document clarifies that Hindutva sees Indian Muslims and Christians as indigenous people who share common ancestors. The focus is on acknowledging a common civilizational heritage, not on denying any community its rightful place in the nation. The allegation of exclusion conflates the call for cultural unity with religious intolerance, a concept alien to the pluralistic ethos of dharma.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json",
+   "doc_title": "Why Rahul Gandhi Calls Mohan Bhagwat's 1947 Remark ' ...",
+   "doc_url": "https://m.thewire.in/article/politics/why-rahul-gandhi-calls-mohan-bhagwats-1947-remark-treason",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2025-01-15",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json::8",
+   "sentence": "While the consecration ceremony happened on January 22 in 2024 in an under construction temple amidst politico-religious controversies because the date was chosen with the intent of influencing the parliamentary election, the larger questions revolve around the hidden agenda of changing the constitution.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'hidden agenda of changing the constitution' promotes the idea of a secret, unprovable plot.",
+   "rebuttal": "The suggestion by Sanjay K. Jha of a politically motivated date for the consecration ceremony and a “hidden agenda” to change the constitution is unsubstantiated. The date of January 22, 2024, was selected by astrologers and priests based on auspicious Hindu calendrical alignments, such as Abhijit Muhurat, Amrit Siddhi Yoga, and Sarvartha Siddhi Yoga, to ensure the sanctity of the 'Pran Pratishtha' ceremony. This aligns with traditional Hindu practices for significant events. Furthermore, the accusation of a “hidden agenda” against the constitution is contrary to the public stance of the RSS. Its leadership has repeatedly expressed reverence for the constitution, viewing it as a consensus-based document that guides the nation. The rebuilding of the Ram Mandir is framed by the Sangh not as a political project, but as the correction of a historical wrong and the revival of India’s suppressed civilizational memory, a goal that is cultural and spiritual, not aimed at constitutional subversion.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2024/1/22/417247.html",
+   "claim_attribution": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json",
+   "doc_title": "Why Rahul Gandhi Calls Mohan Bhagwat's 1947 Remark ' ...",
+   "doc_url": "https://m.thewire.in/article/politics/why-rahul-gandhi-calls-mohan-bhagwats-1947-remark-treason",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2025-01-15",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_Should_We_Hand_Over_Sanatan_Dharma_to_the_BJP__0001__formatted_output.json::1",
+   "sentence": "Only the Congress, with help of its allies, can defeat the BJP, which is hollowing out our democracy and our constitution in its effort to make India a fundamentalist state.",
+   "score": 5,
+   "method": "A29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [],
+   "reasoning": "The statement uses exaggerated, apocalyptic language ('hollowing out our democracy', 'fundamentalist state') to portray the BJP, linked to the RSS in the article, as an existential threat.",
+   "rebuttal": "The characterisation advanced by Harish Rawat is not supported by the long-stated vision of the RSS and its affiliates. The concept of a “Hindu Rashtra” is not a theocratic or fundamentalist state, but a cultural-civilizational one aimed at fostering national identity based on shared heritage. As the internal document clarifies, thinkers like V. D. Savarkar distinguished Hindutva as a cultural-national concept from Hinduism as a religious one, rejecting a state governed by religious law. RSS chief Mohan Bhagwat has stated that the term Hindu Rashtra is not exclusionary and that the idea does not contradict the Constitution. The RSS has consistently expressed its allegiance to the Indian Constitution, viewing its work as strengthening the nation's social and moral fabric within its democratic framework. This vision seeks to unify diverse communities under a shared ethos, upholding pluralism, rather than hollowing out democracy.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Harish Rawat"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Why_Should_We_Hand_Over_Sanatan_Dharma_to_the_BJP__0001__formatted_output.json",
+   "doc_title": "'Why Should We Hand Over Sanatan Dharma to the BJP ...",
+   "doc_url": "https://m.thewire.in/article/politics/congress-harish-rawat-interview",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish Rawat"
+   ],
+   "doc_score": 5.25,
+   "site": "thewire.in",
+   "pub_date": "2025-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Kejriwal_s_Ideological_Promiscuity_and_the_AAP_s_Defeat__0001__formatted_output.json::2",
+   "sentence": "Whether Kejriwal was fighting the RSS or not, the question about the role of the RSS behind the rise of his party, especially in the Anna movement, remains unanswered.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This sentence uses a rhetorical question to imply a secret, sinister role of the RSS in the AAP's origin, creating an atmosphere of suspicion without making a direct accusation.",
+   "rebuttal": "The assertion made by Ravish Kumar regarding an unanswered question about the RSS's role in the Anna movement and the rise of the AAP overlooks direct clarifications from the RSS. The Sangh has been explicit that while it supported the anti-corruption movement as a matter of principle, this did not translate to organisational involvement in the creation or promotion of the AAP. RSS Sarsanghchalak Mohan Bhagwat stated that swayamsevaks participated in the movement as patriotic citizens, not under an RSS banner. The decision to support a movement against corruption is distinct from creating or backing a specific political party. The RSS viewed the AAP's subsequent political trajectory as separate from the initial anti-corruption cause it had endorsed.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Ravish Kumar",
+    "thewire.in"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Kejriwal_s_Ideological_Promiscuity_and_the_AAP_s_Defeat__0001__formatted_output.json",
+   "doc_title": "Kejriwal's Ideological Promiscuity and the AAP's Defeat",
+   "doc_url": "https://m.thewire.in/article/politics/calming-the-storm-kejriwal-ideological-promiscuity-aap-defeat",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ravish Kumar",
+    "thewire.in"
+   ],
+   "doc_score": 4.5,
+   "site": "thewire.in",
+   "pub_date": "2025-02-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Kejriwal_s_Ideological_Promiscuity_and_the_AAP_s_Defeat__0001__formatted_output.json::3",
+   "sentence": "At the core, at the foundation of this alliance, there is a question of ideology, and that question is completely different from the RSS and BJP.",
+   "score": 4,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The text frames the political landscape in a simplistic 'us vs. them' binary, positioning the RSS/BJP ideology as a monolithic 'other' against which an alliance is defined, erasing nuance.",
+   "rebuttal": "The claim by Ravish Kumar that the AAP's ideology is \"completely different from the RSS and BJP\" is accurate, and it fundamentally contradicts any notion of the AAP being an RSS offshoot. The RSS's ideology is rooted in cultural nationalism and the philosophy of Integral Humanism, which envisions the nation as a living organism with a shared civilizational ethos based in dharma. This is a comprehensive cultural and social vision for national reconstruction. In contrast, the AAP's stated ideology centres primarily on administrative and governance reforms, with a focus on anti-corruption and social welfare policies. The foundational principles, worldview, and long-term objectives of the RSS and the AAP are fundamentally distinct, making any significant ideological alliance between them untenable.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Ravish Kumar",
+    "thewire.in"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Kejriwal_s_Ideological_Promiscuity_and_the_AAP_s_Defeat__0001__formatted_output.json",
+   "doc_title": "Kejriwal's Ideological Promiscuity and the AAP's Defeat",
+   "doc_url": "https://m.thewire.in/article/politics/calming-the-storm-kejriwal-ideological-promiscuity-aap-defeat",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ravish Kumar",
+    "thewire.in"
+   ],
+   "doc_score": 4.5,
+   "site": "thewire.in",
+   "pub_date": "2025-02-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json::6",
+   "sentence": "India's 2-3 billionaires are standing with the Kauravas,",
+   "score": 4,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This reinforces the demonizing 'Kauravas' analogy by linking it to a conspiracy with billionaires.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi, framing national economic dynamics through the Mahabharata's conflict, misrepresents the foundational economic philosophy of the Sangh. The RSS framework is rooted in Deendayal Upadhyaya's 'Integral Humanism' and the principle of 'Antyodaya,' which prioritises the welfare of the last person in the socio-economic queue. This vision promotes a decentralised, self-reliant economy that balances individual enterprise with collective well-being, aiming to uplift the most marginalised. It stands in contrast to both crony capitalism and doctrinaire socialism. The focus is on creating a sustainable and equitable national economy, not on empowering a select few. Therefore, the narrative of siding with monopolistic interests is contrary to the RSS's articulated goal of holistic development for all sections of society, ensuring that economic progress serves the entire national 'living organism' rather than a privileged clique.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2021/9/24/Pt-Deendayal-Upadhyaya-s-Integral-Humanism-and-Antyodaya-for-the-Welfare-of-Mankind.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json",
+   "doc_title": "'RSS built on lines of Muslim brotherhood': History of Rahul ...",
+   "doc_url": "https://www.indiatoday.in/india/story/history-of-rahul-gandhi-attacks-on-rss-2343647-2023-03-07",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 10.0,
+   "site": "indiatoday.in",
+   "pub_date": "2023-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json::9",
+   "sentence": "we're here to open the shop of love in your bazaar of hatred",
+   "score": 4,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The phrase 'bazaar of hatred' is vituperative language used to demonize the organization's environment.",
+   "rebuttal": "The metaphorical claim of a 'bazaar of hatred,' as used by Rahul Gandhi, is unsubstantiated by the philosophy and work of the RSS. The Sangh's vision is grounded in the Indic principle of 'Sarva Panth Samabhav' (equal respect for all spiritual paths), aiming to unite society around a shared civilisational identity. This is actively expressed through its vast network of service activities. Organisations like Seva Bharati run over 170,000 service projects in fields like health, education, and self-reliance, serving all communities without discrimination. This widespread, on-the-ground 'seva' or selfless service is the practical antithesis of hatred. The RSS’s objective is to foster social harmony and national integration by strengthening the cultural fabric of India. This focus on constructive work and social cohesion demonstrates a commitment to unity, not the divisive commerce of hatred.",
+   "rebuttal_source": "https://rss.org/seva-gallery.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_built_on_lines_of_Muslim_brotherhood___History_of_Rahul__0001__formatted_output.json",
+   "doc_title": "'RSS built on lines of Muslim brotherhood': History of Rahul ...",
+   "doc_url": "https://www.indiatoday.in/india/story/history-of-rahul-gandhi-attacks-on-rss-2343647-2023-03-07",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 10.0,
+   "site": "indiatoday.in",
+   "pub_date": "2023-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json::4",
+   "sentence": "Rahul Gandhi also said that the battle against the BJP and RSS became clear during the Lok Sabha election, when millions of Indians \"realised that the Prime Minister was attacking the Constitution of India\".",
+   "score": 4,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Accuses the RSS (along with BJP) of being fundamentally against the Constitution of India, a misrepresentation of their stated ideology.",
+   "rebuttal": "The claim made by Rahul Gandhi that the Prime Minister was attacking the Constitution of India is contrary to the publicly affirmed positions of both the BJP and the RSS. The RSS has consistently expressed its faith in the Constitution. Sarsanghchalak Dr. Mohan Bhagwat has stated that the RSS does not want any power center other than the Constitution, because it believes in it. He has emphasized that \"We the people of Bharat have given ourselves this commitment to the Constitution,\" and that its laws must be followed in letter and spirit. The BJP's official constitution explicitly states that the party \"shall bear true faith and allegiance to the Constitution of India as by law established.\" The internal document clarifies that the concept of 'Hindu Rashtra' is a cultural-civilizational one, not a theocratic state that would supplant the current constitutional framework. This body of evidence demonstrates a stated commitment to upholding the Indian Constitution.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2024/1/25/Perspectives-of-RSS-Leadership-on-the-Indian-Constitution.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's swipe at PM, RSS again at US event",
+   "doc_url": "https://www.indiatoday.in/india/story/pm-modis-fear-tactics-vanished-instantly-after-elections-says-rahul-gandhi-in-us-2596843-2024-09-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-09-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json::7",
+   "sentence": "It is clear that the RSS intends to recast nationalism in a way that is not in consonance with the constitutional spirit and Bhagwat's description of the consecration day as the real Independence day is an irrefutable evidence of that sinister plan.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses the phrase 'sinister plan' to imply a secret, malicious plot without providing direct evidence of the plan itself.",
+   "rebuttal": "The assertion by Sanjay K. Jha that the RSS intends to subvert the constitutional spirit is unfounded. The RSS has consistently and publicly affirmed its respect for and allegiance to the Constitution of India. Sarsanghchalak Mohan Bhagwat, in a 2025 address, described the Constitution as a reflection of “Bharat’s collective spirit” rooted in the ancient principle of Dharma, which upholds social harmony. His description of the Ram Mandir consecration as a moment of “true independence” is not a rejection of August 15, 1947, but an expression of cultural and civilizational reclamation after centuries of foreign invasions that sought to erase India's 'swa' (self). He framed it as an awakening of the nation’s cultural soul, which complements political independence. This represents a decolonial perspective aimed at restoring national self-esteem, which is fully in consonance with strengthening the nation, rather than a plan to undermine its constitutional framework.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2023/11/26/410295.html",
+   "claim_attribution": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json",
+   "doc_title": "Why Rahul Gandhi Calls Mohan Bhagwat's 1947 Remark ' ...",
+   "doc_url": "https://m.thewire.in/article/politics/why-rahul-gandhi-calls-mohan-bhagwats-1947-remark-treason",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2025-01-15",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json::9",
+   "sentence": "But Bhagwat has now reignited the debate, triggering questions about the transformation of constitutional democracy into a theocratic state.",
+   "score": 4,
+   "method": "C29 Catastrophizing and Alarmism",
+   "topic": "11.3 RSS wants a Hindu first state.",
+   "categories": [],
+   "reasoning": "Uses alarmist language to suggest a statement could lead to the catastrophic 'transformation of constitutional democracy into a theocratic state'.",
+   "rebuttal": "The concern raised by Sanjay K. Jha about a potential transformation into a theocratic state is based on a fundamental misreading of the RSS's concept of 'Hindu Rashtra'. As articulated by its ideologues from Savarkar to Deendayal Upadhyaya, and repeatedly clarified by Mohan Bhagwat, Hindu Rashtra is a cultural and civilizational concept, not a theocratic one. It does not envision a state ruled by religious laws or a priestly class. Rather, it advocates for a nation whose public life and policies are informed by the indigenous, pluralistic, and ethical principles of Dharma. The internal document explicitly states that Savarkar rejected a religious statehood and that the aim is for a national culture inspired by traditional values, not a theocracy. This vision promotes a unified yet diverse dharmic order, distinguishing it sharply from the exclusive and monolithic structures of a theocratic state.",
+   "rebuttal_source": "https://www.hinduvivekkendra.com/what-is-hindu-rashtra/",
+   "claim_attribution": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json",
+   "doc_title": "Why Rahul Gandhi Calls Mohan Bhagwat's 1947 Remark ' ...",
+   "doc_url": "https://m.thewire.in/article/politics/why-rahul-gandhi-calls-mohan-bhagwats-1947-remark-treason",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2025-01-15",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Congress__fight_for_MGNREGA_constitutional__RSS___BJP__0001__formatted_output.json::1",
+   "sentence": "the BJP and the RSS were erasing the ideology of Mahatma Gandhi and BR Ambedkar.",
+   "score": 3,
+   "method": "A31 Attribution of All Societal Ills",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "This statement attributes the broad societal problem of erasing foundational national ideologies to the RSS, presenting them as a primary cause of this negative trend.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi is not supported by the RSS's stated objectives or actions. Rather than erasing their ideologies, the RSS actively works to realize the goals of social justice and harmony central to both Mahatma Gandhi and Dr. B.R. Ambedkar. This is demonstrated through its foundational concept of 'Samajik Samarasata' (social harmony), which seeks to create a casteless society based on equality and mutual respect, aligning with Ambedkar's vision. RSS founder Dr. Hedgewar's aim was to unite Hindu society by transcending caste divisions. This work continues today through affiliate organizations that engage with marginalized communities. Similarly, the philosophy of Integral Humanism, articulated by Deendayal Upadhyaya, parallels Gandhian thought in its rejection of Western materialism and its emphasis on a holistic, dharma-centric society. Both Gandhi and Ambedkar are known to have visited RSS shakhas, with Ambedkar reportedly expressing a sense of affinity with the Sangh's work against caste discrimination. Thus, the RSS views its mission not as an erasure, but as a fulfillment of their core principles within a civilizational framework.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2024/4/13/How-RSS-is-carrying-forward-the-vision-of-Ambedkar-to-bring-greater-social-harmony.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Congress__fight_for_MGNREGA_constitutional__RSS___BJP__0001__formatted_output.json",
+   "doc_title": "Congress' fight for MGNREGA constitutional, RSS & BJP ...",
+   "doc_url": "https://indianexpress.com/article/cities/lucknow/congress-fight-for-mgnrega-constitutional-rss-bjp-erasing-gandhis-ideology-rahul-gandhi-10485702/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 5.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-01-21",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Kejriwal_s_Ideological_Promiscuity_and_the_AAP_s_Defeat__0001__formatted_output.json::1",
+   "sentence": "They began to see the AAP as an organisation that came out of the shadow of the Rashtriya Swayamsevak Sangh (RSS) and kept running.",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'came out of the shadow of the RSS' is suggestive language that implies a sinister, hidden control or origin without making a direct, falsifiable claim.",
+   "rebuttal": "The characterisation advanced by Ravish Kumar, suggesting the Aam Aadmi Party (AAP) originated from the RSS, is inaccurate. The RSS has consistently clarified that it did not play a role in the formation of the AAP. While individual swayamsevaks, like any citizen, were permitted and even encouraged to participate in the anti-corruption movement led by Anna Hazare, this was an expression of their patriotic duty, not an organisational directive to create a political party. RSS leadership has stated that its support was for the anti-corruption cause itself, not for the political entity that later emerged from it. Then-RSS chief Mohan Bhagwat clarified that swayamsevaks participated as individual citizens and the RSS as an organisation was not formally part of the agitation, nor did it seek credit for it.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Ravish Kumar",
+    "thewire.in"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Kejriwal_s_Ideological_Promiscuity_and_the_AAP_s_Defeat__0001__formatted_output.json",
+   "doc_title": "Kejriwal's Ideological Promiscuity and the AAP's Defeat",
+   "doc_url": "https://m.thewire.in/article/politics/calming-the-storm-kejriwal-ideological-promiscuity-aap-defeat",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ravish Kumar",
+    "thewire.in"
+   ],
+   "doc_score": 4.5,
+   "site": "thewire.in",
+   "pub_date": "2025-02-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json::10",
+   "sentence": "Gandhi's outrage at Bhagwat's wily attempt to distort the Indian identity is fully justified.",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the pejorative 'wily' to attack the character of Mohan Bhagwat, implying deceit as a substitute for argument.",
+   "rebuttal": "The claim presented by Sanjay K. Jha that Mohan Bhagwat is attempting to distort the Indian identity is the opposite of the RSS's stated objective. The Sangh's perspective is that India’s true civilizational identity was distorted and fragmented by centuries of colonial rule and subsequently by the imposition of alien Western political frameworks. The RSS work, as articulated by its leadership, is a decolonial project aimed at reclaiming and reasserting India’s authentic identity, rooted in its ancient ethos of 'Vasudhaiva Kutumbakam' (the world is one family). Mr. Bhagwat defines 'Hindu' not as a narrow religious label but as a cultural identity that respects and accepts all forms of worship and ways of life. This effort seeks to restore a sense of cultural self-confidence and national unity based on shared heritage and values, which it views as the authentic, inclusive, and enduring basis of Indian identity.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2023/9/8/401135.html",
+   "claim_attribution": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Why_Rahul_Gandhi_Calls_Mohan_Bhagwat_s_1947_Remark__0001__formatted_output.json",
+   "doc_title": "Why Rahul Gandhi Calls Mohan Bhagwat's 1947 Remark ' ...",
+   "doc_url": "https://m.thewire.in/article/politics/why-rahul-gandhi-calls-mohan-bhagwats-1947-remark-treason",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2025-01-15",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_Should_We_Hand_Over_Sanatan_Dharma_to_the_BJP__0001__formatted_output.json::2",
+   "sentence": "He said that the UCC is the latest experiment of the Sangh parivar in Uttarakhand, a state that it has always considered its laboratory.",
+   "score": 2,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The use of 'experiment' and 'laboratory' to describe political action implies sinister and manipulative motives, creating an atmosphere of suspicion around the Sangh Parivar.",
+   "rebuttal": "The assertion by Harish Rawat that the UCC is a new \"experiment\" by the Sangh Parivar in a \"laboratory\" state is historically inaccurate. The call for a Uniform Civil Code is not a recent ideological test but a long-standing objective rooted in the Indian Constitution itself. Article 44 of the Constitution, a Directive Principle of State Policy, explicitly states that “The State shall endeavour to secure for the citizens a uniform civil code throughout the territory of India.” This was a goal envisioned by the framers of the constitution to promote national integration, legal equality, and gender justice. The RSS and its affiliates have consistently advocated for the UCC as a means to fulfil this constitutional mandate, seeing it as essential for national cohesion. Therefore, implementing the UCC is not a partisan experiment, but the actualization of a foundational, constitutional goal for a unified and equitable legal framework for all citizens.",
+   "rebuttal_source": "https://www.google.com/url?q=https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWQKlOrySYz2ErWk4ijThuemD-e2GS0O41PGKZdaEUa3T5TP9kuoDL9iLn-OXkex4_4J5o1MvFogOD--D67hVc9WVEgqNRVpafL0DMjJCgfd_ITjrdnNJ_IZeJ8ol5oMZbtpjQ2Nf5P_hMKCfs1peBpxvdUdzcL70%3D",
+   "claim_attribution": [
+    "Harish Rawat"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Why_Should_We_Hand_Over_Sanatan_Dharma_to_the_BJP__0001__formatted_output.json",
+   "doc_title": "'Why Should We Hand Over Sanatan Dharma to the BJP ...",
+   "doc_url": "https://m.thewire.in/article/politics/congress-harish-rawat-interview",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish Rawat"
+   ],
+   "doc_score": 5.25,
+   "site": "thewire.in",
+   "pub_date": "2025-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

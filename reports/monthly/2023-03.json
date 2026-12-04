@@ -1,0 +1,498 @@
+{
+ "type": "monthly",
+ "period": "2023-03",
+ "previous_period": "2023-02",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 42,
+   "documents": 4,
+   "clusters": 7,
+   "unclustered_claims": 26,
+   "red_flags": 2,
+   "slurs": 2
+  },
+  "score": {
+   "avg": 5.76,
+   "max": 8
+  },
+  "severity": {
+   "low": 6,
+   "medium": 11,
+   "high": 22,
+   "severe": 3
+  },
+  "source_types": {
+   "Media": 25,
+   "Academia": 17
+  },
+  "sites": [
+   {
+    "site": "indiatoday.in",
+    "n": 15
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 15
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 6
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 4
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 4
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 3
+   },
+   {
+    "method": "O68 \"Alarming Ideological Movement\" Designation",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 2
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "A22 Pathologizing Members",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 27,
+   "Fear-Mongering (\"hindutva\")": 11,
+   "Dehumanization or Hate Speech": 8,
+   "Misrepresentation of RSS": 7,
+   "Blaming RSS for Societal Problems": 7
+  },
+  "themes": {
+   "unclustered": 26,
+   "nazi-fascist-comparison": 8,
+   "institutions-capture": 7,
+   "political-attack": 3,
+   "anti-muslim-minorities": 2,
+   "electoral-polarisation": 2,
+   "modi": 2,
+   "islamist-comparison": 2,
+   "gandhi-assassination": 1,
+   "parallel-deep-state": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00046",
+    "name": "Fascist RSS captured all institutions",
+    "n": 7,
+    "avg_score": 6.29
+   },
+   {
+    "id": "C00053",
+    "name": "RSS spreads fear and division",
+    "n": 2,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00317",
+    "name": "BJP and RSS attacked convoy in Gujarat",
+    "n": 2,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00363",
+    "name": "RSS built on lines of Muslim Brotherhood",
+    "n": 2,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00005",
+    "name": "Patel banned RSS after Gandhi's assassination",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00034",
+    "name": "RSS is a fascist organisation",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00096",
+    "name": "RSS is a secretive organisation",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Leaving the Hindu Far Right",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 17,
+    "doc_score": 10.0
+   },
+   {
+    "title": "'RSS built on lines of Muslim brotherhood': History of Rahul ...",
+    "url": "https://www.indiatoday.in/india/story/history-of-rahul-gandhi-attacks-on-rss-2343647-2023-03-07",
+    "source_type": "Media",
+    "claims": 15,
+    "doc_score": 10.0
+   },
+   {
+    "title": "What is Muslim Brotherhood that Rahul Gandhi is ...",
+    "url": "https://www.indiatoday.in/india/story/rahul-gandhi-compares-rss-with-muslim-brotherhood-what-is-the-islamist-organisation-link-with-india-2343665-2023-03-07",
+    "source_type": "Media",
+    "claims": 6,
+    "doc_score": 8.25
+   },
+   {
+    "title": "Rahul Gandhi's Cambridge University remarks fuel row",
+    "url": "https://www.firstpost.com/explainers/rahul-gandhis-cambridge-university-tarnish-india-image-abroad-12248582.html",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 8.75
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 16,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 15,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 7
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 42,
+    "prev": 16,
+    "diff": 26,
+    "pct": 162.5
+   },
+   "documents": {
+    "cur": 4,
+    "prev": 1,
+    "diff": 3,
+    "pct": 300.0
+   },
+   "clusters": {
+    "cur": 7,
+    "prev": 1,
+    "diff": 6,
+    "pct": 600.0
+   },
+   "unclustered_claims": {
+    "cur": 26,
+    "prev": 15,
+    "diff": 11,
+    "pct": 73.3
+   },
+   "red_flags": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.76,
+   "prev": 5.0,
+   "diff": 0.76,
+   "pct": 15.2
+  },
+  "severity": {
+   "high": {
+    "cur": 22,
+    "prev": 6,
+    "diff": 16,
+    "pct": 266.7
+   },
+   "medium": {
+    "cur": 11,
+    "prev": 4,
+    "diff": 7,
+    "pct": 175.0
+   },
+   "low": {
+    "cur": 6,
+    "prev": 6,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "severe": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 25,
+    "prev": 16,
+    "diff": 9,
+    "pct": 56.2
+   },
+   "Academia": {
+    "cur": 17,
+    "prev": 0,
+    "diff": 17,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 27,
+    "prev": 6,
+    "diff": 21,
+    "pct": 350.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 11,
+    "prev": 3,
+    "diff": 8,
+    "pct": 266.7
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 8,
+    "prev": 2,
+    "diff": 6,
+    "pct": 300.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 7,
+    "prev": 1,
+    "diff": 6,
+    "pct": 600.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 7,
+    "prev": 5,
+    "diff": 2,
+    "pct": 40.0
+   },
+   "Contextual Tone": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 26,
+    "prev": 15,
+    "diff": 11,
+    "pct": 73.3
+   },
+   "nazi-fascist-comparison": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "electoral-polarisation": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "islamist-comparison": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "modi": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "parallel-deep-state": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   {
+    "theme": "political-attack",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "modi",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "islamist-comparison",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "hindu-rashtra",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2022-04",
+   "claims": 23
+  },
+  {
+   "period": "2022-05",
+   "claims": 180
+  },
+  {
+   "period": "2022-06",
+   "claims": 0
+  },
+  {
+   "period": "2022-07",
+   "claims": 12
+  },
+  {
+   "period": "2022-08",
+   "claims": 53
+  },
+  {
+   "period": "2022-09",
+   "claims": 3
+  },
+  {
+   "period": "2022-10",
+   "claims": 26
+  },
+  {
+   "period": "2022-11",
+   "claims": 0
+  },
+  {
+   "period": "2022-12",
+   "claims": 7
+  },
+  {
+   "period": "2023-01",
+   "claims": 49
+  },
+  {
+   "period": "2023-02",
+   "claims": 16
+  },
+  {
+   "period": "2023-03",
+   "claims": 42
+  }
+ ],
+ "narrative": null
+}

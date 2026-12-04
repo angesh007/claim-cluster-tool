@@ -1,0 +1,393 @@
+{
+ "type": "monthly",
+ "period": "2019-05",
+ "previous_period": "2019-04",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:24:31",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 20,
+   "documents": 5,
+   "clusters": 1,
+   "unclustered_claims": 19,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.55,
+   "max": 8
+  },
+  "severity": {
+   "low": 3,
+   "medium": 7,
+   "high": 8,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 20
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "A29 Catastrophizing and Alarmism",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "A19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 1
+   },
+   {
+    "method": "C21 Collective Guilt and Punishment",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 10,
+   "Dehumanization or Hate Speech": 5,
+   "Misrepresentation of RSS": 4,
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Justification of Harm/Discrimination": 1
+  },
+  "themes": {
+   "unclustered": 19,
+   "hindu-rashtra": 1,
+   "institutions-capture": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00028",
+    "name": "RSS wants to destroy secular state and institutions",
+    "n": 1,
+    "avg_score": 8.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "The RSS is at war with India's past",
+    "url": "https://www.thehindu.com/opinion/op-ed/the-rss-is-at-war-with-indias-past/article26995457.ece",
+    "source_type": "Media",
+    "claims": 12,
+    "doc_score": 10.0
+   },
+   {
+    "title": "How the RSS Detested Gandhi",
+    "url": "https://m.thewire.in/article/history/how-the-rss-detested-gandhi",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   },
+   {
+    "title": "Like khaki nikkar, Nathuram Godse an identity of RSS, says ...",
+    "url": "https://www.indiatoday.in/elections/lok-sabha-2019/story/azam-khan-godse-nathuram-hindu-terror-controversy-rss-1527109-2019-05-17",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 7.5
+   },
+   {
+    "title": "How coastal Karnataka was saffronised; Part 18: Two ...",
+    "url": "https://www.firstpost.com/india/how-coastal-karnataka-was-saffronised-part-18-two-murders-politics-and-the-muslim-and-regional-polarisation-concludes-this-series-6565951.html",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 5.0
+   },
+   {
+    "title": "Saffron wave in Assam: Ekal Vidyalayas helped BJP, RSS ...",
+    "url": "https://www.firstpost.com/politics/saffron-wave-in-assam-ekal-vidyalayas-helped-bjp-rss-establish-strong-roots-in-assams-tribal-areas-tea-estates-6696851.html",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 5.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 16,
+   "documents": 3,
+   "clusters": 1,
+   "unclustered_claims": 14,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.31,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 20,
+    "prev": 16,
+    "diff": 4,
+    "pct": 25.0
+   },
+   "documents": {
+    "cur": 5,
+    "prev": 3,
+    "diff": 2,
+    "pct": 66.7
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "unclustered_claims": {
+    "cur": 19,
+    "prev": 14,
+    "diff": 5,
+    "pct": 35.7
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.55,
+   "prev": 5.31,
+   "diff": 0.24,
+   "pct": 4.5
+  },
+  "severity": {
+   "high": {
+    "cur": 8,
+    "prev": 5,
+    "diff": 3,
+    "pct": 60.0
+   },
+   "medium": {
+    "cur": 7,
+    "prev": 7,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "low": {
+    "cur": 3,
+    "prev": 3,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 20,
+    "prev": 16,
+    "diff": 4,
+    "pct": 25.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 10,
+    "prev": 8,
+    "diff": 2,
+    "pct": 25.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 5,
+    "prev": 3,
+    "diff": 2,
+    "pct": 66.7
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 7,
+    "diff": -3,
+    "pct": -42.9
+   },
+   "Misrepresentation of RSS": {
+    "cur": 4,
+    "prev": 1,
+    "diff": 3,
+    "pct": 300.0
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 19,
+    "prev": 14,
+    "diff": 5,
+    "pct": 35.7
+   },
+   "hindu-rashtra": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "institutions-capture",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "hindu-rashtra",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "gandhi-assassination",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2018-06",
+   "claims": 15
+  },
+  {
+   "period": "2018-07",
+   "claims": 21
+  },
+  {
+   "period": "2018-08",
+   "claims": 3
+  },
+  {
+   "period": "2018-09",
+   "claims": 22
+  },
+  {
+   "period": "2018-10",
+   "claims": 10
+  },
+  {
+   "period": "2018-11",
+   "claims": 0
+  },
+  {
+   "period": "2018-12",
+   "claims": 88
+  },
+  {
+   "period": "2019-01",
+   "claims": 0
+  },
+  {
+   "period": "2019-02",
+   "claims": 2
+  },
+  {
+   "period": "2019-03",
+   "claims": 1
+  },
+  {
+   "period": "2019-04",
+   "claims": 16
+  },
+  {
+   "period": "2019-05",
+   "claims": 20
+  }
+ ],
+ "narrative": null
+}

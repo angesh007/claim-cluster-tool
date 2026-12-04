@@ -1,0 +1,508 @@
+{
+ "type": "monthly",
+ "period": "2018-12",
+ "previous_period": "2018-11",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:48",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 88,
+   "documents": 2,
+   "clusters": 29,
+   "unclustered_claims": 30,
+   "red_flags": 2,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.45,
+   "max": 8
+  },
+  "severity": {
+   "low": 26,
+   "medium": 20,
+   "high": 34,
+   "severe": 8
+  },
+  "source_types": {
+   "Media": 55,
+   "Academia": 33
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 17
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 16
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 11
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 5
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 5
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 4
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 4
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 4
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 3
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 37,
+   "Negative Stereotyping of RSS": 29,
+   "Blaming RSS for Societal Problems": 24,
+   "Misrepresentation of RSS": 16,
+   "Dehumanization or Hate Speech": 11
+  },
+  "themes": {
+   "unclustered": 30,
+   "anti-muslim-minorities": 18,
+   "majoritarianism-ethnic-democracy": 8,
+   "parallel-deep-state": 6,
+   "media-trolls": 4,
+   "vigilantes-militias": 4,
+   "cow-protection": 4,
+   "hindu-rashtra": 4,
+   "electoral-polarisation": 4,
+   "islamist-comparison": 4,
+   "institutions-capture": 4,
+   "communal-violence": 4,
+   "caste-brahminism": 2,
+   "victimhood-narrative": 2,
+   "extremist-label": 2,
+   "love-jihad": 2,
+   "diaspora-abroad": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00294",
+    "name": "Media self-censorship under pressure",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00198",
+    "name": "Sangh-paid troll army",
+    "n": 2,
+    "avg_score": 7.5
+   },
+   {
+    "id": "C00051",
+    "name": "Vigilantes part of new power structure",
+    "n": 2,
+    "avg_score": 6.5
+   },
+   {
+    "id": "C00092",
+    "name": "Vigilantes emboldened after 2014",
+    "n": 2,
+    "avg_score": 6.5
+   },
+   {
+    "id": "C00093",
+    "name": "Gau rakshaks as parallel police",
+    "n": 2,
+    "avg_score": 7.5
+   },
+   {
+    "id": "C00010",
+    "name": "Hindu Rashtra forming via parallel state",
+    "n": 2,
+    "avg_score": 6.5
+   },
+   {
+    "id": "C00319",
+    "name": "Sangh needs a new cause to mobilise",
+    "n": 2,
+    "avg_score": 4.5
+   },
+   {
+    "id": "C00069",
+    "name": "Politics of fear and anger",
+    "n": 2,
+    "avg_score": 5.5
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+    "url": "",
+    "source_type": "Media",
+    "claims": 55,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Hindu nationalism and the saffronisation of the public sphere an interview with Christophe Jaffrelot",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 33,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 0,
+   "documents": 0,
+   "clusters": 0,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": null,
+   "max": null
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 88,
+    "prev": 0,
+    "diff": 88,
+    "pct": null
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 29,
+    "prev": 0,
+    "diff": 29,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 30,
+    "prev": 0,
+    "diff": 30,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.45,
+   "prev": 0,
+   "diff": 5.45,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 34,
+    "prev": 0,
+    "diff": 34,
+    "pct": null
+   },
+   "low": {
+    "cur": 26,
+    "prev": 0,
+    "diff": 26,
+    "pct": null
+   },
+   "medium": {
+    "cur": 20,
+    "prev": 0,
+    "diff": 20,
+    "pct": null
+   },
+   "severe": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 55,
+    "prev": 0,
+    "diff": 55,
+    "pct": null
+   },
+   "Academia": {
+    "cur": 33,
+    "prev": 0,
+    "diff": 33,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 37,
+    "prev": 0,
+    "diff": 37,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 29,
+    "prev": 0,
+    "diff": 29,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 24,
+    "prev": 0,
+    "diff": 24,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 16,
+    "prev": 0,
+    "diff": 16,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 30,
+    "prev": 0,
+    "diff": 30,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 18,
+    "prev": 0,
+    "diff": 18,
+    "pct": null
+   },
+   "majoritarianism-ethnic-democracy": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "parallel-deep-state": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "cow-protection": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "islamist-comparison": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "media-trolls": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "vigilantes-militias": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "caste-brahminism": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "diaspora-abroad": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "love-jihad": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "victimhood-narrative": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 18,
+    "prev": 0,
+    "diff": 18,
+    "pct": null
+   },
+   {
+    "theme": "majoritarianism-ethnic-democracy",
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   {
+    "theme": "parallel-deep-state",
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   {
+    "theme": "vigilantes-militias",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "media-trolls",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "islamist-comparison",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2018-01",
+   "claims": 12
+  },
+  {
+   "period": "2018-02",
+   "claims": 4
+  },
+  {
+   "period": "2018-03",
+   "claims": 22
+  },
+  {
+   "period": "2018-04",
+   "claims": 4
+  },
+  {
+   "period": "2018-05",
+   "claims": 12
+  },
+  {
+   "period": "2018-06",
+   "claims": 15
+  },
+  {
+   "period": "2018-07",
+   "claims": 21
+  },
+  {
+   "period": "2018-08",
+   "claims": 3
+  },
+  {
+   "period": "2018-09",
+   "claims": 22
+  },
+  {
+   "period": "2018-10",
+   "claims": 10
+  },
+  {
+   "period": "2018-11",
+   "claims": 0
+  },
+  {
+   "period": "2018-12",
+   "claims": 88
+  }
+ ],
+ "narrative": null
+}

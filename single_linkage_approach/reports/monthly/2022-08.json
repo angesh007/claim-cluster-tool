@@ -1,0 +1,434 @@
+{
+ "type": "monthly",
+ "period": "2022-08",
+ "previous_period": "2022-07",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 53,
+   "documents": 6,
+   "clusters": 5,
+   "unclustered_claims": 48,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.34,
+   "max": 8
+  },
+  "severity": {
+   "low": 14,
+   "medium": 15,
+   "high": 20,
+   "severe": 4
+  },
+  "source_types": {
+   "Media": 45,
+   "Academia": 8
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 7
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 5
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 4
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 4
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 4
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 3
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 3
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 22,
+   "Fear-Mongering (\"hindutva\")": 17,
+   "Misrepresentation of RSS": 12,
+   "Dehumanization or Hate Speech": 7,
+   "Blaming RSS for Societal Problems": 6,
+   "Contextual Tone": 1
+  },
+  "themes": {
+   "unclustered": 48,
+   "freedom-struggle-british": 2,
+   "flag-constitution": 1,
+   "gandhi-assassination": 1,
+   "nazi-fascist-comparison": 1,
+   "low-value": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00030",
+    "name": "RSS didn't hoist Tricolour for 52 years",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00217",
+    "name": "No remorse over freedom struggle or Gandhi",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00090",
+    "name": "Moonje admired Mussolini's fascism",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00280",
+    "name": "Hindu nationalists split colonial struggle",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00102",
+    "name": "'The real battle they were waiting for'",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Why RSS Cannot Help Hating Jawaharlal Nehru and His ...",
+    "url": "https://thewire.in/history/why-rss-cannot-help-hating-jawaharlal-nehru-and-his-connection-with-the-people-of-india",
+    "source_type": "Media",
+    "claims": 15,
+    "doc_score": 10.0
+   },
+   {
+    "title": "D. Raja writes: The RSS didn't contribute to Independence. ...",
+    "url": "https://indianexpress.com/article/opinion/columns/rss-contribute-independence-threatens-freedom-struggles-legacy-d-raja-8091558/",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Hindu_Nationalism_Online_Twit",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 8,
+    "doc_score": 7.75
+   },
+   {
+    "title": "No Matter What it Says Now, RSS Did Not Participate in the ...",
+    "url": "https://thewire.in/history/no-matter-what-it-says-now-rss-did-not-participate-in-the-freedom-struggle",
+    "source_type": "Media",
+    "claims": 8,
+    "doc_score": 9.75
+   },
+   {
+    "title": "HashtagPolitics: RSS social media display picture now ...",
+    "url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+    "source_type": "Media",
+    "claims": 7,
+    "doc_score": 7.5
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 12,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 12,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.92,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 53,
+    "prev": 12,
+    "diff": 41,
+    "pct": 341.7
+   },
+   "documents": {
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   "clusters": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 48,
+    "prev": 12,
+    "diff": 36,
+    "pct": 300.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.34,
+   "prev": 4.92,
+   "diff": 0.42,
+   "pct": 8.5
+  },
+  "severity": {
+   "high": {
+    "cur": 20,
+    "prev": 3,
+    "diff": 17,
+    "pct": 566.7
+   },
+   "medium": {
+    "cur": 15,
+    "prev": 3,
+    "diff": 12,
+    "pct": 400.0
+   },
+   "low": {
+    "cur": 14,
+    "prev": 5,
+    "diff": 9,
+    "pct": 180.0
+   },
+   "severe": {
+    "cur": 4,
+    "prev": 1,
+    "diff": 3,
+    "pct": 300.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 45,
+    "prev": 12,
+    "diff": 33,
+    "pct": 275.0
+   },
+   "Academia": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 22,
+    "prev": 4,
+    "diff": 18,
+    "pct": 450.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 17,
+    "prev": 4,
+    "diff": 13,
+    "pct": 325.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 12,
+    "prev": 3,
+    "diff": 9,
+    "pct": 300.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 7,
+    "prev": 1,
+    "diff": 6,
+    "pct": 600.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 6,
+    "prev": 2,
+    "diff": 4,
+    "pct": 200.0
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 48,
+    "prev": 12,
+    "diff": 36,
+    "pct": 300.0
+   },
+   "freedom-struggle-british": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low-value": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "low-value",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2021-09",
+   "claims": 31
+  },
+  {
+   "period": "2021-10",
+   "claims": 21
+  },
+  {
+   "period": "2021-11",
+   "claims": 0
+  },
+  {
+   "period": "2021-12",
+   "claims": 14
+  },
+  {
+   "period": "2022-01",
+   "claims": 5
+  },
+  {
+   "period": "2022-02",
+   "claims": 3
+  },
+  {
+   "period": "2022-03",
+   "claims": 13
+  },
+  {
+   "period": "2022-04",
+   "claims": 23
+  },
+  {
+   "period": "2022-05",
+   "claims": 180
+  },
+  {
+   "period": "2022-06",
+   "claims": 0
+  },
+  {
+   "period": "2022-07",
+   "claims": 12
+  },
+  {
+   "period": "2022-08",
+   "claims": 53
+  }
+ ],
+ "narrative": null
+}

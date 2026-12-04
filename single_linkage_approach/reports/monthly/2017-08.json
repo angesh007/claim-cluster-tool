@@ -1,0 +1,394 @@
+{
+ "type": "monthly",
+ "period": "2017-08",
+ "previous_period": "2017-07",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:48",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 9,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 7,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.22,
+   "max": 6
+  },
+  "severity": {
+   "low": 5,
+   "medium": 3,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 9
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 4,
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Dehumanization or Hate Speech": 3,
+   "Misrepresentation of RSS": 2
+  },
+  "themes": {
+   "unclustered": 7,
+   "freedom-struggle-british": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00083",
+    "name": "Hindu nationalism vs Indian nationalism",
+    "n": 2,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Did RSS Really Participate in the Freedom Movement?",
+    "url": "https://m.thewire.in/article/communalism/did-rss-participate-in-the-freedom-movement",
+    "source_type": "Media",
+    "claims": 9,
+    "doc_score": 8.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 65,
+   "documents": 4,
+   "clusters": 11,
+   "unclustered_claims": 20,
+   "red_flags": 8,
+   "slurs": 4
+  },
+  "score": {
+   "avg": 5.06,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 9,
+    "prev": 65,
+    "diff": -56,
+    "pct": -86.2
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 4,
+    "diff": -3,
+    "pct": -75.0
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 11,
+    "diff": -10,
+    "pct": -90.9
+   },
+   "unclustered_claims": {
+    "cur": 7,
+    "prev": 20,
+    "diff": -13,
+    "pct": -65.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 4.22,
+   "prev": 5.06,
+   "diff": -0.84,
+   "pct": -16.6
+  },
+  "severity": {
+   "low": {
+    "cur": 5,
+    "prev": 18,
+    "diff": -13,
+    "pct": -72.2
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 25,
+    "diff": -22,
+    "pct": -88.0
+   },
+   "high": {
+    "cur": 1,
+    "prev": 21,
+    "diff": -20,
+    "pct": -95.2
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 9,
+    "prev": 37,
+    "diff": -28,
+    "pct": -75.7
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 28,
+    "diff": -28,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 35,
+    "diff": -31,
+    "pct": -88.6
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 22,
+    "diff": -19,
+    "pct": -86.4
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 9,
+    "diff": -6,
+    "pct": -66.7
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 15,
+    "diff": -13,
+    "pct": -86.7
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 7,
+    "prev": 20,
+    "diff": -13,
+    "pct": -65.0
+   },
+   "freedom-struggle-british": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "adityanath-up": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 13,
+    "diff": -13,
+    "pct": -100.0
+   },
+   "cow-protection": {
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   },
+   "diaspora-abroad": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "gujarat-2002": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "love-jihad": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "majoritarianism-ethnic-democracy": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   "vigilantes-militias": {
+    "cur": 0,
+    "prev": 29,
+    "diff": -29,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "vigilantes-militias",
+    "cur": 0,
+    "prev": 29,
+    "diff": -29,
+    "pct": -100.0
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 0,
+    "prev": 13,
+    "diff": -13,
+    "pct": -100.0
+   },
+   {
+    "theme": "cow-protection",
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   },
+   {
+    "theme": "adityanath-up",
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   {
+    "theme": "majoritarianism-ethnic-democracy",
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   {
+    "theme": "diaspora-abroad",
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2016-09",
+   "claims": 0
+  },
+  {
+   "period": "2016-10",
+   "claims": 13
+  },
+  {
+   "period": "2016-11",
+   "claims": 0
+  },
+  {
+   "period": "2016-12",
+   "claims": 0
+  },
+  {
+   "period": "2017-01",
+   "claims": 0
+  },
+  {
+   "period": "2017-02",
+   "claims": 0
+  },
+  {
+   "period": "2017-03",
+   "claims": 4
+  },
+  {
+   "period": "2017-04",
+   "claims": 33
+  },
+  {
+   "period": "2017-05",
+   "claims": 17
+  },
+  {
+   "period": "2017-06",
+   "claims": 0
+  },
+  {
+   "period": "2017-07",
+   "claims": 65
+  },
+  {
+   "period": "2017-08",
+   "claims": 9
+  }
+ ],
+ "narrative": null
+}

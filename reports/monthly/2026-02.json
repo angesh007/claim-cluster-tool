@@ -1,0 +1,341 @@
+{
+ "type": "monthly",
+ "period": "2026-02",
+ "previous_period": "2026-01",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-25T14:28:10",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-25T14:24:30"
+ },
+ "stats": {
+  "counts": {
+   "claims": 11,
+   "documents": 2,
+   "clusters": 4,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 2
+  },
+  "score": {
+   "avg": 6.27,
+   "max": 8
+  },
+  "severity": {
+   "low": 1,
+   "medium": 2,
+   "high": 6,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 11
+  },
+  "sites": [
+   {
+    "site": "indiatoday.in",
+    "n": 6
+   }
+  ],
+  "methods": [
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 5
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "C31 Attribution of All Societal Ills",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 9,
+   "Dehumanization or Hate Speech": 5,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "political-attack": 8,
+   "unclustered": 3
+  },
+  "top_clusters": [
+   {
+    "id": "C00245",
+    "name": "RSS likened to the devil",
+    "n": 2,
+    "avg_score": 7.5
+   },
+   {
+    "id": "C00441",
+    "name": "RSS is the devil",
+    "n": 2,
+    "avg_score": 7.5
+   },
+   {
+    "id": "C00204",
+    "name": "Fight the devil (RSS)",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00199",
+    "name": "Alleged money laundering",
+    "n": 2,
+    "avg_score": 5.5
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS is devil, BJP its shadow: Priyank Kharge's jab at organisation's ...",
+    "url": "https://www.indiatoday.in/india/karnataka/story/rss-is-devil-bjp-its-shadow-priyank-kharge-jab-organisation-funding-legal-status-2868776-2026-02-16",
+    "source_type": "Media",
+    "claims": 6,
+    "doc_score": 9.25
+   },
+   {
+    "title": "RSS_is_devil__BJP_its_shadow__Priyank_Kharge_s_jab_at_organi",
+    "url": "https://www.indiatoday.in/india/karnataka/story/rss-is-devil-bjp-its-shadow-priyank-kharge-jab-organisation-funding-legal-status-2868776-2026-02-16",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 8.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 5
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 11,
+    "prev": 2,
+    "diff": 9,
+    "pct": 450.0
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "clusters": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.27,
+   "prev": 4.0,
+   "diff": 2.27,
+   "pct": 56.7
+  },
+  "severity": {
+   "high": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 11,
+    "prev": 2,
+    "diff": 9,
+    "pct": 450.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "political-attack": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2025-03",
+   "claims": 7
+  },
+  {
+   "period": "2025-04",
+   "claims": 1
+  },
+  {
+   "period": "2025-05",
+   "claims": 0
+  },
+  {
+   "period": "2025-06",
+   "claims": 12
+  },
+  {
+   "period": "2025-07",
+   "claims": 0
+  },
+  {
+   "period": "2025-08",
+   "claims": 27
+  },
+  {
+   "period": "2025-09",
+   "claims": 49
+  },
+  {
+   "period": "2025-10",
+   "claims": 87
+  },
+  {
+   "period": "2025-11",
+   "claims": 15
+  },
+  {
+   "period": "2025-12",
+   "claims": 92
+  },
+  {
+   "period": "2026-01",
+   "claims": 2
+  },
+  {
+   "period": "2026-02",
+   "claims": 11
+  }
+ ],
+ "narrative": {
+  "headline": "February saw a sharp escalation in rhetoric, with political attacks framing the RSS as a demonic entity.",
+  "summary": "February 2026 was marked by a significant escalation in both the volume and severity of critical claims against the RSS. Total claims surged by 450% from 2 to 11, all originating from media sources. The average severity score increased by 56.7% to 6.27, with a notable shift from zero high or severe claims in January to a combined total of eight in February. The dominant theme was 'political-attack', which accounted for eight claims and was entirely absent the previous month. The narrative was driven by statements from Karnataka minister Priyank Kharge, who repeatedly likened the RSS to 'the devil' and accused the organization of 'money laundering'. These claims were clustered around demonizing language and unsubstantiated accusations of criminality. The primary harm categories were 'Negative Stereotyping' (9 claims) and 'Dehumanization or Hate Speech' (5 claims), reflecting the vituperative nature of the month's discourse. The small number of documents (2) and claims (11) indicates this narrative was concentrated but intense, primarily amplified by a single media outlet, indiatoday.in, which carried six of the claims.",
+  "key_movements": [
+   {
+    "label": "Surge in Claim Volume",
+    "detail": "The number of critical claims increased by 450% (from 2 to 11), indicating a significant spike in narrative activity against the RSS."
+   },
+   {
+    "label": "Escalation in Severity",
+    "detail": "Average claim severity rose by 56.7% (from 4.0 to 6.27), with 8 of 11 claims rated high or severe, up from zero the previous month."
+   },
+   {
+    "label": "Emergence of Political Attacks",
+    "detail": "The 'political-attack' theme emerged to account for 8 of the 11 claims, a new development from January when it had zero claims."
+   },
+   {
+    "label": "Shift to Vituperative Language",
+    "detail": "Dehumanizing or vituperative language became the top rhetorical method, appearing in 5 claims, including direct comparisons of the RSS to 'the devil'."
+   }
+  ],
+  "rhetorical_patterns": "The month's rhetoric was constructed around a strategy of extreme negative labeling and demonization. The primary framing, articulated by Priyank Kharge, moved beyond political opposition to metaphysical condemnation by repeatedly labeling the RSS as 'the devil'. This functions as a form of dehumanization, justifying confrontation by framing the target as an absolute evil that must be 'fought'. This pattern is supported by the top method, 'Use of Dehumanizing or Vituperative Language' (5 instances). The narrative escalated by pairing this demonization with 'Unsubstantiated Accusations of Malice, Bigotry, or Criminality' (3 instances), specifically the allegations of 'money laundering'. The tone was consistently vituperative and accusatory, aiming to delegitimize the organization on moral and legal grounds simultaneously. This construction bypasses nuanced critique in favor of stark, morally absolute condemnation designed for high impact.",
+  "watch_next": [
+   "Monitor for any response or counter-narratives from the RSS or its political allies to these direct attacks.",
+   "Track whether the 'devil' framing is adopted by other political actors or media outlets, or if it remains isolated.",
+   "Observe if any evidence is presented to substantiate the 'money laundering' allegations or if they remain purely rhetorical.",
+   "Assess the spread of this demonizing language into broader social media discourse."
+  ],
+  "input_hash": "6ea2a3ae1e859658",
+  "model": "gemini-2.5-pro",
+  "generated_at": "2026-11-25T14:28:10",
+  "usage": {
+   "calls": 1,
+   "prompt_tokens": 1887,
+   "output_tokens": 817,
+   "thinking_tokens": 1549
+  }
+ }
+}

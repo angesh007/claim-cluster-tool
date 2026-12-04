@@ -1,0 +1,362 @@
+{
+ "type": "monthly",
+ "period": "2018-06",
+ "previous_period": "2018-05",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:48",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 15,
+   "documents": 5,
+   "clusters": 2,
+   "unclustered_claims": 13,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.4,
+   "max": 7
+  },
+  "severity": {
+   "low": 9,
+   "medium": 3,
+   "high": 3,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 15
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 2
+   },
+   {
+    "method": "A19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "C27 Refusal to Acknowledge Nuance, Evolution, or Internal Debate",
+    "n": 1
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   },
+   {
+    "method": "C23 Weaponizing Internal Dissent",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 7,
+   "Dehumanization or Hate Speech": 5,
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Guilt by Association": 1,
+   "Contextual Tone": 1
+  },
+  "themes": {
+   "unclustered": 13,
+   "gandhi-assassination": 1,
+   "political-attack": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00041",
+    "name": "RSS 'poison' led to Gandhi's death",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00289",
+    "name": "Pranab Mukherjee at RSS HQ",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Is the RSS That Ignored Gandhi Likely to Listen to Pranab ...",
+    "url": "https://m.thewire.in/article/history/rss-pranab-mukherjee-mahatma-gandhi",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 8.0
+   },
+   {
+    "title": "The Deep Roots of RSS's Anti-Intellectualism and its ...",
+    "url": "https://m.thewire.in/article/history/rss-dissent-pranab-mukherjee-mohan-bhagwat",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 6.0
+   },
+   {
+    "title": "Congress revamps Seva Dal to 'counter' RSS",
+    "url": "https://www.indiatoday.in/india/story/congress-revamps-seva-dal-to-counter-rss-1257897-2018-06-11",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 6.25
+   },
+   {
+    "title": "Pranab Mukherjee's speech at RSS event",
+    "url": "https://www.thehindu.com/news/national/live-pranab-mukherjees-speech-at-rss-event/article24103318.ece",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   },
+   {
+    "title": "Pictures From RSS Tritiya Varsh Training Programme in ...",
+    "url": "https://www.news18.com/photogallery/india/pictures-from-rss-tritiya-varsh-training-programme-in-nagpur-1772293.html",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 2.0
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 12,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 12,
+   "red_flags": 1,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.5,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 15,
+    "prev": 12,
+    "diff": 3,
+    "pct": 25.0
+   },
+   "documents": {
+    "cur": 5,
+    "prev": 1,
+    "diff": 4,
+    "pct": 400.0
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 13,
+    "prev": 12,
+    "diff": 1,
+    "pct": 8.3
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.4,
+   "prev": 5.5,
+   "diff": -1.1,
+   "pct": -20.0
+  },
+  "severity": {
+   "low": {
+    "cur": 9,
+    "prev": 3,
+    "diff": 6,
+    "pct": 200.0
+   },
+   "high": {
+    "cur": 3,
+    "prev": 5,
+    "diff": -2,
+    "pct": -40.0
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 3,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 15,
+    "prev": 12,
+    "diff": 3,
+    "pct": 25.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 7,
+    "prev": 7,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 5,
+    "prev": 3,
+    "diff": 2,
+    "pct": 66.7
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 13,
+    "prev": 12,
+    "diff": 1,
+    "pct": 8.3
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2017-07",
+   "claims": 65
+  },
+  {
+   "period": "2017-08",
+   "claims": 9
+  },
+  {
+   "period": "2017-09",
+   "claims": 4
+  },
+  {
+   "period": "2017-10",
+   "claims": 1
+  },
+  {
+   "period": "2017-11",
+   "claims": 0
+  },
+  {
+   "period": "2017-12",
+   "claims": 7
+  },
+  {
+   "period": "2018-01",
+   "claims": 12
+  },
+  {
+   "period": "2018-02",
+   "claims": 4
+  },
+  {
+   "period": "2018-03",
+   "claims": 22
+  },
+  {
+   "period": "2018-04",
+   "claims": 4
+  },
+  {
+   "period": "2018-05",
+   "claims": 12
+  },
+  {
+   "period": "2018-06",
+   "claims": 15
+  }
+ ],
+ "narrative": null
+}

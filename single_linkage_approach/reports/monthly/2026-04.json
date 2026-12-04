@@ -1,0 +1,340 @@
+{
+ "type": "monthly",
+ "period": "2026-04",
+ "previous_period": "2026-03",
+ "date_basis": "publication date",
+ "generated_at": "2026-11-06T15:08:49",
+ "coverage": {
+  "claims_total": 3603,
+  "claims_with_month": 2206,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1123,
+  "documents_dated": 322,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-11-06T15:08:48"
+ },
+ "stats": {
+  "counts": {
+   "claims": 5,
+   "documents": 2,
+   "clusters": 0,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 4.8,
+   "max": 8
+  },
+  "severity": {
+   "low": 3,
+   "medium": 0,
+   "high": 1,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 5
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 5
+   }
+  ],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+    "n": 1
+   },
+   {
+    "method": "D28 Guilt by Association",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Dehumanization or Hate Speech": 4,
+   "Negative Stereotyping of RSS": 3,
+   "Justification of Harm/Discrimination": 1,
+   "Guilt by Association": 1
+  },
+  "themes": {
+   "unclustered": 5
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Ram Madhav apologises for his remarks on India-US ties",
+    "url": "https://indianexpress.com/article/india/rashtriya-surrender-sangh-rahul-gandhi-targets-rss-over-ram-madhavs-remarks-on-india-us-ties-10655334/",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 4.5
+   },
+   {
+    "title": "Kharge's 'venomous snake' remark about BJP-RSS ...",
+    "url": "https://indianexpress.com/article/india/kharges-venomous-snake-remark-about-bjp-rss-sarmas-jibe-cap-off-final-day-of-assam-campaign-10624579/",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 8.25
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 19,
+   "documents": 3,
+   "clusters": 1,
+   "unclustered_claims": 18,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.63,
+   "max": 8
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 5,
+    "prev": 19,
+    "diff": -14,
+    "pct": -73.7
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 3,
+    "diff": -1,
+    "pct": -33.3
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 18,
+    "diff": -13,
+    "pct": -72.2
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.8,
+   "prev": 4.63,
+   "diff": 0.17,
+   "pct": 3.7
+  },
+  "severity": {
+   "low": {
+    "cur": 3,
+    "prev": 9,
+    "diff": -6,
+    "pct": -66.7
+   },
+   "high": {
+    "cur": 1,
+    "prev": 4,
+    "diff": -3,
+    "pct": -75.0
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 5,
+    "prev": 19,
+    "diff": -14,
+    "pct": -73.7
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 4,
+    "prev": 4,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 6,
+    "diff": -3,
+    "pct": -50.0
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 18,
+    "diff": -13,
+    "pct": -72.2
+   },
+   "history-distortion": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "history-distortion",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "trend": [
+  {
+   "period": "2025-05",
+   "claims": 0
+  },
+  {
+   "period": "2025-06",
+   "claims": 12
+  },
+  {
+   "period": "2025-07",
+   "claims": 0
+  },
+  {
+   "period": "2025-08",
+   "claims": 27
+  },
+  {
+   "period": "2025-09",
+   "claims": 49
+  },
+  {
+   "period": "2025-10",
+   "claims": 87
+  },
+  {
+   "period": "2025-11",
+   "claims": 15
+  },
+  {
+   "period": "2025-12",
+   "claims": 92
+  },
+  {
+   "period": "2026-01",
+   "claims": 2
+  },
+  {
+   "period": "2026-02",
+   "claims": 11
+  },
+  {
+   "period": "2026-03",
+   "claims": 19
+  },
+  {
+   "period": "2026-04",
+   "claims": 5
+  }
+ ],
+ "narrative": {
+  "headline": "Narrative volume collapsed in April, but high-severity dehumanizing rhetoric from political figures persisted in media reports.",
+  "summary": "Critical narratives about the RSS saw a significant contraction in April 2026, with claim volume dropping 73.7% from 19 to just 5 claims. All claims were unclustered and originated from a single media source, indianexpress.com. Despite the sharp decrease in volume, the average severity score edged slightly higher, from 4.63 to 4.8. The content shifted away from broader ideological critiques, as themes like 'Fear-Mongering (\"hindutva\")' and 'Misrepresentation of RSS' disappeared entirely, dropping from 8 and 6 claims respectively. In their place, the narrative was dominated by direct, personal attacks from political figures. The 'Dehumanization or Hate Speech' harm category remained stable with 4 claims, and new claims appeared under 'Guilt by Association' and 'Justification of Harm/Discrimination'. The month's most severe claims, attributed to Mallikarjun Kharge, included dehumanizing language, describing the RSS as a 'venomous snake', and rhetoric that was categorized as justification of harm, reportedly telling a crowd they were permitted to attack the group.",
+  "key_movements": [
+   {
+    "label": "Sharp Volume Contraction",
+    "detail": "The total number of claims fell dramatically by 73.7% (from 19 to 5), with documents housing these claims decreasing from 3 to 2."
+   },
+   {
+    "label": "Shift from Ideology to Dehumanization",
+    "detail": "Claims related to 'Fear-Mongering' and 'Misrepresentation' dropped to zero from a combined 14, while 'Dehumanization or Hate Speech' claims held steady at 4."
+   },
+   {
+    "label": "Emergence of Harm Justification",
+    "detail": "The 'Justification of Harm/Discrimination' category, which had zero claims previously, appeared with one high-severity claim this month."
+   },
+   {
+    "label": "Source Consolidation",
+    "detail": "All 5 claims recorded in April were published by a single media outlet, indianexpress.com, indicating a significant narrowing of source distribution."
+   }
+  ],
+  "rhetorical_patterns": "The rhetoric in April, though sparse, was characterized by direct dehumanization and incitement. The primary framing strategy, as seen in a claim attributed to Mallikarjun Kharge, was the use of animalistic metaphors ('venomous snake') to portray the target as inherently dangerous and malevolent. This moves beyond political opposition to ontological threat. Labeling strategies included pejorative wordplay, such as 'Rashtriya Surrender Sangh' (Rahul Gandhi), to reframe the organization's identity and question its nationalist credentials. A significant escalation pattern was the shift from abstract criticism to direct justification of physical harm, exemplified by the highest-scoring claim which reportedly permitted an audience to 'attack them'. The tone was consistently vituperative, supported by the data identifying 'Use of Derogatory Slurs' as the most frequent method. This construction focuses on delegitimizing the target's humanity and right to safety, rather than debating its ideology.",
+  "watch_next": [
+   "Monitor for any repetition or amplification of rhetoric that justifies or encourages physical attacks.",
+   "Track whether the use of dehumanizing animalistic metaphors becomes a recurring rhetorical device.",
+   "Observe if narrative volume rebounds or if this low-volume, high-severity pattern continues.",
+   "Watch for follow-up claims related to the RSS's international activities, a theme raised by two separate speakers."
+  ],
+  "input_hash": "ccf5233a812d465c",
+  "model": "gemini-2.5-pro",
+  "generated_at": "2026-11-02T14:53:44",
+  "usage": {
+   "calls": 1,
+   "prompt_tokens": 1886,
+   "output_tokens": 811,
+   "thinking_tokens": 1302
+  }
+ }
+}
