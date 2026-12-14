@@ -3,7 +3,7 @@
  "period": "2025-11",
  "previous_period": "2025-10",
  "date_basis": "publication date",
- "generated_at": "2026-12-15T00:25:19",
+ "generated_at": "2026-12-15T00:55:27",
  "coverage": {
   "claims_total": 3707,
   "claims_with_month": 2310,
@@ -440,41 +440,44 @@
   }
  ],
  "narrative": {
-  "model": "gemini-2.5-pro",
-  "usage": {
-   "calls": 1,
-   "output_tokens": 831,
-   "prompt_tokens": 3237,
-   "thinking_tokens": 1072
-  },
-  "summary": "November 2025 saw a dramatic de-escalation in critical narratives about the RSS, with claim volume plummeting by 82.8% to just 15 claims, down from 87 in October. The average severity score also decreased by 28%. This decline was most pronounced in higher severity categories, with high and severe claims dropping from a combined 27 to only 1. A key feature of the month was the complete disappearance of thematic clusters, which fell from 14 to zero, indicating a shift from sustained, repeating narratives to disparate, individual assertions. All 15 claims recorded were unclustered. Prominent themes from the previous month, such as 'gandhi-assassination', 'nazi-fascist-comparison', and 'caste-brahminism', were entirely absent. All claims originated from Media sources, with academic contributions dropping to zero from 12 in the prior month. The remaining low-volume criticism, primarily from outlets like thewire.in, focused on negative stereotyping and fear-mongering, with claims from figures like Jairam Ramesh and Audrey Truschke characterizing the organization as anti-constitutional and secretive.",
-  "headline": "Critical narrative volume and severity collapsed in November, replaced by low-level, uncoordinated media claims.",
-  "input_hash": "97ffbe1750b8c39d",
-  "watch_next": [
-   "Potential for volume rebound in December after November's significant drop.",
-   "Re-emergence of thematic clusters, which would signal a return to more coordinated narratives.",
-   "Activity from academic sources, which were silent this month.",
-   "Development of the specific claim regarding RSS lobbying in the US, to see if it becomes a recurring theme."
-  ],
-  "generated_at": "2026-11-25T14:27:13",
+  "headline": "Historical scrutiny of organizational secrecy and international lobbying defined critical coverage of the RSS in November.",
+  "summary": "Critical attention focused on organizational opacity and long-standing historical controversies. A major investigative feature examined the founding practices of the RSS, framing its growth through untracked membership rolls and finances as an effort to avoid both colonial and democratic oversight. Simultaneously, reporting on foreign lobbying and political governance renewed accusations that the organization had historically undermined the Indian freedom movement and continues to weaken constitutional norms.\n\nCoverage was driven by distinct voices across two primary platforms. In India Today, historical analysis framed the RSS as an elite, disciplined, and deliberately mysterious social project grappling with upper-caste predominance and internal ambivalence toward religious minorities. In The Wire, political statements from Congress leader Jairam Ramesh and comments from academic Audrey Truschke adopted a sharper political tone, describing the organization as a far-right paramilitary entity operating on Capitol Hill and characterizing current government policies as extensions of an anti-constitutional agenda.\n\nOverall media volume declined sharply compared to the previous month, shifting from broad event-driven spikes to concentrated thematic and historical commentaries.",
   "key_movements": [
    {
-    "label": "Collapse in Volume and Severity",
-    "detail": "Total claims fell 82.8% (from 87 to 15), while high-severity claims dropped by 95% (from 20 to 1)."
+    "label": "Lack of transparency and accountability",
+    "detail": "Writers depicted the RSS as an intentionally opaque network with unrecorded rolls and finances designed to evade institutional oversight. Sayan Ganguly detailed these practices in India Today, accounting for a fifth of the month's discourse."
    },
    {
-    "label": "Narrative Fragmentation",
-    "detail": "Thematic clusters completely disappeared, falling from 14 to 0, with all 15 of the month's claims being unclustered."
+    "label": "Historical absence from freedom struggle",
+    "detail": "Critiques reasserted that the RSS avoided nationalist resistance against British rule and opposed key leaders. This claim appeared in historical reviews and was voiced by politician Jairam Ramesh in The Wire."
    },
    {
-    "label": "Disappearance of Major Themes",
-    "detail": "Previously significant themes like 'gandhi-assassination' (4 to 0) and 'nazi-fascist-comparison' (3 to 0) were entirely absent."
+    "label": "Upper-caste predominance in leadership",
+    "detail": "Commentary highlighted the historical concentration of Brahmin leadership within the organization. India Today examined leadership appointments as calculated efforts to counter persistent criticisms of caste exclusivity."
    },
    {
-    "label": "Shift in Source Type",
-    "detail": "Academic sources vanished from the dataset (12 to 0), leaving Media as the sole carrier of all 15 claims."
+    "label": "Paramilitary framing and foreign lobbying",
+    "detail": "Reports on Capitol Hill lobbying featured characterizations of the RSS as a far-right paramilitary formation, a framing advanced by Audrey Truschke in The Wire."
+   },
+   {
+    "label": "Undermining the Indian Constitution",
+    "detail": "Political commentary asserted that the organization has historically opposed constitutional secularism and accused current political leadership of actively subverting constitutional protections."
    }
   ],
-  "rhetorical_patterns": "The month's rhetoric, though low in volume, relied on characterological attacks rather than event-based criticism. The dominant methods were 'Ominous Innuendo' and 'Rejection of Any Possibility of Good Intent' (4 instances each), used to frame the RSS as inherently secretive and malevolent. For example, Sayan Ganguly's narrative in indiatoday.in constructs the organization as being built on 'deliberate mystery' to be 'invisible to... oversight'. Labeling strategies included direct pejoratives like 'pseudo-nationalist outfit' (Jairam Ramesh). Fear amplification was present but less severe; a claim by Audrey Truschke about lobbying was immediately followed by the catastrophizing statement, 'It's bad news for America.' The overall tone was accusatory but lacked the coordinated, high-severity thematic focus of the previous month. The construction of claims centered on portraying the RSS's nature as fundamentally anti-constitutional and duplicitous, a framing that justifies suspicion of any of its activities."
+  "rhetorical_patterns": "The rhetoric relies heavily on institutional secrecy as an interpretive master frame, utilizing descriptors such as 'deliberate mystery,' 'organic growth,' and 'invisible networks' to construct an image of systemic unaccountability. This historical lens is paired with a lineage of betrayal argument, notably utilized by political figures like Jairam Ramesh, which establishes continuity between alleged colonial-era non-cooperation and contemporary governance. International commentary employs escalation through terminology, explicitly designating the RSS as a 'far-right paramilitary' to recontextualize domestic cultural practices within global extremism frameworks. Across both analytical features and political statements, the tone alternates between institutional deconstruction—focusing on caste management and sectarian oaths—and overt alarm regarding the subversion of constitutional secularism.",
+  "watch_next": [
+   "Scrutiny of overseas public relations and lobbying activities by affiliate organizations in foreign capitals.",
+   "Media debates regarding caste representation and internal reform efforts within the leadership hierarchy.",
+   "Political rhetoric connecting RSS ideological history directly to current parliamentary and constitutional controversies."
+  ],
+  "input_hash": "c5ca7142b9998421",
+  "model": "gemini-2.5-pro",
+  "generated_at": "2026-12-15T00:55:27",
+  "usage": {
+   "calls": 1,
+   "prompt_tokens": 1670,
+   "output_tokens": 724,
+   "thinking_tokens": 0
+  }
  }
 }

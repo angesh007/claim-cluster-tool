@@ -3,7 +3,7 @@
  "period": "2026-03",
  "previous_period": "2026-02",
  "date_basis": "publication date",
- "generated_at": "2026-12-15T00:25:27",
+ "generated_at": "2026-12-15T00:55:58",
  "coverage": {
   "claims_total": 3707,
   "claims_with_month": 2310,
@@ -338,42 +338,39 @@
   }
  ],
  "narrative": {
-  "model": "gemini-2.5-pro",
-  "stale": true,
-  "usage": {
-   "calls": 1,
-   "output_tokens": 904,
-   "prompt_tokens": 2562,
-   "thinking_tokens": 1260
-  },
-  "summary": "March 2026 saw a significant shift in critical narratives about the RSS, with claim volume increasing 72.7% to 19 claims across 3 media documents. Despite the rise in volume, the average severity of claims decreased by 26.2%, driven by a drop in high and severe claims and an eightfold increase in low-severity ones. Thematic focus changed dramatically: the 'political-attack' theme, prominent in February, disappeared entirely, while unclustered, disparate claims surged by 500% to constitute 18 of the 19 total claims. The dominant harm categories shifted to 'Fear-Mongering (\"hindutva\")', which grew 700% to 8 claims, and 'Misrepresentation of RSS', which emerged with 6 claims. Representative claims, primarily from outlets like The Hindu and attributed to speakers such as GN Devy, accused 'Hindutva' ideology of seeking to 'purge' populations, distorting history, and being involved in violence. All recorded claims originated from media sources, indicating this narrative movement was primarily carried by journalistic or opinion-based publications.",
-  "headline": "Narratives against the RSS shifted from focused political attacks to diffuse, lower-severity claims of fear-mongering and misrepresentation.",
-  "input_hash": "5c9eeaaf91d2d910",
-  "watch_next": [
-   "Monitor whether the high volume of unclustered claims begins to coalesce into new, distinct narrative themes in the coming month.",
-   "Track the nascent 'history-distortion' theme (currently 1 claim) to see if it gains volume and becomes a more established narrative cluster.",
-   "Observe if the average claim severity rebounds or if the trend towards higher-volume, lower-intensity criticism continues.",
-   "Watch for the potential re-emergence of the 'political-attack' theme, which was absent this month after being a significant category previously."
-  ],
-  "generated_at": "2026-11-25T14:28:29",
+  "headline": "Critiques intensified around alleged historical distortion and the political motives behind social service initiatives.",
+  "summary": "March 2026 was defined by claims that the RSS manipulates historical narratives and instrumentalises social welfare to advance a Hindu Rashtra. A primary focus was the assertion that the organisation distorts linguistic and cultural history to align with its ideological objectives, allegedly institutionalising these views across higher education. Concurrently, substantial attention was given to portraying the Sangh as an expansive network that leverages disaster relief, community service organisations like Sewa Bharati, and tribal schools to pursue religious consolidation, alongside allegations connecting affiliated outfits to communal violence and vigilantism.\n\nThese arguments were carried through extensive investigative and analytical media formats. Cultural scholar G.N. Devy challenged the ideological reshaping of Indian history and linguistic heritage, warning of the intellectual consequences for universities. In contrast, visual journalism from The Hindu mapped the operational reach of the wider Sangh Parivar, framing its philanthropic and educational initiatives as long-term instruments for expanding political influence and asserting a lack of public accountability.\n\nOverall narrative volume rose significantly compared to February, driven by these in-depth feature analyses examining the institutional and historical dimensions of the RSS's long-term project.",
   "key_movements": [
    {
-    "label": "Increased Volume, Decreased Severity",
-    "detail": "Total claims rose 72.7% to 19, while average severity fell by 26.2% as low-severity claims increased by 800% and high/severe claims fell by 33-50%."
+    "label": "Distorting history to build Hindu Rashtra",
+    "detail": "Commentary by G.N. Devy asserted that the RSS invents evidence and reshapes linguistic history to fit Hindutva ideology, claiming university curricula will be forced to internalise these perspectives."
    },
    {
-    "label": "Narrative Fragmentation",
-    "detail": "The narrative became less cohesive, with unclustered claims increasing 500% (from 3 to 18) while the number of distinct thematic clusters fell from 4 to 1."
+    "label": "Ulterior motives behind social service",
+    "detail": "Media reports, notably from The Hindu, alleged that disaster relief and welfare efforts through entities like Sewa Bharati function as fronts to promote Sangh objectives and expand political influence."
    },
    {
-    "label": "Shift in Harm Focus",
-    "detail": "The primary harm alleged shifted from 'Negative Stereotyping' (down 33.3%) to 'Fear-Mongering (\"hindutva\")' (up 700% to 8 claims) and 'Misrepresentation of RSS' (up from 0 to 6 claims)."
+    "label": "Association with vigilantism and violence",
+    "detail": "Writers and media reports linked Hindutva-affiliated groups to mob lynchings, cow vigilantism, and communal friction, claiming these actions undermine broader social cohesion."
    },
    {
-    "label": "Disappearance of Political Attacks",
-    "detail": "The 'political-attack' theme, which accounted for 8 claims in the previous month, dropped to zero in March, indicating a move away from direct political critique."
+    "label": "Expansionist long-term societal project",
+    "detail": "Coverage characterised the RSS as an unaccountable guiding force conducting a decades-long campaign to broaden what critics termed a saffron empire across institutions."
    }
   ],
-  "rhetorical_patterns": "The month's rhetoric was characterized by framing and fear amplification. The term 'Hindutva' was consistently used as a negative label to frame actions, associating it with 'cleansing', 'hate speech', and 'bomb attacks', as seen in claims from GN Devy and The Hindu. This pattern aligns with the surge in the 'Fear-Mongering' harm category. Narratives often escalated from specific allegations, such as historical misrepresentation, to broader, catastrophic societal outcomes, such as depriving an entire generation of a 'modern scientific perspective'. The most frequent rhetorical method was 'Rejection of Any Possibility of Good Intent' (5 instances), which presupposes malicious motives for any action taken by the organization or its affiliates. This was complemented by methods like 'Historical Falsification and Myth-Making' (3 instances) and 'Ominous Innuendo' (2 instances), creating a pervasive tone of accusation and suspicion that casts the subject as inherently deceptive and dangerous."
+  "rhetorical_patterns": "The discourse relies heavily on an institutional critique framework, shifting focus from immediate electoral politics to systemic cultural transformation. Analysts employ epistemic escalation, warning that ideological revisions of history threaten modern scientific inquiry and national scholarship. Concurrently, investigative framing adopts an unmasking strategy regarding the Sangh's welfare activities: initiatives traditionally viewed as civic or humanitarian, such as earthquake relief and educational outreach, are systematically reframed as ideological vehicles for infiltration, reconversion, and cultural assimilation. Metaphors of empire-building and shadowy coordination reinforce an overarching theme of unaccountable influence, portraying the network's long-term endurance as a pervasive societal intervention.",
+  "watch_next": [
+   "Continued scrutiny of higher education curricula and historical research methodologies attributed to ideological influence.",
+   "Media investigations assessing foreign and domestic funding flows to affiliated charitable and tribal welfare organisations."
+  ],
+  "input_hash": "b7bec8607444bb6a",
+  "model": "gemini-2.5-pro",
+  "generated_at": "2026-12-15T00:55:58",
+  "usage": {
+   "calls": 1,
+   "prompt_tokens": 1851,
+   "output_tokens": 693,
+   "thinking_tokens": 0
+  }
  }
 }

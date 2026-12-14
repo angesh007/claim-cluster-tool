@@ -3,7 +3,7 @@
  "period": "2025-06",
  "previous_period": "2025-05",
  "date_basis": "publication date",
- "generated_at": "2026-12-15T00:25:09",
+ "generated_at": "2026-12-15T00:54:31",
  "coverage": {
   "claims_total": 3707,
   "claims_with_month": 2310,
@@ -356,42 +356,40 @@
   }
  ],
  "narrative": {
-  "model": "gemini-2.5-pro",
-  "stale": true,
-  "usage": {
-   "calls": 1,
-   "output_tokens": 782,
-   "prompt_tokens": 2318,
-   "thinking_tokens": 1427
-  },
-  "summary": "June 2025 saw the emergence of 12 new critical claims against the RSS, a significant increase from zero in the previous month. Narratives were primarily driven by academic sources, which accounted for 8 claims, with media sources contributing the remaining 4. The dominant thematic cluster, C00029, asserted that the RSS has never accepted the Indian Constitution, a theme echoed by Jairam Ramesh. Other significant claims, many of which were unclustered, focused on themes of historical revisionism, alleging a 'saffronisation of education' and the marginalization of Muslim and Dalit contributions to Indian history. The severity of claims was mixed, with 6 rated as medium and 3 as high, resulting in an average severity score of 4.75. Harm categories were led by 'Negative Stereotyping' (10 claims) and 'Dehumanization or Hate Speech' (3 claims). Rhetorical methods frequently involved unsubstantiated accusations of malice or criminality (5 instances) and treason (2 instances). The small absolute volume of claims indicates this is an emerging but notable narrative development.",
-  "headline": "June narratives emerged linking the RSS to constitutional disloyalty and exclusionary historical revisionism, driven by academic sources.",
-  "input_hash": "2f9323b25cb511fd",
-  "watch_next": [
-   "The growth and sourcing of the 'flag-constitution' narrative cluster (C00029).",
-   "Whether the high proportion of claims from academic sources continues or expands to other source types.",
-   "The potential consolidation of the 7 unclustered claims into new, distinct thematic clusters.",
-   "The frequency of accusations related to treason or constitutional disloyalty."
-  ],
-  "generated_at": "2026-11-25T14:25:59",
+  "headline": "Constitutional legitimacy and historical revisionism debates drove critical discourse regarding the RSS in June 2025.",
+  "summary": "Critical commentary concerning the RSS centered primarily on debates over the Indian Constitution and historical revisionism. A prominent narrative asserted that the organization opposes the Constitution and secular principles, specifically emphasizing debates surrounding terms like 'secular' in the Preamble. Alongside this, academic critiques concentrated on textbook alterations and the saffronisation of education, arguing that revisionist narratives advance Hindu cultural hegemony while marginalizing the historic contributions of Muslims, Dalits, and lower-caste groups.\n\nThe arguments were articulated by distinct political and analytical voices. Opposition politicians from the Indian National Congress, including Jairam Ramesh and Manickam Tagore in outlets such as The Indian Express and India Today, used sharp political rhetoric to portray the RSS as an enduring adversary of the constitutional framework. In contrast, academic commentary focused on ideological and pedagogical frameworks, characterizing history curriculum changes as systematic efforts to enforce Brahminical perspectives and displace pluralist historical memory.",
   "key_movements": [
    {
-    "label": "New Narrative Emergence",
-    "detail": "Claim volume rose from zero in May to 12 in June across 3 documents, marking the appearance of new critical narratives."
+    "label": "Opposition to Constitution and secularism",
+    "detail": "Congress leaders Jairam Ramesh and Manickam Tagore asserted in The Indian Express that the RSS has historically detested and sought to attack India's constitutional framework, representing a quarter of the month's narrative claims."
    },
    {
-    "label": "Academic Source Dominance",
-    "detail": "Academic sources originated the majority of content, accounting for 8 of the 12 total claims recorded for the month."
+    "label": "Marginalization of minorities and Dalits",
+    "detail": "Academic analyses argued that Sangh Parivar initiatives deliberately downplay or erase the contributions of Muslims, Christians, and lower-caste communities to build a singular Hindu-centric narrative."
    },
    {
-    "label": "Constitutional Loyalty Challenged",
-    "detail": "A new narrative cluster (C00029) emerged with 3 claims, asserting that the 'RSS never accepted the Constitution'."
+    "label": "Textbook revisions and saffronisation",
+    "detail": "Scholarly commentary critiqued changes to school curricula, stating that educational revisions marginalize minority histories and downplay historical controversies such as the assassination of Mahatma Gandhi."
    },
    {
-    "label": "High-Severity Accusations",
-    "detail": "The month's claims included 3 rated as high-severity and 6 as medium, contributing to an average severity score of 4.75."
+    "label": "Branding with ideological slurs",
+    "detail": "Political and academic voices characterized the RSS as propagating 'Manuvad' and perpetuating Brahminical historical models that exclude marginalized groups."
    }
   ],
-  "rhetorical_patterns": "The month's rhetoric was constructed primarily through framing and unsubstantiated accusations. Framing strategies included labeling the RSS with terms like 'Manuvad' (Manickam Tagore) and its alleged educational agenda as 'Saffronisation of Education' to connote a partisan, exclusionary project. The most frequent rhetorical method was 'Unsubstantiated Accusations of Malice, Bigotry, or Criminality' (5 instances). A pattern of escalation was visible, moving from claims about historical revisionism to accusations of posing a 'threat to the democratic values of inclusivity and tolerance.' This amplifies fear by linking the group's alleged ideology directly to national-level harm. The use of 'Unsubstantiated Accusations of Treason / Dual Loyalty' (2 instances), particularly in the context of constitutional acceptance, represents a severe form of delegitimization. The overall tone is accusatory, framing the subject as a fundamental threat to the state's secular and democratic fabric."
+  "rhetorical_patterns": "The discourse relies heavily on categorical labeling and systemic historical framing. Political actors such as Jairam Ramesh and Manickam Tagore employ absolutist language—declaring the RSS has 'NEVER accepted' constitutional tenets—to position the organization as fundamentally incompatible with constitutional democracy. This strategy utilizes sharp, evocative signifiers like 'Manuvad' to define political battle lines. Conversely, academic sources implement structural and analytical frameworks, utilizing phrases such as 'exclusionary nationalism' and 'historical revisionism.' These formulations present curriculum updates not merely as administrative changes, but as an orchestrated program of cultural hegemony. In both political and scholarly critique, a common pattern of escalation connects educational revisions and ideological positions directly to an overarching threat against democratic pluralism, tolerance, and minority rights, framing institutional disputes as foundational tests of Indian democracy.",
+  "watch_next": [
+   "Continued political debate regarding potential petitions or rhetoric around removing 'socialist' and 'secular' from the Preamble of the Constitution.",
+   "Academic and civil society responses to future textbook revisions and historical curriculum updates.",
+   "The potential uptake of specific ideological labels such as 'Manuvad' by mainstream political figures across broader media platforms."
+  ],
+  "input_hash": "04ccbcb6edefc372",
+  "model": "gemini-2.5-pro",
+  "generated_at": "2026-12-15T00:54:31",
+  "usage": {
+   "calls": 1,
+   "prompt_tokens": 1500,
+   "output_tokens": 724,
+   "thinking_tokens": 0
+  }
  }
 }

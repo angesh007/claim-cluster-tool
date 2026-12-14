@@ -3,7 +3,7 @@
  "period": "2025-03",
  "previous_period": "2025-02",
  "date_basis": "publication date",
- "generated_at": "2026-12-15T00:25:06",
+ "generated_at": "2026-12-15T00:54:10",
  "coverage": {
   "claims_total": 3707,
   "claims_with_month": 2310,
@@ -312,42 +312,36 @@
   }
  ],
  "narrative": {
-  "model": "gemini-2.5-pro",
-  "stale": true,
-  "usage": {
-   "calls": 1,
-   "output_tokens": 789,
-   "prompt_tokens": 1979,
-   "thinking_tokens": 1264
-  },
-  "summary": "March 2025 saw a significant escalation in critical narratives against the RSS, with claim volume more than doubling from 3 to 7 and the average severity score increasing by 44.1% to 5.29. The narrative landscape shifted decisively away from low-severity claims, which decreased, to introduce 3 high and 3 medium-severity claims where none existed previously. The dominant new theme was 'institutions-capture,' focusing on allegations, primarily from Rahul Gandhi, that the RSS is taking control of university leadership to destroy the education system, which will in turn destroy the country. This theme was linked to catastrophic outcomes and societal collapse. Other claims, from Harish Rawat, framed the RSS and its affiliates as hollowing out democracy to create a fundamentalist state. All 7 claims identified this month were carried by media sources, with The Hindu and The Wire being the outlets of record. The rhetoric was characterized by alarmism and grand conspiracy theories, marking a sharp increase in the intensity and gravity of the allegations compared to the previous month.",
-  "headline": "Narratives escalated to severe, alarmist claims of RSS capturing educational institutions and causing national destruction.",
-  "input_hash": "59973d94156fe30d",
-  "watch_next": [
-   "The trajectory of the 'institutions-capture' theme, specifically whether it expands beyond education to other state institutions.",
-   "Whether the average severity score continues its sharp upward trend or stabilizes at this new, higher level.",
-   "The persistence of 'Catastrophizing and Alarmism' as a primary rhetorical method in claims from political figures.",
-   "The concentration of claims within a small number of media outlets and political speakers."
-  ],
-  "generated_at": "2026-11-25T14:25:38",
+  "headline": "Political opposition focused critical narratives on RSS institutional infiltration within higher education and state governance.",
+  "summary": "March discourse centered on allegations of institutional capture, led primarily by opposition political figures criticizing the RSS's perceived systemic influence. Central arguments asserted that the organization strategically places loyalists across public sectors, particularly targeting university leadership to align higher education with ideological goals. Concurrently, broader critiques emerged portraying the organization as a structural threat to democratic norms, linking its policy initiatives, such as Uttarakhand's Uniform Civil Code, to long-term ideological experiments designed to alter constitutional frameworks.\n\nThese narratives were carried predominantly through political reporting in The Hindu and The Wire, quoting prominent Indian National Congress figures. Rahul Gandhi emphasized educational capture in The Hindu, framing vice-chancellor appointments as ideological infiltration harmful to students' futures. In contrast, Harish Rawat's commentary in The Wire adopted a constitutional framing, characterizing regional policy initiatives as part of a deliberate agenda to weaken democratic principles.",
   "key_movements": [
    {
-    "label": "Sharp Rise in Severity",
-    "detail": "The average claim severity score rose by 44.1% to 5.29, driven by the appearance of 6 new medium and high-severity claims where there were none in February."
+    "label": "Infiltration of public and educational institutions",
+    "detail": "Comprising about half of the claims, this narrative asserts the RSS places loyalists in administrative posts, with Rahul Gandhi alleging in The Hindu that university vice-chancellors are systematically dominated by the organization."
    },
    {
-    "label": "Increased Claim Volume",
-    "detail": "The total number of claims more than doubled from 3 to 7, a 133.3% increase, with all claims originating from Media sources."
+    "label": "Ideological control over Indian education",
+    "detail": "This critique claims the organization seeks to reshape education and historical narratives, cited by Rahul Gandhi in The Hindu as damaging the nation's academic future."
    },
    {
-    "label": "Emergence of 'Institutional Capture' Theme",
-    "detail": "The 'institutions-capture' theme emerged with 2 new claims this month, specifically alleging RSS control over university Vice-Chancellor appointments."
-   },
-   {
-    "label": "Escalation to Catastrophic Framing",
-    "detail": "Rhetoric intensified through the use of 'Catastrophizing and Alarmism,' which appeared in 2 claims linking alleged RSS actions directly to national destruction."
+    "label": "Threat to democracy and constitution",
+    "detail": "Articulated by Harish Rawat in The Wire, this narrative contends the Sangh Parivar and BJP undermine constitutional frameworks and democratic norms through state-level policy laboratories."
    }
   ],
-  "rhetorical_patterns": "The month's rhetoric was constructed around a central frame of existential threat, positioning the RSS as an entity actively subverting national institutions. This was achieved through a pattern of escalation, moving from specific accusations, such as Rahul Gandhi's claim about RSS influence on Vice-Chancellor appointments, to grand, catastrophic predictions of national destruction. The primary rhetorical methods employed were 'Catastrophizing and Alarmism' and 'Promotion of Grand Conspiracy Theories,' each cited in 2 claims. This approach amplifies fear by linking discrete alleged actions to inevitable, widespread societal collapse. For example, alleged control over the education system is not presented as a policy dispute but as a direct cause for the country being 'finished.' The tone is consistently urgent and alarmist, framing opposition not as a political choice but as a necessary defense of democracy and the constitution itself, as seen in Harish Rawat's statements."
+  "rhetorical_patterns": "The rhetoric relies heavily on systemic subversion framing, where routine administrative or legislative actions are characterized as covert, coordinated infiltration. Speakers employ high-stakes alarmism, using evocative vocabulary such as 'destroy' and 'hollowing out' to heighten urgency around institutional governance. In statements documented by The Hindu, Rahul Gandhi shifts educational administration disputes into an existential threat to national youth, portraying vice-chancellor appointments as ideological subjugation. Similarly, Harish Rawat in The Wire uses the metaphor of Uttarakhand as a 'laboratory' to frame regional policy initiatives as calculated testing grounds for national transformation. Across these accounts, critics consolidate disparate political actions under the singular rubric of ideological capture, contrasting the organization's alleged intentions with the survival of liberal democratic and constitutional structures.",
+  "watch_next": [
+   "Continued rhetoric linking university appointments and academic governance directly to RSS influence.",
+   "Framing of regional policy developments, such as the Uniform Civil Code, as broader ideological testing grounds.",
+   "Expansion of institutional capture narratives beyond higher education into other civil services."
+  ],
+  "input_hash": "f8eecb16f863535a",
+  "model": "gemini-2.5-pro",
+  "generated_at": "2026-12-15T00:54:10",
+  "usage": {
+   "calls": 1,
+   "prompt_tokens": 1216,
+   "output_tokens": 624,
+   "thinking_tokens": 0
+  }
  }
 }
