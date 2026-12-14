@@ -49,11 +49,17 @@ All three use the same `aggregate()` and `compare()` in `build_reports.py`; only
 
 ## Narrative
 
-The narrative adapts `generate_executive_summary()` and `generate_qualitative_insight()` from
-`ibee_askraj/UI/report3_t.py` to a month of cases. It uses the same auditor role, the same neutrality rules and
-the same default model (`gemini-2.5-pro`). Gemini gets a compact digest: the month's statistics and movement, plus
-the highest-scoring claim from each cluster (up to 14). It does not get every case. Months with fewer than 3 dated
-claims get no narrative.
+The monthly narrative is written for a reader, not an analyst: it leads with the month's named narratives (the
+rubric topic of each claim, e.g. "Infiltrates in all areas, including judiciary, army…"), who voiced them and the
+articles or events that triggered them, and keeps numbers to a minimum (no internal terms such as clusters, scores
+or coverage). The prompt gets, per narrative, its share of the month and example claims with speaker/outlet;
+readable theme labels from `themes.json`; and the month's main article titles. When the previous month has fewer
+than 10 claims (a collection gap), it is told not to describe the month as a surge. `key_movements` holds the
+3-5 key narratives. Changing the prompt: edit `NARRATIVE_PROMPT` and bump `PROMPT_VERSION`.
+
+It started from `generate_executive_summary()` / `generate_qualitative_insight()` in `ibee_askraj/UI/report3_t.py`
+(same neutrality rules and model, `gemini-2.5-pro`); the rhetorical-patterns section keeps that analytical style.
+Months with fewer than 3 dated claims get no narrative.
 
 Options:
 

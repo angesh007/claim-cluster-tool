@@ -54,6 +54,8 @@ The caches don't notice a prompt change. To redo results with a new prompt:
 - **Sentiment:** `python3 build_sentiment.py --force`
 - **Publication dates:** `python3 backfill_pub_dates.py --redo`
 - **Monthly narratives:** `python3 build_reports.py --all --force`
+  (or bump `PROMPT_VERSION` in `build_reports.py`: every cached narrative then counts as out of date;
+  regenerate one month with `python3 build_reports.py --monthly 2026-11 --force`)
 
 ## What is still manual
 

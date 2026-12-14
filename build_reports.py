@@ -35,6 +35,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import sys
 import time
 from collections import Counter
@@ -43,6 +44,8 @@ from datetime import date, timedelta
 HERE = os.path.dirname(os.path.abspath(__file__))
 SEVERITY = ("low", "medium", "high", "severe")
 MIN_CLAIMS_FOR_NARRATIVE = 3
+# bump when NARRATIVE_PROMPT or the digest changes: cached narratives then count as out of date
+PROMPT_VERSION = "2026-12-narratives"
 
 
 # ── shared aggregation ────────────────────────────────────────────────────
@@ -173,71 +176,141 @@ NARRATIVE_SCHEMA = {
     "required": ["headline", "summary", "key_movements", "rhetorical_patterns", "watch_next"],
 }
 
-NARRATIVE_PROMPT = """You are a Senior Academic Auditor specializing in objective content analysis.
-You are analyzing rhetorical construction patterns in critical narratives about the RSS,
-across ALL documents published in {month_name}.
+NARRATIVE_PROMPT = """You are a senior media analyst writing the monthly narrative brief for a dashboard that
+tracks critical narratives about the RSS. Your reader is an informed non-specialist: they want to
+understand WHAT story was being told about the RSS in {month_name}, WHO was telling it and in
+response to WHICH events, not to read a table of counts back in prose.
 
 TASK — return JSON with:
-- headline: one sentence (max 20 words) naming the month's dominant narrative movement.
-- summary: an executive summary (180-260 words) of what was claimed this month, which
-  themes dominated, how volume and severity moved against the previous month, and which
-  source types carried the claims. Concise, factual, based solely on the data below.
-- key_movements: 3-5 items, each a short label and one-sentence detail grounded in the
-  numbers (cite the counts / changes).
+- headline: one sentence (max 18 words) naming the month's dominant narrative and, if there is
+  one, the event or debate that drove it. No numbers.
+- summary: 2-3 short paragraphs (150-220 words in total), separated by a blank line.
+  Paragraph 1: the month's central story: the two or three narratives that defined it, what each
+  asserts about the RSS, and the events, publications or debates that triggered them (use the
+  article titles below to identify those events).
+  Paragraph 2: who carried them: the outlets, writers and politicians, and how the framing
+  differed between them.
+  Optional paragraph 3: how this compares with the previous month in plain words (new, growing,
+  fading), only if the comparison is meaningful (see VOLUME CONTEXT).
+- key_movements: the 3-5 key narratives of the month. label: a short narrative name (max 6 words,
+  e.g. "RSS absent from freedom struggle"); detail: one or two sentences on what the narrative
+  claims and who voiced it, where. At most one number per detail.
 - rhetorical_patterns: a structured academic analysis (120-200 words) of how the month's
   narratives are constructed: framing and labeling strategies, escalation patterns,
   justification of exclusion or harm, fear amplification, tone. Reference the speaker or
   outlet where it clarifies the pattern, but analyse the rhetoric, not the person.
-- watch_next: 2-4 short items worth monitoring next month, grounded in this month's movement.
+- watch_next: 2-4 short items: narrative developments worth watching next month (a debate that
+  may continue, a framing that is spreading to new outlets). Never data-processing tasks.
 
-RULES:
-- Analytical tone and neutrality. No bullet characters inside strings.
-- Attribute statements to the correct speaker/outlet where attribution is given.
+STYLE AND RULES:
+- Lead with meaning, not measurement. Use at most three figures in the whole summary, and prefer
+  proportions in words ("about half of the month's claims") to raw counts.
+- Never mention internal or technical terms: cluster, cluster IDs, unclustered, score, severity
+  scale numbers, red flags, method codes such as "A7.1", corpus coverage, lower bound, dataset.
+- Treat the narrative names and theme labels below as the vocabulary of the brief: name the
+  narratives specifically ("the claim that the RSS stayed out of the freedom struggle"), not
+  generically ("historical criticisms").
+- Neutral, analytical tone: describe the narratives as claims made by their sources, never as
+  facts. Attribute statements to the correct speaker or outlet where attribution is given.
 - Do not speculate about motives, identity, community or background.
-- Do not invent numbers; use only the figures provided. If volume is small, say so.
-- Dates are publication dates; {coverage_note}
+- Do not invent facts, events or numbers; use only what is provided below.
+- No bullet characters or markdown inside strings.
 
-DATA (statistics for {month}, with movement vs {prev_month}):
-{stats}
+VOLUME CONTEXT:
+{volume_note}
 
-REPRESENTATIVE CLAIMS THIS MONTH (highest-scoring first; theme → claim, speaker/outlet):
-{claims}
+NARRATIVES THIS MONTH (most frequent first; each with its share of the month's claims, the
+previous month's count, and example claims as [speaker/outlet] text):
+{narratives}
+
+THEMES (readable labels; claims this month, previous month):
+{themes}
+
+MAIN ARTICLES THIS MONTH (title, outlet, author, claims found):
+{documents}
+
+OUTLETS: {outlets}
 """
 
 
-def _claim_line(r: dict) -> str:
-    who = ", ".join(r.get("claim_attribution") or r.get("doc_authors") or []) or r.get("site") or "unattributed"
-    theme = ", ".join(r["tags"]) or "unclustered"
-    return f"[{theme}] (score {r.get('score')}, {who}; {r.get('doc_category') or 'source'}) {r['sentence'][:400]}"
+THEMES_PATH = os.path.join(HERE, "themes.json")
 
 
-def build_digest(month: str, prev: str, rows: list[dict], stats: dict, moves: dict, coverage: dict) -> tuple[str, str]:
-    compact = {
-        "counts": moves["counts"], "avg_score": moves["avg_score"], "severity": moves["severity"],
-        "source_types": moves["source_types"],
-        "themes_top": dict(list(moves["themes"].items())[:12]),
-        "rising_themes": moves["rising_themes"], "declining_themes": moves["declining_themes"],
-        "harm_categories": moves["harm_categories"], "top_methods": stats["methods"][:6],
-        "top_sites": stats["sites"][:6], "top_clusters": stats["top_clusters"],
-    }
-    picked, seen = [], set()
-    for r in sorted(rows, key=lambda r: -(r.get("score") or 0)):
-        sig = r["cluster_id"] or r["key"]
-        if sig in seen:
-            continue
-        seen.add(sig)
-        picked.append(_claim_line(r))
-        if len(picked) >= 14:
-            break
-    note = (f"{coverage['claims_with_month']} of {coverage['claims_total']} claims in the corpus have a "
-            f"publication month, so treat absolute volumes as a lower bound.")
+def _theme_labels() -> dict:
+    try:
+        return {k: v.get("label", k) for k, v in json.load(open(THEMES_PATH, encoding="utf-8"))["themes"].items()}
+    except (OSError, ValueError, KeyError):
+        return {}
+
+
+def _narrative_name(topic: str | None) -> str | None:
+    """Rubric topic ("2.6 Infiltrates in all areas, ...") -> short narrative name, or None."""
+    t = (topic or "").strip()
+    if not t or t.upper().startswith("N/A"):
+        return None
+    t = re.sub(r"^\d+(\.\d+)*\s*", "", t)                  # drop the rubric number
+    t = re.split(r"\s+-\s+|:\s", t, maxsplit=1)[0]          # drop the example list after " - "
+    return (t[:140].rsplit(" ", 1)[0] + "…") if len(t) > 140 else t
+
+
+def _who(r: dict) -> str:
+    who = ", ".join(r.get("claim_attribution") or r.get("doc_authors") or [])
+    site = r.get("site") or r.get("doc_category") or ""
+    return ", ".join(x for x in (who, site) if x) or "unattributed"
+
+
+def build_digest(month: str, prev: str, rows: list[dict], prev_rows: list[dict],
+                 stats: dict, moves: dict) -> tuple[str, str]:
+    n = len(rows)
+    # narratives: rubric topics (present on every claim, clustered or not)
+    by_nar: dict[str, list] = {}
+    for r in rows:
+        name = _narrative_name(r.get("topic"))
+        if name:
+            by_nar.setdefault(name, []).append(r)
+    prev_nar = Counter(_narrative_name(r.get("topic")) for r in prev_rows)
+    nar_lines = []
+    for name, rs in sorted(by_nar.items(), key=lambda kv: (-len(kv[1]), kv[0]))[:8]:
+        ex, seen = [], set()
+        for r in sorted(rs, key=lambda r: (-(r.get("score") or 0), r["key"])):
+            if r["sentence"][:80] in seen:
+                continue
+            seen.add(r["sentence"][:80])
+            ex.append(f'    [{_who(r)}] {r["sentence"][:260]}')
+            if len(ex) >= 3:
+                break
+        nar_lines.append(f"- {name}  ({round(100 * len(rs) / n)}% of claims; previous month {prev_nar.get(name, 0)})\n"
+                         + "\n".join(ex))
+    labels = _theme_labels()
+    theme_lines = [f"- {labels.get(k, k)}: {v['cur']} (previous {v['prev']})"
+                   for k, v in moves["themes"].items() if k != "unclustered" and v["cur"]][:10]
+    docs = Counter(r["source_file"] for r in rows)
+    first = {}
+    for r in rows:
+        first.setdefault(r["source_file"], r)
+    doc_lines = []
+    for f, c in sorted(docs.items(), key=lambda kv: (-kv[1], kv[0]))[:15]:
+        r = first[f]
+        doc_lines.append(f'- "{r["doc_title"] or f}" ({r.get("site") or r.get("doc_category") or "source"}'
+                         f'{"; " + ", ".join(r["doc_authors"]) if r.get("doc_authors") else ""}): {c}')
+    pc = len(prev_rows)
+    if pc < 10:
+        volume_note = (f"{month} has {n} claims from {len(docs)} articles. The previous month ({prev}) has only "
+                       f"{pc} claims in the collection, which reflects collection gaps rather than a real change, "
+                       f"so do NOT describe this month as a surge, rise or increase; skip the comparison paragraph.")
+    else:
+        pct = round((n - pc) / pc * 100)
+        volume_note = (f"{month} has {n} claims from {len(docs)} articles; {prev} had {pc} ({pct:+d}%). "
+                       f"Mention the change in words only if it is large (beyond ±30%).")
     month_name = date.fromisoformat(f"{month}-01").strftime("%B %Y")
-    stats_json = json.dumps(compact, ensure_ascii=False, indent=1)
-    prompt = NARRATIVE_PROMPT.format(month_name=month_name, month=month, prev_month=prev, coverage_note=note,
-                                     stats=stats_json, claims="\n".join(picked))
-    # Hash only this month's own inputs: dating a file in some other month must not
-    # invalidate (and re-bill) every cached narrative.
-    key = json.dumps([month, prev, stats_json, picked], ensure_ascii=False)
+    outlets = ", ".join(f'{s["site"]}' for s in stats["sites"][:6]) or "not recorded"
+    prompt = NARRATIVE_PROMPT.format(month_name=month_name, volume_note=volume_note,
+                                     narratives="\n".join(nar_lines) or "(none recorded)",
+                                     themes="\n".join(theme_lines) or "(none)",
+                                     documents="\n".join(doc_lines), outlets=outlets)
+    # Hash only this month's own inputs (and the prompt text), so dating a file in some other
+    # month does not invalidate every cached narrative, but a prompt change does.
+    key = json.dumps([PROMPT_VERSION, month, prev, volume_note, nar_lines, theme_lines, doc_lines], ensure_ascii=False)
     return prompt, hashlib.sha256(key.encode("utf-8")).hexdigest()[:16]
 
 
@@ -308,7 +381,7 @@ def monthly_report(month, rows, coverage, out_dir, llm, force) -> dict:
 
     narrative = None
     if len(cur_rows) >= MIN_CLAIMS_FOR_NARRATIVE:
-        prompt, h = build_digest(month, prev, cur_rows, stats, moves, coverage)
+        prompt, h = build_digest(month, prev, cur_rows, prev_rows, stats, moves)
         old = (load_report(out_dir, "monthly", month) or {}).get("narrative") or {}
         if old.get("input_hash") == h and not force and old.get("summary"):
             narrative = old
