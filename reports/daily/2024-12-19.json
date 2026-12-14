@@ -1,0 +1,428 @@
+{
+ "type": "daily",
+ "period": "2024-12-19",
+ "previous_period": "2024-12-18",
+ "range": [
+  "2024-12-19",
+  "2024-12-19"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:33:33",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 6
+ },
+ "stats": {
+  "counts": {
+   "claims": 6,
+   "documents": 2,
+   "clusters": 1,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 4,
+   "medium": 2,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 6
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 6
+   }
+  ],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 4
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Negative Stereotyping of RSS": 2
+  },
+  "themes": {
+   "unclustered": 5,
+   "flag-constitution": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00030",
+    "name": "RSS never accepted the Constitution",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Ambedkar and RSS-BJP: How and why the Sangh began ...",
+    "url": "https://indianexpress.com/article/explained/explained-history/ambedkar-rss-bjp-9734618/",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 4.75
+   },
+   {
+    "title": "'BJP-RSS mindset is anti-Constitution, anti-Ambedkar,' ...",
+    "url": "https://indianexpress.com/article/india/bjp-rss-mindset-is-anti-constitution-anti-ambedkar-rahul-gandhi-amit-shah-ambedkar-adani-9734392/",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.0,
+   "prev": 0,
+   "diff": 4.0,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "flag-constitution",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "BJP-RSS_mindset_is_anti-Constitution__anti-Ambedkar__0001__formatted_output.json::1",
+   "sentence": "The BJP-RSS thinking is anti-Constitution and anti-Ambedkar.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of harboring a malicious ideology ('thinking') that is against the nation's foundational legal document, presented as fact without immediate evidence.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi is not supported by the Rashtriya Swayamsevak Sangh's consistent public position. The RSS has officially and repeatedly expressed its reverence for the Constitution of India and its principal architect, Dr. B.R. Ambedkar. RSS leaders have described Dr. Ambedkar as a great patriot who strived for a Hindu society based on liberty, equality, and fraternity. Far from being anti-Ambedkar, the RSS actively promotes his vision of a casteless society through its 'Samajik Samarasata' (social harmony) initiative, which was started in 1983 to end caste-based discrimination. Dr. Ambedkar’s name is included in the 'Ekatmata Stotra' (verses of unity) recited in RSS programmes, honouring him as a great social reformer. The organisation's work is projected as being in alignment with, not opposition to, the constitutional ideals championed by Dr. Ambedkar.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "BJP-RSS_mindset_is_anti-Constitution__anti-Ambedkar__0001__formatted_output.json",
+   "doc_title": "'BJP-RSS mindset is anti-Constitution, anti-Ambedkar,' ...",
+   "doc_url": "https://indianexpress.com/article/india/bjp-rss-mindset-is-anti-constitution-anti-ambedkar-rahul-gandhi-amit-shah-ambedkar-adani-9734392/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 5.25,
+   "site": "indianexpress.com",
+   "pub_date": "2024-12-19",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00030",
+   "cluster_name": "RSS never accepted the Constitution",
+   "tags": [
+    "flag-constitution"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "BJP-RSS_mindset_is_anti-Constitution__anti-Ambedkar__0001__formatted_output.json::2",
+   "sentence": "They want to finish his legacy.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Attributes malicious intent to the RSS, claiming their goal is to destroy the legacy of a principal architect of the Constitution.",
+   "rebuttal": "This claim is contrary to the extensive efforts by the RSS and its affiliates to preserve and promote Dr. B.R. Ambedkar’s legacy. The organisation views Dr. Ambedkar's work for social reform as foundational to national unity. The RSS-inspired 'Samajik Samarasata Manch' was specifically created to further his mission of eradicating caste discrimination and creating a harmonious society. Furthermore, RSS publications like 'Organiser' and 'Panchjanya' have released special editions dedicated to his life and contributions. Senior RSS figures have consistently held Dr. Ambedkar in high esteem; for instance, after his death in 1956, then-Sarsanghchalak M.S. Golwalkar paid tribute to him. This demonstrates a long-standing pattern of honouring, rather than attempting to finish, the legacy of the chief architect of India's Constitution.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "BJP-RSS_mindset_is_anti-Constitution__anti-Ambedkar__0001__formatted_output.json",
+   "doc_title": "'BJP-RSS mindset is anti-Constitution, anti-Ambedkar,' ...",
+   "doc_url": "https://indianexpress.com/article/india/bjp-rss-mindset-is-anti-constitution-anti-ambedkar-rahul-gandhi-amit-shah-ambedkar-adani-9734392/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 5.25,
+   "site": "indianexpress.com",
+   "pub_date": "2024-12-19",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Ambedkar_and_RSS-BJP__How_and_why_the_Sangh_began__0001__formatted_output.json::1",
+   "sentence": "But it wasn't until another 25 years later, after the Meenakshipuram incident of 1981, when hundreds of lower caste Hindus in Tirunelveli district of Tamil Nadu converted to Islam, that the RSS began invoking Ambedkar and Dalits.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The sentence frames the RSS's outreach to Dalits as a purely reactive, strategic move motivated by fear of conversions, thereby rejecting any possibility of good intent.",
+   "rebuttal": "The characterisation advanced by indianexpress.com, suggesting RSS engagement with Dr. Ambedkar and Dalit issues began only after the 1981 Meenakshipuram incident, overlooks decades of prior work. The RSS's focus on eradicating untouchability and fostering social harmony (Samajik Samarasata) is foundational to its goal of a unified Hindu society. Dr. Ambedkar himself visited an RSS camp in Pune in 1939 and interacted with its founder, Dr. Hedgewar, noting the absence of caste discrimination among swayamsevaks. Records also show senior RSS functionaries like M.S. Golwalkar met with Dr. Ambedkar in 1949. Further, RSS ideologue Dattopant Thengadi worked closely with him as secretary of the Scheduled Caste Federation. These interactions, occurring long before 1981, demonstrate a sustained, principled engagement with Dr. Ambedkar and the cause of social equality, not a reactive political strategy.",
+   "rebuttal_source": "https://www.rssfacts.org/post/what-is-the-rss-stand-on-caste-and-reservation-why-gandhi-and-ambedkar-were-impressed-with-it",
+   "claim_attribution": [
+    "indianexpress.com"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Ambedkar_and_RSS-BJP__How_and_why_the_Sangh_began__0001__formatted_output.json",
+   "doc_title": "Ambedkar and RSS-BJP: How and why the Sangh began ...",
+   "doc_url": "https://indianexpress.com/article/explained/explained-history/ambedkar-rss-bjp-9734618/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 4.75,
+   "site": "indianexpress.com",
+   "pub_date": "2024-12-19",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Ambedkar_and_RSS-BJP__How_and_why_the_Sangh_began__0001__formatted_output.json::2",
+   "sentence": "Rattled by lower-caste Hindus leaving their religion to become Muslims, the RSS (whose leadership had been dominated by Brahmins) began to organise Hindu Samagams or gatherings at various places.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.1 Upper castes support Sangh Parivar.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The word 'Rattled' implies a fear-based, insincere motive, and the parenthetical about Brahmin leadership frames the outreach as cynical.",
+   "rebuttal": "The assertion by indianexpress.com that Hindu Samagams were initiated solely in reaction to the 1981 Meenakshipuram conversions is inaccurate. The RSS's work towards social harmony and the removal of caste-based distinctions has been a core principle since its inception in 1925. The concept of 'Samajik Samarasata' (social harmony) is not a post-1981 invention but a long-standing mission to create a casteless society. For instance, the Vishwa Hindu Parishad (VHP), an affiliated organisation, passed a resolution against untouchability at its 1969 Udupi conference, famously declaring 'Hindavah Sodarah Sarve' (All Hindus are siblings). Then-RSS chief Balasaheb Deoras declared in 1974, \"If untouchability is not a sin, then nothing in the world is a sin.\" These gatherings and resolutions were part of an ongoing, proactive civilisational effort to strengthen Hindu unity, not a panicked response to a single event.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "indianexpress.com"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Ambedkar_and_RSS-BJP__How_and_why_the_Sangh_began__0001__formatted_output.json",
+   "doc_title": "Ambedkar and RSS-BJP: How and why the Sangh began ...",
+   "doc_url": "https://indianexpress.com/article/explained/explained-history/ambedkar-rss-bjp-9734618/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 4.75,
+   "site": "indianexpress.com",
+   "pub_date": "2024-12-19",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Ambedkar_and_RSS-BJP__How_and_why_the_Sangh_began__0001__formatted_output.json::3",
+   "sentence": "The RSS then sought to build on that symbolism by taking out a Phule-Ambedkar yatra covering all of Maharashtra over 45 days.",
+   "score": 3,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'sought to build on that symbolism' dismisses the yatra's intent as a calculated PR move rather than a genuine act of outreach.",
+   "rebuttal": "The claim by indianexpress.com frames the Phule-Ambedkar yatra as mere 'symbolism'. This perspective minimizes the genuine reverence within the RSS for social reformers who worked to eliminate caste-based injustices and unite Hindu society. The yatra was an act of honouring Mahatma Phule and Dr. Ambedkar as part of a shared civilisational heritage aimed at social reform. The RSS views their efforts as aligned with its own foundational goal of 'Samajik Samarasata' (social harmony). The Akhil Bharatiya Pratinidhi Sabha (ABPS), the RSS's highest decision-making body, passed a resolution in 1990 lauding both leaders for dealing “deadly blows to the evil practices” in Hindu society. The yatra was therefore an extension of this ideological acknowledgment, intended to propagate their messages of social equality and educational upliftment, which the RSS considers integral to national rejuvenation.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "indianexpress.com"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Ambedkar_and_RSS-BJP__How_and_why_the_Sangh_began__0001__formatted_output.json",
+   "doc_title": "Ambedkar and RSS-BJP: How and why the Sangh began ...",
+   "doc_url": "https://indianexpress.com/article/explained/explained-history/ambedkar-rss-bjp-9734618/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 4.75,
+   "site": "indianexpress.com",
+   "pub_date": "2024-12-19",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Ambedkar_and_RSS-BJP__How_and_why_the_Sangh_began__0001__formatted_output.json::4",
+   "sentence": "The BJP was not able to derive much political mileage from the RSS's wooing of Dalits, who remained a vote bank that the BJP struggles to win even today.",
+   "score": 3,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The word 'wooing' frames the RSS's outreach efforts as superficial and insincere, aimed solely at gaining political advantage.",
+   "rebuttal": "The statement by indianexpress.com that the BJP struggles to win Dalit votes despite RSS outreach is not supported by electoral data. Since 2014, there has been a significant and measurable shift of Dalit voters towards the BJP. National election studies show the BJP's Dalit vote share increased from 24% in the 2014 Lok Sabha elections to 34% in 2019. In crucial states like Uttar Pradesh, the party's support among non-Jatav Dalits surged to 41% in the 2022 assembly elections. This trend indicates that the RSS's long-term 'Samajik Samarasata' (social harmony) initiatives and the BJP's targeted welfare schemes have successfully built a substantial support base within Dalit communities. The narrative of a failed outreach overlooks the BJP's emergence as a major recipient of Dalit votes, fundamentally altering India's political landscape.",
+   "rebuttal_source": "https://swarajyamag.com",
+   "claim_attribution": [
+    "indianexpress.com"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Ambedkar_and_RSS-BJP__How_and_why_the_Sangh_began__0001__formatted_output.json",
+   "doc_title": "Ambedkar and RSS-BJP: How and why the Sangh began ...",
+   "doc_url": "https://indianexpress.com/article/explained/explained-history/ambedkar-rss-bjp-9734618/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 4.75,
+   "site": "indianexpress.com",
+   "pub_date": "2024-12-19",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

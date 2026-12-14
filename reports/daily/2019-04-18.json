@@ -1,0 +1,343 @@
+{
+ "type": "daily",
+ "period": "2019-04-18",
+ "previous_period": "2019-04-17",
+ "range": [
+  "2019-04-18",
+  "2019-04-18"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:39",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 7.0,
+   "max": 8
+  },
+  "severity": {
+   "low": 0,
+   "medium": 0,
+   "high": 2,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Fear-Mongering (\"hindutva\")": 1,
+   "Misrepresentation of RSS": 1,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "gandhi-assassination": 2,
+   "nazi-fascist-comparison": 2,
+   "unclustered": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00034",
+    "name": "Gandhi: RSS communal, totalitarian like Nazis",
+    "n": 2,
+    "avg_score": 7.5
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Gandhi's wariness of RSS' ideology is clear from his ...",
+    "url": "https://indianexpress.com/article/opinion/columns/mahatama-gandhi-rss-manmohan-vaidya-m-s-golwalkar-5681102/",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 8.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 7.0,
+   "prev": 0,
+   "diff": 7.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "gandhi-assassination": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Gandhi_s_wariness_of_RSS__ideology_is_clear_from_his__0001__formatted_output.json::2",
+   "sentence": "Gandhi quipped back, '...but don't forget, so had Hitler's Nazis and the Fascists under Mussolini'.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author presents this quote, framed as an 'authentic' evaluation, to make a direct and simplistic equivalence between the RSS and Nazi/Fascist organizations.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Gandhi_s_wariness_of_RSS__ideology_is_clear_from_his__0001__formatted_output.json",
+   "doc_title": "Gandhi's wariness of RSS' ideology is clear from his ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/mahatama-gandhi-rss-manmohan-vaidya-m-s-golwalkar-5681102/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The writer, formerly with IIT Bombay, is associated with many human rights groups - indianexpress.com"
+   ],
+   "doc_score": 8.5,
+   "site": "",
+   "pub_date": "2019-04-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00034",
+   "cluster_name": "Gandhi: RSS communal, totalitarian like Nazis",
+   "tags": [
+    "gandhi-assassination",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "Gandhi_s_wariness_of_RSS__ideology_is_clear_from_his__0001__formatted_output.json::3",
+   "sentence": "Gandhi characterised RSS as a communal body with a totalitarian outlook.",
+   "score": 7,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "1.8 Gandhi rejected RSS a a communal body with a totalitarian outlook",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The author presents this characterization, framed as an 'authentic' evaluation, using the highly charged and vituperative term 'totalitarian' to demonize the organization.",
+   "rebuttal": "Charges of totalitarianism often conflate cultural integration with coercion. The RSS emphasizes 'national cohesion' and character building through discipline. While critics label this 'indoctrination,' the RSS views it as transmitting tried and true cultural values. Historical records indicate Gandhi visited RSS camps and observed the absence of caste divisiveness, acknowledging the discipline even if political differences existed.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Gandhi_s_wariness_of_RSS__ideology_is_clear_from_his__0001__formatted_output.json",
+   "doc_title": "Gandhi's wariness of RSS' ideology is clear from his ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/mahatama-gandhi-rss-manmohan-vaidya-m-s-golwalkar-5681102/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The writer, formerly with IIT Bombay, is associated with many human rights groups - indianexpress.com"
+   ],
+   "doc_score": 8.5,
+   "site": "",
+   "pub_date": "2019-04-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00034",
+   "cluster_name": "Gandhi: RSS communal, totalitarian like Nazis",
+   "tags": [
+    "gandhi-assassination",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Gandhi_s_wariness_of_RSS__ideology_is_clear_from_his__0001__formatted_output.json::1",
+   "sentence": "Does that mean Godse had nothing to do with the RSS?",
+   "score": 6,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This rhetorical question introduces a section dedicated to re-litigating the Gandhi assassination link to assign perpetual guilt, despite legal exoneration.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Gandhi_s_wariness_of_RSS__ideology_is_clear_from_his__0001__formatted_output.json",
+   "doc_title": "Gandhi's wariness of RSS' ideology is clear from his ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/mahatama-gandhi-rss-manmohan-vaidya-m-s-golwalkar-5681102/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The writer, formerly with IIT Bombay, is associated with many human rights groups - indianexpress.com"
+   ],
+   "doc_score": 8.5,
+   "site": "",
+   "pub_date": "2019-04-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  }
+ ]
+}

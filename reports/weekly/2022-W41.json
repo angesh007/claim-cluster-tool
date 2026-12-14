@@ -1,0 +1,409 @@
+{
+ "type": "weekly",
+ "period": "2022-W41",
+ "previous_period": "2022-W40",
+ "range": [
+  "2022-10-10",
+  "2022-10-16"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:27:42",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 5
+ },
+ "stats": {
+  "counts": {
+   "claims": 5,
+   "documents": 2,
+   "clusters": 0,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.8,
+   "max": 8
+  },
+  "severity": {
+   "low": 1,
+   "medium": 1,
+   "high": 2,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 5
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "B13 Misleading Use of Decontextualized Data",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 3,
+   "Negative Stereotyping of RSS": 2,
+   "Blaming RSS for Societal Problems": 1,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 5
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Why RSS chief Mohan Bhagwat raised alarm over varna ...",
+    "url": "https://indianexpress.com/article/cities/mumbai/why-rss-chief-mohan-bhagwat-raised-alarm-over-varna-and-jati-8200461/",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 8.75
+   },
+   {
+    "title": "RSS flagging Modi government's failures reveals anxiety ...",
+    "url": "https://indianexpress.com/article/opinion/columns/rss-flagging-modi-governments-failures-reveals-anxiety-and-discontent-within-sangh-parivar-8207343/",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 6.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 5,
+    "prev": 4,
+    "diff": 1,
+    "pct": 25.0
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.8,
+   "prev": 5.0,
+   "diff": 0.8,
+   "pct": 16.0
+  },
+  "severity": {
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 4,
+    "diff": -3,
+    "pct": -75.0
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 5,
+    "prev": 4,
+    "diff": 1,
+    "pct": 25.0
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 4,
+    "diff": -1,
+    "pct": -25.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "freedom-struggle-british": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "golwalkar-savarkar": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "Why_RSS_chief_Mohan_Bhagwat_raised_alarm_over_varna__0001__formatted_output.json::1",
+   "sentence": "Their model is based on Hitler's racism and dictatorship.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This is a direct and unqualified comparison of the RSS model to Hitler's racism and dictatorship, a primary example of a simplistic and ahistorical equivalency.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_chief_Mohan_Bhagwat_raised_alarm_over_varna__0001__formatted_output.json",
+   "doc_title": "Why RSS chief Mohan Bhagwat raised alarm over varna ...",
+   "doc_url": "https://indianexpress.com/article/cities/mumbai/why-rss-chief-mohan-bhagwat-raised-alarm-over-varna-and-jati-8200461/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2022-10-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "RSS_flagging_Modi_government_s_failures_reveals_anxiety__0001__formatted_output.json::1",
+   "sentence": "He relentlessly pursues the Sangh Parivar's majoritarian beliefs, and maintains a stony silence on calls for genocide, lynchings and other divisive acts.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Links the Sangh Parivar's 'majoritarian beliefs' to complicity in 'genocide' and 'lynchings' through alleged silence, an unsubstantiated accusation of malice.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_flagging_Modi_government_s_failures_reveals_anxiety__0001__formatted_output.json",
+   "doc_title": "RSS flagging Modi government's failures reveals anxiety ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-flagging-modi-governments-failures-reveals-anxiety-and-discontent-within-sangh-parivar-8207343/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Amit Mitra - indianexpress.com"
+   ],
+   "doc_score": 6.0,
+   "site": "",
+   "pub_date": "2022-10-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Why_RSS_chief_Mohan_Bhagwat_raised_alarm_over_varna__0001__formatted_output.json::2",
+   "sentence": "Within a short span of 2014 to 2022, the number of people who gave up Indian citizenship is maximum up to five lakhs. Amongst them, the majority are Hindu OBCs. It has happened during the BJP regime in Delhi . And the RSS is its ideological mentor.",
+   "score": 6,
+   "method": "B13 Misleading Use of Decontextualized Data",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement uses decontextualized data on citizenship renunciation to insinuate that the RSS's ideology is causing a mass exodus of Hindu OBCs, a form of conspiracy-mongering.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_chief_Mohan_Bhagwat_raised_alarm_over_varna__0001__formatted_output.json",
+   "doc_title": "Why RSS chief Mohan Bhagwat raised alarm over varna ...",
+   "doc_url": "https://indianexpress.com/article/cities/mumbai/why-rss-chief-mohan-bhagwat-raised-alarm-over-varna-and-jati-8200461/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2022-10-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Why_RSS_chief_Mohan_Bhagwat_raised_alarm_over_varna__0001__formatted_output.json::3",
+   "sentence": "When Dalits are tortured to death why are they silent? Why don't they protest publicly?",
+   "score": 5,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This rhetorical question accuses the RSS of being completely silent on Dalit atrocities, selectively framing them as indifferent to imply complicity.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_chief_Mohan_Bhagwat_raised_alarm_over_varna__0001__formatted_output.json",
+   "doc_title": "Why RSS chief Mohan Bhagwat raised alarm over varna ...",
+   "doc_url": "https://indianexpress.com/article/cities/mumbai/why-rss-chief-mohan-bhagwat-raised-alarm-over-varna-and-jati-8200461/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2022-10-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_RSS_chief_Mohan_Bhagwat_raised_alarm_over_varna__0001__formatted_output.json::4",
+   "sentence": "The political analysis points to a lurking fear and suspicion that the RSS and BJP are out to change the Indian Constitution.",
+   "score": 4,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement presents the unsubstantiated claim that the RSS intends to change the Constitution as a valid point of 'political analysis,' thereby promoting a conspiracy theory.",
+   "rebuttal": "The critique of the Constitution during its inception was not a rejection of law or justice, but a debate regarding its reliance on Western political frameworks over indigenous Dharmic principles. However, the RSS accepts the Constitution and views its core values through the lens of Indian civilization. The objection to 'secularism' is specifically against the Western model that enforces a separation of church and state alien to India, whereas the RSS advocates for the Indic concept of 'Sarva Dharma Sambhava' (equal respect for all paths), which ensures genuine pluralism without erasing cultural identity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_chief_Mohan_Bhagwat_raised_alarm_over_varna__0001__formatted_output.json",
+   "doc_title": "Why RSS chief Mohan Bhagwat raised alarm over varna ...",
+   "doc_url": "https://indianexpress.com/article/cities/mumbai/why-rss-chief-mohan-bhagwat-raised-alarm-over-varna-and-jati-8200461/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2022-10-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

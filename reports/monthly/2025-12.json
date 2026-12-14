@@ -3,10 +3,11 @@
  "period": "2025-12",
  "previous_period": "2025-11",
  "date_basis": "publication date",
- "generated_at": "2026-12-15T00:05:05",
+ "generated_at": "2026-12-15T00:25:21",
  "coverage": {
   "claims_total": 3707,
   "claims_with_month": 2310,
+  "claims_day_precise": 1992,
   "claims_year_only": 504,
   "claims_undated": 893,
   "documents_total": 1155,
@@ -539,6 +540,7 @@
  ],
  "narrative": {
   "model": "gemini-2.5-pro",
+  "stale": true,
   "usage": {
    "calls": 1,
    "output_tokens": 812,
@@ -573,7 +575,6 @@
     "detail": "New themes accusing the RSS of being \"anti-muslim-minorities\" (8 claims) and targeting mosques (6 claims) became prominent, framing the organization as a direct threat."
    }
   ],
-  "rhetorical_patterns": "The month's rhetoric was defined by analogical framing, primarily using \"Simplistic and Ahistorical Equivalencies\" (23 instances) to equate the RSS with Nazi Germany and Italian Fascism. This was evident in claims from Tusha Mittal and James M. Dorsey describing the \"Nazification of India.\" Labeling strategies employed terms like \"Hindu supremacists\" and \"extremist paramilitary organisation\" to frame the group's identity negatively. Escalation occurred by linking these ideological labels to accusations of extreme harm, such as \"genocide and hate speech against Muslims\" and calls for \"ethnic cleansing.\" This pattern amplifies fear by presenting RSS ideology as an immediate precursor to atrocities. The construction relies on rejecting any possibility of good intent (5 instances) and catastrophizing outcomes (4 instances), creating an alarmist tone that portrays the organization as an existential threat whose actions are part of a systematic, malicious plan.",
-  "stale": true
+  "rhetorical_patterns": "The month's rhetoric was defined by analogical framing, primarily using \"Simplistic and Ahistorical Equivalencies\" (23 instances) to equate the RSS with Nazi Germany and Italian Fascism. This was evident in claims from Tusha Mittal and James M. Dorsey describing the \"Nazification of India.\" Labeling strategies employed terms like \"Hindu supremacists\" and \"extremist paramilitary organisation\" to frame the group's identity negatively. Escalation occurred by linking these ideological labels to accusations of extreme harm, such as \"genocide and hate speech against Muslims\" and calls for \"ethnic cleansing.\" This pattern amplifies fear by presenting RSS ideology as an immediate precursor to atrocities. The construction relies on rejecting any possibility of good intent (5 instances) and catastrophizing outcomes (4 instances), creating an alarmist tone that portrays the organization as an existential threat whose actions are part of a systematic, malicious plan."
  }
 }

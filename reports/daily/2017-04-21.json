@@ -1,0 +1,413 @@
+{
+ "type": "daily",
+ "period": "2017-04-21",
+ "previous_period": "2017-04-20",
+ "range": [
+  "2017-04-21",
+  "2017-04-21"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:54",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 4
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 2,
+   "clusters": 2,
+   "unclustered_claims": 1,
+   "red_flags": 1,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 6
+  },
+  "severity": {
+   "low": 2,
+   "medium": 0,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3,
+   "Academia": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Dehumanization or Hate Speech": 2,
+   "Fear-Mongering (\"hindutva\")": 2
+  },
+  "themes": {
+   "gujarat-2002": 2,
+   "modi": 2,
+   "gandhi-assassination": 1,
+   "unclustered": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00031",
+    "name": "US visa ban on Modi over 2002",
+    "n": 2,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00001",
+    "name": "Godse was an RSS member",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "From Holy Sites to Web Sites- Hindu Nationalism, from Sacred Territory to Diasporic Ethnicity",
+    "url": "",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   },
+   {
+    "title": "From Holy Sites to Web Sites- Hindu Nationalism, from Sacred Territory to Diasporic Ethnicity ",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 1,
+    "doc_score": 6.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Academia": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "gujarat-2002": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "modi": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "modi",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "gujarat-2002",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "From Holy Sites to Web Sites- Hindu Nationalism, from Sacred Territory to Diasporic Ethnicity .json::1",
+   "sentence": "After the 2002 Gujarat anti-Muslim pogrom, Narendra Modi was refused his visa by the US administration, which considered that, as Chief Minister of the state, he was at least partly responsible for this tragedy.",
+   "score": 6,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The author uses the term 'pogrom,' which is listed as a slur, to describe the 2002 Gujarat riots, presenting a highly contested and criminalizing label as an established fact.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "From Holy Sites to Web Sites- Hindu Nationalism, from Sacred Territory to Diasporic Ethnicity .json",
+   "doc_title": "From Holy Sites to Web Sites- Hindu Nationalism, from Sacred Territory to Diasporic Ethnicity ",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 6.0,
+   "site": "",
+   "pub_date": "2017-04-21",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00031",
+   "cluster_name": "US visa ban on Modi over 2002",
+   "tags": [
+    "gujarat-2002",
+    "modi"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "From_Holy_Sites_to_Web_Sites-_Hindu_Nationalism__from_Sacred_Territory_to_Diaspo__0001__formatted_output.json::3",
+   "sentence": "After the 2002 Gujarat anti-Muslim pogrom, Narendra Modi was refused his visa by the US administration, which considered that, as Chief Minister of the state, he was at least partly responsible for this tragedy.",
+   "score": 6,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The sentence uses the politically charged and contested term 'pogrom' to describe the 2002 Gujarat riots, which is listed as a slur.",
+   "rebuttal": "This claim omits the most crucial outcome of the post-2002 Gujarat riots investigation. While the U.S. administration did deny Narendra Modi a visa—a political decision—the Indian judicial system, after a thorough investigation, came to a different conclusion. The Supreme Court of India appointed a Special Investigation Team (SIT) to probe the allegations of complicity against then-Chief Minister Modi. On February 8, 2012, the SIT filed a closure report stating there was \"no prosecutable evidence\" against him and 63 others. This report was challenged, but in June 2022, the Supreme Court dismissed the plea filed by Zakia Jafri, upholding the SIT's clean chit. The apex court's bench found the appeal to be \"devoid of merit.\" Thus, the highest court in India, after a decade-long legal process, exonerated him of the very charges that were the basis for the U.S. visa denial.",
+   "rebuttal_source": "https://swarajyamag.com/insta/explained-what-the-sc-verdict-upholding-sit-clean-chit-to-narendra-modi-in-2002-riots-case-means",
+   "claim_attribution": [
+    "Christophe Jaffrelot",
+    "Palgrave Macmillan"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "From_Holy_Sites_to_Web_Sites-_Hindu_Nationalism__from_Sacred_Territory_to_Diaspo__0001__formatted_output.json",
+   "doc_title": "From Holy Sites to Web Sites- Hindu Nationalism, from Sacred Territory to Diasporic Ethnicity",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Christophe Jaffrelot",
+    "Palgrave Macmillan"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2017-04-21",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00031",
+   "cluster_name": "US visa ban on Modi over 2002",
+   "tags": [
+    "gujarat-2002",
+    "modi"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "From_Holy_Sites_to_Web_Sites-_Hindu_Nationalism__from_Sacred_Territory_to_Diaspo__0001__formatted_output.json::1",
+   "sentence": "In January 1948, Mahatma Gandhi was killed by a former swayamsevak, Nathuram Godse, and Prime Minister Jawaharlal Nehru immediately banned the organization, the leaders of which then realized that they could expect no help from any political party.",
+   "score": 4,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The sentence links Gandhi's assassin to the RSS by identifying him as a 'former swayamsevak' and immediately notes the organization was banned, implying guilt without mentioning its legal exoneration.",
+   "rebuttal": "The characterisation advanced by Christophe Jaffrelot omits critical legal and historical context. Nathuram Godse acted independently and not under the authority of the Rashtriya Swayamsevak Sangh. This conclusion is not an RSS assertion but the finding of India's judiciary. Following a comprehensive investigation after the assassination, the Government of India's own inquiry found no evidence of the RSS's complicity. Furthermore, the Justice Kapur Commission, established in 1966, undertook an exhaustive probe and concluded, \"There is no evidence that the RSS as an organization was involved in the conspiracy to assassinate Gandhi.\" The narrative that holds the RSS responsible is a politically motivated claim that has been legally and factually disproven. The ban imposed by the Nehru government was a political action taken under pressure, which was subsequently revoked when no evidence of the organisation's involvement was found.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Christophe Jaffrelot",
+    "Palgrave Macmillan"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "From_Holy_Sites_to_Web_Sites-_Hindu_Nationalism__from_Sacred_Territory_to_Diaspo__0001__formatted_output.json",
+   "doc_title": "From Holy Sites to Web Sites- Hindu Nationalism, from Sacred Territory to Diasporic Ethnicity",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Christophe Jaffrelot",
+    "Palgrave Macmillan"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2017-04-21",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00001",
+   "cluster_name": "Godse was an RSS member",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "From_Holy_Sites_to_Web_Sites-_Hindu_Nationalism__from_Sacred_Territory_to_Diaspo__0001__formatted_output.json::2",
+   "sentence": "This objective acquired a deeply emotional quality, with India described as a mother goddess (Bharat Mata) and Partition as \"the cursed vivisection of India\" (Godse 1989, 58), a phrase used during his trial by Nathuram Godse, an RSS fellow traveler and a Savarkarite who assassinated Gandhi in 1948 in reaction to this devastating catastrophe that the Mahatma had allegedly provoked.",
+   "score": 4,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The sentence reinforces guilt by association by describing Gandhi's assassin as an 'RSS fellow traveler' while recounting the assassination, without mentioning the organization's legal exoneration.",
+   "rebuttal": "The assertion by Christophe Jaffrelot, which links Nathuram Godse's personal motive to the RSS by labelling him a \"fellow traveler,\" conflates an individual's criminal act with an organisation's ideology. While the RSS, along with a vast number of Indians, opposed the partition of India, it never sanctioned or endorsed violence as a response. As the internal knowledge base clarifies, Godse acted on his personal political convictions, not on behalf of any organisation. The Justice Kapur Commission's report definitively found no evidence of RSS involvement in the conspiracy. To blame the RSS for the actions of a former member, who acted independently with a small group of co-conspirators, is a misrepresentation. It weaponizes the heinous act of an individual to delegitimise a broader cultural and nationalist movement that did not authorise his crime.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Christophe Jaffrelot",
+    "Palgrave Macmillan"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "From_Holy_Sites_to_Web_Sites-_Hindu_Nationalism__from_Sacred_Territory_to_Diaspo__0001__formatted_output.json",
+   "doc_title": "From Holy Sites to Web Sites- Hindu Nationalism, from Sacred Territory to Diasporic Ethnicity",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Christophe Jaffrelot",
+    "Palgrave Macmillan"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2017-04-21",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

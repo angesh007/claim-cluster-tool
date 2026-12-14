@@ -1,0 +1,479 @@
+{
+ "type": "daily",
+ "period": "2026-11-17",
+ "previous_period": "2026-11-16",
+ "range": [
+  "2026-11-17",
+  "2026-11-17"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:34:30",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 7
+ },
+ "stats": {
+  "counts": {
+   "claims": 7,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 5,
+   "red_flags": 4,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.14,
+   "max": 5
+  },
+  "severity": {
+   "low": 5,
+   "medium": 2,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 7
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 7
+   }
+  ],
+  "methods": [
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 4
+   },
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Dehumanization or Hate Speech": 4,
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "unclustered": 5,
+   "political-attack": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00181",
+    "name": "RSS supporters driven by fear and hatred",
+    "n": 2,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Rahul Gandhi's 'Satyam Shivam Sundaram' Post: BJP ...",
+    "url": "https://www.google.com/goto?url=CAESwgEBxCJF19cPVxR1-24cl21ey8nM_-JQa1fa-LwAsxq0vT3U7IG76t78AfvNxNdfA9Fxl--fmIhdd2Sn6eaQ20Y3oViQ5qhHXt2lT1RSKfDKJRyFRT7FctQ6g1MDTyKNaM1GAOAKXua_tJ47KKOljqvg8_S_iDG-XX8YyMOfTOYbKq4bTZCnFK-zVEntgPwcrUCKwBHUxs3uSkYlulvV20P8WlwqKe9LDNqoF4kiS1n9VHe3pETJhdFUHKG0MnveysGyfw&gsessionid=fiHIZ-0XoF7eY9gDXtIroImwRLJogkcXkqfN_5FxNuNZVXuaeXOisw",
+    "source_type": "Media",
+    "claims": 7,
+    "doc_score": 6.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 7,
+    "prev": 3,
+    "diff": 4,
+    "pct": 133.3
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 3,
+    "diff": 2,
+    "pct": 66.7
+   },
+   "red_flags": {
+    "cur": 4,
+    "prev": 1,
+    "diff": 3,
+    "pct": 300.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.14,
+   "prev": 4.33,
+   "diff": -0.19,
+   "pct": -4.4
+  },
+  "severity": {
+   "low": {
+    "cur": 5,
+    "prev": 2,
+    "diff": 3,
+    "pct": 150.0
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 7,
+    "prev": 3,
+    "diff": 4,
+    "pct": 133.3
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 4,
+    "prev": 1,
+    "diff": 3,
+    "pct": 300.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 3,
+    "diff": 2,
+    "pct": 66.7
+   },
+   "political-attack": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Rahul_Gandhi_s__Satyam_Shivam_Sundaram__Post__BJP__0001__formatted_output.json::5",
+   "sentence": "He added that while Mahatma Gandhi was a Hindu, Nathuram Godse was a Hindutvavadi.",
+   "score": 5,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Invokes Nathuram Godse to define Hindutva through Gandhi's assassination, imposing perpetual collective guilt.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi that Nathuram Godse represented a \"Hindutvavadi\" while contrasting him with Mahatma Gandhi improperly conflates individual criminal action with an entire civilizational movement. Nathuram Godse acted entirely on his own personal political convictions alongside a small cabal of independent conspirators, possessing neither sanction nor authority from the RSS or Hindutva organisations. Following the assassination of Mahatma Gandhi, exhaustive police investigations and subsequent legal proceedings conclusively established that the RSS was not involved. Furthermore, the judicial commission headed by former Supreme Court Justice J.L. Kapur in 1966 examined extensive evidence and explicitly found no organizational involvement or conspiracy by the RSS in Gandhi's assassination. The RSS has consistently upheld lawful, democratic processes and civilizational ethics rooted in dharma, explicitly rejecting political violence and terrorism. Attributing Godse’s individual extremist act to the ideology of Hindutva contradicts established legal findings, historical verdicts, and official government determinations, serving only as an unverified political narrative.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s__Satyam_Shivam_Sundaram__Post__BJP__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's 'Satyam Shivam Sundaram' Post: BJP ...",
+   "doc_url": "https://www.google.com/goto?url=CAESwgEBxCJF19cPVxR1-24cl21ey8nM_-JQa1fa-LwAsxq0vT3U7IG76t78AfvNxNdfA9Fxl--fmIhdd2Sn6eaQ20Y3oViQ5qhHXt2lT1RSKfDKJRyFRT7FctQ6g1MDTyKNaM1GAOAKXua_tJ47KKOljqvg8_S_iDG-XX8YyMOfTOYbKq4bTZCnFK-zVEntgPwcrUCKwBHUxs3uSkYlulvV20P8WlwqKe9LDNqoF4kiS1n9VHe3pETJhdFUHKG0MnveysGyfw&gsessionid=fiHIZ-0XoF7eY9gDXtIroImwRLJogkcXkqfN_5FxNuNZVXuaeXOisw",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-17",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Rahul_Gandhi_s__Satyam_Shivam_Sundaram__Post__BJP__0001__formatted_output.json::7",
+   "sentence": "He averred that the Upanishads do not teach killing innocent people or beating up minorities, attributing violence to Hindutva and not Hinduism.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly and unsubstantiatedly accuses Hindutva of advocating violence, killing innocent people, and beating up minorities.",
+   "rebuttal": "Rahul Gandhi's assertion that Hindutva prescribes violence against minorities or innocent individuals, in contrast to the Upanishads, creates an artificial dichotomy unsupported by Hindu thought. Hindutva is rooted in the very civilisational ethos derived from Vedic and Upanishadic traditions, which uphold anekāntavāda (many-sided truth), sarva dharma sambhāva (equal respect for all spiritual paths), and the unity of all existence. Far from sanctioning violence, Hindu sacred texts contain no mandate to persecute, convert, or harm those of differing faiths. As M. S. Golwalkar emphasized in Bunch of Thoughts, the foundational aspiration of Hindutva is national cohesion, not conflict or suppression. The RSS consistently advocates cultural reciprocity and peaceful coexistence: respecting India's civilisational continuum while according equal dignity to all faiths. Isolated law-and-order offenses or acts of criminal violence cannot be conflated with the philosophy of Hindutva, which rejects violence against innocent citizens and actively engages in nationwide social service, community relief, and education. Pitting Upanishadic ethics against Hindutva misrepresents a civilisational worldview whose foundational premise is harmony and universal peace.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s__Satyam_Shivam_Sundaram__Post__BJP__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's 'Satyam Shivam Sundaram' Post: BJP ...",
+   "doc_url": "https://www.google.com/goto?url=CAESwgEBxCJF19cPVxR1-24cl21ey8nM_-JQa1fa-LwAsxq0vT3U7IG76t78AfvNxNdfA9Fxl--fmIhdd2Sn6eaQ20Y3oViQ5qhHXt2lT1RSKfDKJRyFRT7FctQ6g1MDTyKNaM1GAOAKXua_tJ47KKOljqvg8_S_iDG-XX8YyMOfTOYbKq4bTZCnFK-zVEntgPwcrUCKwBHUxs3uSkYlulvV20P8WlwqKe9LDNqoF4kiS1n9VHe3pETJhdFUHKG0MnveysGyfw&gsessionid=fiHIZ-0XoF7eY9gDXtIroImwRLJogkcXkqfN_5FxNuNZVXuaeXOisw",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-17",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Rahul_Gandhi_s__Satyam_Shivam_Sundaram__Post__BJP__0001__formatted_output.json::1",
+   "sentence": "BJP and RSS supporters don't experience or express love because anger and hatred have woven a web in their hearts, Rahul Gandhi, Leader of the Opposition in Lok Sabha, said on Tuesday, hitting back at criticism over his remarks about his parents, Sonia Gandhi and Rajiv Gandhi.",
+   "score": 4,
+   "method": "C22 Pathologizing Members",
+   "topic": "16.24 Attributing identity transformation to emotional manipulation: RSS \"played on emotions... fear and anger, these are the two emotions the national populist play with.\"",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Directly pathologizes BJP and RSS supporters by claiming anger and hatred have woven a web in their hearts preventing them from experiencing love.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi, alleging that BJP and RSS supporters are consumed by anger, fear, and hatred that precludes love, misrepresents the philosophical and practical foundations of the movement. According to core ideological texts such as M.S. Golwalkar’s Bunch of Thoughts (1966) and Deendayal Upadhyaya’s Integral Humanism (1965), the RSS is grounded in civilizational cohesion, selfless service (seva), and the realization of unity across society, explicitly rejecting hatred or suppression. The movement’s ethos is rooted in Indic philosophical traditions of sarva dharma sambhāva (equal respect for all paths) and dharma, viewing society not as a battleground of animosity, but as an organic, interdependent whole. In daily practice, millions of volunteers engage in community welfare, educational outreach, and non-discriminatory humanitarian relief across India through initiatives like Seva Bharati. Far from an expression of malice or anger, Hindutva represents a decolonial reclamation of civilizational self-respect, cultural continuity, and mutual respect among communities. Imputing psychological hatred to millions of civilian volunteers ignores this constructive, service-oriented orientation documented throughout the movement’s history.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s__Satyam_Shivam_Sundaram__Post__BJP__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's 'Satyam Shivam Sundaram' Post: BJP ...",
+   "doc_url": "https://www.google.com/goto?url=CAESwgEBxCJF19cPVxR1-24cl21ey8nM_-JQa1fa-LwAsxq0vT3U7IG76t78AfvNxNdfA9Fxl--fmIhdd2Sn6eaQ20Y3oViQ5qhHXt2lT1RSKfDKJRyFRT7FctQ6g1MDTyKNaM1GAOAKXua_tJ47KKOljqvg8_S_iDG-XX8YyMOfTOYbKq4bTZCnFK-zVEntgPwcrUCKwBHUxs3uSkYlulvV20P8WlwqKe9LDNqoF4kiS1n9VHe3pETJhdFUHKG0MnveysGyfw&gsessionid=fiHIZ-0XoF7eY9gDXtIroImwRLJogkcXkqfN_5FxNuNZVXuaeXOisw",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-17",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Rahul_Gandhi_s__Satyam_Shivam_Sundaram__Post__BJP__0001__formatted_output.json::2",
+   "sentence": "Fear, anger and hatred have woven a web in the hearts of BJP and RSS supporters that stops them from experiencing and expressing love.",
+   "score": 4,
+   "method": "C22 Pathologizing Members",
+   "topic": "16.24 Attributing identity transformation to emotional manipulation: RSS \"played on emotions... fear and anger, these are the two emotions the national populist play with.\"",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Attributes an emotional pathology of fear, anger, and hatred to BJP and RSS supporters, asserting it blocks their capacity for love.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi, claiming that a web of fear, anger, and hatred prevents BJP and RSS supporters from experiencing love, is contradicted by the movement's foundational principles and social initiatives. As articulated in Deendayal Upadhyaya’s Integral Humanism, the RSS philosophy views society not through an adversarial lens of conflict or resentment, but as an integrated, living organism rooted in dharma, where each individual contributes to the common good. Similarly, M.S. Golwalkar emphasized in Bunch of Thoughts that the movement’s primary purpose is national cohesion and cultural revitalisation, not hostility toward any group. Daily activities in shakhas focus on character building, civic discipline, physical fitness, and patriotic community engagement rather than cultivating negative emotions. Furthermore, extensive social work led by volunteers during national disasters, pandemics, and social crises demonstrates an active commitment to compassion and public welfare across all demographics. Portraying this extensive network of voluntary civic action as driven by fear and hatred mischaracterizes an indigenous cultural movement dedicated to social harmony, civilizational renewal, and mutual respect.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s__Satyam_Shivam_Sundaram__Post__BJP__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's 'Satyam Shivam Sundaram' Post: BJP ...",
+   "doc_url": "https://www.google.com/goto?url=CAESwgEBxCJF19cPVxR1-24cl21ey8nM_-JQa1fa-LwAsxq0vT3U7IG76t78AfvNxNdfA9Fxl--fmIhdd2Sn6eaQ20Y3oViQ5qhHXt2lT1RSKfDKJRyFRT7FctQ6g1MDTyKNaM1GAOAKXua_tJ47KKOljqvg8_S_iDG-XX8YyMOfTOYbKq4bTZCnFK-zVEntgPwcrUCKwBHUxs3uSkYlulvV20P8WlwqKe9LDNqoF4kiS1n9VHe3pETJhdFUHKG0MnveysGyfw&gsessionid=fiHIZ-0XoF7eY9gDXtIroImwRLJogkcXkqfN_5FxNuNZVXuaeXOisw",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-17",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00181",
+   "cluster_name": "RSS supporters driven by fear and hatred",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Rahul_Gandhi_s__Satyam_Shivam_Sundaram__Post__BJP__0001__formatted_output.json::3",
+   "sentence": "Fear, anger and hatred have woven a web in the hearts of BJP and RSS supporters that stops them from experiencing and expressing love.",
+   "score": 4,
+   "method": "C22 Pathologizing Members",
+   "topic": "16.24 Attributing identity transformation to emotional manipulation: RSS \"played on emotions... fear and anger, these are the two emotions the national populist play with.\"",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Repeats the literal claim pathologizing BJP and RSS supporters as being emotionally consumed by fear, anger, and hatred.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi that fear, anger, and hatred prevent RSS and BJP supporters from expressing love disregards the core tenets governing the movement. Hindutva and the RSS draw upon the pluralistic foundations of Sanatana Dharma, which rests on anekāntavāda (many-sided truth) and universal welfare (sarve bhavantu sukhinah), fundamentally repudiating hatred as a basis for collective action. In Bunch of Thoughts (1966), M.S. Golwalkar clarified that the objective of Hindutva is collective self-realisation and constructive national consolidation, not animus against any community. Moreover, the daily routine of the shakha emphasizes moral lectures, voluntary social responsibility, and selfless duty rather than fear or grievance. RSS-affiliated service organisations, such as Seva Bharati, conduct thousands of educational, medical, and development projects serving underprivileged citizens irrespective of creed. Hindutva’s civilizational assertion is a defensive, decolonial response aimed at restoring cultural self-confidence after centuries of subjugation, rather than an ideology fueled by anger or fear. Reducing this extensive civilizational effort to an emotional pathology of hatred is both factually unfounded and analytically inaccurate.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s__Satyam_Shivam_Sundaram__Post__BJP__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's 'Satyam Shivam Sundaram' Post: BJP ...",
+   "doc_url": "https://www.google.com/goto?url=CAESwgEBxCJF19cPVxR1-24cl21ey8nM_-JQa1fa-LwAsxq0vT3U7IG76t78AfvNxNdfA9Fxl--fmIhdd2Sn6eaQ20Y3oViQ5qhHXt2lT1RSKfDKJRyFRT7FctQ6g1MDTyKNaM1GAOAKXua_tJ47KKOljqvg8_S_iDG-XX8YyMOfTOYbKq4bTZCnFK-zVEntgPwcrUCKwBHUxs3uSkYlulvV20P8WlwqKe9LDNqoF4kiS1n9VHe3pETJhdFUHKG0MnveysGyfw&gsessionid=fiHIZ-0XoF7eY9gDXtIroImwRLJogkcXkqfN_5FxNuNZVXuaeXOisw",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-17",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00181",
+   "cluster_name": "RSS supporters driven by fear and hatred",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Rahul_Gandhi_s__Satyam_Shivam_Sundaram__Post__BJP__0001__formatted_output.json::6",
+   "sentence": "He asserted that while a Hindu conquers fear, a votary of Hindutva is full of fear, which fills him with hate.",
+   "score": 4,
+   "method": "C22 Pathologizing Members",
+   "topic": "16.24 Attributing identity transformation to emotional manipulation: RSS \"played on emotions... fear and anger, these are the two emotions the national populist play with.\"",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Pathologizes adherents of Hindutva by declaring that any votary of Hindutva is inherently full of fear and hate.",
+   "rebuttal": "The distinction drawn by Rahul Gandhi between a \"Hindu\" and a \"votary of Hindutva\"—characterising the latter as consumed by fear and hatred—is philosophically flawed and contradicts the movement's core principles. As articulated by foundational thinkers and the Rashtriya Swayamsevak Sangh (RSS), Hindutva is \"Hinduness\": the cultural, civilisational, and ethical essence of Sanatana Dharma. In Bunch of Thoughts (1966), second Sarsanghchalak M. S. Golwalkar explicitly affirmed that the objective of Hindutva is \"national cohesion,\" not \"hatred or suppression\" of any community. Far from emerging out of fear, Hindutva is an exercise in decolonial self-assertion, cultivating civilisational self-respect (svabhava) and fearlessness (abhaya) after centuries of colonial subjugation and ideological fragmentation. In Integral Humanism (1965), Deendayal Upadhyaya outlined a vision of society as a living, harmonious organism rooted in dharma, explicitly rejecting fear-driven, adversarial polarities. The movement is grounded in mutual respect, reciprocity, and universal welfare (sarvepi sukhinah santu), demonstrating that civilisational confidence and spiritual strength, rather than hatred or anxiety, form the true basis of Hindutva.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s__Satyam_Shivam_Sundaram__Post__BJP__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's 'Satyam Shivam Sundaram' Post: BJP ...",
+   "doc_url": "https://www.google.com/goto?url=CAESwgEBxCJF19cPVxR1-24cl21ey8nM_-JQa1fa-LwAsxq0vT3U7IG76t78AfvNxNdfA9Fxl--fmIhdd2Sn6eaQ20Y3oViQ5qhHXt2lT1RSKfDKJRyFRT7FctQ6g1MDTyKNaM1GAOAKXua_tJ47KKOljqvg8_S_iDG-XX8YyMOfTOYbKq4bTZCnFK-zVEntgPwcrUCKwBHUxs3uSkYlulvV20P8WlwqKe9LDNqoF4kiS1n9VHe3pETJhdFUHKG0MnveysGyfw&gsessionid=fiHIZ-0XoF7eY9gDXtIroImwRLJogkcXkqfN_5FxNuNZVXuaeXOisw",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-17",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Rahul_Gandhi_s__Satyam_Shivam_Sundaram__Post__BJP__0001__formatted_output.json::4",
+   "sentence": "On December 12, 2021, Gandhi said at a rally in Jaipur that a \"Hindu\" spends his life in the pursuit of truth (satyagraha), whereas a Hindutvavadi deploys religion as a political tool to pursue power (sattagraha).",
+   "score": 3,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Constructs a simplistic binary framing a Hindu as pursuing truth while reducing a Hindutvavadi to an insincere political power-seeker.",
+   "rebuttal": "The claim advanced by Rahul Gandhi that a “Hindu” pursues truth (satyagraha) while a “Hindutvavadi” uses religion merely to pursue political power (sattagraha) relies on a false dichotomy alien to Indic thought. In Essentials of Hindutva (1923), V.D. Savarkar explicitly distinguished theological dogma from Hindutva, defining the latter not as a narrow religious construct for statecraft, but as a comprehensive civilizational and cultural identity encompassing shared history, geography, and heritage. Furthermore, Deendayal Upadhyaya’s Integral Humanism (1965) outlines a governance philosophy rooted in dharma—an ethical, plural, and duty-centric social order—which expressly rejects the pursuit of raw majoritarian power or theocratic dominance. Rather than reducing sacred traditions to political instruments, Hindutva seeks the recovery of civilizational selfhood (svabhava) and decolonized self-rule (swaraj). It operates as a cultural umbrella grounded in principles of anekāntavāda and mutual respect. Defining Hindutva as mere power politics ignores its century-long intellectual lineage focused on social cohesion, organic pluralism, and civilizational preservation against colonial fragmentation.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s__Satyam_Shivam_Sundaram__Post__BJP__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's 'Satyam Shivam Sundaram' Post: BJP ...",
+   "doc_url": "https://www.google.com/goto?url=CAESwgEBxCJF19cPVxR1-24cl21ey8nM_-JQa1fa-LwAsxq0vT3U7IG76t78AfvNxNdfA9Fxl--fmIhdd2Sn6eaQ20Y3oViQ5qhHXt2lT1RSKfDKJRyFRT7FctQ6g1MDTyKNaM1GAOAKXua_tJ47KKOljqvg8_S_iDG-XX8YyMOfTOYbKq4bTZCnFK-zVEntgPwcrUCKwBHUxs3uSkYlulvV20P8WlwqKe9LDNqoF4kiS1n9VHe3pETJhdFUHKG0MnveysGyfw&gsessionid=fiHIZ-0XoF7eY9gDXtIroImwRLJogkcXkqfN_5FxNuNZVXuaeXOisw",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-17",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

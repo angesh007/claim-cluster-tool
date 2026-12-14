@@ -1,0 +1,820 @@
+{
+ "type": "weekly",
+ "period": "2023-W07",
+ "previous_period": "2023-W06",
+ "range": [
+  "2023-02-13",
+  "2023-02-19"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:02",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 16
+ },
+ "stats": {
+  "counts": {
+   "claims": 16,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 15,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 7
+  },
+  "severity": {
+   "low": 6,
+   "medium": 4,
+   "high": 6,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 16
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 4
+   },
+   {
+    "method": "C24 Denial of Agency and Self-Interpretation",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "D26 Moving the Goalposts",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "A7 Appeal to Inappropriate Authority or Consensus",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 6,
+   "Misrepresentation of RSS": 5,
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Dehumanization or Hate Speech": 2,
+   "Contextual Tone": 2,
+   "Blaming RSS for Societal Problems": 1,
+   "Guilt by Association": 1
+  },
+  "themes": {
+   "unclustered": 15,
+   "anti-muslim-minorities": 1,
+   "hindu-rashtra": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00227",
+    "name": "No place for minorities in this Rashtra",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Mis-Understanding Mohan Bhagwat - Caste",
+    "url": "https://m.thewire.in/article/caste/mohan-bhagwat-rss-hindutva",
+    "source_type": "Media",
+    "claims": 16,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 16,
+    "prev": 0,
+    "diff": 16,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "low": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "medium": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 16,
+    "prev": 0,
+    "diff": 16,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "hindu-rashtra",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json::12",
+   "sentence": "the only ground where these historically segregated caste groups are allowed to meet is the battle ground against Muslims and Christians.",
+   "score": 7,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "16.4 Arguing that “the plan” of Hindutva is to **retain social hierarchies**, divert Dalit/OBC mobilisation, and make Muslims the main “enemy,” so that Hindus “close ranks,” thereby portraying Hindutva as a conspiratorial architecture of permanent caste supremacy and minority exclusion.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Reduces all RSS efforts at social cohesion to a single, sinister motive: uniting Hindus solely for violent conflict against minorities.",
+   "rebuttal": "Deendayal Upadhyaya's 'Integral Humanism' envisions the nation as a 'living organism' where all parts contribute to the whole, explicitly rejecting class or caste conflict. The goal is 'Samrasta' (social harmony) to dismantle rigid colonial identities. The focus is on integrating all communities into a shared national life, not preserving hierarchy or creating enemies.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json",
+   "doc_title": "Mis-Understanding Mohan Bhagwat - Caste",
+   "doc_url": "https://m.thewire.in/article/caste/mohan-bhagwat-rss-hindutva",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json::15",
+   "sentence": "Violence creates influencers and leaders . It is the first step of their career path.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a sweeping claim that violence is the foundational and necessary first step for a career within the 'Hindutva network,' a severe accusation of systemic criminality.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json",
+   "doc_title": "Mis-Understanding Mohan Bhagwat - Caste",
+   "doc_url": "https://m.thewire.in/article/caste/mohan-bhagwat-rss-hindutva",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json::16",
+   "sentence": "assuring the violent lot that he continues to be their patron.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS chief of being a 'patron' to violent actors, implying direct support for and endorsement of criminal behavior.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json",
+   "doc_title": "Mis-Understanding Mohan Bhagwat - Caste",
+   "doc_url": "https://m.thewire.in/article/caste/mohan-bhagwat-rss-hindutva",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json::2",
+   "sentence": "a virulent anti-Muslim rhetoric that cuts across society",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS and its affiliates of using 'virulent anti-Muslim rhetoric' as a primary tool, a direct accusation of malicious intent.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json",
+   "doc_title": "Mis-Understanding Mohan Bhagwat - Caste",
+   "doc_url": "https://m.thewire.in/article/caste/mohan-bhagwat-rss-hindutva",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json::3",
+   "sentence": "a tight grip over public institutions",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Asserts a conspiratorial, unproven claim of total control over public institutions.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json",
+   "doc_title": "Mis-Understanding Mohan Bhagwat - Caste",
+   "doc_url": "https://m.thewire.in/article/caste/mohan-bhagwat-rss-hindutva",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json::4",
+   "sentence": "But without the long and sustained work by the RSS and the establishment of the national 'Hindu Rashtra' under Narendra Modi, it would have been difficult, if not impossible for them to thrive.",
+   "score": 6,
+   "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+   "topic": "13.1 Conflations: RSS founders, present day leaders, RSS, sangh Parivar, Hindutva ideology – any flaws identified with one of these is automatically projected on all of them.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Holds the RSS directly responsible for creating the conditions for unaffiliated 'gangs and organisations' to thrive, a form of guilt by association.",
+   "rebuttal": "Western academic categories often impose 'alien molds' on Indian reality, distorting fluid social structures like 'varna' and 'jati' into rigid hierarchies. Challenging these narratives is an act of intellectual decolonization, aiming to present a truthful picture of India's organic social order.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json",
+   "doc_title": "Mis-Understanding Mohan Bhagwat - Caste",
+   "doc_url": "https://m.thewire.in/article/caste/mohan-bhagwat-rss-hindutva",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json::1",
+   "sentence": "a brazen political exclusion of minorities, particularly the Muslims.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS (as part of a group) of deliberately and openly excluding minorities, presenting this as an established fact without evidence.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json",
+   "doc_title": "Mis-Understanding Mohan Bhagwat - Caste",
+   "doc_url": "https://m.thewire.in/article/caste/mohan-bhagwat-rss-hindutva",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00227",
+   "cluster_name": "No place for minorities in this Rashtra",
+   "tags": [
+    "anti-muslim-minorities",
+    "hindu-rashtra"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json::8",
+   "sentence": "Otherwise, he wouldn't be changing his ground on the question of Muslims being equal Indians or the issue of caste.",
+   "score": 5,
+   "method": "D26 Moving the Goalposts",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Frames any change in public stance as proof of inherent insincerity, ensuring that no action can be seen as positive.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json",
+   "doc_title": "Mis-Understanding Mohan Bhagwat - Caste",
+   "doc_url": "https://m.thewire.in/article/caste/mohan-bhagwat-rss-hindutva",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json::11",
+   "sentence": "Its 'upper' caste base knows that the RSS would do nothing to take away the privilege it has enjoyed for eternity.",
+   "score": 5,
+   "method": "C24 Denial of Agency and Self-Interpretation",
+   "topic": "4.1 Upper castes support Sangh Parivar.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a blanket assertion about the internal knowledge and cynical motivations of a large group of supporters, denying any other reason for their affiliation.",
+   "rebuttal": "The RSS explicitly rejects the fragmentation of society along caste lines, viewing the nation as a 'living organism' where all parts are interdependent. The organization works to dismantle rigid caste identities hardened by colonial classifications, promoting a unified Hindu society where social differentiation does not equate to hierarchy or discrimination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json",
+   "doc_title": "Mis-Understanding Mohan Bhagwat - Caste",
+   "doc_url": "https://m.thewire.in/article/caste/mohan-bhagwat-rss-hindutva",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json::14",
+   "sentence": "When in the history of the RSS would pracharaks and its leaders have imagined that they would get the comfort that is now available to them? ... Can they leave this comfort? The only way for them to maintain it is by keeping Narendra Modi and the likes in power.",
+   "score": 5,
+   "method": "C23 Weaponizing Internal Dissent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Guilt by Association",
+    "Contextual Tone"
+   ],
+   "reasoning": "Uses an anonymous source to represent the 'true' motivation of the entire RSS leadership, reducing it to a cynical desire for personal comfort.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json",
+   "doc_title": "Mis-Understanding Mohan Bhagwat - Caste",
+   "doc_url": "https://m.thewire.in/article/caste/mohan-bhagwat-rss-hindutva",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json::6",
+   "sentence": "Why, even the members of the RSS know that they are mere words.",
+   "score": 4,
+   "method": "C24 Denial of Agency and Self-Interpretation",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a blanket, unsubstantiated claim about the internal beliefs of all RSS members, dismissing their sincerity and agency.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json",
+   "doc_title": "Mis-Understanding Mohan Bhagwat - Caste",
+   "doc_url": "https://m.thewire.in/article/caste/mohan-bhagwat-rss-hindutva",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json::7",
+   "sentence": "We suspect that Bhagwat also knows what he says is not for his base or the larger Hindutva network.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes a hidden, insincere, and deceptive motive to the RSS chief's public statements, rejecting any possibility of genuine communication.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json",
+   "doc_title": "Mis-Understanding Mohan Bhagwat - Caste",
+   "doc_url": "https://m.thewire.in/article/caste/mohan-bhagwat-rss-hindutva",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json::9#8",
+   "sentence": "army of Hindutva",
+   "score": 4,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses militaristic language ('army') to frame a social organization's membership as inherently aggressive and violent.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json",
+   "doc_title": "Mis-Understanding Mohan Bhagwat - Caste",
+   "doc_url": "https://m.thewire.in/article/caste/mohan-bhagwat-rss-hindutva",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json::5",
+   "sentence": "They are not guided by the need to indulge in pseudo-intellection as Bhagwat and his colleagues love to do.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "6.2 Contempt for scholars and academicians, and assault on true scholarship.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the derogatory term 'pseudo-intellection' to mock and dismiss the intellectual output of RSS leadership.",
+   "rebuttal": "The critique is not against scholarship per se, but against a specific Eurocentric lens that equates history with material chronologies and dismisses Indic historical consciousness as 'myth.' Hindutva seeks to break the monopoly of these 'rules' set by Western academia, arguing that true scholarship must include indigenous perspectives and valid regional sources that have been systematically ignored.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json",
+   "doc_title": "Mis-Understanding Mohan Bhagwat - Caste",
+   "doc_url": "https://m.thewire.in/article/caste/mohan-bhagwat-rss-hindutva",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json::10",
+   "sentence": "Even when we read about Dalits trying to gain entry to temples, we don't read of RSS playing any role there.",
+   "score": 3,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Uses an argument from silence (absence of news reports known to the author) to imply a negative stance or inaction, which is a form of selective framing.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json",
+   "doc_title": "Mis-Understanding Mohan Bhagwat - Caste",
+   "doc_url": "https://m.thewire.in/article/caste/mohan-bhagwat-rss-hindutva",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json::13",
+   "sentence": "the RSS is now subservient to the wishes of Narendra Modi.",
+   "score": 3,
+   "method": "A7 Appeal to Inappropriate Authority or Consensus",
+   "topic": "N/A N/A",
+   "categories": [
+    "Contextual Tone"
+   ],
+   "reasoning": "Presents a contested political opinion from a biased source as an established fact to construct a specific narrative.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mis-Understanding_Mohan_Bhagwat_-_Caste__0001__formatted_output.json",
+   "doc_title": "Mis-Understanding Mohan Bhagwat - Caste",
+   "doc_url": "https://m.thewire.in/article/caste/mohan-bhagwat-rss-hindutva",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

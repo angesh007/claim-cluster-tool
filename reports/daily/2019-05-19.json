@@ -1,0 +1,286 @@
+{
+ "type": "daily",
+ "period": "2019-05-19",
+ "previous_period": "2019-05-18",
+ "range": [
+  "2019-05-19",
+  "2019-05-19"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:44",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "body (published line)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 6
+  },
+  "severity": {
+   "low": 1,
+   "medium": 1,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 2,
+   "Negative Stereotyping of RSS": 2
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "How the RSS Detested Gandhi",
+    "url": "https://m.thewire.in/article/history/how-the-rss-detested-gandhi",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "How_the_RSS_Detested_Gandhi__0001__formatted_output.json::2",
+   "sentence": "Founded in 1925, the RSS was now led by M. S. Golwalkar, an intense man of extreme views, determined to purge India of all non-Hindu influences.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "1.2 Golwalkar provided the RSS with racist, ethno nationalistic, casteist ideology.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The phrase 'determined to purge' attributes a motive of ethnic/cultural cleansing to a historical leader, using highly loaded and demonizing language presented as fact.",
+   "rebuttal": "Labeling Hindutva as 'ethno-nationalism' misapplies Western categories to an Indian reality. There is no 'ethnos' in the Western biological sense; the unity is based on sanskriti (culture) and dharma (ethical code), not blood or race. The accusation of racism ignores that the framework is spiritual and integrative, where even diverse communities are bound by shared sacred geography and moral culture, not ethnic exclusion.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "How_the_RSS_Detested_Gandhi__0001__formatted_output.json",
+   "doc_title": "How the RSS Detested Gandhi",
+   "doc_url": "https://m.thewire.in/article/history/how-the-rss-detested-gandhi",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ramachandra Guha - thewire.in"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2019-05-19",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "How_the_RSS_Detested_Gandhi__0001__formatted_output.json::1",
+   "sentence": "The historical truth is that detestation of the Father of the Nation runs deep in the veins of Hindutva.",
+   "score": 5,
+   "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+   "topic": "13.1 Conflations: RSS founders, present day leaders, RSS, sangh Parivar, Hindutva ideology – any flaws identified with one of these is automatically projected on all of them.",
+   "categories": [
+    "Misrepresentation of RSS",
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement makes a sweeping generalization, attributing a single negative emotion ('detestation') to an entire ideology ('Hindutva') using pathologizing language ('runs deep in the veins').",
+   "rebuttal": "Western academic categories often impose 'alien molds' on Indian reality, distorting fluid social structures like 'varna' and 'jati' into rigid hierarchies. Challenging these narratives is an act of intellectual decolonization, aiming to present a truthful picture of India's organic social order.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "How_the_RSS_Detested_Gandhi__0001__formatted_output.json",
+   "doc_title": "How the RSS Detested Gandhi",
+   "doc_url": "https://m.thewire.in/article/history/how-the-rss-detested-gandhi",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ramachandra Guha - thewire.in"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2019-05-19",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "How_the_RSS_Detested_Gandhi__0001__formatted_output.json::3",
+   "sentence": "M. S. Golwalkar and the RSS were even thinking of having men like Gandhi and Nehru-who stood in the way of making India a Hindu theocratic state-'immediately silenced'.",
+   "score": 4,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "11.3 RSS wants a Hindu first state.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author characterizes the RSS's goal as creating a 'Hindu theocratic state,' a specific and contested negative interpretation of 'Hindu Rashtra,' presented here as an established fact.",
+   "rebuttal": "The concept of 'Hindu Rashtra' is often misinterpreted as a theocratic or 'Hindu-first' political state. Savarkar and Upadhyaya clarified that it refers to a 'cultural-civilizational matrix'—a nation rooted in the ethos of this land—rather than a state governed by religious laws. It implies a polity where the civilizational identity is honored, but where citizenship and rights are not determined by religious affiliation, aiming for a 'cultural nation' rather than a theocracy.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "How_the_RSS_Detested_Gandhi__0001__formatted_output.json",
+   "doc_title": "How the RSS Detested Gandhi",
+   "doc_url": "https://m.thewire.in/article/history/how-the-rss-detested-gandhi",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ramachandra Guha - thewire.in"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2019-05-19",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "type": "weekly",
+ "period": "2021-W33",
+ "previous_period": "2021-W32",
+ "range": [
+  "2021-08-16",
+  "2021-08-22"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:26:57",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 6
+  },
+  "severity": {
+   "low": 1,
+   "medium": 1,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "C6 Creation of a False Dichotomy",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Blaming RSS for Societal Problems": 1,
+   "Fear-Mongering (\"hindutva\")": 1,
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Could BAMCEF be the needed answer to RSS?",
+    "url": "https://indianexpress.com/article/opinion/columns/could-bamcef-be-the-needed-answer-to-rss-7464849/",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Could_BAMCEF_be_the_needed_answer_to_RSS__0001__formatted_output.json::2",
+   "sentence": "So how does one take on an organisation that boosts the abusive traditional norms of Varnashrama Dharma?",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This rhetorical question presents as fact the unsubstantiated accusation that the RSS boosts 'abusive' traditional norms.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Could_BAMCEF_be_the_needed_answer_to_RSS__0001__formatted_output.json",
+   "doc_title": "Could BAMCEF be the needed answer to RSS?",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/could-bamcef-be-the-needed-answer-to-rss-7464849/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Suraj Yengde",
+    "indianexpress.com"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2021-08-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Could_BAMCEF_be_the_needed_answer_to_RSS__0001__formatted_output.json::1",
+   "sentence": "A personal secretary of a senior BJP minister who is a Dalit tells me the government is unable to bring desired changes in policies, with every part of its apparatus manned by an RSS handler.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This sentence promotes a grand conspiracy theory by claiming every part of the government apparatus is controlled by an RSS 'handler'.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Could_BAMCEF_be_the_needed_answer_to_RSS__0001__formatted_output.json",
+   "doc_title": "Could BAMCEF be the needed answer to RSS?",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/could-bamcef-be-the-needed-answer-to-rss-7464849/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Suraj Yengde",
+    "indianexpress.com"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2021-08-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Could_BAMCEF_be_the_needed_answer_to_RSS__0001__formatted_output.json::3",
+   "sentence": "Kanshi Ram was the most feared man in Indian politics and the BAMCEF was his surety, providing an arsenal of trained and devoted cadres, working to uproot Brahminism and Hindutva.",
+   "score": 4,
+   "method": "C6 Creation of a False Dichotomy",
+   "topic": "2.4 Hence Dismantling Global Hindutva project is desirable.",
+   "categories": [],
+   "reasoning": "The phrase 'working to uproot... Hindutva' frames the ideology as something to be completely eradicated, creating a false dichotomy with no room for nuance.",
+   "rebuttal": "Calls to 'dismantle' Hindutva are attacks on the decolonial act of self-definition. Hindutva seeks to recover the continuity of the Indian civilizational self ('Rashtra') which predates Western categories. Opposing it amounts to enforcing a Western or colonial framework on an ancient civilization that is simply asserting its right to exist and thrive according to its own svabhava (own-nature).",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Could_BAMCEF_be_the_needed_answer_to_RSS__0001__formatted_output.json",
+   "doc_title": "Could BAMCEF be the needed answer to RSS?",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/could-bamcef-be-the-needed-answer-to-rss-7464849/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Suraj Yengde",
+    "indianexpress.com"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2021-08-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

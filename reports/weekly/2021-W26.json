@@ -1,0 +1,806 @@
+{
+ "type": "weekly",
+ "period": "2021-W26",
+ "previous_period": "2021-W25",
+ "range": [
+  "2021-06-28",
+  "2021-07-04"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:26:52",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 13
+ },
+ "stats": {
+  "counts": {
+   "claims": 13,
+   "documents": 1,
+   "clusters": 4,
+   "unclustered_claims": 9,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.77,
+   "max": 8
+  },
+  "severity": {
+   "low": 2,
+   "medium": 3,
+   "high": 7,
+   "severe": 1
+  },
+  "source_types": {
+   "Academia": 13
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 3
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "C31 Attribution of All Societal Ills",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 5,
+   "Fear-Mongering (\"hindutva\")": 5,
+   "Dehumanization or Hate Speech": 3,
+   "Misrepresentation of RSS": 3,
+   "Blaming RSS for Societal Problems": 3
+  },
+  "themes": {
+   "unclustered": 9,
+   "vigilantes-militias": 2,
+   "anti-muslim-minorities": 1,
+   "hindu-supremacy": 1,
+   "majoritarianism-ethnic-democracy": 1,
+   "caste-brahminism": 1,
+   "electoral-polarisation": 1,
+   "communal-violence": 1,
+   "love-jihad": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00026",
+    "name": "Hindutva excludes non-Hindus from nationhood",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00220",
+    "name": "Islamophobia galvanizes Hindus across caste lines",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00180",
+    "name": "Sangh connected to vigilante violence",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00297",
+    "name": "Love jihad laws give credence to conspiracy",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Right-Wing Populism and Vigilante Violence in Asia",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 13,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 13,
+    "prev": 0,
+    "diff": 13,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.77,
+   "prev": 0,
+   "diff": 5.77,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 13,
+    "prev": 0,
+    "diff": 13,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "vigilantes-militias": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "caste-brahminism": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "love-jihad": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "majoritarianism-ethnic-democracy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "vigilantes-militias",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "majoritarianism-ethnic-democracy",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "love-jihad",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json::2",
+   "sentence": "In India, affiliates of the Hindu nationalist consortium Sangh Parivar have terrorized religious minorities with brutal \"cow lynchings\" and violent mob attacks to punish inter-religious marriage or religious conversion (Andersen and Damle 2019).",
+   "score": 8,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the highly charged and vituperative term 'terrorized' to describe the actions of Sangh Parivar affiliates, equating their actions with terrorism.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json",
+   "doc_title": "Right-Wing Populism and Vigilante Violence in Asia",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Sana Jaffrey"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-06-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json::8",
+   "sentence": "Evidence of the direct involvement of local affiliates of Sangh Parivar organizations, such as the Bajrang Dal, in assembling mobs and sanctioning deadly vigilante violence is well documented by journalists and human rights organizations (Human Rights Watch 2019; Ali 2020).",
+   "score": 7,
+   "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly accuses Sangh Parivar affiliates of 'sanctioning deadly vigilante violence,' attributing alleged fringe actions to the broader organizational structure.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json",
+   "doc_title": "Right-Wing Populism and Vigilante Violence in Asia",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Sana Jaffrey"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-06-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00180",
+   "cluster_name": "Sangh connected to vigilante violence",
+   "tags": [
+    "communal-violence",
+    "vigilantes-militias"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json::12",
+   "sentence": "For example, while Hindutva proponents have terrorized Muslims with cow vigilantism in states like UP, Haryana, and MP, they have avoided taking similar measures in the north-east and southern states where Hindus also consume beef (Andersen and Damle 2019).",
+   "score": 7,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the vituperative term 'terrorized' to describe the actions of Hindutva proponents, equating their vigilantism with terrorism.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json",
+   "doc_title": "Right-Wing Populism and Vigilante Violence in Asia",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Sana Jaffrey"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-06-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json::3",
+   "sentence": "Proponents of Hindutva ideology are primarily concerned with establishing dominance over non-Hindu minorities, especially Muslims who have long been classified as traitors to the nation.",
+   "score": 6,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Misrepresents Hindutva's core ideology by reducing its primary concern to 'establishing dominance' and classifying Muslims as 'traitors'.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json",
+   "doc_title": "Right-Wing Populism and Vigilante Violence in Asia",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Sana Jaffrey"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-06-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00026",
+   "cluster_name": "Hindutva excludes non-Hindus from nationhood",
+   "tags": [
+    "anti-muslim-minorities",
+    "hindu-supremacy",
+    "majoritarianism-ethnic-democracy"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json::5",
+   "sentence": "Increasingly, however, factions within right-wing populists in both cases have sanctioned and encouraged the use of vigilante violence to punish individual transgressions by members of minority groups, in order to assert their social dominance.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses factions of right-wing populists of sanctioning and encouraging criminal violence to assert dominance.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json",
+   "doc_title": "Right-Wing Populism and Vigilante Violence in Asia",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Sana Jaffrey"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-06-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json::7",
+   "sentence": "While there is no evidence to show that these lynchings have been officially sanctioned by senior leadership in the BJP, the party's ambivalent response towards the violence indicates that vigilantism is indirectly tolerated in some factions and directly encouraged in others.",
+   "score": 6,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses ominous innuendo by admitting no direct evidence of official sanction but immediately suggesting indirect tolerance and direct encouragement.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json",
+   "doc_title": "Right-Wing Populism and Vigilante Violence in Asia",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Sana Jaffrey"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-06-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json::11",
+   "sentence": "More recently, vigilante raids by anti-love Jihad squads have prompted the enactment of formal state-level laws to ban marriage between Muslim men and Hindu women.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Promotes a narrative where illegal vigilante violence directly leads to state legislation, suggesting a system where mob action controls policy.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json",
+   "doc_title": "Right-Wing Populism and Vigilante Violence in Asia",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Sana Jaffrey"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-06-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00297",
+   "cluster_name": "Love jihad laws give credence to conspiracy",
+   "tags": [
+    "love-jihad",
+    "vigilantes-militias"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json::13",
+   "sentence": "Since their election to multiple regional legislatures, BJP politicians have repeatedly called for violence against those suspected of eating beef (Human Rights Watch 2019, 4), effectively giving their local affiliates a \"free pass\" for mob violence against minorities.",
+   "score": 6,
+   "method": "7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Accuses BJP politicians of intentionally enabling criminal mob violence by giving a 'free pass,' which is a direct claim of malicious complicity.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json",
+   "doc_title": "Right-Wing Populism and Vigilante Violence in Asia",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Sana Jaffrey"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-06-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json::1",
+   "sentence": "the unprecedented use of state power to institutionalize Hindu dominance and the systematic marginalization of India's religious minorities (Chatterji et al. 2019).",
+   "score": 5,
+   "method": "C31 Attribution of All Societal Ills",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [],
+   "reasoning": "Attributes the broad negative outcome of 'systematic marginalization' directly to the 'unprecedented use of state power' to achieve 'Hindu dominance'.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json",
+   "doc_title": "Right-Wing Populism and Vigilante Violence in Asia",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Sana Jaffrey"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-06-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json::6",
+   "sentence": "These trends illustrate how local affiliates of right-wing organizations in India and Indonesia have deployed vigilantism as a systematic strategy for undermining minority rights at the grassroots level, by doling out extra-legal punishment for two types of offenses (Table 1).",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames disparate acts of vigilantism as a 'systematic strategy' deployed by organizations, suggesting a coordinated, top-down plot.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json",
+   "doc_title": "Right-Wing Populism and Vigilante Violence in Asia",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Sana Jaffrey"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-06-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json::10",
+   "sentence": "After the BJP's rise to power, these efforts for moral policing have become more frequent and are often conducted in partnership with local police.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "4.4 RSS has become the cultural or moral police - beef bans, dress policing, Kissing in public, love Jihad",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Promotes a conspiracy theory of a 'deeper state' by alleging a 'partnership with local police' in ideological moral policing.",
+   "rebuttal": "The RSS focuses on character building and cultural values, distinguishing itself from vigilante groups. Issues termed as 'moral policing' often stem from local anxieties regarding the erosion of traditional values or predatory practices. The organization advocates for the preservation of cultural integrity and family values through education and social cohesion, rather than lawless enforcement.",
+   "rebuttal_source": "https://www.rss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json",
+   "doc_title": "Right-Wing Populism and Vigilante Violence in Asia",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Sana Jaffrey"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-06-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json::4",
+   "sentence": "In India, the popularization of Hindutva ideology has entailed consolidation of deep-seated class and caste-based divisions among Hindus in an attempt to build a united front against minorities.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "1.5 Golwalkar/RSS Hindu unity is fake because leaders are mostly upper caste",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Rejects any positive intent for Hindu unity by framing it solely as a negative strategy to build a front 'against minorities'.",
+   "rebuttal": "The RSS framework envisions a 'living organism rooted in dharma' where every community contributes to the collective good, moving beyond the Western dichotomy of majority vs. minority or caste conflict. The goal is social harmony to unify diverse sects and communities under a shared ethos. The organization actively works to dismantle the rigid communal identities hardened by colonial policies, aiming for an organic cultural unity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json",
+   "doc_title": "Right-Wing Populism and Vigilante Violence in Asia",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Sana Jaffrey"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-06-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00220",
+   "cluster_name": "Islamophobia galvanizes Hindus across caste lines",
+   "tags": [
+    "caste-brahminism",
+    "electoral-polarisation"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json::9",
+   "sentence": "Furthermore, right-wing vigilantes have also launched the \"ghar wapsi\" (return home) initiative to forcefully \"re-convert\" Christians, Muslims, and other non-Hindus to Hinduism (Katju 2015).",
+   "score": 4,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Uses the term 'forcefully' to frame the 'ghar wapsi' initiative as inherently coercive and violent, which is a biased characterization.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Right-Wing Populism and Vigilante Violence in Asia__formatted_output.json",
+   "doc_title": "Right-Wing Populism and Vigilante Violence in Asia",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Sana Jaffrey"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-06-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

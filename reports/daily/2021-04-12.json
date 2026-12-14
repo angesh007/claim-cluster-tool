@@ -1,0 +1,213 @@
+{
+ "type": "daily",
+ "period": "2021-04-12",
+ "previous_period": "2021-04-11",
+ "range": [
+  "2021-04-12",
+  "2021-04-12"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:31:24",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 2.0,
+   "max": 2
+  },
+  "severity": {
+   "low": 1,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Akhand Bharat: The RSS' imperial pretensions - Frontline",
+    "url": "https://frontline.thehindu.com/the-nation/indian-government-own-ratings-democracy-image-abroad-kashmir-issue-abroad-akhand-bharat/article34302321.ece",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 2.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 2.0,
+   "prev": 0,
+   "diff": 2.0,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Akhand_Bharat__The_RSS__imperial_pretensions_-_Frontline__0001__formatted_output.json::1#0",
+   "sentence": "Vishwaguru, always.",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "15.7 Using terms like “charismatic authoritarian guruship,” “guru of hate,” or insisting that Hindutva depends on “unparalleled spiritual prowess and moral authority” to automatically pathologize Hindu religious leadership as manipulative, cultic, or inherently dangerous.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The author uses the term 'Vishwaguru' sarcastically as mock praise to dismiss a quoted statement about India's role in the world.",
+   "rebuttal": "Terms like 'cultic' or 'authoritarian' apply Western psychological molds to the traditional 'Guru-Shishya parampara' (teacher-student lineage). This relationship is built on voluntary respect, discipline, and the transmission of wisdom, which is essential for preserving the civilizational continuity of Bharat, not on manipulation.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Akhand_Bharat__The_RSS__imperial_pretensions_-_Frontline__0001__formatted_output.json",
+   "doc_title": "Akhand Bharat: The RSS' imperial pretensions - Frontline",
+   "doc_url": "https://frontline.thehindu.com/the-nation/indian-government-own-ratings-democracy-image-abroad-kashmir-issue-abroad-akhand-bharat/article34302321.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A. G. Noorani - Frontline",
+    "thehindu.com"
+   ],
+   "doc_score": 2.0,
+   "site": "",
+   "pub_date": "2021-04-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

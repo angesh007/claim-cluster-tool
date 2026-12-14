@@ -1,0 +1,733 @@
+{
+ "type": "daily",
+ "period": "2021-02-12",
+ "previous_period": "2021-02-11",
+ "range": [
+  "2021-02-12",
+  "2021-02-12"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:31:20",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 14
+ },
+ "stats": {
+  "counts": {
+   "claims": 14,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 13,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.86,
+   "max": 8
+  },
+  "severity": {
+   "low": 6,
+   "medium": 3,
+   "high": 3,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 14
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 5
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 11,
+   "Dehumanization or Hate Speech": 8,
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Misrepresentation of RSS": 1,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 13,
+   "anti-muslim-minorities": 1,
+   "electoral-polarisation": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00081",
+    "name": "RSS unites Hindus by spreading hatred",
+    "n": 1,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS as Vishwaguru - Frontline - The Hindu",
+    "url": "https://frontline.thehindu.com/the-nation/rss-as-vishwaguru/article33828726.ece",
+    "source_type": "Media",
+    "claims": 14,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 13,
+    "prev": 0,
+    "diff": 13,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.86,
+   "prev": 0,
+   "diff": 4.86,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "high": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 13,
+    "prev": 0,
+    "diff": 13,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "electoral-polarisation",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json::1",
+   "sentence": "exposes the Rashtriya Swayamsewak Sangh (RSS) and V.D. Savarkar's attachment to the Nazi-Fascist ideals and the links and contacts between them.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author explicitly endorses a source that claims to expose the RSS's 'attachment to the Nazi-Fascist ideals,' a direct and unqualified equivalence.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS as Vishwaguru - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-as-vishwaguru/article33828726.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-02-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json::7",
+   "sentence": "It encapsulates a long-term political programme-elimination of political opposition in India; suppression of dissent; discarding of secularism; acquisition of military might; acquiescence of the world as the new India wing of the RSS abroad, and parts with all fascist forces elsewhere.",
+   "score": 8,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This sentence outlines a grand, unproven conspiracy theory, attributing a plan for total political elimination, suppression, and alignment with 'all fascist forces' to the RSS.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS as Vishwaguru - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-as-vishwaguru/article33828726.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-02-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json::10",
+   "sentence": "Like Savarkar, the RSS spews hatred at once to unite the Hindus and separate them from the rest of Indians, especially Muslims, Christians and Communists",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a direct accusation that the RSS's core function is to 'spew hatred,' presenting a malicious intent as an established fact.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS as Vishwaguru - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-as-vishwaguru/article33828726.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-02-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00081",
+   "cluster_name": "RSS unites Hindus by spreading hatred",
+   "tags": [
+    "anti-muslim-minorities",
+    "electoral-polarisation"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json::12",
+   "sentence": "not by inter-faith conciliation but by imposition of Hindutva in India as a Vishwaguru pledged to teach the world.",
+   "score": 6,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The author interprets a call for societal unity as a plan for forceful 'imposition,' automatically assigning a sinister motive and rejecting any possibility of good intent.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS as Vishwaguru - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-as-vishwaguru/article33828726.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-02-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json::13",
+   "sentence": "Instil an inferiority complex and soothe it with the cry of Vishwaguru.",
+   "score": 6,
+   "method": "C22 Pathologizing Members",
+   "topic": "15.10 Psychologizing the movement at a collective level—arguing that Hindutva is driven by a “huge inferiority complex” that can only be resolved via acts like mosque demolition and temple construction—thus pathologizing its political and religious motivations.",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This sentence pathologizes the organization's ideology by attributing it to a psychological flaw ('inferiority complex') rather than treating it as a political position.",
+   "rebuttal": "Applying the label of Western 'conservatism' is a category error. Hindutva is a 'decolonial project' of self-assertion and continuity, not a political ideology fitting into the Western Left-Right spectrum. It seeks to recover the indigenous self, which includes unique economic and social views distinct from global conservatism.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS as Vishwaguru - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-as-vishwaguru/article33828726.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-02-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json::5",
+   "sentence": "The effort is as futile as it is devious.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The author accuses the Sangh Parivar of being 'devious,' which is a direct and unsubstantiated accusation of malicious intent.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS as Vishwaguru - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-as-vishwaguru/article33828726.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-02-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json::9",
+   "sentence": "Savarkar's essay \"Hindutva\" (1923) expounded the poisonous theme at length",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Characterizing the core theme of a foundational text as 'poisonous' is extreme, emotionally charged invective.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS as Vishwaguru - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-as-vishwaguru/article33828726.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-02-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json::11",
+   "sentence": "His detailed exposition, laden with hate",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The author characterizes a historical text as being 'laden with hate,' presenting a subjective interpretation of malicious intent as an objective fact.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS as Vishwaguru - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-as-vishwaguru/article33828726.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-02-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json::3#2",
+   "sentence": "an RSS' creature",
+   "score": 4,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Calling an affiliated organization a 'creature' is dehumanizing language that strips it of legitimacy and presents it as a monstrous extension of the parent body.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS as Vishwaguru - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-as-vishwaguru/article33828726.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-02-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json::14",
+   "sentence": "It reveals the writer's deep commitment to preservation of the environment in his assiduous recycling of garbage.",
+   "score": 4,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The author uses sarcasm to label an ideological article as 'garbage,' which is a derogatory pejorative used as a substitute for argument.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS as Vishwaguru - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-as-vishwaguru/article33828726.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-02-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json::2",
+   "sentence": "nor is it a vain boast based on an insane version of history.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The phrase 'insane version of history' is a derogatory pejorative used to dismiss the historical basis of the ideology.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS as Vishwaguru - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-as-vishwaguru/article33828726.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-02-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json::6#5",
+   "sentence": "Crazy reconstruction of history",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Labeling the organization's historical perspective as 'Crazy' is a pejorative used to dismiss it without argument.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS as Vishwaguru - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-as-vishwaguru/article33828726.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-02-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json::4",
+   "sentence": "gave free rein to his imagination",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This phrase is used to mock and dismiss a leader's statement as pure fantasy rather than engaging with it as a political or ideological claim.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS as Vishwaguru - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-as-vishwaguru/article33828726.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-02-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json::8",
+   "sentence": "The fact that this quixotic dream will not be realised is beside the point.",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Calling the organization's goal a 'quixotic dream' is a form of mockery intended to portray it as delusional and impractical.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_as_Vishwaguru_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS as Vishwaguru - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-as-vishwaguru/article33828726.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-02-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

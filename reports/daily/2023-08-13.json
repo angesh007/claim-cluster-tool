@@ -1,0 +1,257 @@
+{
+ "type": "daily",
+ "period": "2023-08-13",
+ "previous_period": "2023-08-12",
+ "range": [
+  "2023-08-13",
+  "2023-08-13"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:35",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 2
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 6
+  },
+  "severity": {
+   "low": 1,
+   "medium": 0,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 2
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 2
+   }
+  ],
+  "methods": [
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 2
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Kharge sends BJP poll message, tears into PM Modi",
+    "url": "https://indianexpress.com/article/political-pulse/mallikarjun-kharge-bjp-poll-pm-modi-chhattisgarh-8891060/",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 6.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Kharge_sends_BJP_poll_message__tears_into_PM_Modi__0001__formatted_output.json::2",
+   "sentence": "We all know what they did to Mahatma Gandhi.",
+   "score": 6,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement uses ominous innuendo to invoke Gandhi's assassination, imposing collective and historical guilt on the RSS/BJP despite the RSS's legal exoneration.",
+   "rebuttal": "The insinuation by Mallikarjun Kharge, linking the RSS to Mahatma Gandhi's assassination, is contrary to official judicial findings. This accusation has been investigated and repeatedly debunked. Following the assassination in 1948, the RSS was banned, but extensive investigations found no evidence of its involvement as an organisation. The government of the day subsequently lifted the ban. More definitively, the Justice J. L. Kapur Commission of Inquiry, established in 1966 to investigate the conspiracy, concluded in its report that the RSS was not involved. The report stated, \"There is no evidence that the RSS as such was responsible for the murder.\" Nathuram Godse had left the RSS years before the assassination and acted with a small group of co-conspirators, independent of any organisational directive. The claim of RSS culpability is a politically motivated narrative unsupported by the legal and historical record.",
+   "rebuttal_source": "https://www.rssfacts.org/the-kapur-commission-report-on-gandhis-assassination-said/",
+   "claim_attribution": [
+    "Mallikarjun Kharge"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Kharge_sends_BJP_poll_message__tears_into_PM_Modi__0001__formatted_output.json",
+   "doc_title": "Kharge sends BJP poll message, tears into PM Modi",
+   "doc_url": "https://indianexpress.com/article/political-pulse/mallikarjun-kharge-bjp-poll-pm-modi-chhattisgarh-8891060/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 6.25,
+   "site": "indianexpress.com",
+   "pub_date": "2023-08-13",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Kharge_sends_BJP_poll_message__tears_into_PM_Modi__0001__formatted_output.json::1",
+   "sentence": "He is married to the RSS (Rashtriya Swayamsevak Sangh).",
+   "score": 4,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The statement metaphorically accuses the Prime Minister of having an overriding, inseparable loyalty to the RSS over his public duties, fitting the definition of an unsubstantiated accusation of dual loyalty.",
+   "rebuttal": "The characterisation advanced by Mallikarjun Kharge frames association with the Rashtriya Swayamsevak Sangh as a rigid, dogmatic bond. In reality, being a swayamsevak is a voluntary commitment to the organisation's mission of national rejuvenation. The RSS aims to organise society based on shared cultural values to achieve national progress. This involves participating in activities that promote patriotism, discipline, and selfless social service, as seen in the work of organisations like Seva Bharati in disaster relief and community development. This dedication stems from a philosophical alignment with India’s civilisational ethos, not from an unthinking or compulsory allegiance. The RSS seeks to build a strong and prosperous nation by fostering character and unity among its citizens. This mission is about a lifelong dedication to the motherland, which is a positive commitment to cultural and national ideals, rather than a restrictive bond.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [
+    "Mallikarjun Kharge"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Kharge_sends_BJP_poll_message__tears_into_PM_Modi__0001__formatted_output.json",
+   "doc_title": "Kharge sends BJP poll message, tears into PM Modi",
+   "doc_url": "https://indianexpress.com/article/political-pulse/mallikarjun-kharge-bjp-poll-pm-modi-chhattisgarh-8891060/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 6.25,
+   "site": "indianexpress.com",
+   "pub_date": "2023-08-13",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

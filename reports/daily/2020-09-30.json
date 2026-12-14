@@ -1,0 +1,248 @@
+{
+ "type": "daily",
+ "period": "2020-09-30",
+ "previous_period": "2020-09-29",
+ "range": [
+  "2020-09-30",
+  "2020-09-30"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:31:12",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 2
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.5,
+   "max": 6
+  },
+  "severity": {
+   "low": 0,
+   "medium": 1,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 2
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "K62 Judicial Delegitimization via Capture Claims",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 2
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "'Sad day for Indian judiciary': Asaduddin Owaisi slams ...",
+    "url": "https://www.firstpost.com/india/sad-day-for-indian-judiciary-asaduddin-owaisi-slams-babri-masjid-demolition-verdict-says-those-responsible-politically-rewarded-8866091.html",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 6.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.5,
+   "prev": 0,
+   "diff": 5.5,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Sad_day_for_Indian_judiciary___Asaduddin_Owaisi_slams__0001__formatted_output.json::2",
+   "sentence": "the special CBI courtâ€™s judgment satisfied the collective conscience of the Hindutva ideology and its followers but denied justice to those wronged in 1992.",
+   "score": 6,
+   "method": "K62 Judicial Delegitimization via Capture Claims",
+   "topic": "16.8 Depicting India’s institutions—courts, media, universities—as “captured” or irreparably compromised because of Hindutva, and using terms like “democratic backsliding” as shorthand for a near-total institutional takeover by the RSS and its affiliates.",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "The statement asserts that a court judgment was made to satisfy an ideology ('Hindutva') rather than deliver justice, which undermines the legitimacy of the judiciary by claiming it is ideologically captured.",
+   "rebuttal": "The presence of individuals with Dharmic values in institutions represents the democratization of spaces previously dominated by a specific colonial-leftist elite. This is a correction of systemic bias and 'epistemic dependency,' not institutional capture. It ensures that the institutions reflect the indigenous ethos of the country.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Sad_day_for_Indian_judiciary___Asaduddin_Owaisi_slams__0001__formatted_output.json",
+   "doc_title": "'Sad day for Indian judiciary': Asaduddin Owaisi slams ...",
+   "doc_url": "https://www.firstpost.com/india/sad-day-for-indian-judiciary-asaduddin-owaisi-slams-babri-masjid-demolition-verdict-says-those-responsible-politically-rewarded-8866091.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 6.25,
+   "site": "",
+   "pub_date": "2020-09-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Sad_day_for_Indian_judiciary___Asaduddin_Owaisi_slams__0001__formatted_output.json::1",
+   "sentence": "Apart from the BJP, RSS and VHP, the Congress was at the root of the demolition, Owaisi said, adding that it was during the Congressâ€™s rule that the idols were kept in the mosque, which was later demolished",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement directly accuses the RSS of being at the 'root' of a criminal act (demolition), presenting this as a fact despite a court verdict to the contrary.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Sad_day_for_Indian_judiciary___Asaduddin_Owaisi_slams__0001__formatted_output.json",
+   "doc_title": "'Sad day for Indian judiciary': Asaduddin Owaisi slams ...",
+   "doc_url": "https://www.firstpost.com/india/sad-day-for-indian-judiciary-asaduddin-owaisi-slams-babri-masjid-demolition-verdict-says-those-responsible-politically-rewarded-8866091.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 6.25,
+   "site": "",
+   "pub_date": "2020-09-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

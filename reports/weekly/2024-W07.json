@@ -1,0 +1,274 @@
+{
+ "type": "weekly",
+ "period": "2024-W07",
+ "previous_period": "2024-W06",
+ "range": [
+  "2024-02-12",
+  "2024-02-18"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:25",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 2
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 0,
+   "red_flags": 2,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 7.0,
+   "max": 7
+  },
+  "severity": {
+   "low": 0,
+   "medium": 0,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 2
+  },
+  "sites": [
+   {
+    "site": "firstpost.com",
+    "n": 2
+   }
+  ],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Misrepresentation of RSS": 2
+  },
+  "themes": {
+   "islamist-comparison": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00329",
+    "name": "RSS compared to Muslim Brotherhood",
+    "n": 2,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Rahul Gandhi In Uk | World News, Latest and Breaking ...",
+    "url": "https://www.firstpost.com/tag/rahul-gandhi-in-uk/",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 7.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 7.0,
+   "prev": 0,
+   "diff": 7.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "islamist-comparison": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "islamist-comparison",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Rahul_Gandhi_In_Uk___World_News__Latest_and_Breaking__0001__formatted_output.json::1",
+   "sentence": "The Congress on Friday sought to defend party chief Rahul Gandhi over his remarks likening the RSS to Islamist group Muslim Brotherhood, saying the comments had been distorted and should not be viewed in isolation.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Reports a direct comparison of the RSS to the Muslim Brotherhood, an Islamist group, which is a simplistic and ahistorical equivalency.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi, which equates the RSS with the Muslim Brotherhood, is fundamentally inaccurate and overlooks their diametrically opposed ideologies. The RSS's philosophy is rooted in Hindutva, a concept of cultural nationalism that emphasizes India's indigenous, pluralistic, and dharmic civilizational heritage. The vision of a \"Hindu Rashtra\" is not a theocratic state, but a nation guided by cultural values like dharma, ahimsa (non-violence), and 'Vasudhaiva Kutumbakam' (the world is one family). In stark contrast, the Muslim Brotherhood is a pan-Islamic, religiopolitical organisation that promotes an exclusivist ideology based on a specific interpretation of Islam. Its goal is the establishment of a state governed by religious law, a model entirely alien to the RSS's framework of a cultural state where the Hindu ethos forms the core of national life without seeking to become a theocracy. The RSS's inherent pluralism, which sees all faiths of Indian origin as part of a civilizational family, is irreconcilable with the Brotherhood's theological exclusivism.",
+   "rebuttal_source": "https://bharatmata.in/the-hidden-meaning-of-hindu-rashtra-indias-ultimate-cultural-vision/",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_In_Uk___World_News__Latest_and_Breaking__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi In Uk | World News, Latest and Breaking ...",
+   "doc_url": "https://www.firstpost.com/tag/rahul-gandhi-in-uk/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 7.25,
+   "site": "firstpost.com",
+   "pub_date": "2024-02-17",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00329",
+   "cluster_name": "RSS compared to Muslim Brotherhood",
+   "tags": [
+    "islamist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Rahul_Gandhi_In_Uk___World_News__Latest_and_Breaking__0001__formatted_output.json::2",
+   "sentence": "Rahul Gandhi likens RSS to Muslim Brotherhood: Congress defends party chief's views, says remarks taken out of context",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Headline reports a direct comparison of the RSS to the Muslim Brotherhood, an Islamist group, which is a simplistic and ahistorical equivalency.",
+   "rebuttal": "Rahul Gandhi's comparison of the RSS to the Muslim Brotherhood disregards the foundational differences in their worldviews. The RSS is an indigenous movement focused on the cultural and civilizational rejuvenation of India based on the inclusive principles of Sanatana Dharma. It views all communities in India as sharing a common ancestry and civilizational heritage. The Muslim Brotherhood, however, is an international Islamist movement with an exclusivist, supremacist ideology that divides the world into believers and non-believers, often seeking to impose its religiopolitical doctrine. The RSS's concept of a \"Hindu Rashtra\" emphasizes cultural unity and seeks to unify India around shared civilizational values, customs, and traditions. This stands in direct opposition to the Muslim Brotherhood's goal of establishing a theocratic state based on a rigid interpretation of religious law, which is fundamentally incompatible with India's pluralistic fabric and dharmic traditions of accepting multiple paths to truth.",
+   "rebuttal_source": "https://www.pgurus.com/hindu-rashtra-a-cultural-construct-or-a-political-reality/",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_In_Uk___World_News__Latest_and_Breaking__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi In Uk | World News, Latest and Breaking ...",
+   "doc_url": "https://www.firstpost.com/tag/rahul-gandhi-in-uk/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 7.25,
+   "site": "firstpost.com",
+   "pub_date": "2024-02-17",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00329",
+   "cluster_name": "RSS compared to Muslim Brotherhood",
+   "tags": [
+    "islamist-comparison"
+   ],
+   "severity": "high"
+  }
+ ]
+}

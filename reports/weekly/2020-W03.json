@@ -1,0 +1,304 @@
+{
+ "type": "weekly",
+ "period": "2020-W03",
+ "previous_period": "2020-W02",
+ "range": [
+  "2020-01-13",
+  "2020-01-19"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:26:32",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 3.0,
+   "max": 3
+  },
+  "severity": {
+   "low": 3,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 3,
+   "Dehumanization or Hate Speech": 3
+  },
+  "themes": {
+   "media-trolls": 3
+  },
+  "top_clusters": [
+   {
+    "id": "C00067",
+    "name": "RSS troll regiment",
+    "n": 3,
+    "avg_score": 3.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS trolls would've reacted differently if Davinder Singh ...",
+    "url": "https://www.firstpost.com/politics/rss-trolls-wouldve-reacted-differently-if-davinder-singh-was-a-khan-says-congress-adhir-ranjan-chowdhury-demands-fresh-look-into-pulwama-incident-7904411.html",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 3.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 3.0,
+   "prev": 0,
+   "diff": 3.0,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "themes": {
+   "media-trolls": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "media-trolls",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS_trolls_would_ve_reacted_differently_if_Davinder_Singh__0001__formatted_output.json::1",
+   "sentence": "the reaction of the \"troll regiment of the RSS\" would have been different.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the pejorative phrase 'troll regiment of the RSS' as a substitute for a reasoned argument, which constitutes a slur.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_trolls_would_ve_reacted_differently_if_Davinder_Singh__0001__formatted_output.json",
+   "doc_title": "RSS trolls would've reacted differently if Davinder Singh ...",
+   "doc_url": "https://www.firstpost.com/politics/rss-trolls-wouldve-reacted-differently-if-davinder-singh-was-a-khan-says-congress-adhir-ranjan-chowdhury-demands-fresh-look-into-pulwama-incident-7904411.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Adhir Ranjan Chowdhury",
+    "firstpost.com"
+   ],
+   "doc_score": 3.5,
+   "site": "",
+   "pub_date": "2020-01-14",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00067",
+   "cluster_name": "RSS troll regiment",
+   "tags": [
+    "media-trolls"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_trolls_would_ve_reacted_differently_if_Davinder_Singh__0001__formatted_output.json::2",
+   "sentence": "Had #DavindarSingh by default been Davindar khan ,the reaction of troll regiment of RSS would have been more strident and vociferous.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the pejorative phrase 'troll regiment of RSS' to attack the organization's supporters instead of making a factual claim.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_trolls_would_ve_reacted_differently_if_Davinder_Singh__0001__formatted_output.json",
+   "doc_title": "RSS trolls would've reacted differently if Davinder Singh ...",
+   "doc_url": "https://www.firstpost.com/politics/rss-trolls-wouldve-reacted-differently-if-davinder-singh-was-a-khan-says-congress-adhir-ranjan-chowdhury-demands-fresh-look-into-pulwama-incident-7904411.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Adhir Ranjan Chowdhury",
+    "firstpost.com"
+   ],
+   "doc_score": 3.5,
+   "site": "",
+   "pub_date": "2020-01-14",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00067",
+   "cluster_name": "RSS troll regiment",
+   "tags": [
+    "media-trolls"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_trolls_would_ve_reacted_differently_if_Davinder_Singh__0001__formatted_output.json::3",
+   "sentence": "Had Davindar Singh by default been Davindar Khan, the reaction of troll regiment of RSS would have been more strident and vociferous.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Repeats the use of the pejorative 'troll regiment of RSS' to make an ad hominem attack.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_trolls_would_ve_reacted_differently_if_Davinder_Singh__0001__formatted_output.json",
+   "doc_title": "RSS trolls would've reacted differently if Davinder Singh ...",
+   "doc_url": "https://www.firstpost.com/politics/rss-trolls-wouldve-reacted-differently-if-davinder-singh-was-a-khan-says-congress-adhir-ranjan-chowdhury-demands-fresh-look-into-pulwama-incident-7904411.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Adhir Ranjan Chowdhury",
+    "firstpost.com"
+   ],
+   "doc_score": 3.5,
+   "site": "",
+   "pub_date": "2020-01-14",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00067",
+   "cluster_name": "RSS troll regiment",
+   "tags": [
+    "media-trolls"
+   ],
+   "severity": "low"
+  }
+ ]
+}

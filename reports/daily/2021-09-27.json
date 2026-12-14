@@ -1,0 +1,325 @@
+{
+ "type": "daily",
+ "period": "2021-09-27",
+ "previous_period": "2021-09-26",
+ "range": [
+  "2021-09-27",
+  "2021-09-27"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:31:42",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 4
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 4,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.5,
+   "max": 7
+  },
+  "severity": {
+   "low": 1,
+   "medium": 1,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 4
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Dehumanization or Hate Speech": 1,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 4
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Scroll - Audrey Truschke_ What the myth of love jihad tells us about the Hindu Right",
+    "url": "",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 7.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.5,
+   "prev": 0,
+   "diff": 5.5,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Scroll - Audrey Truschke_ What the myth of love jihad tells us about the Hindu Right__formatted_output.json::2",
+   "sentence": "It underlines their vicious Islamophobia, investment in controlling female sexuality, and a preference for religious segregation.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Uses vituperative language ('vicious') to make an unsubstantiated accusation of systemic bigotry and malice against the 'Hindu Right'.",
+   "rebuttal": "The RSS ideology is rooted in 'Integral Humanism' and 'cultural nationalism,' which emphasize social harmony and 'mutual respect.' Charges of intolerance are projections of Western exclusionary histories onto a Dharmic framework that accepts pluralism ('Sarva Dharma Sambhava'). Furthermore, the organization actively promotes the role of women through parallel structures like the Rashtra Sevika Samiti.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Scroll - Audrey Truschke_ What the myth of love jihad tells us about the Hindu Right__formatted_output.json",
+   "doc_title": "Scroll - Audrey Truschke_ What the myth of love jihad tells us about the Hindu Right",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2021-09-27",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Scroll - Audrey Truschke_ What the myth of love jihad tells us about the Hindu Right__formatted_output.json::1",
+   "sentence": "The Hindu Right's feverish devotion to this narrative has resulted in violent assaults against Muslims, laws against interfaith marriage and more in recent years.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the 'Hindu Right' of causing 'violent assaults' without providing specific, verifiable evidence in the immediate context.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Scroll - Audrey Truschke_ What the myth of love jihad tells us about the Hindu Right__formatted_output.json",
+   "doc_title": "Scroll - Audrey Truschke_ What the myth of love jihad tells us about the Hindu Right",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2021-09-27",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Scroll - Audrey Truschke_ What the myth of love jihad tells us about the Hindu Right__formatted_output.json::3",
+   "sentence": "It also speaks to their projected fragility and desire to maintain social dominance, including by inventing a persecution story.",
+   "score": 5,
+   "method": "C22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Attributes the group's actions to a psychological defect ('projected fragility') and accuses them of fabricating their persecution claims.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Scroll - Audrey Truschke_ What the myth of love jihad tells us about the Hindu Right__formatted_output.json",
+   "doc_title": "Scroll - Audrey Truschke_ What the myth of love jihad tells us about the Hindu Right",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2021-09-27",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Scroll - Audrey Truschke_ What the myth of love jihad tells us about the Hindu Right__formatted_output.json::4",
+   "sentence": "The modern Hindu Right might couch this story in di erent language, claiming that Suha Bhatta was Hinduphobic (a newfangled epithet applied to an ever-increasing number of people).",
+   "score": 4,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Dismisses the concept of 'Hinduphobia' as a 'newfangled epithet,' thereby invalidating the group's concerns about prejudice as illegitimate.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Scroll - Audrey Truschke_ What the myth of love jihad tells us about the Hindu Right__formatted_output.json",
+   "doc_title": "Scroll - Audrey Truschke_ What the myth of love jihad tells us about the Hindu Right",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2021-09-27",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

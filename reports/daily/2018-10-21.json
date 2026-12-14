@@ -1,0 +1,316 @@
+{
+ "type": "daily",
+ "period": "2018-10-21",
+ "previous_period": "2018-10-20",
+ "range": [
+  "2018-10-21",
+  "2018-10-21"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:28",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 2,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 6
+  },
+  "severity": {
+   "low": 1,
+   "medium": 1,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 2,
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "freedom-struggle-british": 2,
+   "unclustered": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00013",
+    "name": "RSS played no role in freedom struggle",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00020",
+    "name": "RSS sided with the British",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Netaji was ideological enemy of BJP's ancestors: Congress",
+    "url": "https://www.thehindu.com/news/national/netaji-was-ideological-enemy-of-bjps-ancestors-congress/article25279976.ece",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "freedom-struggle-british": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Netaji_was_ideological_enemy_of_BJP_s_ancestors__Congress__0001__formatted_output.json::3",
+   "sentence": "the RSS was hand-in-glove with the British.",
+   "score": 6,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a direct and unsubstantiated accusation of treason, claiming the RSS collaborated with the colonial power against the Indian freedom movement.",
+   "rebuttal": "The allegation of collaboration with the British is false and ignores verifiable history. The RSS founder, Dr. K.B. Hedgewar, had a documented record of anti-British revolutionary activity. As a student in Calcutta, he was part of the Anushilan Samiti, a secret society advocating armed struggle. He was later imprisoned twice by the British for seditious speeches and for his participation in satyagrahas. The British government itself viewed the RSS with suspicion. A booklet published by the British police in 1914, titled \"Political Criminals of India,\" listed Dr. Hedgewar as an individual associated with revolutionary activities. Far from being \"hand-in-glove,\" the RSS's primary focus was on building a self-reliant and united Hindu society, a project of cultural nationalism aimed at decolonizing the Indian mind and preparing the nation for genuine self-rule, which was perceived as a long-term threat by the colonial administration.",
+   "rebuttal_source": "https://www.thehindu.com/news/national/kerala/hedgewar-was-part-of-freedom-struggle-claims-rss-leader/article67207703.ece",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Netaji_was_ideological_enemy_of_BJP_s_ancestors__Congress__0001__formatted_output.json",
+   "doc_title": "Netaji was ideological enemy of BJP's ancestors: Congress",
+   "doc_url": "https://www.thehindu.com/news/national/netaji-was-ideological-enemy-of-bjps-ancestors-congress/article25279976.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Abhishek Manu Singhvi - Congress",
+    "The Hindu"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2018-10-21",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00020",
+   "cluster_name": "RSS sided with the British",
+   "tags": [
+    "freedom-struggle-british"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Netaji_was_ideological_enemy_of_BJP_s_ancestors__Congress__0001__formatted_output.json::2",
+   "sentence": "Those who do not have their own ideas and idols, and have zero contribution to the National Movement, are trying to attribute and appropriate the legacy of our Freedom Fighters, in an attempt to be perceived nationalist.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement repeats the historical falsification and adds a pejorative layer by claiming the group lacks its 'own ideas and idols,' framing their actions as inauthentic and desperate.",
+   "rebuttal": "This assertion is incorrect. The RSS's ideological foundation is deeply rooted in the ideas of major figures of the Indian renaissance and freedom struggle. The organization's vision was significantly influenced by luminaries such as Swami Vivekananda, Sri Aurobindo, and Lokmanya Bal Gangadhar Tilak. Dr. Hedgewar drew inspiration from their emphasis on cultural pride, spiritual nationalism, and social unity as essential prerequisites for national regeneration. The RSS website states that a \"galaxy of savants such as Dayananda and Vivekananda, Aurobindo and Tilak, had sown the seeds of the most recent phase of national renaissance.\" It views its own work as the continuation of the man-making and nation-building mission articulated by these figures. Rather than appropriating legacies, the RSS positions itself as an instrument to carry forward the cultural and philosophical project envisioned by these national icons.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Netaji_was_ideological_enemy_of_BJP_s_ancestors__Congress__0001__formatted_output.json",
+   "doc_title": "Netaji was ideological enemy of BJP's ancestors: Congress",
+   "doc_url": "https://www.thehindu.com/news/national/netaji-was-ideological-enemy-of-bjps-ancestors-congress/article25279976.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Abhishek Manu Singhvi - Congress",
+    "The Hindu"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2018-10-21",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Netaji_was_ideological_enemy_of_BJP_s_ancestors__Congress__0001__formatted_output.json::1",
+   "sentence": "the Sangh Parivar is bereft of any locus and had absolutely no role to play in the freedom movement.",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This is a direct historical claim, presented as fact, that erases any participation of the organization in the freedom struggle to delegitimize it.",
+   "rebuttal": "This claim is historically inaccurate. The RSS founder, Dr. Keshav Baliram Hedgewar, was deeply involved in the freedom struggle from a young age. Before founding the RSS in 1925, he was an active member of revolutionary groups like the Anushilan Samiti in Calcutta and participated in the Indian National Congress's activities. He was imprisoned by the British in 1921 for his role in the Non-Cooperation movement and again in 1930 for participating in the 'Jungle Satyagraha' during the Civil Disobedience Movement. The RSS's strategy was to build a strong, disciplined society infused with national character, which Dr. Hedgewar believed was fundamental to sustaining independence once achieved. While the RSS as an organization did not formally join certain political movements, its swayamsevaks were never prohibited from participating individually, and many were active in protests like the 1942 Quit India Movement.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2019/3/27/The-untold-story-of-RSS-and-the-freedom-struggle-of-Bharat.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Netaji_was_ideological_enemy_of_BJP_s_ancestors__Congress__0001__formatted_output.json",
+   "doc_title": "Netaji was ideological enemy of BJP's ancestors: Congress",
+   "doc_url": "https://www.thehindu.com/news/national/netaji-was-ideological-enemy-of-bjps-ancestors-congress/article25279976.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Abhishek Manu Singhvi - Congress",
+    "The Hindu"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2018-10-21",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00013",
+   "cluster_name": "RSS played no role in freedom struggle",
+   "tags": [
+    "freedom-struggle-british"
+   ],
+   "severity": "low"
+  }
+ ]
+}

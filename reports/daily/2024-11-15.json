@@ -1,0 +1,630 @@
+{
+ "type": "daily",
+ "period": "2024-11-15",
+ "previous_period": "2024-11-14",
+ "range": [
+  "2024-11-15",
+  "2024-11-15"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:33:29",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 12
+ },
+ "stats": {
+  "counts": {
+   "claims": 12,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 12,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.58,
+   "max": 8
+  },
+  "severity": {
+   "low": 4,
+   "medium": 2,
+   "high": 4,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 12
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 3
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   },
+   {
+    "method": "D31 Attribution of All Societal Ills",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 5,
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Misrepresentation of RSS": 3,
+   "Dehumanization or Hate Speech": 3,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 12
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "RSS Chief “Speaks” Peace, Followers Pick Hate and War",
+    "url": "https://frontline.thehindu.com/politics/rss-chief-mohan-bhagwat-harmony-duplicity-gandhi-savarkar-golwalkar-ram-temple-sanatana-dharma-vishwaguru-bharat/article69017916.ece",
+    "source_type": "Media",
+    "claims": 12,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.58,
+   "prev": 0,
+   "diff": 5.58,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "low": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json::11",
+   "sentence": "History has witnessed Hitler, Mao and Stalin. They look human. And yet, not a drop of humanity in them.",
+   "score": 8,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "3 Just like Nazism / Zionism / Taliban / other extremist groups.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This sentence serves as the premise for a direct comparison that dehumanizes the RSS chief by placing him in the category of genocidal dictators who lack humanity.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json",
+   "doc_title": "RSS Chief “Speaks” Peace, Followers Pick Hate and War",
+   "doc_url": "https://frontline.thehindu.com/politics/rss-chief-mohan-bhagwat-harmony-duplicity-gandhi-savarkar-golwalkar-ram-temple-sanatana-dharma-vishwaguru-bharat/article69017916.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Apoorvanand - thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json::12",
+   "sentence": "What about people like Bhagwat?",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3 Just like Nazism / Zionism / Taliban / other extremist groups.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This rhetorical question explicitly and directly equates the RSS chief with Hitler, Mao, and Stalin, who were just described as humans with 'not a drop of humanity.'",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json",
+   "doc_title": "RSS Chief “Speaks” Peace, Followers Pick Hate and War",
+   "doc_url": "https://frontline.thehindu.com/politics/rss-chief-mohan-bhagwat-harmony-duplicity-gandhi-savarkar-golwalkar-ram-temple-sanatana-dharma-vishwaguru-bharat/article69017916.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Apoorvanand - thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json::5",
+   "sentence": "Can RSS officials, or Lal Krishna Advani or even Prime Minister Narendra Modi, dare, anywhere outside India, to declare fascists such as Golwalkar as their ideological father and Savarkar their most revered figure?",
+   "score": 7,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the slur 'fascists' to describe an ideological figure of the RSS.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json",
+   "doc_title": "RSS Chief “Speaks” Peace, Followers Pick Hate and War",
+   "doc_url": "https://frontline.thehindu.com/politics/rss-chief-mohan-bhagwat-harmony-duplicity-gandhi-savarkar-golwalkar-ram-temple-sanatana-dharma-vishwaguru-bharat/article69017916.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Apoorvanand - thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json::4",
+   "sentence": "RSS cadres garland statues of Gandhi, but hold the conspirator and executioner of his assassination as their ideal.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes the unsubstantiated and historically contested claim that RSS cadres universally hold Gandhi's assassin as their 'ideal'.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json",
+   "doc_title": "RSS Chief “Speaks” Peace, Followers Pick Hate and War",
+   "doc_url": "https://frontline.thehindu.com/politics/rss-chief-mohan-bhagwat-harmony-duplicity-gandhi-savarkar-golwalkar-ram-temple-sanatana-dharma-vishwaguru-bharat/article69017916.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Apoorvanand - thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json::7",
+   "sentence": "Some elements of the RSS's pervasively violent ethos posted on X that he should give up the illusion that he is the sole leader and spokesperson of Hindus.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Characterizes the RSS's core ethos as 'pervasively violent,' presenting a serious accusation of criminality as an established fact.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json",
+   "doc_title": "RSS Chief “Speaks” Peace, Followers Pick Hate and War",
+   "doc_url": "https://frontline.thehindu.com/politics/rss-chief-mohan-bhagwat-harmony-duplicity-gandhi-savarkar-golwalkar-ram-temple-sanatana-dharma-vishwaguru-bharat/article69017916.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Apoorvanand - thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json::9",
+   "sentence": "Obviously, Bhagwat will not talk about this because the source of this intolerance is the ideology of the RSS itself.",
+   "score": 6,
+   "method": "D31 Attribution of All Societal Ills",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "Attributes the entirety of societal 'intolerance' to a single source: the ideology of the RSS.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json",
+   "doc_title": "RSS Chief “Speaks” Peace, Followers Pick Hate and War",
+   "doc_url": "https://frontline.thehindu.com/politics/rss-chief-mohan-bhagwat-harmony-duplicity-gandhi-savarkar-golwalkar-ram-temple-sanatana-dharma-vishwaguru-bharat/article69017916.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Apoorvanand - thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json::2",
+   "sentence": "In fact, whenever he speaks of love and harmony, there is a new upsurge in hatred and violence. From his own people.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Directly links positive statements by the RSS chief to negative outcomes, implying the statements are a trigger for violence, thus rejecting any good intent.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json",
+   "doc_title": "RSS Chief “Speaks” Peace, Followers Pick Hate and War",
+   "doc_url": "https://frontline.thehindu.com/politics/rss-chief-mohan-bhagwat-harmony-duplicity-gandhi-savarkar-golwalkar-ram-temple-sanatana-dharma-vishwaguru-bharat/article69017916.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Apoorvanand - thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json::6",
+   "sentence": "Far from welcoming Bhagwat's appeal of peace, many of those who believe in the anti-Muslim ideology of the RSS are openly advising him to keep quiet.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "States as fact that the RSS ideology is 'anti-Muslim' without providing evidence in the immediate context.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json",
+   "doc_title": "RSS Chief “Speaks” Peace, Followers Pick Hate and War",
+   "doc_url": "https://frontline.thehindu.com/politics/rss-chief-mohan-bhagwat-harmony-duplicity-gandhi-savarkar-golwalkar-ram-temple-sanatana-dharma-vishwaguru-bharat/article69017916.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Apoorvanand - thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json::1",
+   "sentence": "Hearing words such as love, harmony and peace from the RSS chief, his followers tell each other that this is not meant for us, this is for the consumption of a gullible world that believes in these values.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes sinister, deceptive motives to RSS followers for any positive statements made by their leader, without evidence.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json",
+   "doc_title": "RSS Chief “Speaks” Peace, Followers Pick Hate and War",
+   "doc_url": "https://frontline.thehindu.com/politics/rss-chief-mohan-bhagwat-harmony-duplicity-gandhi-savarkar-golwalkar-ram-temple-sanatana-dharma-vishwaguru-bharat/article69017916.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Apoorvanand - thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json::3",
+   "sentence": "The history of RSS, however, reveals how one of its faces is turned towards the world while the other, towards its own people.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames the RSS as inherently duplicitous, suggesting any positive public-facing action has a hidden, sinister motive for its followers.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json",
+   "doc_title": "RSS Chief “Speaks” Peace, Followers Pick Hate and War",
+   "doc_url": "https://frontline.thehindu.com/politics/rss-chief-mohan-bhagwat-harmony-duplicity-gandhi-savarkar-golwalkar-ram-temple-sanatana-dharma-vishwaguru-bharat/article69017916.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Apoorvanand - thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json::8",
+   "sentence": "Because just as the company of bad makes one bad, noble ideas of peace and harmony can be infectious, and the RSS people must be protected from them at all costs.",
+   "score": 4,
+   "method": "C22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses sarcasm to portray RSS members as inherently 'bad' and pathologically immune to 'noble ideas,' treating their ideology as a moral disease.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json",
+   "doc_title": "RSS Chief “Speaks” Peace, Followers Pick Hate and War",
+   "doc_url": "https://frontline.thehindu.com/politics/rss-chief-mohan-bhagwat-harmony-duplicity-gandhi-savarkar-golwalkar-ram-temple-sanatana-dharma-vishwaguru-bharat/article69017916.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Apoorvanand - thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json::10",
+   "sentence": "Day after day, in its \"shakhas,\" in its \"bauddhiks,\" in its schools and all its programmes, its people are fed with the idea of India being the best in the world, the Vishwaguru [global teacher].",
+   "score": 4,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "9.1 RSS shakhas brainwash against minorities",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Frames all RSS activities ('shakhas,' 'bauddhiks,' schools) exclusively as a process of negative indoctrination ('fed with the idea'), ignoring any other potential purpose or outcome.",
+   "rebuttal": "Shakhas focus on 'Vṛddha Vyavasthā'—traditional protocols of discipline, patriotism, and character building. The goal is 'national cohesion,' not hatred. Calling the transmission of indigenous cultural values 'brainwashing' reveals a bias where only Western-approved education is seen as neutral, while Dharmic education is stigmatized as indoctrination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief__Speaks__Peace__Followers_Pick_Hate_and_War__0001__formatted_output.json",
+   "doc_title": "RSS Chief “Speaks” Peace, Followers Pick Hate and War",
+   "doc_url": "https://frontline.thehindu.com/politics/rss-chief-mohan-bhagwat-harmony-duplicity-gandhi-savarkar-golwalkar-ram-temple-sanatana-dharma-vishwaguru-bharat/article69017916.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Apoorvanand - thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

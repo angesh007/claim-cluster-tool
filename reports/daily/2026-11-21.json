@@ -1,0 +1,562 @@
+{
+ "type": "daily",
+ "period": "2026-11-21",
+ "previous_period": "2026-11-20",
+ "range": [
+  "2026-11-21",
+  "2026-11-21"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:34:34",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 7
+ },
+ "stats": {
+  "counts": {
+   "claims": 7,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 6,
+   "red_flags": 5,
+   "slurs": 3
+  },
+  "score": {
+   "avg": 5.29,
+   "max": 6
+  },
+  "severity": {
+   "low": 1,
+   "medium": 3,
+   "high": 3,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 7
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 7
+   }
+  ],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 4,
+   "Negative Stereotyping of RSS": 4,
+   "Dehumanization or Hate Speech": 2
+  },
+  "themes": {
+   "unclustered": 6,
+   "extremist-label": 1,
+   "nazi-fascist-comparison": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00023",
+    "name": "RSS is a totalitarian organisation",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Fascism, Disenfranchisement and the Backslide of ...",
+    "url": "https://www.google.com/goto?url=CAEStgEBxCJF18b-WDZkDs9jKHnBm3KYUk2BvdWqVSdntzfYITfPTjXAwIwoLzeh1J1_ECzn_oUEeDvpCbesKIJDgGpcZ5ObEhqDUP0zkkFjp5hWG90PuerjFup20c0Kd_ZBwO83w2YQ28lrVlJtckcpfxTiEmNV5cuROFZlCCA-Xhf222IU3QKJGtVN9XG9zFMrKVsVFWbhPa4h6LDtvE_l-kLebu3zQbFAcisClZXHZNyC7vmAVCA9ig&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+    "source_type": "Media",
+    "claims": 7,
+    "doc_score": 7.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 7,
+    "prev": 8,
+    "diff": -1,
+    "pct": -12.5
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "unclustered_claims": {
+    "cur": 6,
+    "prev": 6,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "red_flags": {
+    "cur": 5,
+    "prev": 3,
+    "diff": 2,
+    "pct": 66.7
+   },
+   "slurs": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.29,
+   "prev": 5.25,
+   "diff": 0.04,
+   "pct": 0.8
+  },
+  "severity": {
+   "high": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 6,
+    "diff": -3,
+    "pct": -50.0
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 7,
+    "prev": 8,
+    "diff": -1,
+    "pct": -12.5
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 4,
+    "prev": 4,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 4,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 6,
+    "prev": 6,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "extremist-label": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "freedom-struggle-british": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "golwalkar-savarkar": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "extremist-label",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "Fascism__Disenfranchisement_and_the_Backslide_of__0001__formatted_output.json::3",
+   "sentence": "Their fascination with fascism and its methods were loudly articulated.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "9.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly attributes a fascination with fascism and fascist methods to the organization.",
+   "rebuttal": "The assertion advanced by Ram Puniyani in The Wire regarding an articulated fascination with European fascism conflates independent political actors with the RSS and mischaracterises the nature of the organisation. Critiques often cite Hindu Mahasabha leader Dr. B. S. Moonje's 1931 tour of Italy; however, Dr. Moonje was never the head of the RSS. Organised independently by Dr. K. B. Hedgewar, the RSS established an open, voluntary, and civilian network dedicated to character building, social reform, and civilizational rejuvenation. Unlike fascist movements, which deify an all-powerful, totalitarian state apparatus that subsumes civil society, Hindutva's concept of Rashtra is rooted in a decentralized civilizational matrix governed by dharma, viewing society as organic and pluralist. The daily shakha involves basic drills, indigenous sports, and patriotic songs in public parks, comparable to civic youth organisations such as the Scouts or YMCA, and entirely lacks the armed command, judicial authority, or state-sanctioned militarism characteristic of fascist paramilitaries.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Ram Puniyani",
+    "The Wire"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "Fascism__Disenfranchisement_and_the_Backslide_of__0001__formatted_output.json",
+   "doc_title": "Fascism, Disenfranchisement and the Backslide of ...",
+   "doc_url": "https://www.google.com/goto?url=CAEStgEBxCJF18b-WDZkDs9jKHnBm3KYUk2BvdWqVSdntzfYITfPTjXAwIwoLzeh1J1_ECzn_oUEeDvpCbesKIJDgGpcZ5ObEhqDUP0zkkFjp5hWG90PuerjFup20c0Kd_ZBwO83w2YQ28lrVlJtckcpfxTiEmNV5cuROFZlCCA-Xhf222IU3QKJGtVN9XG9zFMrKVsVFWbhPa4h6LDtvE_l-kLebu3zQbFAcisClZXHZNyC7vmAVCA9ig&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani",
+    "The Wire",
+    "Ashish Nandy",
+    "Mahatma Gandhi"
+   ],
+   "doc_score": 7.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-21",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Fascism__Disenfranchisement_and_the_Backslide_of__0001__formatted_output.json::4",
+   "sentence": "We find the same ideas, this time those of German nazism, reflected in the book We, or Our Nationhood Defined by the second sarsanghchalak (supreme leader) of the RSS, M.S. Golwalkar.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Explicitly compares and equates the writings of RSS leader M.S. Golwalkar to German Nazism.",
+   "rebuttal": "The argument presented by Ram Puniyani in The Wire citing the 1939 booklet 'We, or Our Nationhood Defined' as evidence of RSS adherence to German Nazism overlooks the historical status and formal repudiation of that text. The booklet was an abridged translation and adaptation of Babarao Savarkar's Marathi work 'Rashtra Mimansa', published before M. S. Golwalkar assumed the leadership of the RSS. The RSS has long clarified that the text was a product of its specific pre-war historical moment and does not serve as the ideological touchstone of the movement. In 2018, during a public lecture series in New Delhi, Sarsanghchalak Mohan Bhagwat explicitly affirmed that the booklet neither circulates within the Sangh nor reflects its contemporary philosophy. The primary philosophical foundation of the modern Sangh Parivar is Deendayal Upadhyaya's Integral Humanism (1965), which rejects totalitarian racial supremacy and affirms anekantavada (pluralism), cosmic interconnectedness, and the spiritual equality of all human life.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Ram Puniyani",
+    "The Wire"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Fascism__Disenfranchisement_and_the_Backslide_of__0001__formatted_output.json",
+   "doc_title": "Fascism, Disenfranchisement and the Backslide of ...",
+   "doc_url": "https://www.google.com/goto?url=CAEStgEBxCJF18b-WDZkDs9jKHnBm3KYUk2BvdWqVSdntzfYITfPTjXAwIwoLzeh1J1_ECzn_oUEeDvpCbesKIJDgGpcZ5ObEhqDUP0zkkFjp5hWG90PuerjFup20c0Kd_ZBwO83w2YQ28lrVlJtckcpfxTiEmNV5cuROFZlCCA-Xhf222IU3QKJGtVN9XG9zFMrKVsVFWbhPa4h6LDtvE_l-kLebu3zQbFAcisClZXHZNyC7vmAVCA9ig&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani",
+    "The Wire",
+    "Ashish Nandy",
+    "Mahatma Gandhi"
+   ],
+   "doc_score": 7.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-21",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Fascism__Disenfranchisement_and_the_Backslide_of__0001__formatted_output.json::6",
+   "sentence": "More than a decade ago, when Narendra Modi was a nobody, a small-time RSS pracharak trying to make it as a small-time BJP functionary, I had the privilege of interviewing...it left me in no doubt that here was a classic, clinical case of a fascist.",
+   "score": 6,
+   "method": "C22 Pathologizing Members",
+   "topic": "9.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Pathologizes an RSS pracharak as a 'classic, clinical case of a fascist' using psychiatric diagnostic phrasing.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [
+    "Ashish Nandy"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "Fascism__Disenfranchisement_and_the_Backslide_of__0001__formatted_output.json",
+   "doc_title": "Fascism, Disenfranchisement and the Backslide of ...",
+   "doc_url": "https://www.google.com/goto?url=CAEStgEBxCJF18b-WDZkDs9jKHnBm3KYUk2BvdWqVSdntzfYITfPTjXAwIwoLzeh1J1_ECzn_oUEeDvpCbesKIJDgGpcZ5ObEhqDUP0zkkFjp5hWG90PuerjFup20c0Kd_ZBwO83w2YQ28lrVlJtckcpfxTiEmNV5cuROFZlCCA-Xhf222IU3QKJGtVN9XG9zFMrKVsVFWbhPa4h6LDtvE_l-kLebu3zQbFAcisClZXHZNyC7vmAVCA9ig&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani",
+    "The Wire",
+    "Ashish Nandy",
+    "Mahatma Gandhi"
+   ],
+   "doc_score": 7.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-21",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Fascism__Disenfranchisement_and_the_Backslide_of__0001__formatted_output.json::1",
+   "sentence": "With the increased polarisation of people along communal lines, on part due to organisations like the RSS-Hindu Mahasabha and the Muslim League, the RSS came to oppose the Indian constitution and the tricolour.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Literally asserts that the RSS came to oppose the Indian constitution and the national tricolour flag.",
+   "rebuttal": "The characterisation advanced by Ram Puniyani in The Wire alleging that the RSS opposed the Indian Constitution and the national tricolour misrepresents the organisation's history and stated commitments. When the ban on the RSS was lifted in 1949, the organisation adopted a formal written constitution that explicitly affirmed allegiance to the Constitution of India and respect for the National Flag. While intellectual discussions in publications like the Organiser in the late 1940s expressed concern over the draft constitution's lack of indigenous Bharatiya civilizational idioms and recalled the civilizational antiquity of the saffron Bhagwa Dhwaj, the RSS as an institution fully embraced the constitutional framework upon its adoption. Swayamsevaks have historically participated in national celebrations, hoisted the tricolour on Independence Day and Republic Day, and defended the democratic constitutional order—notably during the 1975–77 Emergency. Current RSS leadership, including Sarsanghchalak Mohan Bhagwat, has consistently reiterated that the Constitution is the supreme guiding document of the republic.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [
+    "Ram Puniyani",
+    "The Wire"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Fascism__Disenfranchisement_and_the_Backslide_of__0001__formatted_output.json",
+   "doc_title": "Fascism, Disenfranchisement and the Backslide of ...",
+   "doc_url": "https://www.google.com/goto?url=CAEStgEBxCJF18b-WDZkDs9jKHnBm3KYUk2BvdWqVSdntzfYITfPTjXAwIwoLzeh1J1_ECzn_oUEeDvpCbesKIJDgGpcZ5ObEhqDUP0zkkFjp5hWG90PuerjFup20c0Kd_ZBwO83w2YQ28lrVlJtckcpfxTiEmNV5cuROFZlCCA-Xhf222IU3QKJGtVN9XG9zFMrKVsVFWbhPa4h6LDtvE_l-kLebu3zQbFAcisClZXHZNyC7vmAVCA9ig&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani",
+    "The Wire",
+    "Ashish Nandy",
+    "Mahatma Gandhi"
+   ],
+   "doc_score": 7.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-21",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Fascism__Disenfranchisement_and_the_Backslide_of__0001__formatted_output.json::2",
+   "sentence": "It furthered the values of the Manusmriti , in opposition to the values of liberty, equality and fraternity as envisaged by the constitution.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Accuses the RSS of advancing Manusmriti values in opposition to constitutional principles of liberty, equality, and fraternity.",
+   "rebuttal": "The claim articulated by Ram Puniyani in The Wire that the RSS sought to advance the Manusmriti over the constitutional values of liberty, equality, and fraternity is contradicted by foundational RSS principles and contemporary leadership positions. Within the Indic civilizational framework, texts like smritis are historically situated socio-legal treatises meant to evolve across time (yugadharma), rather than immutable dogma. The RSS was founded explicitly to eliminate caste divisions and unite society; daily shakhas operate without caste differentiation, surname inquiries, or ritual hierarchies. Modern RSS leadership has repeatedly repudiated caste discrimination and any texts that justify it. Sarsanghchalak Mohan Bhagwat has explicitly stated that discriminatory notions in traditional texts must be discarded 'lock, stock, and barrel' and that all humans are equal before the divine. Furthermore, the ideological philosophy guiding the RSS, such as Deendayal Upadhyaya's Integral Humanism, is grounded in organic social equality and human dignity, directly aligning with the core constitutional ideals of fraternity and justice.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Ram Puniyani",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Fascism__Disenfranchisement_and_the_Backslide_of__0001__formatted_output.json",
+   "doc_title": "Fascism, Disenfranchisement and the Backslide of ...",
+   "doc_url": "https://www.google.com/goto?url=CAEStgEBxCJF18b-WDZkDs9jKHnBm3KYUk2BvdWqVSdntzfYITfPTjXAwIwoLzeh1J1_ECzn_oUEeDvpCbesKIJDgGpcZ5ObEhqDUP0zkkFjp5hWG90PuerjFup20c0Kd_ZBwO83w2YQ28lrVlJtckcpfxTiEmNV5cuROFZlCCA-Xhf222IU3QKJGtVN9XG9zFMrKVsVFWbhPa4h6LDtvE_l-kLebu3zQbFAcisClZXHZNyC7vmAVCA9ig&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani",
+    "The Wire",
+    "Ashish Nandy",
+    "Mahatma Gandhi"
+   ],
+   "doc_score": 7.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-21",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Fascism__Disenfranchisement_and_the_Backslide_of__0001__formatted_output.json::5",
+   "sentence": "The same Golwalkar laid down the two core foundations of Hindu Nationalist politics that underlie the politics of the BJP: portraying non-Hindus as 'internal threats' to the country, and glorifying the Manusmriti and the gender and caste prejudices inherent in it.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "1.2 Golwalkar provided the RSS with racist, ethno nationalistic, casteist ideology.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Attributes intrinsic bigotry, portraying non-Hindus as internal threats, and promotion of gender and caste prejudice to Golwalkar's foundational ideology.",
+   "rebuttal": "The claim by Ram Puniyani in The Wire that M. S. Golwalkar established BJP politics by portraying non-Hindus as internal threats and glorifying Manusmriti-based prejudices takes historical texts out of their contextual framework. In 'Bunch of Thoughts', Golwalkar's critique of 'Internal Threats' addressed political separatism, the ideological remnants of the Muslim League that had partitioned the subcontinent, and communist subversion, rather than individual religious communities. Golwalkar explicitly affirmed that Indian Muslims and Christians share the same ancestry and heritage as Hindus, describing them as 'blood brothers' whose indigenous roots belong to the soil of Bharat. Regarding social structure, the RSS has consistently worked to dismantle caste boundaries rather than perpetuate prejudices. Both Golwalkar and subsequent RSS leaders have advocated for the total eradication of untouchability and sectarian hierarchy. RSS philosophy prioritises mutual civic respect and national integration, rejecting communal chauvinism while upholding India's pluralistic civilizational heritage.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Ram Puniyani",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Fascism__Disenfranchisement_and_the_Backslide_of__0001__formatted_output.json",
+   "doc_title": "Fascism, Disenfranchisement and the Backslide of ...",
+   "doc_url": "https://www.google.com/goto?url=CAEStgEBxCJF18b-WDZkDs9jKHnBm3KYUk2BvdWqVSdntzfYITfPTjXAwIwoLzeh1J1_ECzn_oUEeDvpCbesKIJDgGpcZ5ObEhqDUP0zkkFjp5hWG90PuerjFup20c0Kd_ZBwO83w2YQ28lrVlJtckcpfxTiEmNV5cuROFZlCCA-Xhf222IU3QKJGtVN9XG9zFMrKVsVFWbhPa4h6LDtvE_l-kLebu3zQbFAcisClZXHZNyC7vmAVCA9ig&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani",
+    "The Wire",
+    "Ashish Nandy",
+    "Mahatma Gandhi"
+   ],
+   "doc_score": 7.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-21",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Fascism__Disenfranchisement_and_the_Backslide_of__0001__formatted_output.json::7",
+   "sentence": "Gandhi had remarked about the RSS, observing that it was \"a communal body with a totalitarian outlook.",
+   "score": 4,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "1.8 Gandhi rejected RSS a a communal body with a totalitarian outlook",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Directly cites a quote labeling the RSS as a 'communal body with a totalitarian outlook'.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [
+    "Mahatma Gandhi"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "Fascism__Disenfranchisement_and_the_Backslide_of__0001__formatted_output.json",
+   "doc_title": "Fascism, Disenfranchisement and the Backslide of ...",
+   "doc_url": "https://www.google.com/goto?url=CAEStgEBxCJF18b-WDZkDs9jKHnBm3KYUk2BvdWqVSdntzfYITfPTjXAwIwoLzeh1J1_ECzn_oUEeDvpCbesKIJDgGpcZ5ObEhqDUP0zkkFjp5hWG90PuerjFup20c0Kd_ZBwO83w2YQ28lrVlJtckcpfxTiEmNV5cuROFZlCCA-Xhf222IU3QKJGtVN9XG9zFMrKVsVFWbhPa4h6LDtvE_l-kLebu3zQbFAcisClZXHZNyC7vmAVCA9ig&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani",
+    "The Wire",
+    "Ashish Nandy",
+    "Mahatma Gandhi"
+   ],
+   "doc_score": 7.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-21",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00023",
+   "cluster_name": "RSS is a totalitarian organisation",
+   "tags": [
+    "extremist-label",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "low"
+  }
+ ]
+}

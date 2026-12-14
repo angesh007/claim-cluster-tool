@@ -1,0 +1,384 @@
+{
+ "type": "daily",
+ "period": "2024-04-12",
+ "previous_period": "2024-04-11",
+ "range": [
+  "2024-04-12",
+  "2024-04-12"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:59",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 4
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 2,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.25,
+   "max": 6
+  },
+  "severity": {
+   "low": 0,
+   "medium": 3,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 4
+  },
+  "sites": [
+   {
+    "site": "indiatoday.in",
+    "n": 4
+   }
+  ],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 3
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Blaming RSS for Societal Problems": 3,
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "unclustered": 2,
+   "institutions-capture": 2,
+   "parallel-deep-state": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00084",
+    "name": "Most Vice Chancellors are from the RSS",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00425",
+    "name": "RSS infiltrates and captures institutions",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Central agencies not personal property of PM Modi",
+    "url": "https://www.indiatoday.in/india/story/rahul-gandhi-coimbatore-tamil-nadu-lok-sabha-elections-india-bloc-congress-dmk-stalin-2526615-2024-04-12",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 6.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.25,
+   "prev": 0,
+   "diff": 5.25,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Blaming RSS for Societal Problems": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "institutions-capture": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "parallel-deep-state": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "institutions-capture",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "parallel-deep-state",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Central_agencies_not_personal_property_of_PM_Modi__0001__formatted_output.json::3",
+   "sentence": "The bureaucracy, the legal system, the Election Commission are all being infiltrated by members from the RSS.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement promotes a grand conspiracy by alleging a secret takeover of core state institutions like the bureaucracy, legal system, and Election Commission.",
+   "rebuttal": "The assertion by Rahul Gandhi of RSS 'infiltrating' the bureaucracy, legal system, and Election Commission is a mischaracterisation of its members' rights as citizens. Individuals associated with the RSS are not barred from government service; courts have repeatedly upheld that mere membership in the RSS, a lawful organisation, is not grounds for disqualification from public employment. A recent Madhya Pradesh High Court ruling affirmed that previous bans on government employees joining the RSS were arbitrary and lacked evidence of subversive activity. The RSS views its members in public service as individuals carrying out their professional duties while being guided by a personal commitment to national interest and integrity. This is distinct from a conspiratorial 'infiltration' and is framed as the legitimate participation of citizens in the country's governance, a right which has been legally affirmed.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2025/10/27/Govt-employee-can-participate-in-RSS-activities-and-programmes.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Central_agencies_not_personal_property_of_PM_Modi__0001__formatted_output.json",
+   "doc_title": "Central agencies not personal property of PM Modi",
+   "doc_url": "https://www.indiatoday.in/india/story/rahul-gandhi-coimbatore-tamil-nadu-lok-sabha-elections-india-bloc-congress-dmk-stalin-2526615-2024-04-12",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-04-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00425",
+   "cluster_name": "RSS infiltrates and captures institutions",
+   "tags": [
+    "institutions-capture",
+    "parallel-deep-state"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Central_agencies_not_personal_property_of_PM_Modi__0001__formatted_output.json::1",
+   "sentence": "The Gandhi scion further said that most institutions in India have been \"infiltrated by the Rashtriya Swayamsevak Sangh (RSS)\".",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement alleges a secret, unprovable plot by the RSS to take over national institutions, which is a hallmark of a grand conspiracy theory.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi of RSS 'infiltrating' institutions misinterprets the nature of its members' civic and professional engagement. The RSS encourages swayamsevaks to participate in all fields of national life—including social, cultural, educational, and political spheres—as part of a mission for national reconstruction. This participation is framed as a 'man-making' process aimed at creating disciplined and patriotic citizens who contribute to society in their respective domains. From an RSS perspective, the presence of its members in various institutions is not a covert 'infiltration' but the natural outcome of a century-long effort to foster national character and social responsibility. This is seen not as a capture of institutions, but as the expression of a civilizational ethos where citizens are motivated to serve the nation through their professional lives, a goal stated in its official mission.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Central_agencies_not_personal_property_of_PM_Modi__0001__formatted_output.json",
+   "doc_title": "Central agencies not personal property of PM Modi",
+   "doc_url": "https://www.indiatoday.in/india/story/rahul-gandhi-coimbatore-tamil-nadu-lok-sabha-elections-india-bloc-congress-dmk-stalin-2526615-2024-04-12",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-04-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Central_agencies_not_personal_property_of_PM_Modi__0001__formatted_output.json::2",
+   "sentence": "Most Vice Chancellors who are defining the way we educate our children are from the RSS.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This claim supports a broader conspiracy of institutional capture by specifically targeting the leadership of the education sector.",
+   "rebuttal": "The claim made by Rahul Gandhi that most Vice Chancellors are from the RSS is an overstatement that lacks specific evidence. While it is true that individuals inspired by RSS's ideology work in the education sector, this is not the result of a centralized placement strategy. The RSS's educational wing, Vidya Bharati, operates a large network of schools focused on instilling cultural values and patriotism. Its aim is to develop an educational system rooted in an Indian ethos. Dr. Mohan Bhagwat has also spoken in favour of an integrated education system combining modern and spiritual learning. The presence of individuals who may have an RSS background in leadership roles like Vice Chancellorships is more accurately seen as a reflection of their individual careers and the broader acceptance of nationalist perspectives in academia, rather than a coordinated takeover of university governance.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2020/2/15/RSS-Sarsanghchalak-calls-for-integrated-education-system.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Central_agencies_not_personal_property_of_PM_Modi__0001__formatted_output.json",
+   "doc_title": "Central agencies not personal property of PM Modi",
+   "doc_url": "https://www.indiatoday.in/india/story/rahul-gandhi-coimbatore-tamil-nadu-lok-sabha-elections-india-bloc-congress-dmk-stalin-2526615-2024-04-12",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-04-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00084",
+   "cluster_name": "Most Vice Chancellors are from the RSS",
+   "tags": [
+    "institutions-capture"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Central_agencies_not_personal_property_of_PM_Modi__0001__formatted_output.json::4",
+   "sentence": "This is an attack on the very idea of our nation. It's an attack on the Union of India,",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement frames the alleged infiltration by the RSS as an 'attack on the nation,' which constitutes an unsubstantiated accusation of treasonous activity.",
+   "rebuttal": "Rahul Gandhi's claim that the presence of RSS members in national institutions is an 'attack on the Union of India' contradicts the RSS's core philosophy. The RSS concept of 'Rashtra' (nation) is fundamentally based on cultural and civilizational unity, not political control. As articulated in its foundational texts and by its leaders, the goal is to strengthen the nation by instilling character, discipline, and a sense of collective purpose. This vision, called 'Rashtraneeti', prioritises social cohesion and national memory over transient politics. Deendayal Upadhyaya’s Integral Humanism, a guiding philosophy for the RSS and BJP, also seeks to harmonize individual and societal interests within a uniquely Indian cultural framework. Therefore, from the RSS's standpoint, the contribution of its members to national institutions is an act of strengthening, not attacking, the Union by grounding it in a shared civilizational ethos.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2026/9/22/How-Deendayal-Upadhyaya-s-Integral-Humanism-is-Timeless.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Central_agencies_not_personal_property_of_PM_Modi__0001__formatted_output.json",
+   "doc_title": "Central agencies not personal property of PM Modi",
+   "doc_url": "https://www.indiatoday.in/india/story/rahul-gandhi-coimbatore-tamil-nadu-lok-sabha-elections-india-bloc-congress-dmk-stalin-2526615-2024-04-12",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-04-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

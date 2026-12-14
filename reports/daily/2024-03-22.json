@@ -1,0 +1,237 @@
+{
+ "type": "daily",
+ "period": "2024-03-22",
+ "previous_period": "2024-03-21",
+ "range": [
+  "2024-03-22",
+  "2024-03-22"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:57",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 2
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 3.0,
+   "max": 3
+  },
+  "severity": {
+   "low": 2,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 2
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 2
+  },
+  "themes": {
+   "unclustered": 2
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "What's the row over Bihar temple 'washed' after Congress ...",
+    "url": "https://www.firstpost.com/explainers/bihar-temple-wash-kanhaiya-kumar-visit-row-13875188.html",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 3.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 3.0,
+   "prev": 0,
+   "diff": 3.0,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "What_s_the_row_over_Bihar_temple__washed__after_Congress__0001__formatted_output.json::1",
+   "sentence": "We want to know if only RSS and BJP supporters are pious people and the rest are untouchable.",
+   "score": 3,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This rhetorical question creates a simplistic binary, framing RSS supporters as believing they are uniquely 'pious' while viewing all others as 'untouchable'.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "What_s_the_row_over_Bihar_temple__washed__after_Congress__0001__formatted_output.json",
+   "doc_title": "What's the row over Bihar temple 'washed' after Congress ...",
+   "doc_url": "https://www.firstpost.com/explainers/bihar-temple-wash-kanhaiya-kumar-visit-row-13875188.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 3.25,
+   "site": "",
+   "pub_date": "2024-03-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "What_s_the_row_over_Bihar_temple__washed__after_Congress__0001__formatted_output.json::2",
+   "sentence": "Have we entered a new phase of ultra-Sanskritisation in which non-BJP parties and supporters will be treated as untouchables?",
+   "score": 3,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement frames political disagreement in absolutist terms, suggesting that opposition to the BJP is met with social ostracism akin to being treated as 'untouchable'.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "What_s_the_row_over_Bihar_temple__washed__after_Congress__0001__formatted_output.json",
+   "doc_title": "What's the row over Bihar temple 'washed' after Congress ...",
+   "doc_url": "https://www.firstpost.com/explainers/bihar-temple-wash-kanhaiya-kumar-visit-row-13875188.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 3.25,
+   "site": "",
+   "pub_date": "2024-03-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

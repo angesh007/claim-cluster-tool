@@ -1,0 +1,380 @@
+{
+ "type": "daily",
+ "period": "2021-09-09",
+ "previous_period": "2021-09-08",
+ "range": [
+  "2021-09-09",
+  "2021-09-09"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:31:39",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 4
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 2,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.5,
+   "max": 8
+  },
+  "severity": {
+   "low": 0,
+   "medium": 1,
+   "high": 2,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 4
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "D34 Imposing a Singular, Negative Definition on 'Hindutva'",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 3,
+   "Misrepresentation of RSS": 2
+  },
+  "themes": {
+   "unclustered": 2,
+   "anti-muslim-minorities": 1,
+   "modi": 1,
+   "extremist-label": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00232",
+    "name": "BJP advances discriminatory Hindu nationalist policies",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00002",
+    "name": "RSS is extremist / militant",
+    "n": 1,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "theguardian.com-Death threats sent to participants of US conference on Hindu nationalism",
+    "url": "",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 8.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.5,
+   "prev": 0,
+   "diff": 6.5,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "modi": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "modi",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "theguardian.com-Death threats sent to participants of US conference on Hindu nationalism__formatted_output.json::4",
+   "sentence": "Of not ceding the space for scholarly discussion about Hindutva, or for that matter, any topic, to the adherents of a violent, majoritarian, fascist ideology.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This quote, endorsed by its inclusion, directly labels Hindutva as a 'violent, majoritarian, fascist ideology,' which is an explicit and ahistorical equivalence to a totalitarian system.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "theguardian.com-Death threats sent to participants of US conference on Hindu nationalism__formatted_output.json",
+   "doc_title": "theguardian.com-Death threats sent to participants of US conference on Hindu nationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Hannah Ellis-Petersen"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2021-09-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "theguardian.com-Death threats sent to participants of US conference on Hindu nationalism__formatted_output.json::3",
+   "sentence": "the RSS, an extremist nationalist organisation in India",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The author applies the highly charged and delegitimizing label 'extremist' to the RSS as a factual descriptor without providing any supporting evidence.",
+   "rebuttal": "Comparing the RSS to Fascism or Nazism imposes 'alien molds' on an Indian reality. The RSS structure is decentralized and volunteer-based, rooted in 'dharma' (duty) and 'family' concepts, not the totalitarian state worship of European fascism. Its goal is 'cultural nationalism' and 'swaraj' (self-rule), which is fundamentally different from Western authoritarian expansionism.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "theguardian.com-Death threats sent to participants of US conference on Hindu nationalism__formatted_output.json",
+   "doc_title": "theguardian.com-Death threats sent to participants of US conference on Hindu nationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Hannah Ellis-Petersen"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2021-09-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00002",
+   "cluster_name": "RSS is extremist / militant",
+   "tags": [
+    "extremist-label"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "theguardian.com-Death threats sent to participants of US conference on Hindu nationalism__formatted_output.json::2",
+   "sentence": "India's ruling Bharatiya Janata party (BJP), led by the prime minister, Narendra Modi, has pushed forward a Hindu nationalist agenda, under which India's 200 million Muslims have faced discrimination and attacks.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This sentence makes a sweeping claim that a 'Hindu nationalist agenda' is the direct cause of discrimination and attacks against 200 million Muslims, presenting it as fact without specific evidence.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "theguardian.com-Death threats sent to participants of US conference on Hindu nationalism__formatted_output.json",
+   "doc_title": "theguardian.com-Death threats sent to participants of US conference on Hindu nationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Hannah Ellis-Petersen"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2021-09-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00232",
+   "cluster_name": "BJP advances discriminatory Hindu nationalist policies",
+   "tags": [
+    "anti-muslim-minorities",
+    "modi"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "theguardian.com-Death threats sent to participants of US conference on Hindu nationalism__formatted_output.json::1",
+   "sentence": "The aim of the conference, which will begin online on 10 September, is to bring together scholars to discuss Hindutva, otherwise known as Hindu nationalism, a rightwing movement that believes India should be an ethnic Hindu state, rather than a secular nation.",
+   "score": 5,
+   "method": "D34 Imposing a Singular, Negative Definition on 'Hindutva'",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author presents a singular, negative, and politically charged definition of Hindutva as an established fact, ignoring alternative interpretations.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "theguardian.com-Death threats sent to participants of US conference on Hindu nationalism__formatted_output.json",
+   "doc_title": "theguardian.com-Death threats sent to participants of US conference on Hindu nationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Hannah Ellis-Petersen"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2021-09-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

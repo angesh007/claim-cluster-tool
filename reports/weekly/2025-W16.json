@@ -1,0 +1,204 @@
+{
+ "type": "weekly",
+ "period": "2025-W16",
+ "previous_period": "2025-W15",
+ "range": [
+  "2025-04-14",
+  "2025-04-20"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:04",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 0,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Academia": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "hindutvas food allergy",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 1,
+    "doc_score": 5.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "hindutvas food allergy__formatted_output.json::1",
+   "sentence": "Hindutva advocates have made it clear that the Hindu rashtra (nation) they want to establish in India would be a vegetarian nation with inherent intolerance for any form of non-vegetarianism.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "16.5 Claiming that “Hindu Rashtra is definitely the goal” in a way that assumes an inevitable transition toward formal second-class citizenship for Muslims and other minorities, both de facto and eventually de jure.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This sentence makes a sweeping, unsubstantiated claim that the stated goal of 'Hindutva advocates' is a nation defined by 'inherent intolerance,' which is a direct accusation of bigotry.",
+   "rebuttal": "Savarkar explicitly stated that Hindutva is 'not a word of religion but of nationality,' rejecting theocratic statehood. A Hindu Rashtra represents a cultural-civilizational matrix inclusive of all who respect the land. It aims for a national culture inspired by traditional values, not a theocracy that creates second-class citizens based on faith.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "hindutvas food allergy__formatted_output.json",
+   "doc_title": "hindutvas food allergy",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Bhattacharya, Snigdhendu"
+   ],
+   "doc_score": 5.0,
+   "site": "",
+   "pub_date": "2025-04-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

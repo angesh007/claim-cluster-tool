@@ -1,0 +1,333 @@
+{
+ "type": "weekly",
+ "period": "2018-W06",
+ "previous_period": "2018-W05",
+ "range": [
+  "2018-02-05",
+  "2018-02-11"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:25:53",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 4
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 4,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.25,
+   "max": 5
+  },
+  "severity": {
+   "low": 2,
+   "medium": 2,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 4
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "D28 Guilt by Association",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Guilt by Association": 1,
+   "Negative Stereotyping of RSS": 1,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 4
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "caravanmagazine.in-The Latest Skirmish in Californias Textbooks War Reveals the Mounting Influence of Hindutva in the Un",
+    "url": "",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 5.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.25,
+   "prev": 0,
+   "diff": 4.25,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "caravanmagazine.in-The Latest Skirmish in Californias Textbooks War Reveals the Mounting Influence of Hindutva in the Un__formatted_output.json::1",
+   "sentence": "Almost all of the edits that came from the Hindu side-many of which sought to erase or whitewash more unsavoury aspects of Hinduism and South Asian history, such as patriarchy and caste-were rejected.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The author attributes a sinister motive ('erase or whitewash') to the proposed edits, dismissing any possibility of a good-faith disagreement over historical interpretation.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "caravanmagazine.in-The Latest Skirmish in Californias Textbooks War Reveals the Mounting Influence of Hindutva in the Un__formatted_output.json",
+   "doc_title": "caravanmagazine.in-The Latest Skirmish in Californias Textbooks War Reveals the Mounting Influence of Hindutva in the Un",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Aria Thaker"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2018-02-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "caravanmagazine.in-The Latest Skirmish in Californias Textbooks War Reveals the Mounting Influence of Hindutva in the Un__formatted_output.json::4",
+   "sentence": "HEF also compiled a list of responses to SAHFA's requested edits, in which it demonstrates even more fervour to whitewash caste than HAF.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The author again attributes the motive of 'whitewashing' to the group's actions, rejecting any possibility of a legitimate or good-faith reason for their position on caste representation.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "caravanmagazine.in-The Latest Skirmish in Californias Textbooks War Reveals the Mounting Influence of Hindutva in the Un__formatted_output.json",
+   "doc_title": "caravanmagazine.in-The Latest Skirmish in Californias Textbooks War Reveals the Mounting Influence of Hindutva in the Un",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Aria Thaker"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2018-02-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "caravanmagazine.in-The Latest Skirmish in Californias Textbooks War Reveals the Mounting Influence of Hindutva in the Un__formatted_output.json::3",
+   "sentence": "What is visible, though, is the organisation's virulent digital footprint.",
+   "score": 4,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'virulent' is extreme, emotionally charged invective that likens the organization's online presence to a dangerous disease, which is a form of vituperative language.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "caravanmagazine.in-The Latest Skirmish in Californias Textbooks War Reveals the Mounting Influence of Hindutva in the Un__formatted_output.json",
+   "doc_title": "caravanmagazine.in-The Latest Skirmish in Californias Textbooks War Reveals the Mounting Influence of Hindutva in the Un",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Aria Thaker"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2018-02-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "caravanmagazine.in-The Latest Skirmish in Californias Textbooks War Reveals the Mounting Influence of Hindutva in the Un__formatted_output.json::2",
+   "sentence": "The Hindu camp's edits, particularly on issues concerning the representation of caste, appeared to mirror the positions adopted by Hindutva groups in India.",
+   "score": 3,
+   "method": "D28 Guilt by Association",
+   "topic": "13.1 Conflations: RSS founders, present day leaders, RSS, sangh Parivar, Hindutva ideology – any flaws identified with one of these is automatically projected on all of them.",
+   "categories": [
+    "Guilt by Association"
+   ],
+   "reasoning": "This statement creates guilt by association, linking the actions of US-based groups to a monolithic and undefined entity of 'Hindutva groups in India' without specific evidence of coordination.",
+   "rebuttal": "Western academic categories often impose 'alien molds' on Indian reality, distorting fluid social structures like 'varna' and 'jati' into rigid hierarchies. Challenging these narratives is an act of intellectual decolonization, aiming to present a truthful picture of India's organic social order.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "caravanmagazine.in-The Latest Skirmish in Californias Textbooks War Reveals the Mounting Influence of Hindutva in the Un__formatted_output.json",
+   "doc_title": "caravanmagazine.in-The Latest Skirmish in Californias Textbooks War Reveals the Mounting Influence of Hindutva in the Un",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Aria Thaker"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2018-02-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

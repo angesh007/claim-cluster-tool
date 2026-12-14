@@ -1,0 +1,699 @@
+{
+ "type": "daily",
+ "period": "2024-06-20",
+ "previous_period": "2024-06-19",
+ "range": [
+  "2024-06-20",
+  "2024-06-20"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:33:07",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 11
+ },
+ "stats": {
+  "counts": {
+   "claims": 11,
+   "documents": 1,
+   "clusters": 3,
+   "unclustered_claims": 8,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.55,
+   "max": 8
+  },
+  "severity": {
+   "low": 4,
+   "medium": 2,
+   "high": 3,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 11
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "A7 Appeal to Inappropriate Authority",
+    "n": 1
+   },
+   {
+    "method": "C31 Attribution of All Societal Ills",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 5,
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Misrepresentation of RSS": 2,
+   "Blaming RSS for Societal Problems": 2,
+   "Dehumanization or Hate Speech": 2,
+   "Contextual Tone": 1
+  },
+  "themes": {
+   "unclustered": 8,
+   "political-attack": 1,
+   "gandhi-assassination": 1,
+   "institutions-capture": 1,
+   "parallel-deep-state": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00370",
+    "name": "RSS claim of cultural organisation is a façade",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00120",
+    "name": "Gandhi's assassination tarnished Hindu nationalism",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00108",
+    "name": "RSS infiltrates civil and military establishments",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "New Strategies, Tactics Post-2024 Lok Sabha Polls",
+    "url": "https://m.thewire.in/article/politics/decoding-the-rss-playbook-new-strategies-tactics-post-2024-lok-sabha-polls",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 11,
+    "prev": 3,
+    "diff": 8,
+    "pct": 266.7
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 8,
+    "prev": 3,
+    "diff": 5,
+    "pct": 166.7
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.55,
+   "prev": 4.0,
+   "diff": 1.55,
+   "pct": 38.7
+  },
+  "severity": {
+   "low": {
+    "cur": 4,
+    "prev": 2,
+    "diff": 2,
+    "pct": 100.0
+   },
+   "high": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 11,
+    "prev": 3,
+    "diff": 8,
+    "pct": 266.7
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 2,
+    "diff": 3,
+    "pct": 150.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 1,
+    "diff": 3,
+    "pct": 300.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 8,
+    "prev": 3,
+    "diff": 5,
+    "pct": 166.7
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "parallel-deep-state": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "parallel-deep-state",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json::2",
+   "sentence": "...this organisation which stands for 'Manu Smirti' and 'Hate Muslim' politics, cannot stand for social justice in any way.",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the organization of standing for 'Hate Muslim' politics, presenting an extreme accusation of bigotry as an established fact.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json",
+   "doc_title": "New Strategies, Tactics Post-2024 Lok Sabha Polls",
+   "doc_url": "https://m.thewire.in/article/politics/decoding-the-rss-playbook-new-strategies-tactics-post-2024-lok-sabha-polls",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json::4",
+   "sentence": "The RSS as such had a long journey from its blunt formulations praising Nazis, and fascists as articulated in its second Sarsangh Chalak M.S. Golwalkar's \"We or our Nationhood defined,\"...",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct, unqualified, and ahistorical claim that the RSS has formulations 'praising Nazis, and fascists'.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json",
+   "doc_title": "New Strategies, Tactics Post-2024 Lok Sabha Polls",
+   "doc_url": "https://m.thewire.in/article/politics/decoding-the-rss-playbook-new-strategies-tactics-post-2024-lok-sabha-polls",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json::6",
+   "sentence": "In his letter to the heads of provincial governments in December 1947, Nehru wrote that \"we have a great deal of evidence to show that RSS is an organisation which is in the nature of a private army and which is definitely proceeding on the strictest Nazi lines, even following the techniques of the organization\".",
+   "score": 7,
+   "method": "A7 Appeal to Inappropriate Authority",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Contextual Tone"
+   ],
+   "reasoning": "The author presents a quote comparing the RSS to Nazis not merely as a historical record but as an endorsed, authoritative truth ('Nehru had grasped the true nature').",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json",
+   "doc_title": "New Strategies, Tactics Post-2024 Lok Sabha Polls",
+   "doc_url": "https://m.thewire.in/article/politics/decoding-the-rss-playbook-new-strategies-tactics-post-2024-lok-sabha-polls",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json::5",
+   "sentence": "Also its prestige in people's eyes had nosedived after the murder of Mahatma Gandhi by Nathuram Godse.",
+   "score": 6,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Invokes Gandhi's assassination by a former member to impose perpetual collective guilt on the organization, despite legal exoneration.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json",
+   "doc_title": "New Strategies, Tactics Post-2024 Lok Sabha Polls",
+   "doc_url": "https://m.thewire.in/article/politics/decoding-the-rss-playbook-new-strategies-tactics-post-2024-lok-sabha-polls",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00120",
+   "cluster_name": "Gandhi's assassination tarnished Hindu nationalism",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json::9",
+   "sentence": "The RSS-trained pracharaks are there in media, social media and have infiltrated the very body of our national life with an understanding which glorifies retrograde values.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses the conspiratorial term 'infiltrated' to suggest a complete, sinister takeover of 'the very body of our national life'.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json",
+   "doc_title": "New Strategies, Tactics Post-2024 Lok Sabha Polls",
+   "doc_url": "https://m.thewire.in/article/politics/decoding-the-rss-playbook-new-strategies-tactics-post-2024-lok-sabha-polls",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json::3",
+   "sentence": "It practically took ten years of dictatorial rule and partisan agenda of Modi-BJP that now the Opposition parties are taking the baby steps to counter the politics of the RSS.",
+   "score": 5,
+   "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+   "topic": "13.1 Conflations: RSS founders, present day leaders, RSS, sangh Parivar, Hindutva ideology – any flaws identified with one of these is automatically projected on all of them.",
+   "categories": [
+    "Misrepresentation of RSS",
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Conflates the actions of the BJP government, described as 'dictatorial rule,' directly with the 'politics of the RSS,' holding the latter responsible.",
+   "rebuttal": "Western academic categories often impose 'alien molds' on Indian reality, distorting fluid social structures like 'varna' and 'jati' into rigid hierarchies. Challenging these narratives is an act of intellectual decolonization, aiming to present a truthful picture of India's organic social order.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json",
+   "doc_title": "New Strategies, Tactics Post-2024 Lok Sabha Polls",
+   "doc_url": "https://m.thewire.in/article/politics/decoding-the-rss-playbook-new-strategies-tactics-post-2024-lok-sabha-polls",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json::7",
+   "sentence": "...the RSS trained pracharaks had started infiltrating in different crucial aspects of social and political life of the country.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses the conspiratorial term 'infiltrating' to frame normal political and social participation as a sinister, covert plot.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json",
+   "doc_title": "New Strategies, Tactics Post-2024 Lok Sabha Polls",
+   "doc_url": "https://m.thewire.in/article/politics/decoding-the-rss-playbook-new-strategies-tactics-post-2024-lok-sabha-polls",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00108",
+   "cluster_name": "RSS infiltrates civil and military establishments",
+   "tags": [
+    "institutions-capture",
+    "parallel-deep-state"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json::1",
+   "sentence": "The response of the RSS to these election results yet again shows that its claim of being a cultural organisation is a mere façade.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Dismisses the organization's self-representation as a 'mere façade,' which automatically interprets its actions as having a sinister ulterior motive.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json",
+   "doc_title": "New Strategies, Tactics Post-2024 Lok Sabha Polls",
+   "doc_url": "https://m.thewire.in/article/politics/decoding-the-rss-playbook-new-strategies-tactics-post-2024-lok-sabha-polls",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00370",
+   "cluster_name": "RSS claim of cultural organisation is a façade",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json::8",
+   "sentence": "These groups do see the fact that the rule of BJP-RSS has already done so much damage to our society...",
+   "score": 4,
+   "method": "C31 Attribution of All Societal Ills",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "Attributes vague but severe 'so much damage to our society' directly and solely to the 'rule of BJP-RSS' without evidence.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json",
+   "doc_title": "New Strategies, Tactics Post-2024 Lok Sabha Polls",
+   "doc_url": "https://m.thewire.in/article/politics/decoding-the-rss-playbook-new-strategies-tactics-post-2024-lok-sabha-polls",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json::10",
+   "sentence": "The rot is very deep and electoral defeat of BJP is a mere first step which has to be followed by building a social common sense rooted in the values of our freedom movement.",
+   "score": 4,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the word 'rot' to pathologize the organization's influence as a disease, which is a form of vituperative and demonizing language.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json",
+   "doc_title": "New Strategies, Tactics Post-2024 Lok Sabha Polls",
+   "doc_url": "https://m.thewire.in/article/politics/decoding-the-rss-playbook-new-strategies-tactics-post-2024-lok-sabha-polls",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json::11",
+   "sentence": "Be it the history or science or legal system, a rot brought in by communal ideology has to be combated against.",
+   "score": 4,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Repeats the pathologizing metaphor of 'rot' and attributes it to 'communal ideology,' a pejorative term used to demonize.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "New_Strategies__Tactics_Post-2024_Lok_Sabha_Polls__0001__formatted_output.json",
+   "doc_title": "New Strategies, Tactics Post-2024 Lok Sabha Polls",
+   "doc_url": "https://m.thewire.in/article/politics/decoding-the-rss-playbook-new-strategies-tactics-post-2024-lok-sabha-polls",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

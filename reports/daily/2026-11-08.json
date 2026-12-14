@@ -1,0 +1,343 @@
+{
+ "type": "daily",
+ "period": "2026-11-08",
+ "previous_period": "2026-11-07",
+ "range": [
+  "2026-11-08",
+  "2026-11-08"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:34:22",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 1,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 2,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 3
+   }
+  ],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Dehumanization or Hate Speech": 1,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "The Youth Are Rising. Modi Must Answer.",
+    "url": "https://m.thewire.in/article/rights/the-youth-are-rising-modi-must-answer",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 5.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 14,
+    "diff": -11,
+    "pct": -78.6
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 12,
+    "diff": -9,
+    "pct": -75.0
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.0,
+   "prev": 4.79,
+   "diff": -0.79,
+   "pct": -16.5
+  },
+  "severity": {
+   "low": {
+    "cur": 2,
+    "prev": 4,
+    "diff": -2,
+    "pct": -50.0
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 9,
+    "diff": -8,
+    "pct": -88.9
+   },
+   "high": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 14,
+    "diff": -11,
+    "pct": -78.6
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 5,
+    "diff": -3,
+    "pct": -60.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 12,
+    "diff": -9,
+    "pct": -75.0
+   },
+   "flag-constitution": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "freedom-struggle-british": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "The_Youth_Are_Rising__Modi_Must_Answer__0001__formatted_output.json::3",
+   "sentence": "CIA's funding to the Bharatiya Jana Sangh in the 1960s is a matter of public record.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "7.4 Lack of Transparency and Accountability: Operating as a non-registered society with opaque funding (allegedly from diaspora donations), the RSS evades scrutiny, with critics pointing to unverified foreign ties.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Asserts as established fact that the Bharatiya Jana Sangh was funded by the CIA to allege foreign agency and malign the Sangh Parivar.",
+   "rebuttal": "The claim repeated by The Wire that CIA funding to the Bharatiya Jana Sangh (BJS) is a 'matter of public record' is historically unfounded and factually false. No declassified United States intelligence file, official record, or Indian investigative finding has ever corroborated that the Jana Sangh received financial aid from the CIA. During the Cold War, allegations of a foreign intelligence presence were routinely deployed by the ruling Congress establishment and communist parties to delegitimise domestic opposition. When unverified foreign press reports surfaced in 1967 alleging American money in Indian elections across multiple parties, the Jana Sangh vigorously denied the accusation in Parliament and demanded a comprehensive official inquiry. Furthermore, historical memoirs by US diplomats—including former Ambassador Daniel Patrick Moynihan in 'A Dangerous Place' (1978)—disclosed that covert funding was in fact channelled to the ruling Congress party, not the Jana Sangh. Anchored in Deendayal Upadhyaya's Integral Humanism, the Jana Sangh maintained strict political and economic nationalism, categorically rejecting foreign intervention.",
+   "rebuttal_source": "https://swarajyamag.com",
+   "claim_attribution": [
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "The_Youth_Are_Rising__Modi_Must_Answer__0001__formatted_output.json",
+   "doc_title": "The Youth Are Rising. Modi Must Answer.",
+   "doc_url": "https://m.thewire.in/article/rights/the-youth-are-rising-modi-must-answer",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 5.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-08",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Youth_Are_Rising__Modi_Must_Answer__0001__formatted_output.json::2",
+   "sentence": "And on this topic, if foreign control is the subject of discussion, the RSS-controlled right wing has a lot to answer.",
+   "score": 4,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "7.4 Lack of Transparency and Accountability: Operating as a non-registered society with opaque funding (allegedly from diaspora donations), the RSS evades scrutiny, with critics pointing to unverified foreign ties.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes an unsubstantiated accusation of foreign control and dual loyalty against the RSS.",
+   "rebuttal": "The characterisation advanced by The Wire completely inverts the core ideology and operational history of the RSS. Hindutva is fundamentally an indigenous, decolonial project rooted in svabhava (own-being) and swaraj (self-rule), explicitly established to overcome foreign cultural and political dependency. Rather than yielding to foreign control, the RSS and affiliated platforms—such as the Swadeshi Jagran Manch—have historically been the foremost defenders of national self-reliance (Atmanirbharta), consistently resisting external economic leverage, foreign multinational dominance, and transnational ideological influence. Organisationally, the RSS operates as an entirely sovereign, voluntary body funded strictly through internal contributions (gurudakshina) from its swayamsevaks, with no reliance on foreign grants, non-governmental funding conduits, or international governance structures. The Sangh has continuously argued against extra-territorial loyalties that undermine the integrity and civilisational core of the Indian rashtra. Accusing an organisation fundamentally committed to indigenous autonomy and civilisational sovereignty of being under foreign influence is historically and factually unfounded.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "The_Youth_Are_Rising__Modi_Must_Answer__0001__formatted_output.json",
+   "doc_title": "The Youth Are Rising. Modi Must Answer.",
+   "doc_url": "https://m.thewire.in/article/rights/the-youth-are-rising-modi-must-answer",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 5.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-08",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_Youth_Are_Rising__Modi_Must_Answer__0001__formatted_output.json::1",
+   "sentence": "India is lagging behind in artificial intelligence and semiconductor manufacturing, yet scientific research under the RSS prioritises research into gaumutra .",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the pejorative trope 'gaumutra' to disparage and mock scientific research associated with the RSS.",
+   "rebuttal": "The assertion advanced by The Wire creates a false dichotomy and mischaracterises both India's scientific progress and the RSS's civilisational worldview. India has made unprecedented strides in high-technology manufacturing and advanced research through landmark initiatives like the India Semiconductor Mission (ISM)—which has committed over eighteen billion dollars to establish commercial semiconductor fabrication, design hubs, and packaging facilities—and the comprehensive IndiaAI Mission. Far from dismissing modernity, the RSS and affiliated scientific bodies like Vijnana Bharati actively champion domestic scientific innovation, deep-tech research, and indigenous technological self-reliance. Concurrently, scientific evaluation of traditional Indian knowledge systems, including bovine products and Ayurvedic pharmacology, is conducted by established institutions like the Council of Scientific and Industrial Research (CSIR) and IITs using rigorous contemporary protocols to explore sustainable agriculture and antimicrobial compounds. Validating indigenous resources through peer-reviewed methodologies does not displace cutting-edge research; rather, it reflects a balanced, decolonial approach that pairs technological sovereignty with traditional knowledge.",
+   "rebuttal_source": "https://swarajyamag.com",
+   "claim_attribution": [
+    "The Wire"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "The_Youth_Are_Rising__Modi_Must_Answer__0001__formatted_output.json",
+   "doc_title": "The Youth Are Rising. Modi Must Answer.",
+   "doc_url": "https://m.thewire.in/article/rights/the-youth-are-rising-modi-must-answer",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 5.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-08",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

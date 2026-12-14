@@ -1,0 +1,652 @@
+{
+ "type": "weekly",
+ "period": "2020-W40",
+ "previous_period": "2020-W39",
+ "range": [
+  "2020-09-28",
+  "2020-10-04"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:26:39",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 12
+ },
+ "stats": {
+  "counts": {
+   "claims": 12,
+   "documents": 2,
+   "clusters": 1,
+   "unclustered_claims": 11,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 8
+  },
+  "severity": {
+   "low": 4,
+   "medium": 3,
+   "high": 4,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 12
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A20 Promotion of Grand Conspiracy Theories",
+    "n": 3
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "K62 Judicial Delegitimization via Capture Claims",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 6,
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Dehumanization or Hate Speech": 2,
+   "Misrepresentation of RSS": 1,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 11,
+   "political-attack": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00290",
+    "name": "RSS record shows deceitful conduct",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS' next target - Mathura - Frontline - The Hindu",
+    "url": "https://frontline.thehindu.com/the-nation/rss-renews-attack/article32749661.ece",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 10.0
+   },
+   {
+    "title": "'Sad day for Indian judiciary': Asaduddin Owaisi slams ...",
+    "url": "https://www.firstpost.com/india/sad-day-for-indian-judiciary-asaduddin-owaisi-slams-babri-masjid-demolition-verdict-says-those-responsible-politically-rewarded-8866091.html",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 6.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "low": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json::2",
+   "sentence": "It is a body of stormtroopers, though it claims to be a students' body.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly and unqualifiedly equates a student body with Nazi paramilitaries ('stormtroopers'), a severe and ahistorical comparison.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS' next target - Mathura - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-renews-attack/article32749661.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-10-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json::8",
+   "sentence": "But the RSS' record shows deceit, which has marked the entire movement.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a sweeping, unsubstantiated accusation that characterizes the entire history of the organization as being defined by deceit.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS' next target - Mathura - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-renews-attack/article32749661.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-10-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00290",
+   "cluster_name": "RSS record shows deceitful conduct",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json::9",
+   "sentence": "Its goal is not the temples; they are symbolic. The goal is a Hindu state, the political and legal obstacles (Places of Worship Act) notwithstanding.",
+   "score": 6,
+   "method": "A20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.5 RSS is a long-term, expansionist social project spanning decades, if not centuries to achieve their goal.",
+   "categories": [],
+   "reasoning": "The statement posits a hidden, sinister political goal ('a Hindu state') as the true motive, dismissing all stated religious aims as symbolic cover.",
+   "rebuttal": "The RSS is a long-term project aimed at the restoration of Swaraj (self-rule) at the level of consciousness and the preservation of a civilizational continuum. This is not 'expansionist' in an imperial sense but restorative. It aims to reconnect society with deep civilizational roots like desha and dharma that were eroded by colonization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS' next target - Mathura - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-renews-attack/article32749661.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-10-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json::10",
+   "sentence": "If the Hindutvaites could flout, with state help, the Ancient Monuments and Archaeological Sites and Remains Act, 1958, the case can hold no terrors for them.",
+   "score": 6,
+   "method": "A20 Promotion of Grand Conspiracy Theories",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "This statement accuses a group of criminality ('flout' the law) and alleges a conspiracy with the state ('with state help') to do so.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS' next target - Mathura - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-renews-attack/article32749661.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-10-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Sad_day_for_Indian_judiciary___Asaduddin_Owaisi_slams__0001__formatted_output.json::2",
+   "sentence": "the special CBI courtâ€™s judgment satisfied the collective conscience of the Hindutva ideology and its followers but denied justice to those wronged in 1992.",
+   "score": 6,
+   "method": "K62 Judicial Delegitimization via Capture Claims",
+   "topic": "16.8 Depicting India’s institutions—courts, media, universities—as “captured” or irreparably compromised because of Hindutva, and using terms like “democratic backsliding” as shorthand for a near-total institutional takeover by the RSS and its affiliates.",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "The statement asserts that a court judgment was made to satisfy an ideology ('Hindutva') rather than deliver justice, which undermines the legitimacy of the judiciary by claiming it is ideologically captured.",
+   "rebuttal": "The presence of individuals with Dharmic values in institutions represents the democratization of spaces previously dominated by a specific colonial-leftist elite. This is a correction of systemic bias and 'epistemic dependency,' not institutional capture. It ensures that the institutions reflect the indigenous ethos of the country.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Sad_day_for_Indian_judiciary___Asaduddin_Owaisi_slams__0001__formatted_output.json",
+   "doc_title": "'Sad day for Indian judiciary': Asaduddin Owaisi slams ...",
+   "doc_url": "https://www.firstpost.com/india/sad-day-for-indian-judiciary-asaduddin-owaisi-slams-babri-masjid-demolition-verdict-says-those-responsible-politically-rewarded-8866091.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 6.25,
+   "site": "",
+   "pub_date": "2020-09-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json::4",
+   "sentence": "The RSS became a grandfather and controlled all its offspring with a tight leash.",
+   "score": 5,
+   "method": "A20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [],
+   "reasoning": "Uses metaphorical language to assert a hidden, total, and authoritarian control structure over numerous formally independent organizations.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS' next target - Mathura - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-renews-attack/article32749661.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-10-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json::6",
+   "sentence": "As the BJP suffered a humiliating defeat in the 1984 election, the RSS discovered a good instrument for mobilisation-religion.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement dismisses any genuine religious motivation, framing religion purely as a cynical political 'instrument' for mobilization.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS' next target - Mathura - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-renews-attack/article32749661.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-10-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Sad_day_for_Indian_judiciary___Asaduddin_Owaisi_slams__0001__formatted_output.json::1",
+   "sentence": "Apart from the BJP, RSS and VHP, the Congress was at the root of the demolition, Owaisi said, adding that it was during the Congressâ€™s rule that the idols were kept in the mosque, which was later demolished",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement directly accuses the RSS of being at the 'root' of a criminal act (demolition), presenting this as a fact despite a court verdict to the contrary.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Sad_day_for_Indian_judiciary___Asaduddin_Owaisi_slams__0001__formatted_output.json",
+   "doc_title": "'Sad day for Indian judiciary': Asaduddin Owaisi slams ...",
+   "doc_url": "https://www.firstpost.com/india/sad-day-for-indian-judiciary-asaduddin-owaisi-slams-babri-masjid-demolition-verdict-says-those-responsible-politically-rewarded-8866091.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 6.25,
+   "site": "",
+   "pub_date": "2020-09-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json::1",
+   "sentence": "It set up the Akhil Bharatiya Vidyarthi Parishad (ABVP) on July 9, 1949, to evade the ban on the RSS.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement attributes a sinister motive (evading a ban) for the founding of an organization without evidence, implying inherent deceit.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS' next target - Mathura - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-renews-attack/article32749661.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-10-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json::7",
+   "sentence": "Formal dissociation became necessary only because of the barbaric nature of the remarks.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The author attributes a political party's action (dissociation) to a cynical PR motive rather than genuine disagreement, assuming malice.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS' next target - Mathura - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-renews-attack/article32749661.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-10-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json::5",
+   "sentence": "Among these were its political creatures, the Jana Sangh (1951) and the Bharatiya Janata Party (1980).",
+   "score": 3,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The word 'creatures' is vituperative, framing political parties as non-human or monstrous entities rather than legitimate organizations.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS' next target - Mathura - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-renews-attack/article32749661.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-10-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json::3",
+   "sentence": "The RSS set up the Vishwa Hindu Parishad (World Hindu Body) in keeping with its claim to be Jagatguru (Teacher to the World).",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The phrasing 'in keeping with its claim to be Jagatguru' frames the term as a grandiose, self-aggrandizing claim, constituting mockery.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__next_target_-_Mathura_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS' next target - Mathura - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/rss-renews-attack/article32749661.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-10-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

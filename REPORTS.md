@@ -22,11 +22,11 @@ Each step only redoes what changed:
 
 | | Monthly | Weekly / Daily |
 |---|---|---|
-| Date basis | publication date | detection date |
+| Date basis | publication date (month or day known) | publication date (exact day known) |
 | Statistics | counts, severity, source types, sites, methods, harm categories, themes, top clusters and documents | same |
 | Movement | vs previous month (absolute and %), rising and declining themes, 12-month volume | vs previous week or day |
 | Narrative | Gemini: headline, summary, key movements, rhetorical patterns, watch-next | — |
-| Instances | — | every detection with score, rebuttal, source, cluster |
+| Instances | — | every claim with score, rebuttal, source, cluster |
 
 All three use the same `aggregate()` and `compare()` in `build_reports.py`; only the period and the date field differ.
 
@@ -40,9 +40,12 @@ All three use the same `aggregate()` and `compare()` in `build_reports.py`; only
   5. a Gemini answer from `pub_dates.json`, used only when its confidence is high or medium
 
   Each claim records where its date came from in `pub_date_source`.
-- **Detection date** is a `detected_at` / `processed_at` field in the entity file if present, otherwise the file's
-  modification time. Have the pipeline write `detected_at` when it creates each file, and daily/weekly reports
-  become exact without other changes.
+- **Weekly and daily reports** use the publication date too, so only claims whose publication date is known to
+  the day are placed in a week or day; month-only and year-only dates appear in monthly reports (or none).
+  `build_reports.py --all` also deletes weekly/daily reports (files and database rows) for periods that no longer
+  have claims.
+- **Detection date** (`detected_at` / `processed_at` in the entity file, otherwise the file's modification time)
+  is still recorded on every claim in `claims_index.json` and the report rows, but no report groups by it.
 
 ## Narrative
 

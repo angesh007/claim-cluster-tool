@@ -1,0 +1,955 @@
+{
+ "type": "weekly",
+ "period": "2024-W37",
+ "previous_period": "2024-W36",
+ "range": [
+  "2024-09-09",
+  "2024-09-15"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:48",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 4,
+  "gemini (high)": 13
+ },
+ "stats": {
+  "counts": {
+   "claims": 17,
+   "documents": 2,
+   "clusters": 3,
+   "unclustered_claims": 12,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.65,
+   "max": 8
+  },
+  "severity": {
+   "low": 3,
+   "medium": 5,
+   "high": 8,
+   "severe": 1
+  },
+  "source_types": {
+   "Academia": 13,
+   "Media": 4
+  },
+  "sites": [
+   {
+    "site": "indiatoday.in",
+    "n": 4
+   }
+  ],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 4
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 3
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "A7 Appeal to Inappropriate Authority or Consensus",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 9,
+   "Negative Stereotyping of RSS": 7,
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Blaming RSS for Societal Problems": 3,
+   "Contextual Tone": 1
+  },
+  "themes": {
+   "unclustered": 12,
+   "political-attack": 3,
+   "golwalkar-savarkar": 1,
+   "nazi-fascist-comparison": 1,
+   "ayodhya-mosques": 1,
+   "communal-violence": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00104",
+    "name": "RSS sees some states / languages as inferior",
+    "n": 3,
+    "avg_score": 5.33
+   },
+   {
+    "id": "C00011",
+    "name": "Hindutva ideologues inspired by European fascism",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00008",
+    "name": "RSS demolished Babri Masjid in 1992",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 13,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Rahul Gandhi's swipe at PM, RSS again at US event",
+    "url": "https://www.indiatoday.in/india/story/pm-modis-fear-tactics-vanished-instantly-after-elections-says-rahul-gandhi-in-us-2596843-2024-09-10",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 6.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 17,
+    "prev": 0,
+    "diff": 17,
+    "pct": null
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.65,
+   "prev": 0,
+   "diff": 5.65,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "medium": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 13,
+    "prev": 0,
+    "diff": 13,
+    "pct": null
+   },
+   "Media": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "ayodhya-mosques": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "ayodhya-mosques",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json::10",
+   "sentence": "Some of the most lurid social media tweets about beheaded babies and raped women have all come out of India.",
+   "score": 8,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "8.4 RSS is close to BJP’s IT cell which produces and shares disinformation.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes an extreme and unsubstantiated claim attributing the most horrific disinformation to an entire country, implicitly linking it to the 'troll army'.",
+   "rebuttal": "The RSS focuses on 'vyakti nirman' (man-making) and long-term social transformation, distinct from the electoral tactics of political parties. While there is ideological alignment on civilizational issues, attributing the specific operational strategies of a political party's IT cell to the RSS conflates a cultural organization with a political machine.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json",
+   "doc_title": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "LORI ALLEN",
+    "AJANTHA SUBRAMANIAN",
+    "JOHN PLOTZ"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-09-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json::6",
+   "sentence": "The most obvious expression of that is this term Hinduphobia, which is being weaponized in the same way as antisemitism is weaponized, to shut down criticism of the Modi government.",
+   "score": 7,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Actively dismisses the concept of Hinduphobia as a cynical political tool ('weaponized') designed to silence criticism, thereby invalidating any legitimate claims of prejudice.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json",
+   "doc_title": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "LORI ALLEN",
+    "AJANTHA SUBRAMANIAN",
+    "JOHN PLOTZ"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-09-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json::9",
+   "sentence": "In fact, there's all these exposés now about Modi's troll army playing a hugely consequential role in generating disinformation about October 7.",
+   "score": 7,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "8.4 RSS is close to BJP’s IT cell which produces and shares disinformation.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Asserts the existence of a 'troll army' orchestrating a massive disinformation campaign, presenting a conspiracy as established fact.",
+   "rebuttal": "The RSS focuses on 'vyakti nirman' (man-making) and long-term social transformation, distinct from the electoral tactics of political parties. While there is ideological alignment on civilizational issues, attributing the specific operational strategies of a political party's IT cell to the RSS conflates a cultural organization with a political machine.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json",
+   "doc_title": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "LORI ALLEN",
+    "AJANTHA SUBRAMANIAN",
+    "JOHN PLOTZ"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-09-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json::11",
+   "sentence": "This is what Hindutvites in India do all the time, and they've just repurposed their domestic disinformation campaign to support the Zionist defense of Israel.",
+   "score": 7,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "8.4 RSS is close to BJP’s IT cell which produces and shares disinformation.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Generalizes a specific accusation into a perpetual 'domestic disinformation campaign' that is a constant activity of 'Hindutvites'.",
+   "rebuttal": "The RSS focuses on 'vyakti nirman' (man-making) and long-term social transformation, distinct from the electoral tactics of political parties. While there is ideological alignment on civilizational issues, attributing the specific operational strategies of a political party's IT cell to the RSS conflates a cultural organization with a political machine.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json",
+   "doc_title": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "LORI ALLEN",
+    "AJANTHA SUBRAMANIAN",
+    "JOHN PLOTZ"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-09-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json::12",
+   "sentence": "From their vantage point, the US and India have been fascist states for a very long time.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Equates India with a 'fascist state' by presenting this extreme view as a valid perspective without any critique or qualification.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json",
+   "doc_title": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "LORI ALLEN",
+    "AJANTHA SUBRAMANIAN",
+    "JOHN PLOTZ"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-09-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json::2",
+   "sentence": "What the RSS is saying is that certain states are inferior to other states. Certain languages are inferior to other languages. Certain religions are inferior to other religions, and certain communities are inferior to other communities,",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS of systematically believing in the inferiority of certain states, languages, religions, and communities, presenting this as a factual stance without evidence.",
+   "rebuttal": "Rahul Gandhi's assertion that the RSS deems certain languages, religions, or communities as inferior misrepresents the organization's stated philosophy of integral unity. The RSS consistently advocates for the equal status of all Indian languages, viewing them as national languages. Its philosophy of 'Sarva Dharma Samabhava' (equal respect for all paths) and the internal document's emphasis on civilizational inclusivity contradict the idea of religious hierarchy. RSS leadership, including Sarsanghchalak Dr. Mohan Bhagwat and Sarkaryavah Dattatreya Hosabale, have publicly affirmed that all who consider India their motherland share common ancestry and belong to one national family, irrespective of their mode of worship. Dr. Bhagwat has stated, \"Diversity has to be celebrated, has to be respected, has to be accepted,\" as it decorates the fundamental oneness of the nation. This perspective promotes cultural harmony and mutual respect, not the alleged gradation of communities or faiths.",
+   "rebuttal_source": "https://www.rss.org//Encyc/2022/8/31/United-in-oneness-and-decorated-by-diversity.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's swipe at PM, RSS again at US event",
+   "doc_url": "https://www.indiatoday.in/india/story/pm-modis-fear-tactics-vanished-instantly-after-elections-says-rahul-gandhi-in-us-2596843-2024-09-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-09-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00104",
+   "cluster_name": "RSS sees some states / languages as inferior",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json::2",
+   "sentence": "From the start, they're using a lot of the same language as European fascists.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes an unsubstantiated claim that the RSS uses the 'same language' as European fascists, creating a direct equivalence.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json",
+   "doc_title": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "LORI ALLEN",
+    "AJANTHA SUBRAMANIAN",
+    "JOHN PLOTZ"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-09-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json::3",
+   "sentence": "So, there's a kind of fascist diaspora, in an ideological sense, that all of these groups are a part of.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.0 Just like Nazism / Zionism / Taliban / other extremist groups.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Frames Hindutva groups as part of a global 'fascist diaspora,' a broad and unsubstantiated generalization.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json",
+   "doc_title": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "LORI ALLEN",
+    "AJANTHA SUBRAMANIAN",
+    "JOHN PLOTZ"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-09-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json::8",
+   "sentence": "People like Azad Essa and other journalists are doing research on the Hindutva lobbying groups that are receiving training from Zionist support institutions in the US.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Promotes a conspiracy theory of secret 'training' from Zionist institutions, presenting it as a factual area of journalistic research.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json",
+   "doc_title": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "LORI ALLEN",
+    "AJANTHA SUBRAMANIAN",
+    "JOHN PLOTZ"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-09-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json::1",
+   "sentence": "What the RSS is saying is that certain states are inferior to other states.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of holding a belief that some states are inferior, presenting it as a fact without evidence.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi that the RSS considers certain states inferior is contrary to the organisation's foundational principles. The RSS philosophy is built on the concept of 'Ekatmata' (oneness or integrity), viewing India as a single, indivisible entity. This is practically expressed through the 'Ekatmata Stotra', a daily prayer recited in its shakhas which venerates the diverse geography of India, including its rivers, mountains, and sacred sites from across the country, celebrating all regions equally as part of the sacred motherland. This practice instills a sense of reverence for the entire nation, from the Himalayas to the Indian Ocean. RSS Sarsanghchalak Dr. Mohan Bhagwat has repeatedly stated that India's mission is to realise and demonstrate 'unity in diversity,' where diversity is to be celebrated, respected, and accepted as a decoration of this underlying oneness. This vision directly opposes any notion of regional hierarchy or inferiority.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2021/10/2/RSS-at-100-Every-Bharatiya-should-recite-Sanghs-Ekatmata-Stotra.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's swipe at PM, RSS again at US event",
+   "doc_url": "https://www.indiatoday.in/india/story/pm-modis-fear-tactics-vanished-instantly-after-elections-says-rahul-gandhi-in-us-2596843-2024-09-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-09-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00104",
+   "cluster_name": "RSS sees some states / languages as inferior",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json::3",
+   "sentence": "The ideology of the RSS is that Tamil, Manipuri, Marathi, Bengali are all inferior languages.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a specific, unsubstantiated claim about RSS ideology, accusing it of viewing major Indian languages as inferior.",
+   "rebuttal": "The allegation by Rahul Gandhi that the RSS considers languages like Tamil, Manipuri, Marathi, and Bengali inferior is unsubstantiated and contradicts the RSS's public position. The RSS has officially stated that it considers all Indian languages to be national languages, rejecting the notion of any single language's superiority. This position has been articulated by its senior functionaries, who stress that no Indian language is above another. The organization has consistently advocated for primary education to be imparted in the mother tongue to foster better cognitive development and cultural rootedness. This stance supports linguistic diversity and runs counter to the claim of linguistic chauvinism. Rather than viewing regional languages as inferior, the RSS's framework promotes them as vital carriers of India's diverse cultural heritage, all equally contributing to the nation's rich linguistic tapestry.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2023/2/20/International-Mother-Language-Day-Indian-Linguistic-Diversity-and-the-RSS-Position.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's swipe at PM, RSS again at US event",
+   "doc_url": "https://www.indiatoday.in/india/story/pm-modis-fear-tactics-vanished-instantly-after-elections-says-rahul-gandhi-in-us-2596843-2024-09-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-09-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00104",
+   "cluster_name": "RSS sees some states / languages as inferior",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json::1",
+   "sentence": "The Hindutva project is also transnational from the outset, insofar as it derives a lot of its inspiration from European fascism.",
+   "score": 5,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.0 Just like Nazism / Zionism / Taliban / other extremist groups.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly links the foundational inspiration of the Hindutva project to European fascism without evidence or nuance.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json",
+   "doc_title": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "LORI ALLEN",
+    "AJANTHA SUBRAMANIAN",
+    "JOHN PLOTZ"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-09-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00011",
+   "cluster_name": "Hindutva ideologues inspired by European fascism",
+   "tags": [
+    "golwalkar-savarkar",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json::5",
+   "sentence": "There's this whole Hindutva story about how this mosque is actually the birthplace of the God-king Ram and needs to be reclaimed, and the only way to avenge this hurt to Hindu sentiment is to destroy the mosque and build a temple.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Dismisses a core religious and historical claim as a mere 'story' and misrepresents the motivation as simple 'revenge'.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json",
+   "doc_title": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "LORI ALLEN",
+    "AJANTHA SUBRAMANIAN",
+    "JOHN PLOTZ"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-09-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json::7",
+   "sentence": "But in the US, it has a second goal, which is to shut down conversations about caste.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes a sinister ulterior motive (silencing conversations on caste) to the act of raising concerns about Hinduphobia.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json",
+   "doc_title": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "LORI ALLEN",
+    "AJANTHA SUBRAMANIAN",
+    "JOHN PLOTZ"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-09-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json::4",
+   "sentence": "Rahul Gandhi also said that the battle against the BJP and RSS became clear during the Lok Sabha election, when millions of Indians \"realised that the Prime Minister was attacking the Constitution of India\".",
+   "score": 4,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Accuses the RSS (along with BJP) of being fundamentally against the Constitution of India, a misrepresentation of their stated ideology.",
+   "rebuttal": "The claim made by Rahul Gandhi that the Prime Minister was attacking the Constitution of India is contrary to the publicly affirmed positions of both the BJP and the RSS. The RSS has consistently expressed its faith in the Constitution. Sarsanghchalak Dr. Mohan Bhagwat has stated that the RSS does not want any power center other than the Constitution, because it believes in it. He has emphasized that \"We the people of Bharat have given ourselves this commitment to the Constitution,\" and that its laws must be followed in letter and spirit. The BJP's official constitution explicitly states that the party \"shall bear true faith and allegiance to the Constitution of India as by law established.\" The internal document clarifies that the concept of 'Hindu Rashtra' is a cultural-civilizational one, not a theocratic state that would supplant the current constitutional framework. This body of evidence demonstrates a stated commitment to upholding the Indian Constitution.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2024/1/25/Perspectives-of-RSS-Leadership-on-the-Indian-Constitution.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's swipe at PM, RSS again at US event",
+   "doc_url": "https://www.indiatoday.in/india/story/pm-modis-fear-tactics-vanished-instantly-after-elections-says-rahul-gandhi-in-us-2596843-2024-09-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-09-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json::4",
+   "sentence": "They did so through this mobilization around destroying a 16th-century mosque in the northeastern city of Ayodhya.",
+   "score": 4,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Reduces the BJP's political ascent to a single, negatively framed event ('destroying a... mosque'), ignoring all other political factors.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json",
+   "doc_title": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "LORI ALLEN",
+    "AJANTHA SUBRAMANIAN",
+    "JOHN PLOTZ"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-09-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00008",
+   "cluster_name": "RSS demolished Babri Masjid in 1992",
+   "tags": [
+    "ayodhya-mosques",
+    "communal-violence"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json::13",
+   "sentence": "And his most recent book is this amazing, rich account of Modi and what the Modi phenomenon has done both to the Hindu right and to India more broadly.",
+   "score": 3,
+   "method": "A7 Appeal to Inappropriate Authority or Consensus",
+   "topic": "N/A N/A",
+   "categories": [
+    "Contextual Tone"
+   ],
+   "reasoning": "Presents a single critical scholar's work as an 'amazing, rich account' to establish a negative consensus and shut down alternative views.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books__formatted_output.json",
+   "doc_title": "Violent Majorities Part III_ Indian and Israeli Ethno-Nationalism - Public Books",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "LORI ALLEN",
+    "AJANTHA SUBRAMANIAN",
+    "JOHN PLOTZ"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-09-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

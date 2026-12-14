@@ -1,0 +1,833 @@
+{
+ "type": "weekly",
+ "period": "2024-W13",
+ "previous_period": "2024-W12",
+ "range": [
+  "2024-03-25",
+  "2024-03-31"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:31",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 16
+ },
+ "stats": {
+  "counts": {
+   "claims": 16,
+   "documents": 1,
+   "clusters": 2,
+   "unclustered_claims": 13,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.69,
+   "max": 7
+  },
+  "severity": {
+   "low": 6,
+   "medium": 5,
+   "high": 5,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 16
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 4
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 2
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "31 Attribution of All Societal Ills",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 1
+   },
+   {
+    "method": "K61 Declaring Complete Media Capture",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 10,
+   "Dehumanization or Hate Speech": 6,
+   "Misrepresentation of RSS": 4,
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 13,
+   "ayodhya-mosques": 2,
+   "communal-violence": 2,
+   "hindu-supremacy": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00008",
+    "name": "RSS demolished Babri Masjid in 1992",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00004",
+    "name": "Hindutva = Hindu supremacy",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS at 100: A Sketchy Past and a Quest to Regain Supremacy",
+    "url": "https://m.thewire.in/article/communalism/rashtriya-swayamsevak-sangh-bjp-politics-past-reluctance",
+    "source_type": "Media",
+    "claims": 16,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 16,
+    "prev": 3,
+    "diff": 13,
+    "pct": 433.3
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 13,
+    "prev": 3,
+    "diff": 10,
+    "pct": 333.3
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.69,
+   "prev": 3.0,
+   "diff": 1.69,
+   "pct": 56.3
+  },
+  "severity": {
+   "low": {
+    "cur": 6,
+    "prev": 3,
+    "diff": 3,
+    "pct": 100.0
+   },
+   "high": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "medium": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 16,
+    "prev": 3,
+    "diff": 13,
+    "pct": 433.3
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 10,
+    "prev": 1,
+    "diff": 9,
+    "pct": 900.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 13,
+    "prev": 3,
+    "diff": 10,
+    "pct": 333.3
+   },
+   "ayodhya-mosques": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "communal-violence",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "ayodhya-mosques",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json::5",
+   "sentence": "More and more of its volunteers or Swayamsevaks, along with hordes of supporters, are now unapologetic while imagining India as a Hindu Pakistan.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.2 Similarities between Zionism and RSS ideology: ethno nationalistic common bloodline - Hindu race are sons of sacred soil. Common Hindu culture is like Nazi ‘Volk’. \"Hindu Rashtra\" conflates religion cultural homogeneity (Punya Bhoomi) to marginalize non-Hindus.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct, unqualified, and inflammatory comparison of the RSS's goal to creating a 'Hindu Pakistan,' a false equivalency designed to evoke horror.",
+   "rebuttal": "The concept of 'Hindu Rashtra' is not based on biological race ('ethnos') or blood, but on 'sanskriti' (culture) and 'dharma' (civilizational duty). Unlike the Nazi 'Volk' which was exclusionary and racial, the Indic framework is spiritual and integrative, defining 'Hindu' as a civilizational identity open to all who acknowledge the land as their ancestral and sacred geography, regardless of their specific mode of worship.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json",
+   "doc_title": "RSS at 100: A Sketchy Past and a Quest to Regain Supremacy",
+   "doc_url": "https://m.thewire.in/article/communalism/rashtriya-swayamsevak-sangh-bjp-politics-past-reluctance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json::7",
+   "sentence": "when the mosque in Ayodhya was razed to the ground in a pre-planned operation",
+   "score": 6,
+   "method": "7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Presents the accusation of a 'pre-planned operation,' a criminal conspiracy, as an established and undisputed fact.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json",
+   "doc_title": "RSS at 100: A Sketchy Past and a Quest to Regain Supremacy",
+   "doc_url": "https://m.thewire.in/article/communalism/rashtriya-swayamsevak-sangh-bjp-politics-past-reluctance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00008",
+   "cluster_name": "RSS demolished Babri Masjid in 1992",
+   "tags": [
+    "ayodhya-mosques",
+    "communal-violence"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json::9",
+   "sentence": "in the wake of Mahatma Gandhi's assassination",
+   "score": 6,
+   "method": "50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [],
+   "reasoning": "Invokes Gandhi's assassination in the context of the RSS facing a challenge, implying guilt by association without mentioning the organization's legal exoneration.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json",
+   "doc_title": "RSS at 100: A Sketchy Past and a Quest to Regain Supremacy",
+   "doc_url": "https://m.thewire.in/article/communalism/rashtriya-swayamsevak-sangh-bjp-politics-past-reluctance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json::10",
+   "sentence": "ignited the country in communal frenzy",
+   "score": 6,
+   "method": "31 Attribution of All Societal Ills",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [],
+   "reasoning": "Attributes a major societal ill, 'communal frenzy,' directly and solely to the actions of the Sangh Parivar, presenting them as a universal scapegoat.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json",
+   "doc_title": "RSS at 100: A Sketchy Past and a Quest to Regain Supremacy",
+   "doc_url": "https://m.thewire.in/article/communalism/rashtriya-swayamsevak-sangh-bjp-politics-past-reluctance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json::13",
+   "sentence": "Undeniably, if the BJP and the government did not have the kind of stranglehold on the mainstream media that it has",
+   "score": 6,
+   "method": "K61 Declaring Complete Media Capture",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "Asserts that the government has a 'stranglehold on the mainstream media' as an undeniable fact, promoting a grand conspiracy theory of complete media capture.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json",
+   "doc_title": "RSS at 100: A Sketchy Past and a Quest to Regain Supremacy",
+   "doc_url": "https://m.thewire.in/article/communalism/rashtriya-swayamsevak-sangh-bjp-politics-past-reluctance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json::1",
+   "sentence": "A Sketchy Past and a Quest to Regain Supremacy",
+   "score": 5,
+   "method": "7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The title uses ominous innuendo ('Sketchy Past') and frames the organization's goal as achieving 'Supremacy,' which is an unsubstantiated accusation of malicious intent.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json",
+   "doc_title": "RSS at 100: A Sketchy Past and a Quest to Regain Supremacy",
+   "doc_url": "https://m.thewire.in/article/communalism/rashtriya-swayamsevak-sangh-bjp-politics-past-reluctance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json::6",
+   "sentence": "destruction of the Babri Masjid, projected as symbol of hatred towards the Muslims.",
+   "score": 5,
+   "method": "7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Directly accuses the RSS of malicious intent by stating their action was a projection of 'hatred towards the Muslims' without providing evidence for this motive.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json",
+   "doc_title": "RSS at 100: A Sketchy Past and a Quest to Regain Supremacy",
+   "doc_url": "https://m.thewire.in/article/communalism/rashtriya-swayamsevak-sangh-bjp-politics-past-reluctance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00008",
+   "cluster_name": "RSS demolished Babri Masjid in 1992",
+   "tags": [
+    "ayodhya-mosques",
+    "communal-violence"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json::8",
+   "sentence": "that Hindus must have primacy in India.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Misrepresents the RSS's ideological call by framing it as a demand for 'primacy,' which implies supremacy and domination over others.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json",
+   "doc_title": "RSS at 100: A Sketchy Past and a Quest to Regain Supremacy",
+   "doc_url": "https://m.thewire.in/article/communalism/rashtriya-swayamsevak-sangh-bjp-politics-past-reluctance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00004",
+   "cluster_name": "Hindutva = Hindu supremacy",
+   "tags": [
+    "hindu-supremacy"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json::12",
+   "sentence": "adding fuel to the Sangh Parivar propaganda that there exists an cross-border Islamist conspiracy",
+   "score": 5,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "8.4 RSS is close to BJP’s IT cell which produces and shares disinformation.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Dismisses the stated concerns of the Sangh Parivar regarding demographic changes and conspiracies as mere 'propaganda,' thereby invalidating their perspective without engagement.",
+   "rebuttal": "The RSS focuses on 'vyakti nirman' (man-making) and long-term social transformation, distinct from the electoral tactics of political parties. While there is ideological alignment on civilizational issues, attributing the specific operational strategies of a political party's IT cell to the RSS conflates a cultural organization with a political machine.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json",
+   "doc_title": "RSS at 100: A Sketchy Past and a Quest to Regain Supremacy",
+   "doc_url": "https://m.thewire.in/article/communalism/rashtriya-swayamsevak-sangh-bjp-politics-past-reluctance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json::14",
+   "sentence": "the 'Big Brother' headquartered in Nagpur would no longer remain the elder",
+   "score": 5,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Uses the term 'Big Brother,' a direct reference to the totalitarian dictator in Orwell's '1984,' to create a simplistic and false equivalency with a surveillance state.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json",
+   "doc_title": "RSS at 100: A Sketchy Past and a Quest to Regain Supremacy",
+   "doc_url": "https://m.thewire.in/article/communalism/rashtriya-swayamsevak-sangh-bjp-politics-past-reluctance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json::3",
+   "sentence": "In its place there is a new zeal, which also manifests in regard to its majoritarian worldview.",
+   "score": 4,
+   "method": "7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Labels the RSS's ideology with the politically charged term 'majoritarian worldview,' presenting it as an established fact of bigotry without evidence.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json",
+   "doc_title": "RSS at 100: A Sketchy Past and a Quest to Regain Supremacy",
+   "doc_url": "https://m.thewire.in/article/communalism/rashtriya-swayamsevak-sangh-bjp-politics-past-reluctance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json::11",
+   "sentence": "They do little but 'benefit' their own lot and spread the Sangh Parivar's Gospel.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Automatically interprets the actions of RSS-affiliated people in government as having a sinister ulterior motive (self-benefit and propaganda), rejecting any possibility of good intent.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json",
+   "doc_title": "RSS at 100: A Sketchy Past and a Quest to Regain Supremacy",
+   "doc_url": "https://m.thewire.in/article/communalism/rashtriya-swayamsevak-sangh-bjp-politics-past-reluctance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json::2",
+   "sentence": "it has indisputably shed its shadowy past.",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'shadowy past' uses suggestive language to imply sinister, secret activities without making a specific, falsifiable claim.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json",
+   "doc_title": "RSS at 100: A Sketchy Past and a Quest to Regain Supremacy",
+   "doc_url": "https://m.thewire.in/article/communalism/rashtriya-swayamsevak-sangh-bjp-politics-past-reluctance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json::4",
+   "sentence": "For a time, the RSS's Weltanschauung or world view appeared to its own lot as a clandestine viewpoint",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The word 'clandestine' is used to imply secret and sinister motives behind the organization's worldview.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json",
+   "doc_title": "RSS at 100: A Sketchy Past and a Quest to Regain Supremacy",
+   "doc_url": "https://m.thewire.in/article/communalism/rashtriya-swayamsevak-sangh-bjp-politics-past-reluctance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json::16",
+   "sentence": "quest to further 'awaken' the Hindu samaj in favour of a more 'real' power rooted in electoral politics.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The use of scare quotes around 'awaken' and 'real' constitutes mock praise, a rhetorical tactic to dismiss and invalidate the stated goals of the organization.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json",
+   "doc_title": "RSS at 100: A Sketchy Past and a Quest to Regain Supremacy",
+   "doc_url": "https://m.thewire.in/article/communalism/rashtriya-swayamsevak-sangh-bjp-politics-past-reluctance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json::15",
+   "sentence": "diminished aura within the saffron fraternity",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the term 'saffron fraternity' as a politically charged pejorative to label the entire group, substituting a slur for neutral terminology.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_at_100__A_Sketchy_Past_and_a_Quest_to_Regain_Supremacy__0001__formatted_output.json",
+   "doc_title": "RSS at 100: A Sketchy Past and a Quest to Regain Supremacy",
+   "doc_url": "https://m.thewire.in/article/communalism/rashtriya-swayamsevak-sangh-bjp-politics-past-reluctance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

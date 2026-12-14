@@ -1,0 +1,572 @@
+{
+ "type": "weekly",
+ "period": "2020-W01",
+ "previous_period": "2019-W52",
+ "range": [
+  "2019-12-30",
+  "2020-01-05"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:26:31",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 9
+ },
+ "stats": {
+  "counts": {
+   "claims": 9,
+   "documents": 2,
+   "clusters": 2,
+   "unclustered_claims": 6,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.11,
+   "max": 8
+  },
+  "severity": {
+   "low": 1,
+   "medium": 3,
+   "high": 3,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 9
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+    "n": 2
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "C31 Attribution of All Societal Ills",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 5,
+   "Dehumanization or Hate Speech": 4,
+   "Misrepresentation of RSS": 3,
+   "Justification of Harm/Discrimination": 2
+  },
+  "themes": {
+   "unclustered": 6,
+   "golwalkar-savarkar": 2,
+   "nazi-fascist-comparison": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00291",
+    "name": "Savarkar urged rape of minority women",
+    "n": 2,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00191",
+    "name": "RSS inspired by fascism",
+    "n": 1,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Congress Sevadal in MP Stirs Row With Explosive Claim ...",
+    "url": "https://www.news18.com/news/india/veer-savarkar-and-nathuram-godse-had-a-homosexual-relationship-congress-sevadal-in-mp-stokes-controversy-2443629.html",
+    "source_type": "Media",
+    "claims": 7,
+    "doc_score": 9.5
+   },
+   {
+    "title": "Complaint against Mohan Bhagwat over 'all Indians are ...",
+    "url": "https://indianexpress.com/article/india/congress-leader-files-complaint-against-rss-chief-over-all-130-crore-indians-are-hindus-remark-6191599/",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.11,
+   "prev": 0,
+   "diff": 6.11,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Congress_Sevadal_in_MP_Stirs_Row_With_Explosive_Claim__0001__formatted_output.json::1",
+   "sentence": "he had exhorted men to rape women of minority communities.",
+   "score": 8,
+   "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "Directly accuses a historical figure associated with Hindutva of inciting mass sexual violence against minorities.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Congress_Sevadal_in_MP_Stirs_Row_With_Explosive_Claim__0001__formatted_output.json",
+   "doc_title": "Congress Sevadal in MP Stirs Row With Explosive Claim ...",
+   "doc_url": "https://www.news18.com/news/india/veer-savarkar-and-nathuram-godse-had-a-homosexual-relationship-congress-sevadal-in-mp-stokes-controversy-2443629.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "news18.com"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2020-01-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00291",
+   "cluster_name": "Savarkar urged rape of minority women",
+   "tags": [
+    "golwalkar-savarkar"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "Congress_Sevadal_in_MP_Stirs_Row_With_Explosive_Claim__0001__formatted_output.json::4",
+   "sentence": "Savarkar also used to exhort Hindu men to rape minority women.",
+   "score": 8,
+   "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "Directly and unsubstantiatedly accuses a key Hindutva figure of inciting rape, a severe form of criminality and incitement.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Congress_Sevadal_in_MP_Stirs_Row_With_Explosive_Claim__0001__formatted_output.json",
+   "doc_title": "Congress Sevadal in MP Stirs Row With Explosive Claim ...",
+   "doc_url": "https://www.news18.com/news/india/veer-savarkar-and-nathuram-godse-had-a-homosexual-relationship-congress-sevadal-in-mp-stokes-controversy-2443629.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "news18.com"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2020-01-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00291",
+   "cluster_name": "Savarkar urged rape of minority women",
+   "tags": [
+    "golwalkar-savarkar"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "Congress_Sevadal_in_MP_Stirs_Row_With_Explosive_Claim__0001__formatted_output.json::5",
+   "sentence": "Savarkar and his friends used to dance in jubilation whenever they learnt about Muslims getting killed in communal riots",
+   "score": 7,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Presents historical figures as monstrously cruel and inhuman by claiming they celebrated the murder of Muslims.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Congress_Sevadal_in_MP_Stirs_Row_With_Explosive_Claim__0001__formatted_output.json",
+   "doc_title": "Congress Sevadal in MP Stirs Row With Explosive Claim ...",
+   "doc_url": "https://www.news18.com/news/india/veer-savarkar-and-nathuram-godse-had-a-homosexual-relationship-congress-sevadal-in-mp-stokes-controversy-2443629.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "news18.com"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2020-01-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Congress_Sevadal_in_MP_Stirs_Row_With_Explosive_Claim__0001__formatted_output.json::6",
+   "sentence": "the organisation from the outset derived inspiration from fascism and Nazism.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct, unqualified, and ahistorical claim that the RSS was inspired by Nazism and fascism.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Congress_Sevadal_in_MP_Stirs_Row_With_Explosive_Claim__0001__formatted_output.json",
+   "doc_title": "Congress Sevadal in MP Stirs Row With Explosive Claim ...",
+   "doc_url": "https://www.news18.com/news/india/veer-savarkar-and-nathuram-godse-had-a-homosexual-relationship-congress-sevadal-in-mp-stokes-controversy-2443629.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "news18.com"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2020-01-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00191",
+   "cluster_name": "RSS inspired by fascism",
+   "tags": [
+    "nazi-fascist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Congress_Sevadal_in_MP_Stirs_Row_With_Explosive_Claim__0001__formatted_output.json::7",
+   "sentence": "RSS always idolised noted dictators -Hitler and Mussolini, the dictators of 1930s and 1940s,",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Explicitly states the RSS idolized Hitler and Mussolini, a classic ahistorical equivalence used to demonize the organization.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Congress_Sevadal_in_MP_Stirs_Row_With_Explosive_Claim__0001__formatted_output.json",
+   "doc_title": "Congress Sevadal in MP Stirs Row With Explosive Claim ...",
+   "doc_url": "https://www.news18.com/news/india/veer-savarkar-and-nathuram-godse-had-a-homosexual-relationship-congress-sevadal-in-mp-stokes-controversy-2443629.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "news18.com"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2020-01-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Complaint_against_Mohan_Bhagwat_over__all_Indians_are__0001__formatted_output.json::1",
+   "sentence": "Rao has sought to register a case against Bhagwat for his \"anti-national\" and \"anti-secular\" remarks.",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Labels remarks as \"anti-national\" without providing evidence of treason, a form of unsubstantiated accusation.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Complaint_against_Mohan_Bhagwat_over__all_Indians_are__0001__formatted_output.json",
+   "doc_title": "Complaint against Mohan Bhagwat over 'all Indians are ...",
+   "doc_url": "https://indianexpress.com/article/india/congress-leader-files-complaint-against-rss-chief-over-all-130-crore-indians-are-hindus-remark-6191599/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Express Web Desk - indianexpress.com"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2019-12-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Complaint_against_Mohan_Bhagwat_over__all_Indians_are__0001__formatted_output.json::2",
+   "sentence": "The statement of Bhagwat not only hurts the sentiments and beliefs of Muslims, Christians, Sikhs, Parsis etc, but is also against the spirit and tenor of the constitution of India,\" Rao has alleged in his complaint.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Frames a philosophical statement as being \"against the spirit... of the constitution,\" misrepresenting it as an anti-constitutional act.",
+   "rebuttal": "The critique of the Constitution during its inception was not a rejection of law or justice, but a debate regarding its reliance on Western political frameworks over indigenous Dharmic principles. However, the RSS accepts the Constitution and views its core values through the lens of Indian civilization. The objection to 'secularism' is specifically against the Western model that enforces a separation of church and state alien to India, whereas the RSS advocates for the Indic concept of 'Sarva Dharma Sambhava' (equal respect for all paths), which ensures genuine pluralism without erasing cultural identity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Complaint_against_Mohan_Bhagwat_over__all_Indians_are__0001__formatted_output.json",
+   "doc_title": "Complaint against Mohan Bhagwat over 'all Indians are ...",
+   "doc_url": "https://indianexpress.com/article/india/congress-leader-files-complaint-against-rss-chief-over-all-130-crore-indians-are-hindus-remark-6191599/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Express Web Desk - indianexpress.com"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2019-12-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Congress_Sevadal_in_MP_Stirs_Row_With_Explosive_Claim__0001__formatted_output.json::2",
+   "sentence": "It also blames RSS and Savarkar for the partition of the country in 1947.",
+   "score": 5,
+   "method": "C31 Attribution of All Societal Ills",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "Attributes the complex historical event of partition solely to the RSS and Savarkar, presenting them as a universal scapegoat.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Congress_Sevadal_in_MP_Stirs_Row_With_Explosive_Claim__0001__formatted_output.json",
+   "doc_title": "Congress Sevadal in MP Stirs Row With Explosive Claim ...",
+   "doc_url": "https://www.news18.com/news/india/veer-savarkar-and-nathuram-godse-had-a-homosexual-relationship-congress-sevadal-in-mp-stokes-controversy-2443629.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "news18.com"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2020-01-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Congress_Sevadal_in_MP_Stirs_Row_With_Explosive_Claim__0001__formatted_output.json::3",
+   "sentence": "He had a homosexual relationship with his political mentor Veer Savarkar.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses an unsubstantiated claim about sexuality as an ad hominem attack to discredit a historical figure.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Congress_Sevadal_in_MP_Stirs_Row_With_Explosive_Claim__0001__formatted_output.json",
+   "doc_title": "Congress Sevadal in MP Stirs Row With Explosive Claim ...",
+   "doc_url": "https://www.news18.com/news/india/veer-savarkar-and-nathuram-godse-had-a-homosexual-relationship-congress-sevadal-in-mp-stokes-controversy-2443629.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "news18.com"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2020-01-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

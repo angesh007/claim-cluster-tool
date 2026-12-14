@@ -1,0 +1,488 @@
+{
+ "type": "daily",
+ "period": "2021-06-03",
+ "previous_period": "2021-06-02",
+ "range": [
+  "2021-06-03",
+  "2021-06-03"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:31:27",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 8
+ },
+ "stats": {
+  "counts": {
+   "claims": 8,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 7,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.12,
+   "max": 7
+  },
+  "severity": {
+   "low": 6,
+   "medium": 0,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 8
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 6,
+   "Dehumanization or Hate Speech": 4,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 7,
+   "political-attack": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00376",
+    "name": "RSS maintains myth of being cultural organisation",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "After Seven Years of Modi and Shah, the RSS's Fall from ...",
+    "url": "https://thewire.in/politics/rss-mohan-bhagwat-bjp-modi-covid-19",
+    "source_type": "Media",
+    "claims": 8,
+    "doc_score": 8.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.12,
+   "prev": 0,
+   "diff": 4.12,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "After_Seven_Years_of_Modi_and_Shah__the_RSS_s_Fall_from__0001__formatted_output.json::8",
+   "sentence": "To be sure, he has caused pain to millions of non-Hindus too, but then that has never been a concern for the RSS.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a severe, unsubstantiated accusation that the RSS is inherently and completely indifferent to the suffering of all non-Hindus.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Seven_Years_of_Modi_and_Shah__the_RSS_s_Fall_from__0001__formatted_output.json",
+   "doc_title": "After Seven Years of Modi and Shah, the RSS's Fall from ...",
+   "doc_url": "https://thewire.in/politics/rss-mohan-bhagwat-bjp-modi-covid-19",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish Khare - thewire.in"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2021-06-03",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "After_Seven_Years_of_Modi_and_Shah__the_RSS_s_Fall_from__0001__formatted_output.json::4",
+   "sentence": "Secondly, Modi is \"our\" man, who does not feel the need to indulge in 'liberal political correctness', which demands a certain respect and deference for the minorities, especially the Muslims' sensitivities, as well as Dalits and Adivasis.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS of supporting a leader specifically because he lacks respect for minorities, presenting this unsubstantiated bigotry as fact.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Seven_Years_of_Modi_and_Shah__the_RSS_s_Fall_from__0001__formatted_output.json",
+   "doc_title": "After Seven Years of Modi and Shah, the RSS's Fall from ...",
+   "doc_url": "https://thewire.in/politics/rss-mohan-bhagwat-bjp-modi-covid-19",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish Khare - thewire.in"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2021-06-03",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "After_Seven_Years_of_Modi_and_Shah__the_RSS_s_Fall_from__0001__formatted_output.json::2",
+   "sentence": "Yet the RSS continues to maintain and internalise the myth that it is a \"cultural organization\".",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Dismisses the RSS's self-identification as a 'myth,' thereby rejecting any possibility of good intent and implying a sinister political motive.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Seven_Years_of_Modi_and_Shah__the_RSS_s_Fall_from__0001__formatted_output.json",
+   "doc_title": "After Seven Years of Modi and Shah, the RSS's Fall from ...",
+   "doc_url": "https://thewire.in/politics/rss-mohan-bhagwat-bjp-modi-covid-19",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish Khare - thewire.in"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2021-06-03",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00376",
+   "cluster_name": "RSS maintains myth of being cultural organisation",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "After_Seven_Years_of_Modi_and_Shah__the_RSS_s_Fall_from__0001__formatted_output.json::6",
+   "sentence": "Not only has the RSS abandoned its supposed role as a watchdog of the BJP's morals and manners, it has also become an active accomplice to Modi's personality cult.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Labels the RSS an 'active accomplice' to a negative phenomenon, presenting an unsubstantiated accusation of malicious intent as fact.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Seven_Years_of_Modi_and_Shah__the_RSS_s_Fall_from__0001__formatted_output.json",
+   "doc_title": "After Seven Years of Modi and Shah, the RSS's Fall from ...",
+   "doc_url": "https://thewire.in/politics/rss-mohan-bhagwat-bjp-modi-covid-19",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish Khare - thewire.in"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2021-06-03",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "After_Seven_Years_of_Modi_and_Shah__the_RSS_s_Fall_from__0001__formatted_output.json::7",
+   "sentence": "The Sangh bosses lack the personal courage, or the moral stature, or the intellectual acuity to acknowledge that a prime minister's megalomania has caused unprecedented pain and grief to millions of Hindus.",
+   "score": 4,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses ad hominem attacks on the leadership's 'personal courage, or the moral stature, or the intellectual acuity' as a substitute for reasoned argument.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Seven_Years_of_Modi_and_Shah__the_RSS_s_Fall_from__0001__formatted_output.json",
+   "doc_title": "After Seven Years of Modi and Shah, the RSS's Fall from ...",
+   "doc_url": "https://thewire.in/politics/rss-mohan-bhagwat-bjp-modi-covid-19",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish Khare - thewire.in"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2021-06-03",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "After_Seven_Years_of_Modi_and_Shah__the_RSS_s_Fall_from__0001__formatted_output.json::1",
+   "sentence": "(1) the Nagpur commissars demanded - and were granted - the right to oversee the BJP's morals and manners;",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "7.1 No internal elections to pick their leaders",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the politically charged term 'commissars' to pejoratively frame RSS leadership as authoritarian ideological enforcers.",
+   "rebuttal": "While the Sarsanghchalak (Head) is nominated, ensuring continuity and stability, the RSS is not devoid of democratic process. The Sarkaryavah (General Secretary) and other key functionaries are elected by delegates from the shakhas. The organization operates on a 'family' model based on consensus and mutual trust rather than the adversarial / competitive model of political elections.",
+   "rebuttal_source": "https://www.rss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Seven_Years_of_Modi_and_Shah__the_RSS_s_Fall_from__0001__formatted_output.json",
+   "doc_title": "After Seven Years of Modi and Shah, the RSS's Fall from ...",
+   "doc_url": "https://thewire.in/politics/rss-mohan-bhagwat-bjp-modi-covid-19",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish Khare - thewire.in"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2021-06-03",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "After_Seven_Years_of_Modi_and_Shah__the_RSS_s_Fall_from__0001__formatted_output.json::5",
+   "sentence": "And that their swayamsevaks remain uncontaminated even when they traffic with BJP operatives whose sordid ethics are a matter of record.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses sarcasm and mock praise ('uncontaminated') as a substitute for argument to imply RSS members are inherently corrupted.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Seven_Years_of_Modi_and_Shah__the_RSS_s_Fall_from__0001__formatted_output.json",
+   "doc_title": "After Seven Years of Modi and Shah, the RSS's Fall from ...",
+   "doc_url": "https://thewire.in/politics/rss-mohan-bhagwat-bjp-modi-covid-19",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish Khare - thewire.in"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2021-06-03",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "After_Seven_Years_of_Modi_and_Shah__the_RSS_s_Fall_from__0001__formatted_output.json::3",
+   "sentence": "This myth not only generates a collective mojo for the RSS establishment, it also enables its swayamsevaks to give themselves an air of superiority vis-à-vis the BJP's cadres, who are supposed to be mired in the unclean business of seeking political office.",
+   "score": 2,
+   "method": "C22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Pathologizes members by claiming their self-perception is an 'air of superiority' derived from a 'myth,' rather than genuine conviction.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Seven_Years_of_Modi_and_Shah__the_RSS_s_Fall_from__0001__formatted_output.json",
+   "doc_title": "After Seven Years of Modi and Shah, the RSS's Fall from ...",
+   "doc_url": "https://thewire.in/politics/rss-mohan-bhagwat-bjp-modi-covid-19",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish Khare - thewire.in"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2021-06-03",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

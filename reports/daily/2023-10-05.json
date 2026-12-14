@@ -1,0 +1,314 @@
+{
+ "type": "daily",
+ "period": "2023-10-05",
+ "previous_period": "2023-10-04",
+ "range": [
+  "2023-10-05",
+  "2023-10-05"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:40",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "body (published line)": 4
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 4,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 0,
+   "medium": 4,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Academia": 4
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Fear-Mongering (\"hindutva\")": 2
+  },
+  "themes": {
+   "unclustered": 4
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "The_Global_Turn_in_Nationalism (1)",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 4,
+    "doc_score": 5.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "The_Global_Turn_in_Nationalism (1)__formatted_output.json::1",
+   "sentence": "the unfaltering fealty to Bharat displayed by Hindu supremacist organizations in the US",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The author uses the label 'Hindu supremacist' as a factual descriptor for organizations without providing immediate evidence, which is an unsubstantiated accusation of bigotry.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Global_Turn_in_Nationalism (1)__formatted_output.json",
+   "doc_title": "The_Global_Turn_in_Nationalism (1)",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Sophie-Jung H. Kim"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2023-10-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Global_Turn_in_Nationalism (1)__formatted_output.json::2",
+   "sentence": "to contextualize the importance of documenting history for contemporary Hindu American organizations that seek to protect Hindu supremacy.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The author dismisses the stated intent of 'documenting history' and assigns a sinister ulterior motive: 'to protect Hindu supremacy.'",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Global_Turn_in_Nationalism (1)__formatted_output.json",
+   "doc_title": "The_Global_Turn_in_Nationalism (1)",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Sophie-Jung H. Kim"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2023-10-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Global_Turn_in_Nationalism (1)__formatted_output.json::3",
+   "sentence": "These initiatives are less concerned with protecting Hindus or Hinduism, as they proclaim, but more with protecting how they are perceived, as they pick different enemies-Western scholars, secular scholars and non-practicing Hindus, to name a few examples-to assert constant victimhood.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The author explicitly rejects the proclaimed positive intent ('protecting Hindus') and substitutes it with a negative, self-serving motive ('assert constant victimhood').",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Global_Turn_in_Nationalism (1)__formatted_output.json",
+   "doc_title": "The_Global_Turn_in_Nationalism (1)",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Sophie-Jung H. Kim"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2023-10-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Global_Turn_in_Nationalism (1)__formatted_output.json::4",
+   "sentence": "it should be taken seriously as it highlights how Hindu supremacist organizations continue to harness multiculturalism and liberalism to reposition themselves",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The author again uses the label 'Hindu supremacist' as a factual descriptor for organizations without providing immediate evidence, which is an unsubstantiated accusation of bigotry.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Global_Turn_in_Nationalism (1)__formatted_output.json",
+   "doc_title": "The_Global_Turn_in_Nationalism (1)",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Sophie-Jung H. Kim"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2023-10-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

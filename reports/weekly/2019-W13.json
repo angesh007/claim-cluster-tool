@@ -1,0 +1,204 @@
+{
+ "type": "weekly",
+ "period": "2019-W13",
+ "previous_period": "2019-W12",
+ "range": [
+  "2019-03-25",
+  "2019-03-31"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:26:11",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 0,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Saner elements in RSS should rein in forecasters of ...",
+    "url": "https://indianexpress.com/article/opinion/columns/rashtriya-swayamsevak-sangh-ideology-founder-bharatiya-janata-party-bjp-hindu-rashtra-5644320/",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 5.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Saner_elements_in_RSS_should_rein_in_forecasters_of__0001__formatted_output.json::1",
+   "sentence": "In contrast, the RSS believes in Hindu supremacy and the power of military superiority.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This sentence makes a direct, unsubstantiated accusation that the entire RSS believes in 'Hindu supremacy,' a malicious ideology, presenting it as an established fact.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Saner_elements_in_RSS_should_rein_in_forecasters_of__0001__formatted_output.json",
+   "doc_title": "Saner elements in RSS should rein in forecasters of ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rashtriya-swayamsevak-sangh-ideology-founder-bharatiya-janata-party-bjp-hindu-rashtra-5644320/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sudheendra Kulkarni - indianexpress.com"
+   ],
+   "doc_score": 5.0,
+   "site": "",
+   "pub_date": "2019-03-27",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

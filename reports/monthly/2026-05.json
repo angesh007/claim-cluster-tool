@@ -3,10 +3,11 @@
  "period": "2026-05",
  "previous_period": "2026-04",
  "date_basis": "publication date",
- "generated_at": "2026-12-15T00:05:14",
+ "generated_at": "2026-12-15T00:25:31",
  "coverage": {
   "claims_total": 3707,
   "claims_with_month": 2310,
+  "claims_day_precise": 1992,
   "claims_year_only": 504,
   "claims_undated": 893,
   "documents_total": 1155,
@@ -360,6 +361,7 @@
  ],
  "narrative": {
   "model": "gemini-2.5-pro",
+  "stale": true,
   "usage": {
    "calls": 1,
    "output_tokens": 821,
@@ -394,7 +396,6 @@
     "detail": "While 'severe' claims dropped from 1 to 0, 'high' severity claims doubled from 1 to 2 and 'medium' severity claims rose from 0 to 3."
    }
   ],
-  "rhetorical_patterns": "The month's rhetoric was characterized by political framing and conspiratorial insinuation. The primary method involved 'Unsubstantiated Accusations of Treason / Dual Loyalty' (6 instances), exemplified by Manish Tewari's suggestion of a 'hyper power' influencing the RSS, which frames policy discourse as evidence of foreign puppetry. Another key pattern was the creation of a false dichotomy, as seen in Rahul Gandhi's 'Hatred and love' framing, which simplifies complex political landscapes into a moral binary. The consistent conflation of 'BJP-RSS' serves to attribute the actions of a political party directly to a social organization, solidifying guilt by association. Fear amplification was employed through claims of systemic election manipulation ('system to steal elections'), aiming to undermine trust in democratic institutions. The tone was consistently accusatory, leveraging external reports like USCIRF's to add a veneer of international validation to domestic political attacks.",
-  "stale": true
+  "rhetorical_patterns": "The month's rhetoric was characterized by political framing and conspiratorial insinuation. The primary method involved 'Unsubstantiated Accusations of Treason / Dual Loyalty' (6 instances), exemplified by Manish Tewari's suggestion of a 'hyper power' influencing the RSS, which frames policy discourse as evidence of foreign puppetry. Another key pattern was the creation of a false dichotomy, as seen in Rahul Gandhi's 'Hatred and love' framing, which simplifies complex political landscapes into a moral binary. The consistent conflation of 'BJP-RSS' serves to attribute the actions of a political party directly to a social organization, solidifying guilt by association. Fear amplification was employed through claims of systemic election manipulation ('system to steal elections'), aiming to undermine trust in democratic institutions. The tone was consistently accusatory, leveraging external reports like USCIRF's to add a veneer of international validation to domestic political attacks."
  }
 }

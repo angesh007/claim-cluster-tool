@@ -1,0 +1,356 @@
+{
+ "type": "weekly",
+ "period": "2024-W17",
+ "previous_period": "2024-W16",
+ "range": [
+  "2024-04-22",
+  "2024-04-28"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:33",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 4
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.25,
+   "max": 5
+  },
+  "severity": {
+   "low": 3,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Politicians": 4
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 3
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 3,
+   "Blaming RSS for Societal Problems": 1,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "freedom-struggle-british": 2,
+   "unclustered": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00095",
+    "name": "RSS didn't support Quit India",
+    "n": 2,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Mallikarjun Kharge at Idea Exchange: 'Leaders may run ...",
+    "url": "https://indianexpress.com/article/india/congress-president-mallikarjun-kharge-interview-lok-sabha-elections-2024-bjp-india-alliance-9283409/",
+    "source_type": "Politicians",
+    "claims": 4,
+    "doc_score": 5.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.25,
+   "prev": 0,
+   "diff": 4.25,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Politicians": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "freedom-struggle-british": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Mallikarjun_Kharge_at_Idea_Exchange___Leaders_may_run__0001__formatted_output.json::4",
+   "sentence": "The BJP targets them because they think if the family finishes, the Congress finishes and the BJP will get a free hand with RSS.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "N/A N/A",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement alleges a specific political conspiracy where the BJP and RSS plan to eliminate a political family to achieve unchecked power.",
+   "rebuttal": "The critique of 'the family' is not about targeting individuals but is a principled opposition to dynastic politics, which is seen as detrimental to democracy. From the perspective of the BJP and RSS, hereditary succession in political parties stifles meritocracy, concentrates power, and treats the party as a family fiefdom rather than a democratic organisation. The focus is on promoting an issue-based political culture where leadership is earned through work and public service ('kaamdar'), not inherited by birth ('naamdar'). This ideological stance argues that a healthy democracy requires robust internal party democracy, free from feudal-style family control. The goal is to strengthen democratic institutions by challenging what is perceived as an undemocratic and elitist practice of family rule, thereby ensuring that political power is accessible to ordinary citizens and not confined to a few families.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mallikarjun_Kharge_at_Idea_Exchange___Leaders_may_run__0001__formatted_output.json",
+   "doc_title": "Mallikarjun Kharge at Idea Exchange: 'Leaders may run ...",
+   "doc_url": "https://indianexpress.com/article/india/congress-president-mallikarjun-kharge-interview-lok-sabha-elections-2024-bjp-india-alliance-9283409/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "Manoj CG",
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2024-04-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Mallikarjun_Kharge_at_Idea_Exchange___Leaders_may_run__0001__formatted_output.json::1",
+   "sentence": "The Rashtriya Swayamsevak Sangh (RSS) did not support Gandhiji's Quit India movement.",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement uses a contested historical claim to undermine the RSS's nationalist credentials by asserting it did not support a key independence movement.",
+   "rebuttal": "This claim misrepresents the RSS's strategy during the freedom struggle. While the RSS as an organisation did not officially pass a resolution to join the Quit India Movement, it never restricted its members from participating. The Sangh's focus was on building a disciplined and character-driven society capable of sustaining independence long-term, rather than engaging in short-term political agitations. Consequently, many Swayamsevaks actively participated and made supreme sacrifices. For instance, in the Ashti-Chimur region of Maharashtra, several RSS workers, including Ramtek Nagar Karyavah Balasaheb Deshpande, faced British repression for their involvement. The RSS's official timeline acknowledges that Swayamsevaks took an active part in the 1942 agitation, with some sacrificing their lives. This approach of allowing individual participation while maintaining the organisation's core work of nation-building was a strategic choice, not a lack of patriotism.",
+   "rebuttal_source": "https://www.rss.org/timeline.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mallikarjun_Kharge_at_Idea_Exchange___Leaders_may_run__0001__formatted_output.json",
+   "doc_title": "Mallikarjun Kharge at Idea Exchange: 'Leaders may run ...",
+   "doc_url": "https://indianexpress.com/article/india/congress-president-mallikarjun-kharge-interview-lok-sabha-elections-2024-bjp-india-alliance-9283409/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "Manoj CG",
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2024-04-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00095",
+   "cluster_name": "RSS didn't support Quit India",
+   "tags": [
+    "freedom-struggle-british"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Mallikarjun_Kharge_at_Idea_Exchange___Leaders_may_run__0001__formatted_output.json::2",
+   "sentence": "The Rashtriya Swayamsevak Sangh (RSS) did not support Gandhiji's Quit India movement.",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement uses a contested historical claim to undermine the RSS's nationalist credentials by asserting it did not support a key independence movement.",
+   "rebuttal": "This assertion is factually incorrect and misrepresents the RSS's strategy during the freedom struggle. While the RSS as an organisation did not officially pass a resolution to join the Quit India Movement, it never restricted its members from participating. The Sangh's focus was on building a disciplined and character-driven society capable of sustaining independence long-term, rather than engaging in short-term political agitations. Consequently, many Swayamsevaks actively participated and made supreme sacrifices. For instance, in the Ashti-Chimur region of Maharashtra, several RSS workers, including Ramtek Nagar Karyavah Balasaheb Deshpande, faced British repression for their involvement. The RSS's official timeline acknowledges that Swayamsevaks took an active part in the 1942 agitation, with some sacrificing their lives. This approach of allowing individual participation while maintaining the organisation's core work of nation-building was a strategic choice, not a lack of patriotism.",
+   "rebuttal_source": "https://www.rss.org/timeline.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mallikarjun_Kharge_at_Idea_Exchange___Leaders_may_run__0001__formatted_output.json",
+   "doc_title": "Mallikarjun Kharge at Idea Exchange: 'Leaders may run ...",
+   "doc_url": "https://indianexpress.com/article/india/congress-president-mallikarjun-kharge-interview-lok-sabha-elections-2024-bjp-india-alliance-9283409/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "Manoj CG",
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2024-04-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00095",
+   "cluster_name": "RSS didn't support Quit India",
+   "tags": [
+    "freedom-struggle-british"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Mallikarjun_Kharge_at_Idea_Exchange___Leaders_may_run__0001__formatted_output.json::3",
+   "sentence": "Where was the RSS or Jan Sangh then?",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This rhetorical question asserts that the RSS was absent during the independence struggle, a form of historical narrative used to delegitimize its nationalism.",
+   "rebuttal": "The RSS, founded in 1925, was actively involved in the freedom struggle through its unique approach of character-building and organising Hindu society to create a strong, self-reliant nation. While it did not formally participate in every political agitation as an organisation, its members were free to, and did, participate individually in movements like the 1942 Quit India Movement. The RSS believed that true freedom required a disciplined citizenry, and its shakhas worked towards this goal. Underground freedom fighters often found refuge in the homes of RSS workers. The Bharatiya Jana Sangh, on the other hand, was founded in October 1951, four years after India gained independence. It was established by Dr. Syama Prasad Mookerjee as a nationalist political alternative to the Congress party. Therefore, questioning its presence during the pre-1947 freedom movement is anachronistic, as the party did not exist at that time.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mallikarjun_Kharge_at_Idea_Exchange___Leaders_may_run__0001__formatted_output.json",
+   "doc_title": "Mallikarjun Kharge at Idea Exchange: 'Leaders may run ...",
+   "doc_url": "https://indianexpress.com/article/india/congress-president-mallikarjun-kharge-interview-lok-sabha-elections-2024-bjp-india-alliance-9283409/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "Manoj CG",
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2024-04-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,378 @@
+{
+ "type": "weekly",
+ "period": "2021-W30",
+ "previous_period": "2021-W29",
+ "range": [
+  "2021-07-26",
+  "2021-08-01"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:26:56",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 5
+ },
+ "stats": {
+  "counts": {
+   "claims": 5,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.6,
+   "max": 7
+  },
+  "severity": {
+   "low": 1,
+   "medium": 1,
+   "high": 3,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 5
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "D28 Guilt by Association",
+    "n": 3
+   },
+   {
+    "method": "E47 Selective Criminalization of Religious Authority",
+    "n": 1
+   },
+   {
+    "method": "D34 Imposing a Singular, Negative Definition on \"Hindutva\"",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Guilt by Association": 3,
+   "Fear-Mongering (\"hindutva\")": 1,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 5
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "hindusforhumanrights.org-Steps Away from US Capitol VHPA Holds Event with January 6th Rioter Middle East Forum Leader Hindus",
+    "url": "",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 8.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 5,
+    "prev": 2,
+    "diff": 3,
+    "pct": 150.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.6,
+   "prev": 4.0,
+   "diff": 1.6,
+   "pct": 40.0
+  },
+  "severity": {
+   "high": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 5,
+    "prev": 2,
+    "diff": 3,
+    "pct": 150.0
+   }
+  },
+  "harm_categories": {
+   "Guilt by Association": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "hindusforhumanrights.org-Steps Away from US Capitol VHPA Holds Event with January 6th Rioter Middle East Forum Leader Hindus__formatted_output.json::3",
+   "sentence": "The Bridge Initiative notes that MEF and its founder Daniel Pipes \"were cited numerous times in Anders Breivik's manifesto detailing the far-right mass murderer's motivations for his July 2011 attack that resulted in the death of more than 70 Norwegians.",
+   "score": 7,
+   "method": "D28 Guilt by Association",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Guilt by Association"
+   ],
+   "reasoning": "This statement creates an extreme association between the VHPA event (via a speaker's organization) and a far-right mass murderer, a severe form of demonization.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "hindusforhumanrights.org-Steps Away from US Capitol VHPA Holds Event with January 6th Rioter Middle East Forum Leader Hindus__formatted_output.json",
+   "doc_title": "hindusforhumanrights.org-Steps Away from US Capitol VHPA Holds Event with January 6th Rioter Middle East Forum Leader Hindus",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "HfHR"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2021-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "hindusforhumanrights.org-Steps Away from US Capitol VHPA Holds Event with January 6th Rioter Middle East Forum Leader Hindus__formatted_output.json::4",
+   "sentence": "In April 2021, the VHPA announced a series of virtual events featuring Yati Narsinghanand Saraswati, a hate-mongering Hindu extremist leader in India who has called for the \"eradication\" of Islam and Muslims in India.",
+   "score": 6,
+   "method": "E47 Selective Criminalization of Religious Authority",
+   "topic": "15.13 Selectively criminalizing Hindu religious leaders as 'militant Hindutva gurus,' 'hatemongers,' or 'gurus of hate' while applying differential standards to other faiths.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The sentence labels a Hindu religious leader a 'hate-mongering Hindu extremist leader', which fits the definition of selectively criminalizing religious authority with vituperative language.",
+   "rebuttal": "Selective criminalization of Hindu leaders while ignoring incitement in other communities demonstrates a systemic bias. Hindutva advocates for 'mutual respect' and defense of Dharma. Labeling self-defense or cultural assertion as 'hate' employs a double standard that targets the majority community's leadership.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "hindusforhumanrights.org-Steps Away from US Capitol VHPA Holds Event with January 6th Rioter Middle East Forum Leader Hindus__formatted_output.json",
+   "doc_title": "hindusforhumanrights.org-Steps Away from US Capitol VHPA Holds Event with January 6th Rioter Middle East Forum Leader Hindus",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "HfHR"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2021-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "hindusforhumanrights.org-Steps Away from US Capitol VHPA Holds Event with January 6th Rioter Middle East Forum Leader Hindus__formatted_output.json::5",
+   "sentence": "We provide a Hindu voice of resistance to caste, Hindutva (Hindu authoritarianism), racism, and all forms of bigotry and oppression.",
+   "score": 6,
+   "method": "D34 Imposing a Singular, Negative Definition on \"Hindutva\"",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The text explicitly defines 'Hindutva' as 'Hindu authoritarianism', imposing a singular, negative definition and rejecting any other interpretation.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "hindusforhumanrights.org-Steps Away from US Capitol VHPA Holds Event with January 6th Rioter Middle East Forum Leader Hindus__formatted_output.json",
+   "doc_title": "hindusforhumanrights.org-Steps Away from US Capitol VHPA Holds Event with January 6th Rioter Middle East Forum Leader Hindus",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "HfHR"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2021-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "hindusforhumanrights.org-Steps Away from US Capitol VHPA Holds Event with January 6th Rioter Middle East Forum Leader Hindus__formatted_output.json::1",
+   "sentence": "It is clear that rather than focusing on the ongoing human rights violations faced by over 8 million Kashmiris, the event served as a gathering for far-right, anti-democratic speakers and attendees, including a Hindu nationalist leader who participated in the January 6th riot at the United States Capitol Building.",
+   "score": 5,
+   "method": "D28 Guilt by Association",
+   "topic": "13.2 Condemnation, blacklisting and cancelling of any public figure, academic, or politician simply for attending an RSS event, giving them an interview, or engaging in dialogue, regardless of the content that was uttered.",
+   "categories": [
+    "Guilt by Association"
+   ],
+   "reasoning": "The statement condemns an entire event and its organizers (VHPA) by associating them with the presence of a single attendee who participated in the January 6th riot.",
+   "rebuttal": "This advocacy reflects the philosophy of 'Integral Humanism,' which seeks to harmonize material progress with spiritual well-being. It rejects the notion that modernization requires Westernization, arguing instead that India can advance technologically while remaining anchored in its own ethical and cultural roots.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "hindusforhumanrights.org-Steps Away from US Capitol VHPA Holds Event with January 6th Rioter Middle East Forum Leader Hindus__formatted_output.json",
+   "doc_title": "hindusforhumanrights.org-Steps Away from US Capitol VHPA Holds Event with January 6th Rioter Middle East Forum Leader Hindus",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "HfHR"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2021-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "hindusforhumanrights.org-Steps Away from US Capitol VHPA Holds Event with January 6th Rioter Middle East Forum Leader Hindus__formatted_output.json::2",
+   "sentence": "One such speaker was Cliff Smith, Washington Project director for the Middle East Forum (MEF), a conservative think tank that has been described as \"the center of the Islamophobia network\" in the United States.",
+   "score": 4,
+   "method": "D28 Guilt by Association",
+   "topic": "13.2 Condemnation, blacklisting and cancelling of any public figure, academic, or politician simply for attending an RSS event, giving them an interview, or engaging in dialogue, regardless of the content that was uttered.",
+   "categories": [
+    "Guilt by Association"
+   ],
+   "reasoning": "The statement condemns the event by associating it with a speaker from an organization that has been negatively labeled by others, thereby assigning guilt by association.",
+   "rebuttal": "This advocacy reflects the philosophy of 'Integral Humanism,' which seeks to harmonize material progress with spiritual well-being. It rejects the notion that modernization requires Westernization, arguing instead that India can advance technologically while remaining anchored in its own ethical and cultural roots.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "hindusforhumanrights.org-Steps Away from US Capitol VHPA Holds Event with January 6th Rioter Middle East Forum Leader Hindus__formatted_output.json",
+   "doc_title": "hindusforhumanrights.org-Steps Away from US Capitol VHPA Holds Event with January 6th Rioter Middle East Forum Leader Hindus",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "HfHR"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2021-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

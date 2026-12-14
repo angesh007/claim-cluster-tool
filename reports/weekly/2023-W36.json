@@ -1,0 +1,281 @@
+{
+ "type": "weekly",
+ "period": "2023-W36",
+ "previous_period": "2023-W35",
+ "range": [
+  "2023-09-04",
+  "2023-09-10"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:15",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (medium)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 2,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Radhakrishnan's Prescriptive Account of Monolithic ...",
+    "url": "https://m.thewire.in/article/books/radhakrishnan-hinduism-rss-gita-veda-upanishad",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 5.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.0,
+   "prev": 0,
+   "diff": 4.0,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Radhakrishnan_s_Prescriptive_Account_of_Monolithic__0001__formatted_output.json::3",
+   "sentence": "The party comprises largely-unthinking fatuous minds that obviously blunder when they miss the subtleties, oversimplify, or view the world from their narrow prisms.",
+   "score": 5,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the ad hominem attack 'unthinking fatuous minds' as a substitute for reasoned argument, attacking the character of party members.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Radhakrishnan_s_Prescriptive_Account_of_Monolithic__0001__formatted_output.json",
+   "doc_title": "Radhakrishnan's Prescriptive Account of Monolithic ...",
+   "doc_url": "https://m.thewire.in/article/books/radhakrishnan-hinduism-rss-gita-veda-upanishad",
+   "doc_category": "Media",
+   "doc_authors": [
+    "S.K. Arun Murthi",
+    "thewire.in"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2023-09-05",
+   "pub_date_source": "gemini (medium)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Radhakrishnan_s_Prescriptive_Account_of_Monolithic__0001__formatted_output.json::2",
+   "sentence": "Not surprisingly, the Bharatiya Janata Party thrusts that very monolithic and hegemonic notion of Hinduism across the country.",
+   "score": 4,
+   "method": "A19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [],
+   "reasoning": "Uses loaded terms 'thrusts' and 'hegemonic' to accuse the BJP of forcefully imposing an ideology, attributing a motive of domination.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Radhakrishnan_s_Prescriptive_Account_of_Monolithic__0001__formatted_output.json",
+   "doc_title": "Radhakrishnan's Prescriptive Account of Monolithic ...",
+   "doc_url": "https://m.thewire.in/article/books/radhakrishnan-hinduism-rss-gita-veda-upanishad",
+   "doc_category": "Media",
+   "doc_authors": [
+    "S.K. Arun Murthi",
+    "thewire.in"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2023-09-05",
+   "pub_date_source": "gemini (medium)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Radhakrishnan_s_Prescriptive_Account_of_Monolithic__0001__formatted_output.json::1",
+   "sentence": "Such a prescriptive view of Hinduism may serve the agenda of the Rashtriya Swayamsevak Sangh and its pro-Hindutva adherents but falls far short of the standards of philosophical and historical scholarship.",
+   "score": 3,
+   "method": "A19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [],
+   "reasoning": "Frames the RSS 'agenda' as being served by a philosophically and historically substandard view, implying a manipulative motive rather than a legitimate one.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Radhakrishnan_s_Prescriptive_Account_of_Monolithic__0001__formatted_output.json",
+   "doc_title": "Radhakrishnan's Prescriptive Account of Monolithic ...",
+   "doc_url": "https://m.thewire.in/article/books/radhakrishnan-hinduism-rss-gita-veda-upanishad",
+   "doc_category": "Media",
+   "doc_authors": [
+    "S.K. Arun Murthi",
+    "thewire.in"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2023-09-05",
+   "pub_date_source": "gemini (medium)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

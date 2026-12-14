@@ -1,0 +1,634 @@
+{
+ "type": "daily",
+ "period": "2024-08-01",
+ "previous_period": "2024-07-31",
+ "range": [
+  "2024-08-01",
+  "2024-08-01"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:33:17",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 11
+ },
+ "stats": {
+  "counts": {
+   "claims": 11,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 10,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.73,
+   "max": 8
+  },
+  "severity": {
+   "low": 5,
+   "medium": 3,
+   "high": 2,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 11
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 3
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 2
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 7,
+   "Blaming RSS for Societal Problems": 5,
+   "Negative Stereotyping of RSS": 5,
+   "Dehumanization or Hate Speech": 2,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 10,
+   "parallel-deep-state": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00099",
+    "name": "RSS is a secretive organisation",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Why RSS is a political organisation — and shouldn't be ...",
+    "url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.73,
+   "prev": 0,
+   "diff": 4.73,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "parallel-deep-state": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "parallel-deep-state",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::2",
+   "sentence": "the RSS has now become a state within the state - much like the dreaded Schutzstaffel.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The statement makes a direct, unqualified comparison of the RSS to the Nazi SS ('Schutzstaffel').",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::4",
+   "sentence": "Behind the benign facade of social service and cultural revivalism, it has been involved in fanning communal divisions and widening cultural fault lines with the sole objective of controlling political power for its electoral arm, the BJP.",
+   "score": 6,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement dismisses positive actions ('social service') as a 'benign facade' for sinister motives.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::9",
+   "sentence": "Reward and punishment will both be decided by the local shakha.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement makes a direct claim of a secret, parallel power structure ('decided by the local shakha') controlling the state.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::1",
+   "sentence": "the RSS now infiltrates every facet of our lives, undermining merit for ideology.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement claims a total, secret takeover ('infiltrates every facet') of society, which is a grand conspiracy theory.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::7",
+   "sentence": "The recent order of the government removing the ban on government employees from participating in the activities of the RSS will spell doom for whatever remains of a free and fair bureaucracy.",
+   "score": 5,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "N/A N/A",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement uses exaggerated, apocalyptic language ('spell doom') to describe a policy change.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::10",
+   "sentence": "Will government employees who must uphold the Constitution, be able to do so without fear of upsetting the Shakha Karyawah, Nagar Karyawah, Zilla Karyawah or a Vibhag Karyawah?",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The rhetorical question implies that government employees' loyalty to the RSS will supersede their constitutional duty.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::3",
+   "sentence": "This hydra-headed slippery organisation called the RSS has always been highly secretive.",
+   "score": 4,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The statement uses vituperative language ('hydra-headed') to demonize the organization.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00099",
+   "cluster_name": "RSS is a secretive organisation",
+   "tags": [
+    "parallel-deep-state"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::8",
+   "sentence": "From now on, just the attire of a bureaucrat will ensure his posting to the position and place of his choice.",
+   "score": 4,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "N/A N/A",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement makes a sweeping, unsubstantiated claim about bureaucratic corruption based on attire, which is a form of alarmism.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::11",
+   "sentence": "Will the Indian National Congress be allowed to use any of its frontal organisations to officially infiltrate government offices?",
+   "score": 4,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement uses the loaded term 'infiltrate' in a rhetorical question to frame political activity as a sinister conspiracy.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::5",
+   "sentence": "Disowning those forces that get caught indulging in undesirable activities becomes easy in the absence of a publicly available membership register.",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement uses innuendo to suggest the organization has a deliberate policy to disown members who are caught in undesirable activities.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::6",
+   "sentence": "The RSS is as cultural as Spic Macay is political.",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The statement uses sarcasm as a substitute for argument to dismiss the organization's stated purpose.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "type": "daily",
+ "period": "2026-03-21",
+ "previous_period": "2026-03-20",
+ "range": [
+  "2026-03-21",
+  "2026-03-21"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:34:11",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 3.0,
+   "max": 3
+  },
+  "severity": {
+   "low": 1,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Kharge hits out at RSS after being 'thanked' for route march row",
+    "url": "https://www.thehindu.com/news/national/karnataka/kharge-hits-out-at-rss-after-being-thanked-for-route-march-row/article70769913.ece",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 3.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 3.0,
+   "prev": 0,
+   "diff": 3.0,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Kharge_hits_out_at_RSS_after_being__thanked__for_route_march_row__0001__formatted_output.json::1",
+   "sentence": "After all, there's a century of claimed selfless service and nation building to showcase.",
+   "score": 3,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The use of the word 'claimed' sarcastically dismisses the organization's entire history of social work, implying it is not genuine and has ulterior motives.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Kharge_hits_out_at_RSS_after_being__thanked__for_route_march_row__0001__formatted_output.json",
+   "doc_title": "Kharge hits out at RSS after being 'thanked' for route march row",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/kharge-hits-out-at-rss-after-being-thanked-for-route-march-row/article70769913.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "thehindu.com"
+   ],
+   "doc_score": 3.0,
+   "site": "",
+   "pub_date": "2026-03-21",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

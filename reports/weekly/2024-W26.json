@@ -1,0 +1,1025 @@
+{
+ "type": "weekly",
+ "period": "2024-W26",
+ "previous_period": "2024-W25",
+ "range": [
+  "2024-06-24",
+  "2024-06-30"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:40",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 21
+ },
+ "stats": {
+  "counts": {
+   "claims": 21,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 20,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.29,
+   "max": 8
+  },
+  "severity": {
+   "low": 5,
+   "medium": 7,
+   "high": 8,
+   "severe": 1
+  },
+  "source_types": {
+   "Academia": 21
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 4
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 3
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   },
+   {
+    "method": "A20 Promotion of Grand Conspiracy Theories",
+    "n": 2
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "C37 Academic or Intellectual Gatekeeping",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "C31 Attribution of All Societal Ills",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 11,
+   "Negative Stereotyping of RSS": 8,
+   "Fear-Mongering (\"hindutva\")": 2
+  },
+  "themes": {
+   "unclustered": 20,
+   "golwalkar-savarkar": 1,
+   "nazi-fascist-comparison": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00011",
+    "name": "Hindutva ideologues inspired by European fascism",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 21,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 21,
+    "prev": 14,
+    "diff": 7,
+    "pct": 50.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "unclustered_claims": {
+    "cur": 20,
+    "prev": 11,
+    "diff": 9,
+    "pct": 81.8
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.29,
+   "prev": 5.21,
+   "diff": 0.08,
+   "pct": 1.5
+  },
+  "severity": {
+   "high": {
+    "cur": 8,
+    "prev": 3,
+    "diff": 5,
+    "pct": 166.7
+   },
+   "medium": {
+    "cur": 7,
+    "prev": 3,
+    "diff": 4,
+    "pct": 133.3
+   },
+   "low": {
+    "cur": 5,
+    "prev": 6,
+    "diff": -1,
+    "pct": -16.7
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 21,
+    "prev": 0,
+    "diff": 21,
+    "pct": null
+   },
+   "Media": {
+    "cur": 0,
+    "prev": 14,
+    "diff": -14,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 11,
+    "prev": 3,
+    "diff": 8,
+    "pct": 266.7
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 8,
+    "prev": 7,
+    "diff": 1,
+    "pct": 14.3
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 5,
+    "diff": -3,
+    "pct": -60.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "Contextual Tone": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 20,
+    "prev": 11,
+    "diff": 9,
+    "pct": 81.8
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "institutions-capture": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "parallel-deep-state": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "political-attack": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "gandhi-assassination",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "parallel-deep-state",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "political-attack",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::10",
+   "sentence": "he openly began to look upon the British Empire as a boon and an opportunity to cleanse India of the Muslims",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement, presented as fact via a citation, makes an extreme and unsubstantiated accusation of genocidal intent ('cleanse India of the Muslims').",
+   "rebuttal": "The RSS focused on consolidating Hindu society to ensure that once the British left, India would not be fragmented again. The strategy was to preserve organizational strength for the protection of society during the chaotic transition of power (Partition) rather than courting immediate arrest as an entity. This was a defensive cultural response to ensure survival and continuity against colonial forces.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::9",
+   "sentence": "Indeed, Dilip Simeon underlines \"the de-facto preparation for civil war and the continued activity of militias and vigilante groups\" as an attempt by Hindu Nationalists, whose RSS is \"largest private army\" in India, to \"spread [war] inwards, into the entrails of the polity",
+   "score": 7,
+   "method": "A20 Promotion of Grand Conspiracy Theories",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [],
+   "reasoning": "The author endorses a severe and unsubstantiated claim that Hindu Nationalists are preparing for civil war and operate the 'largest private army'.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::19",
+   "sentence": "The article's main argument regarding how Hindu Nationalists construct Indian Muslim and Palestinian subjectivities as being analogous and connected through tropes of them being invaders and terrorists - in line with broader imperialist constructions of Muslim subjectivities - demonstrates the significance of Global Hindutva to the global network sustaining Israeli settler colonialism.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses Hindu Nationalists of systematically using bigoted tropes ('invaders and terrorists') and links them to a global colonial conspiracy.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::1",
+   "sentence": "the Rashtriya Swayamsevak Sangh (RSS)1 was \"modelled on Mussolini's Black Shirts and inspired by the Nazis",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author presents as fact, via a citation, a direct and unqualified comparison of the RSS to Mussolini's and Nazi organizations.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00011",
+   "cluster_name": "Hindutva ideologues inspired by European fascism",
+   "tags": [
+    "golwalkar-savarkar",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::5",
+   "sentence": "The British regime then stood by as the Hindu Mahasabha, under the presidency of Savarkar: when it set out a programme to arm Hindus against Muslims by recruiting them to the Indian army, promoting military education, influencing the administration of the princely states including their armies, gaining access to weaponry from their state forces to harass Muslims, obtaining arms licenses from sympathetic Congress ministers, attempting to set up a munitions factory at Gwalior in the expectation of support of the Darbars and the Birla industrial group, and exploring contacts with European fascist- all while suppressing \"anti-Nazi propaganda by left and liberal organisations",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This passage presents a litany of unsubstantiated historical claims as fact to construct a narrative of treason, malice, and fascist collaboration.",
+   "rebuttal": "The RSS focused on consolidating Hindu society to ensure that once the British left, India would not be fragmented again. The strategy was to preserve organizational strength for the protection of society during the chaotic transition of power (Partition) rather than courting immediate arrest as an entity. This was a defensive cultural response to ensure survival and continuity against colonial forces.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::8",
+   "sentence": "a dead Muslims always grabs a bit of land by burial, unlike the self-effacing cremated Hindu\".",
+   "score": 6,
+   "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author presents an extreme and bigoted fringe view as a representative concern of Hindu Nationalism, attributing it broadly.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::11",
+   "sentence": "In this sense, Hindu Nationalists within the Indian policy sphere, like Brajesh Mishra, India's first National Security Advisor, demand for Palestinians under Israeli rule (whether civic or military) what they expect from Muslims in India - that they follow one of two courses, both prescribed by their Guruji Golwalkar: \"either to merge themselves in the national race and adopt its culture, or to live at its mercy so long as the national race may allow them to do so and to quit the country at the sweet will of the national race",
+   "score": 6,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author applies an extreme quote from a 1939 text to all 'Hindu Nationalists' today, misrepresenting it as their current and universal demand.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::15",
+   "sentence": "There exists an effort by Hindu Nationalists and supporters of Israeli settler colonialism globally to construct an alliance that seeks to construct a concept of Hinduphobia that is analogous with antisemitism, and then to weaponise its use to silence anti-Hindutva activism in the way the accusation of antisemitism has done the same to pro-Palestine activism.",
+   "score": 6,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "15.2 Describing Hindutva-linked NGOs and advocacy groups (e.g., Hindu diaspora organizations) as “innocuous-sounding” or “fronts” that are “among the loudest critics of so-called Hinduphobia,” thereby dismissing Hinduphobia as a fabricated category and delegitimizing any claim of bias against Hindus.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement explicitly frames the concept of Hinduphobia as a cynical, fabricated 'construct' that is 'weaponised' to silence critics, thereby denying the legitimacy of the experience.",
+   "rebuttal": "The use of complex theoretical jargon to describe standard organizational structures serves to exoticize and demonize. The RSS operates on a 'family' model based on consensus and shared values, not on a sinister authoritarian replication.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::18",
+   "sentence": "Hindu Nationalists adhere to a worldview that feels threatened by the very norms that the Palestinian struggle takes for granted, since notions such as pluralism, anti-capitalism, and an Islamic inspiration within the political field undermine the veracity of the most foundational axioms accepted by Hindu Nationalists.",
+   "score": 6,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Creates a false dichotomy by framing Hindu Nationalism as fundamentally and axiomatically opposed to universal values like 'pluralism'.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::2",
+   "sentence": "the Hindu Nationalist adoption of \"fascist ideas in a conscious and deliberate way",
+   "score": 5,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author endorses the claim that Hindu Nationalists consciously adopted fascist ideas, framing the ideology as inherently fascist.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::3",
+   "sentence": "Hindu nationalism had much more than an abstract interest in the ideology and practice of fascism\", rather they regarded fascism as \"an example of conservative revolution",
+   "score": 5,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement, endorsed by the author, asserts a direct and positive ideological link between Hindu nationalism and fascism.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::4",
+   "sentence": "Savarkar was able to secure privileges, including his release from prison in the Andaman Islands and the payment of a pension, upon being \"persuaded that the enemy was not the British but the Muslims",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author presents a debunked historical myth as fact to accuse a key figure of treason and collaboration with the British against Muslims.",
+   "rebuttal": "The RSS focused on consolidating Hindu society to ensure that once the British left, India would not be fragmented again. The strategy was to preserve organizational strength for the protection of society during the chaotic transition of power (Partition) rather than courting immediate arrest as an entity. This was a defensive cultural response to ensure survival and continuity against colonial forces.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::6",
+   "sentence": "the realisation of the Zionist project played an important role in the anti-Muslim world politics of Hindutva.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "3.3 This is an aggressive anti-Muslim, anti-Christian posture. And Sikhism must be assimilated as a “Hindu sect,” undermining its distinct identity.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The author asserts without evidence that Hindutva has an 'anti-Muslim world politics,' presenting bigotry as a core component of its ideology.",
+   "rebuttal": "Hindutva operates as a civilizational umbrella that respects the 'anekāntavāda' (many-sided truth) of Indic traditions, viewing Sikhism as an integral part of the Dharmic family rather than erasing its distinctness. Regarding Muslims and Christians, the stance is based on mutual respect and loyalty to the nation's integrity, opposing only separatist or supremacist ideologies that place foreign allegiance above the civilizational continuity of India.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::16",
+   "sentence": "what it calls the \"anti-Hindu movement\" that is, in reality, an anti-BJP movement",
+   "score": 5,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "15.2 Describing Hindutva-linked NGOs and advocacy groups (e.g., Hindu diaspora organizations) as “innocuous-sounding” or “fronts” that are “among the loudest critics of so-called Hinduphobia,” thereby dismissing Hinduphobia as a fabricated category and delegitimizing any claim of bias against Hindus.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author authoritatively redefines a claim of religious prejudice ('anti-Hindu') as being 'in reality' just political opposition, thus invalidating the original claim.",
+   "rebuttal": "The use of complex theoretical jargon to describe standard organizational structures serves to exoticize and demonize. The RSS operates on a 'family' model based on consensus and shared values, not on a sinister authoritarian replication.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::17",
+   "sentence": "In conclusion, it is evident from this reading of the history of the rise and mobilisations of Global Hindutva that there are very real and practical connections between the struggles of its victims in India and the struggle of Palestinians and their supporters around the globe.",
+   "score": 5,
+   "method": "A31 Attribution of All Societal Ills",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [],
+   "reasoning": "Frames 'Global Hindutva' as an aggressor that inherently creates 'victims,' presenting this as an established fact.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::20",
+   "sentence": "This also inevitably links it to other actors and other constellations of power whose impacts extend far beyond the borders of South Asia and Hindutva's imagined Akhand Bharat.",
+   "score": 5,
+   "method": "A20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.5 RSS is a long-term, expansionist social project spanning decades, if not centuries to achieve their goal.",
+   "categories": [],
+   "reasoning": "Uses ominous language ('constellations of power') and dismissive framing ('imagined Akhand Bharat') to suggest a grand, sinister conspiracy.",
+   "rebuttal": "The RSS is a long-term project aimed at the restoration of Swaraj (self-rule) at the level of consciousness and the preservation of a civilizational continuum. This is not 'expansionist' in an imperial sense but restorative. It aims to reconnect society with deep civilizational roots like desha and dharma that were eroded by colonization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::7",
+   "sentence": "Hindu Nationalists are consistent in pointing to India's purported historic support for the Palestinian cause as being a primary example of their imagined Muslim coloniality over Hindu aspirations.",
+   "score": 4,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "13.14 counters misrepresentations of Hindu movements in mainstream Western or Indian media.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author dismisses a stated political concern by labeling it 'imagined Muslim coloniality,' thereby invalidating the experience as a delusion.",
+   "rebuttal": "Rejecting caricatures is a defense of dignity. Colonial and leftist narratives have frequently reduced Hindu identity to negative stereotypes ('caste', 'cow', 'curry'). Pushing back against this is a 'reclaiming of self-definition' and an assertion that Indian identity is plural, spiritual, and integrative.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::13",
+   "sentence": "it is realistic that the Indian military establishment has long contained \"a significant proportion of officers and soldiers have long been sympathetic to Hindutva",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement uses suggestive language to imply a sinister ideological infiltration of the national military without providing direct evidence.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::14",
+   "sentence": "Another Hindu Nationalist mobilisation against the Palestinian cause, involves the Indian alignment with the Global War on Terror.",
+   "score": 4,
+   "method": "C31 Attribution of All Societal Ills",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "The author attributes a complex national foreign policy decision (alignment with the War on Terror) solely to a single group's malicious agenda.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::21",
+   "sentence": "The primary Hindu Nationalist paramilitary volunteer organisation, founded by K.B. Hedgewar in 1925.",
+   "score": 4,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Uses the loaded term 'paramilitary' without context to frame the RSS in a militaristic, extremist light, a common phobic trope.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json::12",
+   "sentence": "convincingly dismantled by the Palestinian scholar Edward Said (2001)",
+   "score": 2,
+   "method": "C37 Academic or Intellectual Gatekeeping",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "The author dismissively inserts this phrase to shut down an opposing viewpoint by appealing to an authority, rather than engaging with the argument.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE__formatted_output.json",
+   "doc_title": "GLOBAL HINDUTVA AND THE PALESTINIAN CAUSE",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Abdulla Moaswes"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-06-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

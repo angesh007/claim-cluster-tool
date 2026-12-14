@@ -1,0 +1,606 @@
+{
+ "type": "weekly",
+ "period": "2021-W15",
+ "previous_period": "2021-W14",
+ "range": [
+  "2021-04-12",
+  "2021-04-18"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:26:50",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 9,
+  "meta.published_date": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 10,
+   "documents": 3,
+   "clusters": 1,
+   "unclustered_claims": 9,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.5,
+   "max": 6
+  },
+  "severity": {
+   "low": 4,
+   "medium": 4,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 10
+  },
+  "sites": [
+   {
+    "site": "firstpost.com",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "C28 Guilt by Association",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 7,
+   "Dehumanization or Hate Speech": 3,
+   "Misrepresentation of RSS": 2,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 9,
+   "anti-muslim-minorities": 1,
+   "electoral-polarisation": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00326",
+    "name": "BJP and RSS spread hatred",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar",
+    "url": "",
+    "source_type": "Media",
+    "claims": 8,
+    "doc_score": 7.75
+   },
+   {
+    "title": "Akhand Bharat: The RSS' imperial pretensions - Frontline",
+    "url": "https://frontline.thehindu.com/the-nation/indian-government-own-ratings-democracy-image-abroad-kashmir-issue-abroad-akhand-bharat/article34302321.ece",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 2.0
+   },
+   {
+    "title": "Assembly Election 2021 Updates: Wherever BJP, RSS go ...",
+    "url": "https://www.firstpost.com/politics/assembly-election-2021-live-updates-bengal-govt-to-start-probe-into-cooch-behar-killings-says-mamata-after-meeting-kin-of-deceased-in-sitalkuchi-9526181.html",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 5.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.5,
+   "prev": 0,
+   "diff": 4.5,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "medium": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "electoral-polarisation",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar__formatted_output.json::2",
+   "sentence": "One of the founders of the VHP was none other than M.S. Golwalkar, an early leader of the Hindu extremist organisation, the Rashtriya Swayamsevak Sangh (RSS).",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The text labels the RSS as a 'Hindu extremist organisation' without providing immediate evidence, presenting a serious accusation of bigotry as an established fact.",
+   "rebuttal": "Comparing the RSS to Fascism or Nazism imposes 'alien molds' on an Indian reality. The RSS structure is decentralized and volunteer-based, rooted in 'dharma' (duty) and 'family' concepts, not the totalitarian state worship of European fascism. Its goal is 'cultural nationalism' and 'swaraj' (self-rule), which is fundamentally different from Western authoritarian expansionism.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar__formatted_output.json",
+   "doc_title": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sunita Viswanath"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2021-04-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar__formatted_output.json::3",
+   "sentence": "M.K. Gandhi's assassin, Nathuram Godse, was a proud member of the RSS who, according to his brother, dissociated himself so as to protect the Sangh from the consequences of his crime.",
+   "score": 6,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement imposes perpetual guilt on the RSS for Gandhi's assassination by citing a claim that Godse's departure was a ploy, while omitting the organization's legal exoneration.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar__formatted_output.json",
+   "doc_title": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sunita Viswanath"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2021-04-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Assembly_Election_2021_Updates__Wherever_BJP__RSS_go__0001__formatted_output.json::1",
+   "sentence": "Wherever BJP, RSS go, hatred starts to intensify there",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The statement makes an unsubstantiated claim that the presence of the RSS directly causes hatred to intensify, attributing malicious intent without evidence.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi is inconsistent with the foundational principles and documented activities of the RSS. The organisation's core objective is national cohesion, not spreading hatred, a principle articulated by M.S. Golwalkar in \"Bunch of Thoughts.\" This is manifested through extensive social service (seva) activities that benefit all sections of Indian society, irrespective of caste or creed. Through its affiliate, Seva Bharati, the RSS operates tens of thousands of welfare projects in education, healthcare, and self-reliance across the country. These initiatives, such as running schools in remote areas, organising medical camps, and providing immediate, non-discriminatory disaster relief, are aimed at social upliftment and integration. This extensive, nationwide framework of community service is designed to build social harmony and empower the underprivileged, which directly contradicts the claim that the RSS's presence intensifies hatred.",
+   "rebuttal_source": "https://www.sevabharati.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Assembly_Election_2021_Updates__Wherever_BJP__RSS_go__0001__formatted_output.json",
+   "doc_title": "Assembly Election 2021 Updates: Wherever BJP, RSS go ...",
+   "doc_url": "https://www.firstpost.com/politics/assembly-election-2021-live-updates-bengal-govt-to-start-probe-into-cooch-behar-killings-says-mamata-after-meeting-kin-of-deceased-in-sitalkuchi-9526181.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 5.0,
+   "site": "firstpost.com",
+   "pub_date": "2021-04-14",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00326",
+   "cluster_name": "BJP and RSS spread hatred",
+   "tags": [
+    "anti-muslim-minorities",
+    "electoral-polarisation"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar__formatted_output.json::5",
+   "sentence": "The VHPA's planned main speaker at their Navaratri event, Yati Narsinghanand Saraswati, is a modern-day Golwalkar.",
+   "score": 5,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "13.1 Conflations: RSS founders, present day leaders, RSS, sangh Parivar, Hindutva ideology – any flaws identified with one of these is automatically projected on all of them.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement makes a direct, unqualified comparison between a controversial modern figure and a historical RSS leader to transfer negative attributes and demonize the organization by association.",
+   "rebuttal": "Western academic categories often impose 'alien molds' on Indian reality, distorting fluid social structures like 'varna' and 'jati' into rigid hierarchies. Challenging these narratives is an act of intellectual decolonization, aiming to present a truthful picture of India's organic social order.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar__formatted_output.json",
+   "doc_title": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sunita Viswanath"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2021-04-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar__formatted_output.json::6",
+   "sentence": "In fact, The Wire has named him as one of the Hindutva leaders whose statements directly incited the anti-Muslim attacks.",
+   "score": 5,
+   "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+   "topic": "13.1 Conflations: RSS founders, present day leaders, RSS, sangh Parivar, Hindutva ideology – any flaws identified with one of these is automatically projected on all of them.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author endorses labeling a controversial individual as a 'Hindutva leader,' thereby attributing his alleged actions directly to the mainstream ideology and organizations like the RSS.",
+   "rebuttal": "Western academic categories often impose 'alien molds' on Indian reality, distorting fluid social structures like 'varna' and 'jati' into rigid hierarchies. Challenging these narratives is an act of intellectual decolonization, aiming to present a truthful picture of India's organic social order.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar__formatted_output.json",
+   "doc_title": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sunita Viswanath"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2021-04-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar__formatted_output.json::7",
+   "sentence": "The VHPA, by inviting Yati Narsinghanand as their main Navaratri speaker, was saying that they are driven by an ideology of hate and violence rather than a faith based in love and oneness.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement directly accuses an affiliated organization of being driven by an 'ideology of hate and violence,' attributing malicious intent based on a single invitation.",
+   "rebuttal": "The RSS ideology is rooted in 'Integral Humanism' and 'cultural nationalism,' which emphasize social harmony and 'mutual respect.' Charges of intolerance are projections of Western exclusionary histories onto a Dharmic framework that accepts pluralism ('Sarva Dharma Sambhava'). Furthermore, the organization actively promotes the role of women through parallel structures like the Rashtra Sevika Samiti.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar__formatted_output.json",
+   "doc_title": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sunita Viswanath"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2021-04-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar__formatted_output.json::1",
+   "sentence": "But as much as they deny it, they are unquestionably the American wing of the Vishwa Hindu Parishad (VHP), a Hindu chauvinist organisation formed in 1964 in India.",
+   "score": 4,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The author labels the VHP, an affiliate of the Sangh Parivar, a 'Hindu chauvinist organisation,' which is a politically charged pejorative used to frame it negatively.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar__formatted_output.json",
+   "doc_title": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sunita Viswanath"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2021-04-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar__formatted_output.json::4",
+   "sentence": "To deny the connection between the VHPA and the VHP - and by extension, the RSS - is to insult our intelligence.",
+   "score": 4,
+   "method": "C28 Guilt by Association",
+   "topic": "13.1 Conflations: RSS founders, present day leaders, RSS, sangh Parivar, Hindutva ideology – any flaws identified with one of these is automatically projected on all of them.",
+   "categories": [],
+   "reasoning": "The author insists on an unbreakable ideological link between different organizations to hold the RSS accountable for the actions of an affiliate (VHPA).",
+   "rebuttal": "Western academic categories often impose 'alien molds' on Indian reality, distorting fluid social structures like 'varna' and 'jati' into rigid hierarchies. Challenging these narratives is an act of intellectual decolonization, aiming to present a truthful picture of India's organic social order.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar__formatted_output.json",
+   "doc_title": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sunita Viswanath"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2021-04-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar__formatted_output.json::8",
+   "sentence": "VHPA's denial of any connection to the Hindu nationalist VHP of India sounds rather hollow when you think of their ideological and organisational roots.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'Hindu nationalist' is used in a pejorative context to dismiss the organization's claims and reinforce a negative stereotype.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar__formatted_output.json",
+   "doc_title": "thewire.in-What VHP Americas Invitation to a Hatemonger Now Rescinded Tells Us About Sangh Parivar",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sunita Viswanath"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2021-04-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Akhand_Bharat__The_RSS__imperial_pretensions_-_Frontline__0001__formatted_output.json::1#0",
+   "sentence": "Vishwaguru, always.",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "15.7 Using terms like “charismatic authoritarian guruship,” “guru of hate,” or insisting that Hindutva depends on “unparalleled spiritual prowess and moral authority” to automatically pathologize Hindu religious leadership as manipulative, cultic, or inherently dangerous.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The author uses the term 'Vishwaguru' sarcastically as mock praise to dismiss a quoted statement about India's role in the world.",
+   "rebuttal": "Terms like 'cultic' or 'authoritarian' apply Western psychological molds to the traditional 'Guru-Shishya parampara' (teacher-student lineage). This relationship is built on voluntary respect, discipline, and the transmission of wisdom, which is essential for preserving the civilizational continuity of Bharat, not on manipulation.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Akhand_Bharat__The_RSS__imperial_pretensions_-_Frontline__0001__formatted_output.json",
+   "doc_title": "Akhand Bharat: The RSS' imperial pretensions - Frontline",
+   "doc_url": "https://frontline.thehindu.com/the-nation/indian-government-own-ratings-democracy-image-abroad-kashmir-issue-abroad-akhand-bharat/article34302321.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A. G. Noorani - Frontline",
+    "thehindu.com"
+   ],
+   "doc_score": 2.0,
+   "site": "",
+   "pub_date": "2021-04-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

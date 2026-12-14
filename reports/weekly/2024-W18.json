@@ -1,0 +1,407 @@
+{
+ "type": "weekly",
+ "period": "2024-W18",
+ "previous_period": "2024-W17",
+ "range": [
+  "2024-04-29",
+  "2024-05-05"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:34",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 5
+ },
+ "stats": {
+  "counts": {
+   "claims": 5,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.6,
+   "max": 5
+  },
+  "severity": {
+   "low": 2,
+   "medium": 3,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 5
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 5
+   }
+  ],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 2
+   },
+   {
+    "method": "C29 Catastrophizing and Alarmism",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Blaming RSS for Societal Problems": 2,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 5
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Amid BJP-Congress Sparring Over Reservations, CM ...",
+    "url": "https://m.thewire.in/article/politics/amid-bjp-congress-sparring-over-reservations-cm-revanth-vows-to-hike-quota-in-telangana",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 6.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 5,
+    "prev": 4,
+    "diff": 1,
+    "pct": 25.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 2,
+    "diff": 3,
+    "pct": 150.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.6,
+   "prev": 4.25,
+   "diff": 0.35,
+   "pct": 8.2
+  },
+  "severity": {
+   "medium": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "low": {
+    "cur": 2,
+    "prev": 3,
+    "diff": -1,
+    "pct": -33.3
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Politicians": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 2,
+    "diff": 3,
+    "pct": 150.0
+   },
+   "freedom-struggle-british": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "Amid_BJP-Congress_Sparring_Over_Reservations__CM__0001__formatted_output.json::2",
+   "sentence": "Reacting to Modi's speech at Banswara in Rajasthan that Congress was determined to steal from OBC quota to provide reservations to Muslims based on religion, Reddy said Modi, Amit Shah, Ambani and Adani combine were trying to fulfil the RSS objective by 2025, when RSS would celebrate its centenary of founding.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.5 RSS is a long-term, expansionist social project spanning decades, if not centuries to achieve their goal.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Alleges a secret plot by a \"combine\" of political and business leaders to achieve a specific RSS goal by a deadline.",
+   "rebuttal": "The assertion by A. Revanth Reddy that the RSS has an objective to steal OBC quotas for Muslims is factually incorrect and misrepresents the RSS's stance on two separate issues. The RSS has consistently supported the continuation of caste-based reservations for SC, ST, and OBCs, viewing them as a constitutional tool to rectify historical social inequality. At the same time, the RSS opposes religion-based reservations, arguing they are unconstitutional. RSS General Secretary Dattatreya Hosabale has stated that the Constitution does not permit religion-based quotas and that such policies violate the principles laid down by Dr. B.R. Ambedkar. The RSS position is to uphold existing constitutional reservations for communities like OBCs, not to reallocate them based on religion. The claim of a conspiracy to transfer OBC reservations to Muslims is a conflation of two distinct and unrelated policy stances.",
+   "rebuttal_source": "https://statetimes.in/rss-resolves-to-build-harmonious-organised-hindu-society/",
+   "claim_attribution": [
+    "A. Revanth Reddy"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Amid_BJP-Congress_Sparring_Over_Reservations__CM__0001__formatted_output.json",
+   "doc_title": "Amid BJP-Congress Sparring Over Reservations, CM ...",
+   "doc_url": "https://m.thewire.in/article/politics/amid-bjp-congress-sparring-over-reservations-cm-revanth-vows-to-hike-quota-in-telangana",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Congress",
+    "A. Revanth Reddy",
+    "Ponnam Prabhakar"
+   ],
+   "doc_score": 6.0,
+   "site": "thewire.in",
+   "pub_date": "2024-04-29",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Amid_BJP-Congress_Sparring_Over_Reservations__CM__0001__formatted_output.json::3",
+   "sentence": "The present elections are a battlefield to launch a surgical strike on BCs and OBCs with the aim to disrupt the social fabric of the country, Reddy said.",
+   "score": 5,
+   "method": "C29 Catastrophizing and Alarmism",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "Uses exaggerated, apocalyptic language (\"surgical strike,\" \"disrupt the social fabric\") to describe political events.",
+   "rebuttal": "The claim made by A. Revanth Reddy that the elections are a “surgical strike on BCs and OBCs” to disrupt the social fabric is not supported by the stated objectives of the RSS. The organisation has consistently articulated its support for constitutional reservations as a means of achieving social harmony and justice, not disrupting them. RSS General Secretary Dattatreya Hosabale has called reservations a “historical necessity” for India and an “article of faith” for the organisation, stating they should continue as long as inequality is experienced by any section of society. This position dates back decades, with a 1981 resolution from the RSS’s highest decision-making body affirming the need for reservations to bring backward sections of society at par with others. The RSS's stated goal is to strengthen the social fabric by removing discrimination, for which it sees reservations as a key instrument.",
+   "rebuttal_source": "https://indianexpress.com/article/india/rss-strong-supporter-of-reservation-should-continue-as-long-as-inequality-exists-in-society-hosabale-7447470/",
+   "claim_attribution": [
+    "A. Revanth Reddy"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Amid_BJP-Congress_Sparring_Over_Reservations__CM__0001__formatted_output.json",
+   "doc_title": "Amid BJP-Congress Sparring Over Reservations, CM ...",
+   "doc_url": "https://m.thewire.in/article/politics/amid-bjp-congress-sparring-over-reservations-cm-revanth-vows-to-hike-quota-in-telangana",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Congress",
+    "A. Revanth Reddy",
+    "Ponnam Prabhakar"
+   ],
+   "doc_score": 6.0,
+   "site": "thewire.in",
+   "pub_date": "2024-04-29",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Amid_BJP-Congress_Sparring_Over_Reservations__CM__0001__formatted_output.json::4",
+   "sentence": "The RSS thought process is to show India totally as a Hindu society by removing reservations,\" he added.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "11.3 RSS wants a Hindu first state.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Attributes a sinister motive and misrepresents the RSS's core ideology regarding reservations and its vision for India.",
+   "rebuttal": "The assertion by A. Revanth Reddy that the “RSS thought process is to show India totally as a Hindu society by removing reservations” misrepresents the organisation's viewpoint. The RSS does not see reservations and a harmonious Hindu society as mutually exclusive; rather, it views reservations as an essential tool for achieving social equality and harmony, which it considers foundational to a strong nation. RSS chief Mohan Bhagwat has explicitly stated that constitutional reservations have the full support of the RSS and must continue until discrimination is eliminated. The organisation views reservations as a remedy for historical injustices that created divisions. Its goal of social harmony (Samajik Samarasata) is pursued through various means, including staunch support for the constitutional provision of reservations to ensure justice and equality for all sections of society.",
+   "rebuttal_source": "https://www.thehindu.com/news/national/reservations-should-continue-as-long-as-there-is-discrimination-in-society-rss-chief/article67278229.ece",
+   "claim_attribution": [
+    "A. Revanth Reddy"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Amid_BJP-Congress_Sparring_Over_Reservations__CM__0001__formatted_output.json",
+   "doc_title": "Amid BJP-Congress Sparring Over Reservations, CM ...",
+   "doc_url": "https://m.thewire.in/article/politics/amid-bjp-congress-sparring-over-reservations-cm-revanth-vows-to-hike-quota-in-telangana",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Congress",
+    "A. Revanth Reddy",
+    "Ponnam Prabhakar"
+   ],
+   "doc_score": 6.0,
+   "site": "thewire.in",
+   "pub_date": "2024-04-29",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Amid_BJP-Congress_Sparring_Over_Reservations__CM__0001__formatted_output.json::1",
+   "sentence": "Then the Congress went on an overdrive claiming that Prime Minister Narendra Modi brought the reservations issue to the fore at his election rallies in Rajasthan and Uttar Pradesh to implement the RSS agenda.",
+   "score": 4,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes the Prime Minister's public actions to a secret \"RSS agenda,\" implying a conspiracy.",
+   "rebuttal": "The characterisation advanced by Congress, suggesting an “RSS agenda” to end reservations, is contrary to the organisation’s publicly and consistently stated position. RSS Sarsanghchalak Mohan Bhagwat and Sarkaryavah Dattatreya Hosabale have repeatedly affirmed their support for the continuation of reservations for SC, ST, and OBC communities as provided by the Constitution. Mr. Bhagwat has stated that reservations should continue as long as social discrimination exists, viewing them as a necessary remedy for historical injustices. Similarly, Mr. Hosabale has described reservation as a “historical necessity” and a tool for “affirmative action,” confirming that the RSS is a “strong supporter” of the policy. The claim of a hidden agenda is unsubstantiated by the organisation's official resolutions and leadership statements, which advocate for reservations until the beneficiaries themselves feel they are no longer needed.",
+   "rebuttal_source": "https://www.rssfacts.org/what-is-the-rss-stand-on-caste-and-reservation-why-gandhi-and-ambedkar-were-impressed-with-it/",
+   "claim_attribution": [
+    "Congress"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Amid_BJP-Congress_Sparring_Over_Reservations__CM__0001__formatted_output.json",
+   "doc_title": "Amid BJP-Congress Sparring Over Reservations, CM ...",
+   "doc_url": "https://m.thewire.in/article/politics/amid-bjp-congress-sparring-over-reservations-cm-revanth-vows-to-hike-quota-in-telangana",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Congress",
+    "A. Revanth Reddy",
+    "Ponnam Prabhakar"
+   ],
+   "doc_score": 6.0,
+   "site": "thewire.in",
+   "pub_date": "2024-04-29",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Amid_BJP-Congress_Sparring_Over_Reservations__CM__0001__formatted_output.json::5",
+   "sentence": "He said the RSS chief had spoken about reservations as he felt the anger of people on scrapping them.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Dismisses the RSS chief's stated support for reservations by attributing it to a cynical motive (fear of public anger) rather than genuine belief.",
+   "rebuttal": "Ponnam Prabhakar’s suggestion that the RSS chief’s support for reservations is a recent response to public anger is historically inaccurate. The RSS’s support for constitutional reservations is a long-standing, official policy. As early as 1981, the Akhil Bharatiya Pratinidhi Sabha (ABPS), the RSS’s highest decision-making body, passed a resolution stating it “considers it necessary that reservation be continued for the present with a view to bringing all these brethren of ours who have remained backward… at par with the rest of society.” This position has been consistently reiterated by successive RSS chiefs and general secretaries. Recent statements by Mohan Bhagwat are not a change in stance but a reaffirmation of this decades-old policy, which views reservations as a crucial tool for social justice and harmony, to be continued as long as the beneficiaries feel it is necessary.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2015/8/31/RSS-resolution-on-the-issue-of-reservations-in-ABPS-1981.html",
+   "claim_attribution": [
+    "Ponnam Prabhakar"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Amid_BJP-Congress_Sparring_Over_Reservations__CM__0001__formatted_output.json",
+   "doc_title": "Amid BJP-Congress Sparring Over Reservations, CM ...",
+   "doc_url": "https://m.thewire.in/article/politics/amid-bjp-congress-sparring-over-reservations-cm-revanth-vows-to-hike-quota-in-telangana",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Congress",
+    "A. Revanth Reddy",
+    "Ponnam Prabhakar"
+   ],
+   "doc_score": 6.0,
+   "site": "thewire.in",
+   "pub_date": "2024-04-29",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,373 @@
+{
+ "type": "weekly",
+ "period": "2023-W09",
+ "previous_period": "2023-W08",
+ "range": [
+  "2023-02-27",
+  "2023-03-05"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:03",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 4
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.0,
+   "max": 8
+  },
+  "severity": {
+   "low": 0,
+   "medium": 2,
+   "high": 1,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 4
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 3,
+   "Blaming RSS for Societal Problems": 1,
+   "Fear-Mongering (\"hindutva\")": 1,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 3,
+   "institutions-capture": 1,
+   "nazi-fascist-comparison": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00046",
+    "name": "Fascist RSS captured all institutions",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Rahul Gandhi's Cambridge University remarks fuel row",
+    "url": "https://www.firstpost.com/explainers/rahul-gandhis-cambridge-university-tarnish-india-image-abroad-12248582.html",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 8.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.0,
+   "prev": 0,
+   "diff": 6.0,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Rahul_Gandhi_s_Cambridge_University_remarks_fuel_row__0001__formatted_output.json::3",
+   "sentence": "It is similar to the idea that exists in the Arab world of the Muslim Brotherhood.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3. Just like Nazism / Zionism / Taliban / other extremist groups.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct, unqualified comparison of the RSS to the Muslim Brotherhood, which the article identifies as a radical Islamist and terrorist-designated group.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Rahul_Gandhi_s_Cambridge_University_remarks_fuel_row__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's Cambridge University remarks fuel row",
+   "doc_url": "https://www.firstpost.com/explainers/rahul-gandhis-cambridge-university-tarnish-india-image-abroad-12248582.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2023-03-03",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Rahul_Gandhi_s_Cambridge_University_remarks_fuel_row__0001__formatted_output.json::4",
+   "sentence": "The idea is that one ideology should run through every institution and one idea should crush all other ideas.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS of harboring the malicious intent to 'crush all other ideas,' presenting this as a factual ideological goal without evidence.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Rahul_Gandhi_s_Cambridge_University_remarks_fuel_row__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's Cambridge University remarks fuel row",
+   "doc_url": "https://www.firstpost.com/explainers/rahul-gandhis-cambridge-university-tarnish-india-image-abroad-12248582.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2023-03-03",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Rahul_Gandhi_s_Cambridge_University_remarks_fuel_row__0001__formatted_output.json::1",
+   "sentence": "When you play the politics of polarisation, when you isolate and demonise 200 million people, you are doing something extremely dangerous and you are doing something that is fundamentally against the idea of India.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of malicious intent ('demonise 200 million people') without providing specific evidence in the immediate context.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Rahul_Gandhi_s_Cambridge_University_remarks_fuel_row__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's Cambridge University remarks fuel row",
+   "doc_url": "https://www.firstpost.com/explainers/rahul-gandhis-cambridge-university-tarnish-india-image-abroad-12248582.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2023-03-03",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Rahul_Gandhi_s_Cambridge_University_remarks_fuel_row__0001__formatted_output.json::2",
+   "sentence": "There is no other organisation in India that wants to capture India's institutions...",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Presents an argument based on a secret, unprovable plot by the RSS to uniquely 'capture' all of the nation's institutions.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Rahul_Gandhi_s_Cambridge_University_remarks_fuel_row__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's Cambridge University remarks fuel row",
+   "doc_url": "https://www.firstpost.com/explainers/rahul-gandhis-cambridge-university-tarnish-india-image-abroad-12248582.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2023-03-03",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00046",
+   "cluster_name": "Fascist RSS captured all institutions",
+   "tags": [
+    "institutions-capture",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "medium"
+  }
+ ]
+}

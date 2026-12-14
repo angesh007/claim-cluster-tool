@@ -1,0 +1,368 @@
+{
+ "type": "daily",
+ "period": "2021-07-08",
+ "previous_period": "2021-07-07",
+ "range": [
+  "2021-07-08",
+  "2021-07-08"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:31:30",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 5
+ },
+ "stats": {
+  "counts": {
+   "claims": 5,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.0,
+   "max": 7
+  },
+  "severity": {
+   "low": 0,
+   "medium": 1,
+   "high": 4,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 5
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "D32 Inducing Perpetrator Stigma via Decontextualized History",
+    "n": 1
+   },
+   {
+    "method": "D26 Moving the Goalposts",
+    "n": 1
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Misrepresentation of RSS": 1,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 5
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "RSS Chief Bhagwat's Talk of Uniformity is an Attack on ...",
+    "url": "https://thewire.in/rights/the-rss-chief-should-eschew-uniformity-in-favour-of-gandhi-ambedkars-ideals-of-plurality",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 8.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.0,
+   "prev": 0,
+   "diff": 6.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS_Chief_Bhagwat_s_Talk_of_Uniformity_is_an_Attack_on__0001__formatted_output.json::5",
+   "sentence": "Instead of patronisingly telling the Muslims \"'Don't get trapped in the cycle of fear that Islam is in danger in India\" Bhagwat should recall Ambedkar's words, \"If Hindu Raj does become a fact, it will, no doubt, be the greatest calamity for this country\" and \"must be prevented at any cost.",
+   "score": 7,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "11.3 RSS wants a Hindu first state.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses a quote about a hypothetical 'Hindu Raj' to frame a reassurance to Muslims as a cover for an imminent 'greatest calamity'.",
+   "rebuttal": "The concept of 'Hindu Rashtra' is often misinterpreted as a theocratic or 'Hindu-first' political state. Savarkar and Upadhyaya clarified that it refers to a 'cultural-civilizational matrix'—a nation rooted in the ethos of this land—rather than a state governed by religious laws. It implies a polity where the civilizational identity is honored, but where citizenship and rights are not determined by religious affiliation, aiming for a 'cultural nation' rather than a theocracy.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief_Bhagwat_s_Talk_of_Uniformity_is_an_Attack_on__0001__formatted_output.json",
+   "doc_title": "RSS Chief Bhagwat's Talk of Uniformity is an Attack on ...",
+   "doc_url": "https://thewire.in/rights/the-rss-chief-should-eschew-uniformity-in-favour-of-gandhi-ambedkars-ideals-of-plurality",
+   "doc_category": "Media",
+   "doc_authors": [
+    "S.N. Sahu",
+    "thewire.in"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2021-07-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_Chief_Bhagwat_s_Talk_of_Uniformity_is_an_Attack_on__0001__formatted_output.json::1",
+   "sentence": "Mahatma Gandhi while addressing a prayer meeting on November 16, 1947, categorically stated that \".....the Hindu Mahasabha assisted by the members of the Rashtriya Swayamsevak Sangh ... wish that all the Muslims should be driven away from the Indian Union\".",
+   "score": 6,
+   "method": "D32 Inducing Perpetrator Stigma via Decontextualized History",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses a historical quote from Gandhi to imply a continuous, unchanging malicious intent by the RSS towards Muslims, inducing a perpetrator stigma.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief_Bhagwat_s_Talk_of_Uniformity_is_an_Attack_on__0001__formatted_output.json",
+   "doc_title": "RSS Chief Bhagwat's Talk of Uniformity is an Attack on ...",
+   "doc_url": "https://thewire.in/rights/the-rss-chief-should-eschew-uniformity-in-favour-of-gandhi-ambedkars-ideals-of-plurality",
+   "doc_category": "Media",
+   "doc_authors": [
+    "S.N. Sahu",
+    "thewire.in"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2021-07-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_Chief_Bhagwat_s_Talk_of_Uniformity_is_an_Attack_on__0001__formatted_output.json::3",
+   "sentence": "After the assassination of Mahatma Gandhi, when the RSS took a stand that its objective was to protect Hinduism and Hindus, Sardar Patel had cautioned that it would not be allowed to spread hatred in the name of protecting Hinduism.",
+   "score": 6,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses a historical warning from Sardar Patel to frame the RSS's core objective ('protect Hinduism') as a pretext for 'spreading hatred'.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief_Bhagwat_s_Talk_of_Uniformity_is_an_Attack_on__0001__formatted_output.json",
+   "doc_title": "RSS Chief Bhagwat's Talk of Uniformity is an Attack on ...",
+   "doc_url": "https://thewire.in/rights/the-rss-chief-should-eschew-uniformity-in-favour-of-gandhi-ambedkars-ideals-of-plurality",
+   "doc_category": "Media",
+   "doc_authors": [
+    "S.N. Sahu",
+    "thewire.in"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2021-07-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_Chief_Bhagwat_s_Talk_of_Uniformity_is_an_Attack_on__0001__formatted_output.json::4",
+   "sentence": "What Sardar said in the formative stages of our independence remains valid regardless of RSS Chief Bhagwat's remarks that \"those indulging in lynching are against Hindutva, though at times, some false cases of lynching have been registered against people\".",
+   "score": 6,
+   "method": "D26 Moving the Goalposts",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Explicitly dismisses the RSS chief's condemnation of lynching by insisting a historical accusation of 'spreading hatred' remains valid, thus moving the goalposts.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief_Bhagwat_s_Talk_of_Uniformity_is_an_Attack_on__0001__formatted_output.json",
+   "doc_title": "RSS Chief Bhagwat's Talk of Uniformity is an Attack on ...",
+   "doc_url": "https://thewire.in/rights/the-rss-chief-should-eschew-uniformity-in-favour-of-gandhi-ambedkars-ideals-of-plurality",
+   "doc_category": "Media",
+   "doc_authors": [
+    "S.N. Sahu",
+    "thewire.in"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2021-07-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_Chief_Bhagwat_s_Talk_of_Uniformity_is_an_Attack_on__0001__formatted_output.json::2",
+   "sentence": "In the context of the RSS's sordid record, who can give credence to Bhagwat's statement that all Indians share the same DNA?",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses the vituperative phrase 'sordid record' without evidence to dismiss any possibility of good intent and invalidate a statement of unity.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief_Bhagwat_s_Talk_of_Uniformity_is_an_Attack_on__0001__formatted_output.json",
+   "doc_title": "RSS Chief Bhagwat's Talk of Uniformity is an Attack on ...",
+   "doc_url": "https://thewire.in/rights/the-rss-chief-should-eschew-uniformity-in-favour-of-gandhi-ambedkars-ideals-of-plurality",
+   "doc_category": "Media",
+   "doc_authors": [
+    "S.N. Sahu",
+    "thewire.in"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2021-07-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

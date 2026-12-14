@@ -1,0 +1,284 @@
+{
+ "type": "weekly",
+ "period": "2024-W27",
+ "previous_period": "2024-W26",
+ "range": [
+  "2024-07-01",
+  "2024-07-07"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:41",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 2
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.5,
+   "max": 5
+  },
+  "severity": {
+   "low": 1,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Politicians": 2
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 2
+  },
+  "themes": {
+   "unclustered": 2
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "BJP-RSS opposed Constitution: Kharge as Opp MPs stage ...",
+    "url": "https://indianexpress.com/article/india/bjp-rss-opposed-constitution-kharge-opp-mps-walkout-rajya-sabha-9430974/",
+    "source_type": "Politicians",
+    "claims": 2,
+    "doc_score": 5.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 21,
+    "diff": -19,
+    "pct": -90.5
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 20,
+    "diff": -18,
+    "pct": -90.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.5,
+   "prev": 5.29,
+   "diff": -0.79,
+   "pct": -14.9
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 7,
+    "diff": -6,
+    "pct": -85.7
+   },
+   "high": {
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Politicians": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 21,
+    "diff": -21,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 11,
+    "diff": -9,
+    "pct": -81.8
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 20,
+    "diff": -18,
+    "pct": -90.0
+   },
+   "golwalkar-savarkar": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "BJP-RSS_opposed_Constitution__Kharge_as_Opp_MPs_stage__0001__formatted_output.json::2",
+   "sentence": "They had opposed and rejected the Constitution and now, they are talking about protecting it. They have been anti-Constitution since the beginning,",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Categorically labels the RSS as having 'rejected the Constitution' and being 'anti-Constitution since the beginning,' presenting a narrative of inherent and perpetual disloyalty.",
+   "rebuttal": "The allegation of being 'anti-Constitution since the beginning' is historically incorrect. The RSS gave a formal undertaking of its allegiance to the Constitution of India in 1949. This pledge was a direct condition set by the Government of India for lifting the ban imposed on the organisation following Gandhi's assassination. A government communiqué from July 1949 confirms the RSS leadership agreed to make its loyalty to the Indian Constitution explicit. Second Sarsanghchalak M.S. Golwalkar also affirmed this stance, stating, \"We have a Constitution, we must respect it.\" The critiques from that era were not a rejection of the Constitution's legitimacy but an intellectual argument that it drew heavily from foreign sources instead of India's indigenous governing traditions.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP-RSS_opposed_Constitution__Kharge_as_Opp_MPs_stage__0001__formatted_output.json",
+   "doc_title": "BJP-RSS opposed Constitution: Kharge as Opp MPs stage ...",
+   "doc_url": "https://indianexpress.com/article/india/bjp-rss-opposed-constitution-kharge-opp-mps-walkout-rajya-sabha-9430974/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2024-07-03",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "BJP-RSS_opposed_Constitution__Kharge_as_Opp_MPs_stage__0001__formatted_output.json::1",
+   "sentence": "the truth is BJP-RSS, Jan Sangh and their political forefathers had fiercely opposed the Constitution",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of having 'fiercely opposed the Constitution,' a historical claim used to frame it as fundamentally against the nation's founding document.",
+   "rebuttal": "This claim misrepresents intellectual critique as political rejection. The RSS formally accepted the Constitution of India in 1949. The then-government under Jawaharlal Nehru lifted the ban on the organisation only after the RSS submitted its own constitution which made \"loyalty to the Union Constitution and respect for the National Flag\" explicit. This historical fact demonstrates a clear commitment to the constitutional framework. While associated thinkers and publications did express the view that the Constitution should have been more deeply rooted in India’s own civilisational ethos, this was a philosophical debate about its nature, not an opposition to its legal authority. For over seven decades, the Sangh has operated squarely within this constitutional structure.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP-RSS_opposed_Constitution__Kharge_as_Opp_MPs_stage__0001__formatted_output.json",
+   "doc_title": "BJP-RSS opposed Constitution: Kharge as Opp MPs stage ...",
+   "doc_url": "https://indianexpress.com/article/india/bjp-rss-opposed-constitution-kharge-opp-mps-walkout-rajya-sabha-9430974/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2024-07-03",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "type": "weekly",
+ "period": "2021-W03",
+ "previous_period": "2021-W02",
+ "range": [
+  "2021-01-18",
+  "2021-01-24"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:26:45",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 3.0,
+   "max": 3
+  },
+  "severity": {
+   "low": 1,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "As Modi, Mamata Battle Over Netaji's Legacy, a Look at His ...",
+    "url": "https://m.thewire.in/article/history/netaji-subhas-chandra-bose-india-communalism",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 3.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 3.0,
+   "prev": 0,
+   "diff": 3.0,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "As_Modi__Mamata_Battle_Over_Netaji_s_Legacy__a_Look_at_His__0001__formatted_output.json::1",
+   "sentence": "Mookerjee, after playing a leading role in the Hindu Mahasabha from 1939 to 1949, launched the Rashtriya Swayamsevak Sangh's political arm, the Bharatiya Jana Sangh, in 1951.",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Characterizing the Jana Sangh as the RSS's 'political arm' insinuates a hidden political agenda for a self-described cultural organization, implying hypocrisy.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "As_Modi__Mamata_Battle_Over_Netaji_s_Legacy__a_Look_at_His__0001__formatted_output.json",
+   "doc_title": "As Modi, Mamata Battle Over Netaji's Legacy, a Look at His ...",
+   "doc_url": "https://m.thewire.in/article/history/netaji-subhas-chandra-bose-india-communalism",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Snigdhendu Bhattacharya",
+    "thewire.in"
+   ],
+   "doc_score": 3.0,
+   "site": "",
+   "pub_date": "2021-01-23",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

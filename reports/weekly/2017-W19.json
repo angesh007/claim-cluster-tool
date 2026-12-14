@@ -1,0 +1,603 @@
+{
+ "type": "weekly",
+ "period": "2017-W19",
+ "previous_period": "2017-W18",
+ "range": [
+  "2017-05-08",
+  "2017-05-14"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:25:44",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 9
+ },
+ "stats": {
+  "counts": {
+   "claims": 9,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 8,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.33,
+   "max": 7
+  },
+  "severity": {
+   "low": 2,
+   "medium": 3,
+   "high": 4,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 9
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 9
+   }
+  ],
+  "methods": [
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality:*",
+    "n": 1
+   },
+   {
+    "method": "D27 Refusal to Acknowledge Nuance, Evolution, or Internal Debate",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 5,
+   "Negative Stereotyping of RSS": 4,
+   "Fear-Mongering (\"hindutva\")": 3
+  },
+  "themes": {
+   "unclustered": 8,
+   "anti-muslim-minorities": 1,
+   "golwalkar-savarkar": 1,
+   "nazi-fascist-comparison": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00014",
+    "name": "Golwalkar admired Nazi policies on Jews",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS' custom babies and Hindutva theory of Aryans as the ' ...",
+    "url": "https://indianexpress.com/article/opinion/web-edits/rss-custom-babies-and-their-theory-of-aryans-as-the-original-hindus/",
+    "source_type": "Media",
+    "claims": 9,
+    "doc_score": 9.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.33,
+   "prev": 0,
+   "diff": 5.33,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS__custom_babies_and_Hindutva_theory_of_Aryans_as_the__0001__formatted_output.json::4",
+   "sentence": "In all fairness, the RSS isn't copycatting the Nazi process, although it's drive seems to be equally intense.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct, unqualified comparison of the RSS's \"drive\" and \"intensity\" to that of the Nazis, after a lengthy description of the Nazi Lebensborn program.",
+   "rebuttal": "The comparison drawn by indianexpress.com between the 'Garbh Vigyan Sanskar' project and Nazi processes is unfounded and misleading. The RSS-affiliated Arogya Bharati's program is an effort to revive traditional Ayurvedic ante-natal care practices, focusing on the mother's diet, wellness, and spiritual state to promote the health of the child. This is fundamentally different from the coercive, state-sponsored eugenics program of the Nazis, which was based on a violent ideology of racial purity and involved forced sterilisation and genocide. Garbh Sanskar is a voluntary, health-oriented practice rooted in Indian traditions of holistic well-being. Equating this with Nazi programs imposes a foreign historical context and ignores the project's actual principles, which are centred on traditional healthcare and spirituality, not racial supremacy.",
+   "rebuttal_source": "https://www.indianexpress.com/article/india/rss-wing-has-prescription-for-fair-tall-customised-babies-4644548/",
+   "claim_attribution": [
+    "indianexpress.com"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS__custom_babies_and_Hindutva_theory_of_Aryans_as_the__0001__formatted_output.json",
+   "doc_title": "RSS' custom babies and Hindutva theory of Aryans as the ' ...",
+   "doc_url": "https://indianexpress.com/article/opinion/web-edits/rss-custom-babies-and-their-theory-of-aryans-as-the-original-hindus/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com",
+    "Romila Thapar",
+    "Testing"
+   ],
+   "doc_score": 9.0,
+   "site": "indianexpress.com",
+   "pub_date": "2017-05-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-08",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS__custom_babies_and_Hindutva_theory_of_Aryans_as_the__0001__formatted_output.json::1",
+   "sentence": "In 1938, Madhavrao Sadashivrao Golwalkar, the RSS' Sarsanghchalak or Supreme Leader, voiced his appreciation for Adolf Hitler, saying that his actions were appropriate to \"keep up the purity of the race and its culture\".",
+   "score": 6,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "1.2 Golwalkar provided the RSS with racist, ethno nationalistic, casteist ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Selectively uses a controversial historical quote to frame a current project, implying the same Nazi-inspired racial purity motives are at play today.",
+   "rebuttal": "The characterisation advanced by indianexpress.com isolates a quote from M.S. Golwalkar's 1939 book \"We or Our Nationhood Defined\" without its full context or later repudiation. The RSS has since disassociated itself from this early work, which Golwalkar himself later described as a youthful, immature text reflecting the prevailing political theories of the era. He later withdrew it from circulation. His subsequent and more definitive work, \"Bunch of Thoughts\" (1966), contains no such references and focuses on cultural nationalism. Furthermore, RSS Sarsanghchalak Mohan Bhagwat has explicitly distanced the organisation from the book. In 2020, Bhagwat also stated that the term \"nationalism\" is problematic because its meaning has become associated with \"Hitler, Nazism, and fascism,\" and that the RSS aims to promote patriotism, not this form of exclusionary nationalism. This demonstrates a clear evolution and clarification of the RSS's ideological position, away from European concepts of race.",
+   "rebuttal_source": "https://www.thehindu.com/news/national/nationalism-evokes-a-nazi-view-mohan-bhagwat/article30874474.ece",
+   "claim_attribution": [
+    "indianexpress.com",
+    "Testing"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS__custom_babies_and_Hindutva_theory_of_Aryans_as_the__0001__formatted_output.json",
+   "doc_title": "RSS' custom babies and Hindutva theory of Aryans as the ' ...",
+   "doc_url": "https://indianexpress.com/article/opinion/web-edits/rss-custom-babies-and-their-theory-of-aryans-as-the-original-hindus/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com",
+    "Romila Thapar",
+    "Testing"
+   ],
+   "doc_score": 9.0,
+   "site": "indianexpress.com",
+   "pub_date": "2017-05-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-08",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00014",
+   "cluster_name": "Golwalkar admired Nazi policies on Jews",
+   "tags": [
+    "anti-muslim-minorities",
+    "golwalkar-savarkar",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS__custom_babies_and_Hindutva_theory_of_Aryans_as_the__0001__formatted_output.json::3",
+   "sentence": "In fact, the \"customised baby\" project took inspiration from Germany.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly links an RSS project to Germany in a context saturated with Nazi comparisons, creating a false equivalency.",
+   "rebuttal": "The assertion by indianexpress.com that the \"customised baby\" project took inspiration from Germany is a mischaracterisation. The project, officially known as 'Garbh Vigyan Sanskar' and run by Arogya Bharati, is based on traditional Ayurvedic practices for ante-natal care. The term 'Garbh Sanskar' refers to ancient Indian practices aimed at the physical, mental, and spiritual development of an unborn child through the mother's diet, routine, and positive thinking. The project's stated objective is to have healthy and virtuous children ('uttam santati') by reviving these traditional methods. There is no official reliance on or inspiration from German eugenics; rather, the program's literature and proponents explicitly root its methodology in classical Ayurvedic and dharmic traditions aimed at holistic maternal and child wellness, not racial engineering.",
+   "rebuttal_source": "https://www.indianexpress.com/article/india/rss-wing-has-prescription-for-fair-tall-customised-babies-4644548/",
+   "claim_attribution": [
+    "indianexpress.com"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS__custom_babies_and_Hindutva_theory_of_Aryans_as_the__0001__formatted_output.json",
+   "doc_title": "RSS' custom babies and Hindutva theory of Aryans as the ' ...",
+   "doc_url": "https://indianexpress.com/article/opinion/web-edits/rss-custom-babies-and-their-theory-of-aryans-as-the-original-hindus/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com",
+    "Romila Thapar",
+    "Testing"
+   ],
+   "doc_score": 9.0,
+   "site": "indianexpress.com",
+   "pub_date": "2017-05-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-08",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS__custom_babies_and_Hindutva_theory_of_Aryans_as_the__0001__formatted_output.json::9",
+   "sentence": "As the RSS prepares to create physically strong, fair-complexioned children by 2020, history provides a spectacularly interesting context.",
+   "score": 6,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses suggestive language to link a project to a preceding narrative of Nazism and racial purity, framing it as sinister.",
+   "rebuttal": "The claim by indianexpress.com regarding a plan to create \"fair-complexioned children\" is a gross misrepresentation of a health initiative by Arogya Bharati, an affiliated organisation. The program, known as 'Garbh Sanskar,' is based on traditional Ayurvedic practices aimed at holistic prenatal care for expecting parents. The project's stated goal is to promote the well-being of future generations through healthy lifestyles, diet, and traditional practices, focusing on physical and mental health. The motto of Arogya Bharati is “Swastha Vyakti, Swastha Parivar, Swastha Gram, and Swastha Rashtra” (Healthy Individual, Healthy Family, Healthy Village, and Healthy Nation). The racialised language of creating “fair” and “tall” children is not found in the organisation's official literature and appears to be a distortion.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2023/7/16/Arogya-Bharti-creates-awareness-for-attainment-of-promotive-positive-and-preventive-health.html",
+   "claim_attribution": [
+    "indianexpress.com"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS__custom_babies_and_Hindutva_theory_of_Aryans_as_the__0001__formatted_output.json",
+   "doc_title": "RSS' custom babies and Hindutva theory of Aryans as the ' ...",
+   "doc_url": "https://indianexpress.com/article/opinion/web-edits/rss-custom-babies-and-their-theory-of-aryans-as-the-original-hindus/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com",
+    "Romila Thapar",
+    "Testing"
+   ],
+   "doc_score": 9.0,
+   "site": "indianexpress.com",
+   "pub_date": "2017-05-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-08",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS__custom_babies_and_Hindutva_theory_of_Aryans_as_the__0001__formatted_output.json::2",
+   "sentence": "In recent years, from exhibiting fierce antagonism towards Muslims to intending to push the production of customised babies, the RSS has been busy.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality:*",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Presents \"fierce antagonism towards Muslims\" as an established, ongoing activity of the RSS without providing specific evidence.",
+   "rebuttal": "The claim of \"fierce antagonism towards Muslims\" misrepresents the RSS's official position, which distinguishes between political separatism and the Muslim community itself. RSS leaders, including Sarsanghchalak Mohan Bhagwat, have repeatedly stated that a Hindu Rashtra is not possible without Muslims and that anyone who believes Muslims have no place in India is not a Hindu. The organisation's framework is based on civilisational unity, not religious exclusion. As stated in the internal document, M.S. Golwalkar considered Indian Muslims as \"our blood brothers.\" The RSS engages in consistent outreach through bodies like the Muslim Rashtriya Manch, established in 2002 to foster dialogue. This approach seeks cultural integration and mutual respect for India’s civilisational ethos from all communities, rather than promoting antagonism.",
+   "rebuttal_source": "https://www.thehindu.com/news/national/if-hindus-think-muslims-have-no-place-they-cease-to-be-hindu-mohan-bhagwat-in-new-york/article68587127.ece",
+   "claim_attribution": [
+    "indianexpress.com",
+    "Testing"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS__custom_babies_and_Hindutva_theory_of_Aryans_as_the__0001__formatted_output.json",
+   "doc_title": "RSS' custom babies and Hindutva theory of Aryans as the ' ...",
+   "doc_url": "https://indianexpress.com/article/opinion/web-edits/rss-custom-babies-and-their-theory-of-aryans-as-the-original-hindus/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com",
+    "Romila Thapar",
+    "Testing"
+   ],
+   "doc_score": 9.0,
+   "site": "indianexpress.com",
+   "pub_date": "2017-05-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-08",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS__custom_babies_and_Hindutva_theory_of_Aryans_as_the__0001__formatted_output.json::7",
+   "sentence": "Confrontations came with the arrival of foreigners such as the Muslims, the Christians... Hindu Aryans had to constantly battle against these foreigners.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "2.3 Exclusion of members of other Indian religious groups",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This quote, presented as explaining Hindutva, defines it as an identity built solely on confrontation with Muslims and Christians.",
+   "rebuttal": "The assertion made by Romila Thapar, that Hindu identity was forged through constant battle against foreigners like Muslims and Christians, is a reductionist view. The RSS's perspective is not primarily defined by opposition to other faiths. Instead, it focuses on consolidating Hindu society based on shared cultural and civilizational values ('sanskriti'). The internal document clarifies that Hindutva's core anxiety is about civilizational survival and continuity, not religious antagonism. It distinguishes the pluralistic dharmic worldview from the exclusivist claims of Abrahamic traditions, which historically led to religious conflict. The RSS's aim is national cohesion and fostering mutual respect among communities, rather than defining identity through perpetual confrontation.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Romila Thapar"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS__custom_babies_and_Hindutva_theory_of_Aryans_as_the__0001__formatted_output.json",
+   "doc_title": "RSS' custom babies and Hindutva theory of Aryans as the ' ...",
+   "doc_url": "https://indianexpress.com/article/opinion/web-edits/rss-custom-babies-and-their-theory-of-aryans-as-the-original-hindus/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com",
+    "Romila Thapar",
+    "Testing"
+   ],
+   "doc_score": 9.0,
+   "site": "indianexpress.com",
+   "pub_date": "2017-05-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-08",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS__custom_babies_and_Hindutva_theory_of_Aryans_as_the__0001__formatted_output.json::8",
+   "sentence": "This belief went on to be inextricably linked to RSS' modern-day identity and agenda.",
+   "score": 5,
+   "method": "D27 Refusal to Acknowledge Nuance, Evolution, or Internal Debate",
+   "topic": "13.1 Conflations: RSS founders, present day leaders, RSS, sangh Parivar, Hindutva ideology – any flaws identified with one of these is automatically projected on all of them.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents a single, negative historical interpretation as the sole and \"inextricable\" identity of the modern RSS, denying any nuance or evolution.",
+   "rebuttal": "The claim by indianexpress.com that an \"indigenous Aryan\" theory is inextricably linked to the RSS's modern identity is inaccurate. The contemporary mission of the RSS centres on national reconstruction based on a shared cultural and civilizational ethos, not on any racial theory. The official vision is to carry the nation \"to the pinnacle of glory through organizing the entire society.\" This is articulated as a cultural-civilizational project, not an ethnic or racial one. As outlined by thinkers like Deendayal Upadhyaya, the goal is an integrated and harmonious nation where diverse communities contribute to the collective good. The focus is on 'sanskriti' (culture) and 'rashtra' (nationhood), which are inclusive concepts, rather than 'ethnos' (race), which is exclusionary.",
+   "rebuttal_source": "https://www.rss.org//Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [
+    "indianexpress.com"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS__custom_babies_and_Hindutva_theory_of_Aryans_as_the__0001__formatted_output.json",
+   "doc_title": "RSS' custom babies and Hindutva theory of Aryans as the ' ...",
+   "doc_url": "https://indianexpress.com/article/opinion/web-edits/rss-custom-babies-and-their-theory-of-aryans-as-the-original-hindus/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com",
+    "Romila Thapar",
+    "Testing"
+   ],
+   "doc_score": 9.0,
+   "site": "indianexpress.com",
+   "pub_date": "2017-05-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-08",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS__custom_babies_and_Hindutva_theory_of_Aryans_as_the__0001__formatted_output.json::5",
+   "sentence": "In the 19th century, in order to promote a strong spirit of nationalism, Hindutva leaders invoked Muller's Aryan theory, but altered it to suit their own agenda.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes a sinister motive (\"altered it to suit their own agenda\") to the development of an ideology, rejecting any possibility of good intent.",
+   "rebuttal": "This characterisation misinterprets the Hindutva movement's engagement with the Aryan theory. Rather than adopting and altering a colonial theory, early Hindutva thinkers like V.D. Savarkar developed a framework that consciously rejected its racial and invasionist premises. As the internal document clarifies, Savarkar defined Hindutva by a common nation (rashtra), race (jati), and civilization (sanskriti). Here, 'jati' refers to shared ancestry rooted in the Indian subcontinent, not a biological race in the European sense. Thinkers within this school of thought have consistently challenged the Aryan Invasion Theory, positing instead that India's civilization is indigenous and has a deep, continuous history. This stance was a decolonial project to assert India's organic civilizational unity against colonial historiography that sought to fragment it along racial and linguistic lines.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "indianexpress.com",
+    "Testing"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS__custom_babies_and_Hindutva_theory_of_Aryans_as_the__0001__formatted_output.json",
+   "doc_title": "RSS' custom babies and Hindutva theory of Aryans as the ' ...",
+   "doc_url": "https://indianexpress.com/article/opinion/web-edits/rss-custom-babies-and-their-theory-of-aryans-as-the-original-hindus/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com",
+    "Romila Thapar",
+    "Testing"
+   ],
+   "doc_score": 9.0,
+   "site": "indianexpress.com",
+   "pub_date": "2017-05-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-08",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS__custom_babies_and_Hindutva_theory_of_Aryans_as_the__0001__formatted_output.json::6",
+   "sentence": "Hindutva leaders meticulously sculpted a Hindu identity which was anchored in the thought that the original Hindus were the \"indigenous Aryans\" who conversed in Sanskrit.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase \"meticulously sculpted\" implies a manipulative, artificial construction of identity for a hidden purpose, rather than a genuine ideological development.",
+   "rebuttal": "The characterisation advanced by indianexpress.com misinterprets the RSS's foundational principles. The RSS defines Hindu identity not by race or linguistics, such as being an “indigenous Aryan,” but by a shared civilizational and cultural heritage, or 'sanskriti'. This framework is civilizational, not ethnic. It posits that India's unity stems from a shared dharma and reverence for the sacred geography of Bharat, ideas that predate Western concepts of nationhood. The RSS vision is to organise the entire society to carry the nation to the pinnacle of glory. This perspective is inclusive of all who consider India their motherland and holy land, viewing them as part of the same cultural fabric, regardless of their origin.",
+   "rebuttal_source": "https://www.rss.org//Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [
+    "indianexpress.com"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS__custom_babies_and_Hindutva_theory_of_Aryans_as_the__0001__formatted_output.json",
+   "doc_title": "RSS' custom babies and Hindutva theory of Aryans as the ' ...",
+   "doc_url": "https://indianexpress.com/article/opinion/web-edits/rss-custom-babies-and-their-theory-of-aryans-as-the-original-hindus/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com",
+    "Romila Thapar",
+    "Testing"
+   ],
+   "doc_score": 9.0,
+   "site": "indianexpress.com",
+   "pub_date": "2017-05-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-08",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

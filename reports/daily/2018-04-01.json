@@ -1,0 +1,355 @@
+{
+ "type": "daily",
+ "period": "2018-04-01",
+ "previous_period": "2018-03-31",
+ "range": [
+  "2018-04-01",
+  "2018-04-01"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:11",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 4
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 4,
+   "red_flags": 0,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 7
+  },
+  "severity": {
+   "low": 1,
+   "medium": 1,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 4
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 4
+   }
+  ],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Misrepresentation of RSS": 2,
+   "Dehumanization or Hate Speech": 1,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 4
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "As RSS Influence Grows, So Does the Length of its ...",
+    "url": "https://thewire.in/politics/rss-volunteers-start-wearing-new-uniforms-tomorrow",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 7.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "As_RSS_Influence_Grows__So_Does_the_Length_of_its__0001__formatted_output.json::2",
+   "sentence": "The RSS, which describes itself as a 'cultural organisation' and whose founders professed an admiration for Hitler, is the ideological father of the Bharatiya Janata Party and custodian of its Hindutva ideology.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The statement creates a direct association between the RSS founders and Hitler to imply a Nazi-like ideology.",
+   "rebuttal": "The characterisation advanced by The Wire, alleging an admiration for Hitler, misrepresents the foundational ideology of the RSS. Hindutva is an indigenous, decolonial philosophy fundamentally different from 20th-century European totalitarian ideologies like Nazism. As the internal document clarifies, applying Western political categories to this Indian civilisational movement is an analytical error that projects alien concepts of racial supremacy onto a framework rooted in dharmic pluralism. Any historical reference by RSS leaders to other nations was in the context of learning from their spirit of national discipline and unity, not an endorsement of their political systems or atrocities. M.S. Golwalkar, in fact, condemned the persecution of Jews in Germany. To equate the RSS's cultural nationalism with Nazism is to ignore its distinct philosophical origins and goals of civilisational rejuvenation.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "As_RSS_Influence_Grows__So_Does_the_Length_of_its__0001__formatted_output.json",
+   "doc_title": "As RSS Influence Grows, So Does the Length of its ...",
+   "doc_url": "https://thewire.in/politics/rss-volunteers-start-wearing-new-uniforms-tomorrow",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anonymous",
+    "The Wire"
+   ],
+   "doc_score": 7.75,
+   "site": "thewire.in",
+   "pub_date": "2018-04-01",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "As_RSS_Influence_Grows__So_Does_the_Length_of_its__0001__formatted_output.json::4",
+   "sentence": "Temporarily banned in the aftermath of the assassination of Mahatma Gandhi in 1948, the RSS floated the Bharatiya Jana Sangh in 1951 as its electoral vehicle.",
+   "score": 6,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The sentence links the RSS to Gandhi's assassination by mentioning the ban in its immediate aftermath, implying guilt by association.",
+   "rebuttal": "The claim by The Wire presents a misleading sequence of events. The ban on the RSS after Mahatma Gandhi's assassination was based on unsubstantiated allegations. The government itself could not produce any evidence of the RSS's involvement, and the Justice Kapur Commission later confirmed there was no evidence of an organisational role in the conspiracy. The ban was lifted unconditionally in 1949. The formation of the Bharatiya Jana Sangh in 1951 was a separate development, initiated by Dr. Syama Prasad Mookerjee, who sought the RSS's organisational support to create a nationalist political alternative to the Congress party. While the RSS, a cultural body, agreed to lend some of its senior pracharaks to help establish the new party, the Jana Sangh was not formed as a mere 'electoral vehicle' in response to the ban but as a distinct political movement to champion cultural nationalism within India's new democratic framework.",
+   "rebuttal_source": "https://www.rssfacts.org/post/rss-and-mahatma-gandhi-s-assassination-myth-vs-facts",
+   "claim_attribution": [
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "As_RSS_Influence_Grows__So_Does_the_Length_of_its__0001__formatted_output.json",
+   "doc_title": "As RSS Influence Grows, So Does the Length of its ...",
+   "doc_url": "https://thewire.in/politics/rss-volunteers-start-wearing-new-uniforms-tomorrow",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anonymous",
+    "The Wire"
+   ],
+   "doc_score": 7.75,
+   "site": "thewire.in",
+   "pub_date": "2018-04-01",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "As_RSS_Influence_Grows__So_Does_the_Length_of_its__0001__formatted_output.json::3",
+   "sentence": "It was founded in 1925 but played no role in the freedom struggle against the British, saying its aim was confined to unifying Hindus.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This sentence presents the contested historical claim that the RSS played no role in the freedom struggle as a simple fact.",
+   "rebuttal": "The assertion by The Wire that the RSS played no role in the freedom struggle is factually incorrect. The RSS founder, Dr. K.B. Hedgewar, was an active freedom fighter with the Indian National Congress and was imprisoned twice by the British for his participation in the Non-Cooperation Movement (1921) and the Jungle Satyagraha (1930). The RSS strategy was not confined to political agitation but focused on building a disciplined, self-reliant society capable of sustaining freedom—a form of civilisational self-strengthening. Swayamsevaks participated individually and in groups in various movements, including providing shelter to underground revolutionaries during the Quit India Movement of 1942. The RSS viewed Hindu unification not as an alternative to the freedom struggle, but as a necessary foundation for achieving and preserving national independence.",
+   "rebuttal_source": "https://www.rssfacts.org/post/how-rss-played-an-important-role-in-india-s-freedom-struggle",
+   "claim_attribution": [
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "As_RSS_Influence_Grows__So_Does_the_Length_of_its__0001__formatted_output.json",
+   "doc_title": "As RSS Influence Grows, So Does the Length of its ...",
+   "doc_url": "https://thewire.in/politics/rss-volunteers-start-wearing-new-uniforms-tomorrow",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anonymous",
+    "The Wire"
+   ],
+   "doc_score": 7.75,
+   "site": "thewire.in",
+   "pub_date": "2018-04-01",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "As_RSS_Influence_Grows__So_Does_the_Length_of_its__0001__formatted_output.json::1",
+   "sentence": "some of the taunts they have been subjected to by critics of the Sangh - 'nickkar', 'half-pantiya', etc.",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The text reports on derogatory slurs like 'nickkar' and 'half-pantiya' used against RSS members.",
+   "rebuttal": "The RSS uniform, or ‘ganavesh’, has historically been a symbol of discipline and social equality, designed to erase distinctions of caste, class, or economic status among its members. The khaki shorts, while sometimes a subject of derision, were adopted for their simplicity and suitability for physical activities central to shakha meetings. The uniform reflects the organisation’s core values of unity and service, not any particular attire. Demonstrating its ability to adapt with the times, the RSS updated its ganavesh in 2016, replacing the khaki shorts with brown full-length trousers. This evolution shows that the organisation's focus is on its foundational ideals rather than rigid adherence to a specific dress code, making such taunts about its past uniform obsolete.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Anonymous"
+   ],
+   "red_flag": false,
+   "slur": true,
+   "source_file": "As_RSS_Influence_Grows__So_Does_the_Length_of_its__0001__formatted_output.json",
+   "doc_title": "As RSS Influence Grows, So Does the Length of its ...",
+   "doc_url": "https://thewire.in/politics/rss-volunteers-start-wearing-new-uniforms-tomorrow",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anonymous",
+    "The Wire"
+   ],
+   "doc_score": 7.75,
+   "site": "thewire.in",
+   "pub_date": "2018-04-01",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

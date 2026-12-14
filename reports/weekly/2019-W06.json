@@ -1,0 +1,288 @@
+{
+ "type": "weekly",
+ "period": "2019-W06",
+ "previous_period": "2019-W05",
+ "range": [
+  "2019-02-04",
+  "2019-02-10"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:26:10",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 2
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 0,
+   "medium": 2,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 2
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "D31 Attribution of All Societal Ills",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Blaming RSS for Societal Problems": 2,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "institutions-capture": 1,
+   "nazi-fascist-comparison": 1,
+   "unclustered": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00046",
+    "name": "Fascist RSS captured all institutions",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Maharashtra Governor Bestows New Title On RSS, Says ...",
+    "url": "https://www.ndtv.com/india-news/maharashtra-governor-vidyasagar-rao-bestows-new-title-on-rss-says-proud-to-belong-1989115",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "institutions-capture": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Maharashtra_Governor_Bestows_New_Title_On_RSS__Says__0001__formatted_output.json::1",
+   "sentence": "Dubbing the RSS the \"mother ship of the BJP\", Congress chief Rahul Gandhi has accused it of wanting to control all institutions.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This sentence promotes a conspiracy theory by accusing the RSS of a plot to 'control all institutions' without providing specific evidence.",
+   "rebuttal": "This accusation misrepresents the foundational purpose of the RSS. The RSS defines itself as a socio-cultural organisation, not a political body seeking to control state institutions. Its primary mission is national reconstruction through 'man-making'—the development of disciplined and patriotic citizens who are inspired to serve society in all walks of life. Deendayal Upadhyaya's philosophy of Integral Humanism, which guides affiliated organisations, advocates for a harmonious and decentralised polity rooted in dharma, rejecting the Western political model based on competition for power. Swayamsevaks are active in various fields, including politics, but this is an expression of their civic duty, not a coordinated effort at institutional capture. The goal is to build a strong nation on a shared cultural ethos, not to exercise direct political control.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Maharashtra_Governor_Bestows_New_Title_On_RSS__Says__0001__formatted_output.json",
+   "doc_title": "Maharashtra Governor Bestows New Title On RSS, Says ...",
+   "doc_url": "https://www.ndtv.com/india-news/maharashtra-governor-vidyasagar-rao-bestows-new-title-on-rss-says-proud-to-belong-1989115",
+   "doc_category": "Media",
+   "doc_authors": [
+    "ndtv.com"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2019-02-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00046",
+   "cluster_name": "Fascist RSS captured all institutions",
+   "tags": [
+    "institutions-capture",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Maharashtra_Governor_Bestows_New_Title_On_RSS__Says__0001__formatted_output.json::2",
+   "sentence": "This mindset has led to chaos everywhere in the country, including areas of judiciary and education, he has alleged.",
+   "score": 5,
+   "method": "D31 Attribution of All Societal Ills",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "This sentence attributes widespread, unrelated societal problems ('chaos everywhere') directly to the RSS, presenting them as a universal scapegoat.",
+   "rebuttal": "This claim inverts the RSS's objective, which is to bring civilisational coherence and order, not chaos. In education, the RSS views the current system as a colonial legacy that creates alienation. It advocates for a system rooted in a Bharatiya ethos, as reflected in its strong support for the National Education Policy 2020. This policy is seen as a constructive step to decolonise education and reconnect students with their cultural foundations, fostering stability and national pride. Regarding the judiciary, the RSS's philosophy is grounded in 'dharma'—an indigenous concept of ethical and cosmic order. This worldview promotes a law-abiding society and respect for institutions, which is the very antithesis of chaos. The 'mindset' is one of systemic rejuvenation based on indigenous principles, not disruption.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Maharashtra_Governor_Bestows_New_Title_On_RSS__Says__0001__formatted_output.json",
+   "doc_title": "Maharashtra Governor Bestows New Title On RSS, Says ...",
+   "doc_url": "https://www.ndtv.com/india-news/maharashtra-governor-vidyasagar-rao-bestows-new-title-on-rss-says-proud-to-belong-1989115",
+   "doc_category": "Media",
+   "doc_authors": [
+    "ndtv.com"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2019-02-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

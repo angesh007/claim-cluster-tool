@@ -1,0 +1,326 @@
+{
+ "type": "daily",
+ "period": "2022-08-02",
+ "previous_period": "2022-08-01",
+ "range": [
+  "2022-08-02",
+  "2022-08-02"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:31:58",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 4
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 4,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.25,
+   "max": 7
+  },
+  "severity": {
+   "low": 1,
+   "medium": 2,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 4
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "A19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1,
+   "Dehumanization or Hate Speech": 1,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 4
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "How the RSS Betrayed Jayaprakash Narayan",
+    "url": "https://thewire.in/history/how-the-rss-betrayed-jayaprakash-narayan",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 7.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.25,
+   "prev": 0,
+   "diff": 5.25,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "How_the_RSS_Betrayed_Jayaprakash_Narayan__0001__formatted_output.json::3",
+   "sentence": "Their mission seems to be to spread communal venom based on a Hindutva agenda, to diminish democracy, to emasculate freedom and liberty, and to pamper the rich while impoverishing the rest.",
+   "score": 7,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses extreme, emotionally charged invective (\"spread communal venom,\" \"emasculate freedom\") to attribute a host of malicious intents to the organization.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "How_the_RSS_Betrayed_Jayaprakash_Narayan__0001__formatted_output.json",
+   "doc_title": "How the RSS Betrayed Jayaprakash Narayan",
+   "doc_url": "https://thewire.in/history/how-the-rss-betrayed-jayaprakash-narayan",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M.G. Devasahayam - thewire.in"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2022-08-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "How_the_RSS_Betrayed_Jayaprakash_Narayan__0001__formatted_output.json::1",
+   "sentence": "The Janata Party government collapsed in mid-1979 primarily due to the intrigues and betrayal carried out by the RSS and Jana Sangh.",
+   "score": 5,
+   "method": "A20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [],
+   "reasoning": "Attributes a government's collapse to a secret conspiracy (\"intrigues\") and \"betrayal,\" presenting this as the primary cause.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "How_the_RSS_Betrayed_Jayaprakash_Narayan__0001__formatted_output.json",
+   "doc_title": "How the RSS Betrayed Jayaprakash Narayan",
+   "doc_url": "https://thewire.in/history/how-the-rss-betrayed-jayaprakash-narayan",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M.G. Devasahayam - thewire.in"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2022-08-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "How_the_RSS_Betrayed_Jayaprakash_Narayan__0001__formatted_output.json::2",
+   "sentence": "The betrayal, which has continued with a vengeance since 2014 - when the BJP captured power on its own - encompasses ideological, political, economic and social dimensions.",
+   "score": 5,
+   "method": "A19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.5 RSS is a long-term, expansionist social project spanning decades, if not centuries to achieve their goal.",
+   "categories": [],
+   "reasoning": "The phrase \"with a vengeance\" attributes ongoing malicious intent to all actions since 2014, framing them as a continuation of a past betrayal.",
+   "rebuttal": "The RSS is a long-term project aimed at the restoration of Swaraj (self-rule) at the level of consciousness and the preservation of a civilizational continuum. This is not 'expansionist' in an imperial sense but restorative. It aims to reconnect society with deep civilizational roots like desha and dharma that were eroded by colonization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "How_the_RSS_Betrayed_Jayaprakash_Narayan__0001__formatted_output.json",
+   "doc_title": "How the RSS Betrayed Jayaprakash Narayan",
+   "doc_url": "https://thewire.in/history/how-the-rss-betrayed-jayaprakash-narayan",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M.G. Devasahayam - thewire.in"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2022-08-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "How_the_RSS_Betrayed_Jayaprakash_Narayan__0001__formatted_output.json::4",
+   "sentence": "Everything, in effect, that the RSS is not.",
+   "score": 4,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Creates a false dichotomy by asserting that the RSS is the complete antithesis of positive human qualities like courage, compassion, and humanity.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "How_the_RSS_Betrayed_Jayaprakash_Narayan__0001__formatted_output.json",
+   "doc_title": "How the RSS Betrayed Jayaprakash Narayan",
+   "doc_url": "https://thewire.in/history/how-the-rss-betrayed-jayaprakash-narayan",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M.G. Devasahayam - thewire.in"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2022-08-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

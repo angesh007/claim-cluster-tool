@@ -1,0 +1,301 @@
+{
+ "type": "daily",
+ "period": "2024-06-19",
+ "previous_period": "2024-06-18",
+ "range": [
+  "2024-06-19",
+  "2024-06-19"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:33:05",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 2,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Fear-Mongering (\"hindutva\")": 1,
+   "Dehumanization or Hate Speech": 1,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "From the India Today archives (2000) | RSS-BJP",
+    "url": "https://www.indiatoday.in/india-today-insight/story/from-the-india-today-archives-2000-rss-bjp-an-uneasy-pact-2555150-2024-06-19",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 5.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.0,
+   "prev": 0,
+   "diff": 4.0,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "From_the_India_Today_archives__2000____RSS-BJP__0001__formatted_output.json::3",
+   "sentence": "Comprising mainly sadhus who are not bound by the niceties of civil society, the VHP and the boisterous Bajrang Dal are always on the lookout for confrontation.",
+   "score": 5,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement makes a broad, negative generalization, framing the groups as inherently anti-social and aggressive while ignoring any other aspects of their activities.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "From_the_India_Today_archives__2000____RSS-BJP__0001__formatted_output.json",
+   "doc_title": "From the India Today archives (2000) | RSS-BJP",
+   "doc_url": "https://www.indiatoday.in/india-today-insight/story/from-the-india-today-archives-2000-rss-bjp-an-uneasy-pact-2555150-2024-06-19",
+   "doc_category": "Media",
+   "doc_authors": [
+    "India Today"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2024-06-19",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "From_the_India_Today_archives__2000____RSS-BJP__0001__formatted_output.json::2",
+   "sentence": "Unlike other RSS front organisations, the VHP has evolved into a rogue elephant.",
+   "score": 4,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'rogue elephant' is a pejorative metaphor used to characterize the VHP as dangerously out of control and destructive, substituting a slur for reasoned argument.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "From_the_India_Today_archives__2000____RSS-BJP__0001__formatted_output.json",
+   "doc_title": "From the India Today archives (2000) | RSS-BJP",
+   "doc_url": "https://www.indiatoday.in/india-today-insight/story/from-the-india-today-archives-2000-rss-bjp-an-uneasy-pact-2555150-2024-06-19",
+   "doc_category": "Media",
+   "doc_authors": [
+    "India Today"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2024-06-19",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "From_the_India_Today_archives__2000____RSS-BJP__0001__formatted_output.json::1",
+   "sentence": "But there is a menacing flip side in the form of the VHP and the Bajrang Dal.",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The word 'menacing' is used to suggest a sinister and threatening nature without providing specific evidence, creating an atmosphere of suspicion.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "From_the_India_Today_archives__2000____RSS-BJP__0001__formatted_output.json",
+   "doc_title": "From the India Today archives (2000) | RSS-BJP",
+   "doc_url": "https://www.indiatoday.in/india-today-insight/story/from-the-india-today-archives-2000-rss-bjp-an-uneasy-pact-2555150-2024-06-19",
+   "doc_category": "Media",
+   "doc_authors": [
+    "India Today"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2024-06-19",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "type": "weekly",
+ "period": "2025-W10",
+ "previous_period": "2025-W09",
+ "range": [
+  "2025-03-03",
+  "2025-03-09"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:01",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 2
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 3.5,
+   "max": 5
+  },
+  "severity": {
+   "low": 1,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 2
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 2
+   }
+  ],
+  "methods": [
+   {
+    "method": "A29 Catastrophizing and Alarmism",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 2
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "'Why Should We Hand Over Sanatan Dharma to the BJP ...",
+    "url": "https://m.thewire.in/article/politics/congress-harish-rawat-interview",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 3.5,
+   "prev": 0,
+   "diff": 3.5,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Why_Should_We_Hand_Over_Sanatan_Dharma_to_the_BJP__0001__formatted_output.json::1",
+   "sentence": "Only the Congress, with help of its allies, can defeat the BJP, which is hollowing out our democracy and our constitution in its effort to make India a fundamentalist state.",
+   "score": 5,
+   "method": "A29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [],
+   "reasoning": "The statement uses exaggerated, apocalyptic language ('hollowing out our democracy', 'fundamentalist state') to portray the BJP, linked to the RSS in the article, as an existential threat.",
+   "rebuttal": "The characterisation advanced by Harish Rawat is not supported by the long-stated vision of the RSS and its affiliates. The concept of a “Hindu Rashtra” is not a theocratic or fundamentalist state, but a cultural-civilizational one aimed at fostering national identity based on shared heritage. As the internal document clarifies, thinkers like V. D. Savarkar distinguished Hindutva as a cultural-national concept from Hinduism as a religious one, rejecting a state governed by religious law. RSS chief Mohan Bhagwat has stated that the term Hindu Rashtra is not exclusionary and that the idea does not contradict the Constitution. The RSS has consistently expressed its allegiance to the Indian Constitution, viewing its work as strengthening the nation's social and moral fabric within its democratic framework. This vision seeks to unify diverse communities under a shared ethos, upholding pluralism, rather than hollowing out democracy.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Harish Rawat"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Why_Should_We_Hand_Over_Sanatan_Dharma_to_the_BJP__0001__formatted_output.json",
+   "doc_title": "'Why Should We Hand Over Sanatan Dharma to the BJP ...",
+   "doc_url": "https://m.thewire.in/article/politics/congress-harish-rawat-interview",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish Rawat"
+   ],
+   "doc_score": 5.25,
+   "site": "thewire.in",
+   "pub_date": "2025-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_Should_We_Hand_Over_Sanatan_Dharma_to_the_BJP__0001__formatted_output.json::2",
+   "sentence": "He said that the UCC is the latest experiment of the Sangh parivar in Uttarakhand, a state that it has always considered its laboratory.",
+   "score": 2,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The use of 'experiment' and 'laboratory' to describe political action implies sinister and manipulative motives, creating an atmosphere of suspicion around the Sangh Parivar.",
+   "rebuttal": "The assertion by Harish Rawat that the UCC is a new \"experiment\" by the Sangh Parivar in a \"laboratory\" state is historically inaccurate. The call for a Uniform Civil Code is not a recent ideological test but a long-standing objective rooted in the Indian Constitution itself. Article 44 of the Constitution, a Directive Principle of State Policy, explicitly states that “The State shall endeavour to secure for the citizens a uniform civil code throughout the territory of India.” This was a goal envisioned by the framers of the constitution to promote national integration, legal equality, and gender justice. The RSS and its affiliates have consistently advocated for the UCC as a means to fulfil this constitutional mandate, seeing it as essential for national cohesion. Therefore, implementing the UCC is not a partisan experiment, but the actualization of a foundational, constitutional goal for a unified and equitable legal framework for all citizens.",
+   "rebuttal_source": "https://www.google.com/url?q=https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWQKlOrySYz2ErWk4ijThuemD-e2GS0O41PGKZdaEUa3T5TP9kuoDL9iLn-OXkex4_4J5o1MvFogOD--D67hVc9WVEgqNRVpafL0DMjJCgfd_ITjrdnNJ_IZeJ8ol5oMZbtpjQ2Nf5P_hMKCfs1peBpxvdUdzcL70%3D",
+   "claim_attribution": [
+    "Harish Rawat"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Why_Should_We_Hand_Over_Sanatan_Dharma_to_the_BJP__0001__formatted_output.json",
+   "doc_title": "'Why Should We Hand Over Sanatan Dharma to the BJP ...",
+   "doc_url": "https://m.thewire.in/article/politics/congress-harish-rawat-interview",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish Rawat"
+   ],
+   "doc_score": 5.25,
+   "site": "thewire.in",
+   "pub_date": "2025-03-07",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

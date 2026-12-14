@@ -1,0 +1,912 @@
+{
+ "type": "weekly",
+ "period": "2016-W02",
+ "previous_period": "2016-W01",
+ "range": [
+  "2016-01-11",
+  "2016-01-17"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:25:36",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "body (published line)": 17
+ },
+ "stats": {
+  "counts": {
+   "claims": 17,
+   "documents": 2,
+   "clusters": 3,
+   "unclustered_claims": 11,
+   "red_flags": 2,
+   "slurs": 2
+  },
+  "score": {
+   "avg": 5.41,
+   "max": 8
+  },
+  "severity": {
+   "low": 5,
+   "medium": 2,
+   "high": 9,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 9,
+   "Academia": 8
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 9
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 3
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Dehumanization or Hate Speech": 14,
+   "Negative Stereotyping of RSS": 12,
+   "Fear-Mongering (\"hindutva\")": 2
+  },
+  "themes": {
+   "unclustered": 11,
+   "gujarat-2002": 4,
+   "anti-muslim-minorities": 2,
+   "electoral-polarisation": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00400",
+    "name": "Hindu nationalism by stigmatising the Other",
+    "n": 2,
+    "avg_score": 4.5
+   },
+   {
+    "id": "C00367",
+    "name": "Pogrom felt as relief by Hindus",
+    "n": 2,
+    "avg_score": 4.5
+   },
+   {
+    "id": "C00445",
+    "name": "BJP needed polarisation after 2002",
+    "n": 2,
+    "avg_score": 4.5
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+    "url": "",
+    "source_type": "Media",
+    "claims": 9,
+    "doc_score": 10.0
+   },
+   {
+    "title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 8,
+    "doc_score": 7.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 17,
+    "prev": 0,
+    "diff": 17,
+    "pct": null
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.41,
+   "prev": 0,
+   "diff": 5.41,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "low": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "Academia": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "gujarat-2002": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "gujarat-2002",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "What_Gujarat_Model_Growth_without_Development_and_with_Socio-Political_Polarisat__0001__formatted_output.json::1",
+   "sentence": "In Gujarat this class has smelt blood, for it does not have to do the killings but can plan, ﬁnance and coordinate them with impunity.",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the middle class supporters of Hindu nationalism of planning, financing, and coordinating killings with impunity, a severe and unsubstantiated accusation of criminality.",
+   "rebuttal": "The characterisation advanced by Ashis Nandy is contrary to the role played by RSS and affiliated organisations during the Gujarat riots. Rather than planning violence, RSS swayamsevaks were actively involved in peace and relief efforts. For example, within hours of the Godhra train incident, they appealed for peace and immediately began relief work, running camps that served all affected communities. The Supreme Court-appointed Special Investigation Team (SIT) conducted an extensive investigation into allegations of a wider conspiracy and found no evidence to suggest that the violence was planned, financed, or coordinated by state actors or any specific class. The Supreme Court upheld the SIT's findings, dismissing the larger conspiracy theory. The RSS's long-standing focus is on social service and disaster relief, which is inconsistent with the accusation of orchestrating violence.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Ashis Nandy"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "What_Gujarat_Model_Growth_without_Development_and_with_Socio-Political_Polarisat__0001__formatted_output.json",
+   "doc_title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ashis Nandy",
+    "Christophe Jaffrelot",
+    "South Asia: Journal of South Asian Studies",
+    "Pravin Sheth"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-01-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "What_Gujarat_Model_Growth_without_Development_and_with_Socio-Political_Polarisat__0001__formatted_output.json::2",
+   "sentence": "The middle class controls the media and education, which have become hate factories in recent times.",
+   "score": 7,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the vituperative and conspiratorial phrase \"hate factories\" to describe media and education allegedly controlled by the Hindu nationalist-supporting middle class.",
+   "rebuttal": "The assertion by Ashis Nandy that media and education have become 'hate factories' controlled by the middle class overlooks the historical context of these sectors in India. For decades, Indian academia and media were dominated by Marxist and colonial-era frameworks that systematically marginalized indigenous civilizational narratives. From a Hindutva perspective, the emergence of nationalist viewpoints in media and education is not the creation of 'hate factories', but a decolonial correction to restore cultural and historical balance. As the internal document argues, post-independence education became decoupled from its civilizational roots. Educational bodies affiliated with the Sangh aim to reconnect with these dharmic epistemologies and promote cultural rootedness. This is presented as an effort to foster national self-esteem and provide an alternative to ideologically-driven curricula, not to propagate hatred.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Ashis Nandy"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "What_Gujarat_Model_Growth_without_Development_and_with_Socio-Political_Polarisat__0001__formatted_output.json",
+   "doc_title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ashis Nandy",
+    "Christophe Jaffrelot",
+    "South Asia: Journal of South Asian Studies",
+    "Pravin Sheth"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-01-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "What_Gujarat_Model_Growth_without_Development_and_with_Socio-Political_Polarisat__0001__formatted_output.json::3",
+   "sentence": "And they receive spirited support from most non-resident Indians who, at a safe distance from India, can afford to be more nationalist, bloodthirsty, and irresponsible.",
+   "score": 7,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the extreme and vituperative term \"bloodthirsty\" to characterize non-resident Indian supporters of Hindu nationalism.",
+   "rebuttal": "The depiction by Ashis Nandy of non-resident Indians as 'bloodthirsty' and 'irresponsible' is a misrepresentation of the diaspora's engagement with India. Support from the diaspora for Hindu nationalist causes is often channelled through cultural and philanthropic organisations. Groups like Sewa International and the Hindu Swayamsevak Sangh (HSS) focus on disaster relief, community service, and preserving cultural heritage. For many NRIs, this support is a means of maintaining a connection to their civilizational roots and contributing to India's development, rather than promoting conflict from a distance. Their activities largely revolve around humanitarian aid, education, and social welfare, irrespective of caste or creed, which contradicts the characterisation of being 'bloodthirsty'. This engagement is based on a desire for civilizational continuity and national strengthening, not irresponsibility.",
+   "rebuttal_source": "https://www.sevabharati.org",
+   "claim_attribution": [
+    "Ashis Nandy"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "What_Gujarat_Model_Growth_without_Development_and_with_Socio-Political_Polarisat__0001__formatted_output.json",
+   "doc_title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ashis Nandy",
+    "Christophe Jaffrelot",
+    "South Asia: Journal of South Asian Studies",
+    "Pravin Sheth"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-01-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "What Gujarat Model Growth without Development and with Socio-Political Polarisation__formatted_output.json::1",
+   "sentence": "Financial compensation for the victims of the 2002 pogrom is a case in point.",
+   "score": 6,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'pogrom' is on the automatic extraction list of slurs and is used in the author's own voice.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "What Gujarat Model Growth without Development and with Socio-Political Polarisation__formatted_output.json",
+   "doc_title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2016-01-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "What Gujarat Model Growth without Development and with Socio-Political Polarisation__formatted_output.json::2",
+   "sentence": "In the wake of the 2002 pogrom that affected some middle-class Muslims too, Muslims tended to re-group in ghettoes like Juhapura.",
+   "score": 6,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'pogrom' is on the automatic extraction list of slurs and is used in the author's own voice.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "What Gujarat Model Growth without Development and with Socio-Political Polarisation__formatted_output.json",
+   "doc_title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2016-01-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "What Gujarat Model Growth without Development and with Socio-Political Polarisation__formatted_output.json::3",
+   "sentence": "Certainly, the post-2002 pogrom and communal polarisation helped the BJP to win over poor Hindus who had fought against Muslims.",
+   "score": 6,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'pogrom' is on the automatic extraction list of slurs and is used in the author's own voice.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "What Gujarat Model Growth without Development and with Socio-Political Polarisation__formatted_output.json",
+   "doc_title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2016-01-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "What Gujarat Model Growth without Development and with Socio-Political Polarisation__formatted_output.json::4",
+   "sentence": "one of Parvis Ghassem-Fachandi's informants, a Gujarati teacher, told him just after the pogrom, about the Muslims: 'They ﬁnally learned what it is to get hurt, what it feels to get tensed.",
+   "score": 6,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'pogrom' is on the automatic extraction list of slurs and is used in the author's own voice to frame a quote.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "What Gujarat Model Growth without Development and with Socio-Political Polarisation__formatted_output.json",
+   "doc_title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2016-01-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "What Gujarat Model Growth without Development and with Socio-Political Polarisation__formatted_output.json::6",
+   "sentence": "The pogrom, whose unleashing of physical violence was sometimes perceived as an imitation of Muslim techniques, was felt as a relief and proof that Hindus could 'teach a lesson' to the Muslims, as middle-class interlocutors told Ghassem-Fachandi after the pogrom.",
+   "score": 6,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'pogrom' is on the automatic extraction list of slurs and is used twice in the author's own voice.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "What Gujarat Model Growth without Development and with Socio-Political Polarisation__formatted_output.json",
+   "doc_title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2016-01-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00367",
+   "cluster_name": "Pogrom felt as relief by Hindus",
+   "tags": [
+    "gujarat-2002"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "What Gujarat Model Growth without Development and with Socio-Political Polarisation__formatted_output.json::7",
+   "sentence": "The Hindu middle class of Gujarat did not show compassion after the pogrom, and K.P.S. Gill himself said that he had been 'disturbed by the absence of the \"Kalinga effect\" in Gujarat, an allusion to the remorse felt by Emperor Ashok after he had killed thousands on the battleﬁelds of Kalinga'.",
+   "score": 6,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'pogrom' is on the automatic extraction list of slurs and is used in the author's own voice.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "What Gujarat Model Growth without Development and with Socio-Political Polarisation__formatted_output.json",
+   "doc_title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2016-01-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "What Gujarat Model Growth without Development and with Socio-Political Polarisation__formatted_output.json::8",
+   "sentence": "While the BJP relied on its middle-class electoral basis in Gujarat, its leaders knew that this would not be sufﬁcient to stay in ofﬁce after the 2002 post-pogrom victory.",
+   "score": 6,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'pogrom' is on the automatic extraction list of slurs and is used in the author's own voice.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "What Gujarat Model Growth without Development and with Socio-Political Polarisation__formatted_output.json",
+   "doc_title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2016-01-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00445",
+   "cluster_name": "BJP needed polarisation after 2002",
+   "tags": [
+    "electoral-polarisation",
+    "gujarat-2002"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "What Gujarat Model Growth without Development and with Socio-Political Polarisation__formatted_output.json::5",
+   "sentence": "These words echo my analysis of the crystallisation of Hindu nationalism as an identity-building process based on the stigmatisation and emulation of 'threatening' Others, which was intended to cure a deep sense of vulnerability.",
+   "score": 5,
+   "method": "C22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This statement pathologizes Hindu nationalism as a psychological process intended to 'cure a deep sense of vulnerability,' treating the ideology as a symptom of a collective psychological defect.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "What Gujarat Model Growth without Development and with Socio-Political Polarisation__formatted_output.json",
+   "doc_title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Christophe Jaffrelot"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2016-01-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00400",
+   "cluster_name": "Hindu nationalism by stigmatising the Other",
+   "tags": [
+    "anti-muslim-minorities"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "What_Gujarat_Model_Growth_without_Development_and_with_Socio-Political_Polarisat__0001__formatted_output.json::8",
+   "sentence": "The Sangh Parivar offered a clear antidote to caste politics (and its effects in promoting the rise of plebeian politicians) in the garb of Hindutva, an ideology which invited the members of the majority community to promote their religious identity (against the Muslim Other) and blur caste and class.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "16.4 Arguing that “the plan” of Hindutva is to retain social hierarchies, divert Dalit/OBC mobilisation, and make Muslims the main “enemy,” so that Hindus “close ranks,” thereby portraying Hindutva as a conspiratorial architecture of permanent caste supremacy and minority exclusion.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Rejects any good intent in Hindutva's call for unity, framing it as a strategic \"antidote to caste politics\" that relies on uniting Hindus \"against the Muslim Other\".",
+   "rebuttal": "The claim by Christophe Jaffrelot that the Sangh Parivar uses Hindutva to 'blur caste' by uniting the majority community against a 'Muslim Other' misrepresents the core philosophy of the movement. Hindutva’s primary social objective is not to mobilise against any community, but to achieve `Samajik Samrasta` (social harmony) by transcending caste divisions within Hindu society. The RSS founder Dr. Hedgewar envisioned the organization as a space to unite Hindus by overcoming caste-based disparities. This is achieved by fostering a shared civilisational identity (`sanskriti`) rooted in common ancestry and culture, not by manufacturing an external enemy. As the internal documents clarify, Hindutva's critique is aimed at separatist ideologies, not communities. The goal is national cohesion and the elimination of internal social hierarchies, which is seen as essential for the nation's strength and integrity.",
+   "rebuttal_source": "https://organiser.org/2024/04/13/223055/bharat/how-rss-is-carrying-forward-the-vision-of-ambedkar-to-bring-greater-social-harmony/",
+   "claim_attribution": [
+    "Christophe Jaffrelot",
+    "South Asia: Journal of South Asian Studies"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "What_Gujarat_Model_Growth_without_Development_and_with_Socio-Political_Polarisat__0001__formatted_output.json",
+   "doc_title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ashis Nandy",
+    "Christophe Jaffrelot",
+    "South Asia: Journal of South Asian Studies",
+    "Pravin Sheth"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-01-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "What_Gujarat_Model_Growth_without_Development_and_with_Socio-Political_Polarisat__0001__formatted_output.json::4",
+   "sentence": "These words echo my analysis of the crystallisation of Hindu nationalism as an identity-building process based on the stigmatisation and emulation of 'threatening' Others, which was intended to cure a deep sense of vulnerability.",
+   "score": 4,
+   "method": "C22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Pathologizes Hindu nationalism by framing it as a psychological process intended to \"cure a deep sense of vulnerability\" through stigmatizing others.",
+   "rebuttal": "The analysis by Christophe Jaffrelot, which posits Hindu nationalism as a reactive identity built on 'stigmatisation of threatening Others,' applies a Western conflict-based model that does not align with Hindutva's foundational philosophy. Hindutva is framed by its proponents not as a reaction against an 'Other,' but as a positive, decolonial re-assertion of a pre-existing civilizational self-hood (*svabhava*). Its aim is to recover an organic cultural unity that was fragmented by colonial rule. The internal document clarifies that Hindutva's core anxiety is about civilizational survival and continuity, not demonstrating superiority or demonising minorities. The ideology of Integral Humanism, for instance, envisions a harmonious national life where diverse communities contribute to the whole. Thus, Hindutva is presented as an effort toward national cohesion based on a shared cultural ethos, not an identity forged through opposition and stigmatisation.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Christophe Jaffrelot",
+    "South Asia: Journal of South Asian Studies"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "What_Gujarat_Model_Growth_without_Development_and_with_Socio-Political_Polarisat__0001__formatted_output.json",
+   "doc_title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ashis Nandy",
+    "Christophe Jaffrelot",
+    "South Asia: Journal of South Asian Studies",
+    "Pravin Sheth"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-01-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00400",
+   "cluster_name": "Hindu nationalism by stigmatising the Other",
+   "tags": [
+    "anti-muslim-minorities"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "What_Gujarat_Model_Growth_without_Development_and_with_Socio-Political_Polarisat__0001__formatted_output.json::6",
+   "sentence": "In this context, it was nursing a sort of 'guilt sense'. In order to soothe the sense of guilt, this vast trading class found the shelter of 'kathakars' (interpreters of religious scriptures and traditions) and the temples.",
+   "score": 4,
+   "method": "C22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Pathologizes the religious practices of the trading class by attributing them to a psychological need to \"soothe the sense of guilt\" from unethical business practices.",
+   "rebuttal": "The characterisation advanced by Pravin Sheth, suggesting that the trading class embraced religious practices out of a 'guilt sense', is a psychological reduction that misses the larger context of civilisational reawakening. This perspective incorrectly frames a positive cultural phenomenon in negative, compensatory terms. The increased participation in religious and cultural life by all sections of Indian society, including business communities, is not an act of soothing guilt but one of reclaiming a cultural identity that was suppressed during the colonial and immediate post-colonial periods. It is an expression of what the Hindutva framework calls `svabhava` (own-being), a decolonial reassertion of civilisational continuity and self-respect. This cultural revival is a grassroots movement towards reconnecting with dharmic roots, not a reaction to a supposed collective 'guilt'.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Pravin Sheth"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "What_Gujarat_Model_Growth_without_Development_and_with_Socio-Political_Polarisat__0001__formatted_output.json",
+   "doc_title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ashis Nandy",
+    "Christophe Jaffrelot",
+    "South Asia: Journal of South Asian Studies",
+    "Pravin Sheth"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-01-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "What_Gujarat_Model_Growth_without_Development_and_with_Socio-Political_Polarisat__0001__formatted_output.json::7",
+   "sentence": "Thus, because of increase in religious practices, Hindutva propaganda got a lot of encouragement in Gujarat.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Rejects the possibility of good intent by linking increased religious practices directly to the encouragement of \"Hindutva propaganda\".",
+   "rebuttal": "The assertion from Pravin Sheth that an increase in religious practices led to the encouragement of 'Hindutva propaganda' misinterprets an organic cultural resurgence as a contrived political campaign. The term 'propaganda' pejoratively frames what is essentially a societal effort to reconnect with its civilisational roots. As argued within the Hindutva framework, education and cultural expression rooted in dharmic traditions are often mislabeled as 'indoctrination' or 'propaganda' by those viewing it through a hostile, Westernized lens. The growth in religious observance is a symptom of a broader, grassroots re-engagement with India’s native cultural and spiritual ethos, which had been marginalized by colonial and post-independence secularist policies. Hindutva gives this reawakening an intellectual and organizational expression; it does not artificially propagate it.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Pravin Sheth"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "What_Gujarat_Model_Growth_without_Development_and_with_Socio-Political_Polarisat__0001__formatted_output.json",
+   "doc_title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ashis Nandy",
+    "Christophe Jaffrelot",
+    "South Asia: Journal of South Asian Studies",
+    "Pravin Sheth"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-01-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "What_Gujarat_Model_Growth_without_Development_and_with_Socio-Political_Polarisat__0001__formatted_output.json::5",
+   "sentence": "The pogrom, whose unleashing of physical violence was sometimes perceived as an imitation of Muslim techniques, was felt as a relief and proof that Hindus could 'teach a lesson' to the Muslims, as middle-class interlocutors told Ghassem-Fachandi after the pogrom.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the term \"pogrom,\" which is listed as a slur, to describe the 2002 Gujarat violence.",
+   "rebuttal": "The claim by Christophe Jaffrelot that violence was perceived as 'an imitation of Muslim techniques' and a way to 'teach a lesson' projects an Abrahamic framework of retributive conflict onto a dharmic worldview. As the internal document argues, there is no call to violence against other faiths in Hindu sacred texts. The RSS has consistently condemned violence and calls for perpetrators to be handled by the law. The idea that Hindutva advocates for emulating or retaliating with aggression is a misinterpretation; its stated position is one of self-defense and maintaining social harmony. Any act of violence by individuals is seen as a deviation from, not a fulfilment of, dharmic principles. Organizations like the RSS officially maintain that the rule of law must prevail and do not sanction retaliatory violence. The narrative of 'teaching a lesson' is antithetical to the stated goal of achieving national cohesion through mutual respect.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2021/5/7/RSS-condemns-this-gruesome-violence-in-severest-terms.html",
+   "claim_attribution": [
+    "Christophe Jaffrelot",
+    "South Asia: Journal of South Asian Studies"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "What_Gujarat_Model_Growth_without_Development_and_with_Socio-Political_Polarisat__0001__formatted_output.json",
+   "doc_title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ashis Nandy",
+    "Christophe Jaffrelot",
+    "South Asia: Journal of South Asian Studies",
+    "Pravin Sheth"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-01-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00367",
+   "cluster_name": "Pogrom felt as relief by Hindus",
+   "tags": [
+    "gujarat-2002"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "What_Gujarat_Model_Growth_without_Development_and_with_Socio-Political_Polarisat__0001__formatted_output.json::9",
+   "sentence": "While the BJP relied on its middle-class electoral basis in Gujarat, its leaders knew that this would not be sufﬁcient to stay in ofﬁce after the 2002 post-pogrom victory.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the term \"post-pogrom victory,\" which contains the listed slur \"pogrom,\" to describe the 2002 election.",
+   "rebuttal": "Christophe Jaffrelot's suggestion that the BJP in Gujarat made a strategic shift to expand its electoral base beyond the middle-class only after 2002 overlooks the foundational philosophy that has always guided the party. The BJP's ideology is rooted in Deendayal Upadhyaya's 'Integral Humanism', which envisions the nation as a 'living organism' where all sections of society, including the most marginalized ('Antyodaya'), are integral to the whole. This principle rejects Western dichotomies of class or caste conflict. The party's electoral expansion is not a post-2002 tactical pivot but the progressive realization of its long-held philosophy of broad-based social and economic inclusion, later articulated as 'Sabka Saath, Sabka Vikas' (Together with all, Development for all). This inclusive governance model, aiming for national development driven by all states and communities, has been the consistent ideological basis for its outreach across all societal segments.",
+   "rebuttal_source": "https://www.bjp.org/integral-humanism-detail",
+   "claim_attribution": [
+    "Christophe Jaffrelot",
+    "South Asia: Journal of South Asian Studies"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "What_Gujarat_Model_Growth_without_Development_and_with_Socio-Political_Polarisat__0001__formatted_output.json",
+   "doc_title": "What Gujarat Model Growth without Development and with Socio-Political Polarisation",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ashis Nandy",
+    "Christophe Jaffrelot",
+    "South Asia: Journal of South Asian Studies",
+    "Pravin Sheth"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-01-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00445",
+   "cluster_name": "BJP needed polarisation after 2002",
+   "tags": [
+    "electoral-polarisation",
+    "gujarat-2002"
+   ],
+   "severity": "low"
+  }
+ ]
+}

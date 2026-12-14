@@ -1,0 +1,732 @@
+{
+ "type": "daily",
+ "period": "2022-08-18",
+ "previous_period": "2022-08-17",
+ "range": [
+  "2022-08-18",
+  "2022-08-18"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:04",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 15
+ },
+ "stats": {
+  "counts": {
+   "claims": 15,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 15,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.67,
+   "max": 8
+  },
+  "severity": {
+   "low": 7,
+   "medium": 5,
+   "high": 2,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 15
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 4
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 2
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "C24 Denial of Agency and Self-Interpretation",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 1
+   },
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 6,
+   "Negative Stereotyping of RSS": 5,
+   "Blaming RSS for Societal Problems": 4,
+   "Misrepresentation of RSS": 3,
+   "Dehumanization or Hate Speech": 3
+  },
+  "themes": {
+   "unclustered": 15
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Why RSS Cannot Help Hating Jawaharlal Nehru and His ...",
+    "url": "https://thewire.in/history/why-rss-cannot-help-hating-jawaharlal-nehru-and-his-connection-with-the-people-of-india",
+    "source_type": "Media",
+    "claims": 15,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.67,
+   "prev": 0,
+   "diff": 4.67,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "medium": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json::3",
+   "sentence": "The glorification of lynchings and other heinous crimes is nothing but putting those methods into practice.",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS of glorifying lynchings and heinous crimes, presenting this severe criminal allegation as an established fact.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json",
+   "doc_title": "Why RSS Cannot Help Hating Jawaharlal Nehru and His ...",
+   "doc_url": "https://thewire.in/history/why-rss-cannot-help-hating-jawaharlal-nehru-and-his-connection-with-the-people-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Purushottam Agrawal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json::2",
+   "sentence": "The admiration of Nazi methods of 'purifying the national life' contained in 'We, our nationhood defined' (published under the name of M.S. Golwalkar in 1938; only much later was its authorship denied) can be easily seen reflected in day-to-day informal conversation of any RSS cadre or sympathiser.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes an unsubstantiated claim that admiration for 'Nazi methods' is reflected in the daily conversation of 'any RSS cadre or sympathiser,' creating a direct equivalency.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json",
+   "doc_title": "Why RSS Cannot Help Hating Jawaharlal Nehru and His ...",
+   "doc_url": "https://thewire.in/history/why-rss-cannot-help-hating-jawaharlal-nehru-and-his-connection-with-the-people-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Purushottam Agrawal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json::1",
+   "sentence": "To the RSS, culture means the rhetoric of hatred and actual violence and a system for concealing those conflicts and oppressions through subterfuge.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly defines the RSS concept of 'culture' as being composed of 'hatred and actual violence' and deception, attributing inherent malice.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json",
+   "doc_title": "Why RSS Cannot Help Hating Jawaharlal Nehru and His ...",
+   "doc_url": "https://thewire.in/history/why-rss-cannot-help-hating-jawaharlal-nehru-and-his-connection-with-the-people-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Purushottam Agrawal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json::5",
+   "sentence": "The one nation-one religion formula extends not only to ideologies (you are a threat, or 'anti-national' in current parlance, if you hold any worldview other than that of the RSS) but also everyday practices, language, food.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Presents an unsubstantiated theory that the RSS aims to control all ideologies and everyday practices, labeling dissenters 'anti-national'.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json",
+   "doc_title": "Why RSS Cannot Help Hating Jawaharlal Nehru and His ...",
+   "doc_url": "https://thewire.in/history/why-rss-cannot-help-hating-jawaharlal-nehru-and-his-connection-with-the-people-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Purushottam Agrawal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json::6",
+   "sentence": "The idea is to forcibly impose an RSS-approved uniformity from above on every aspect of life.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Asserts a conspiratorial motive of forcibly imposing total uniformity on society, which is a hallmark of grand conspiracy theories.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json",
+   "doc_title": "Why RSS Cannot Help Hating Jawaharlal Nehru and His ...",
+   "doc_url": "https://thewire.in/history/why-rss-cannot-help-hating-jawaharlal-nehru-and-his-connection-with-the-people-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Purushottam Agrawal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json::9",
+   "sentence": "As a matter of fact, exonerating verbal and physical violence in the name of religious or national sentiment is integral to right-wing mobilisations the world over, so is aggressive misogyny",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "In context, this statement attributes the exoneration of violence and 'aggressive misogyny' as integral characteristics of the RSS.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json",
+   "doc_title": "Why RSS Cannot Help Hating Jawaharlal Nehru and His ...",
+   "doc_url": "https://thewire.in/history/why-rss-cannot-help-hating-jawaharlal-nehru-and-his-connection-with-the-people-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Purushottam Agrawal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json::13",
+   "sentence": "They hate him precisely because he earned the trust, respect and faith of people the hard way, without catering to their baser instincts and phoney sentiments.",
+   "score": 5,
+   "method": "C22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Attributes RSS's political opposition to psychological flaws like 'baser instincts and phoney sentiments,' pathologizing their motives.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json",
+   "doc_title": "Why RSS Cannot Help Hating Jawaharlal Nehru and His ...",
+   "doc_url": "https://thewire.in/history/why-rss-cannot-help-hating-jawaharlal-nehru-and-his-connection-with-the-people-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Purushottam Agrawal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json::15",
+   "sentence": "From his family life to his eating habits to his personal tragedies - everything is fair game to the RSS project to demolish Nehru.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "N/A N/A",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames criticism of Nehru as a totalizing, malicious 'RSS project to demolish' him, which is a form of conspiratorial thinking.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json",
+   "doc_title": "Why RSS Cannot Help Hating Jawaharlal Nehru and His ...",
+   "doc_url": "https://thewire.in/history/why-rss-cannot-help-hating-jawaharlal-nehru-and-his-connection-with-the-people-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Purushottam Agrawal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json::7",
+   "sentence": "Even the minimum application of rational, calm reflection will bring out the falsity of the RSS's narrative of Indian history and will expose the dystopian character of its vision for the future.",
+   "score": 4,
+   "method": "C24 Denial of Agency and Self-Interpretation",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Dismisses the entire RSS narrative and vision as false and 'dystopian,' implying no rational person could accept it, thereby denying their agency.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json",
+   "doc_title": "Why RSS Cannot Help Hating Jawaharlal Nehru and His ...",
+   "doc_url": "https://thewire.in/history/why-rss-cannot-help-hating-jawaharlal-nehru-and-his-connection-with-the-people-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Purushottam Agrawal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json::10",
+   "sentence": "This psychology drives right-wing trolls on social media to use filthy abuse to teach women the 'necessary lessons'.",
+   "score": 4,
+   "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+   "topic": "6.5 Organizing harassment privately (WhatsApp/Telegram) and executing publicly (mass tweets, petitions)",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly attributes the actions of anonymous 'right-wing trolls' to the core psychology of the RSS, misattributing fringe actions to the mainstream.",
+   "rebuttal": "Public petitions and social media campaigns are modern tools of civic engagement. When a community feels marginalized by mainstream narratives that pathologize their identity, collective mobilization is the most effective way to register protest. This is civil society in action, correcting the imbalance where only elite academic voices were previously heard.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json",
+   "doc_title": "Why RSS Cannot Help Hating Jawaharlal Nehru and His ...",
+   "doc_url": "https://thewire.in/history/why-rss-cannot-help-hating-jawaharlal-nehru-and-his-connection-with-the-people-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Purushottam Agrawal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json::11",
+   "sentence": "The RSS conception of nationhood stands in violent conflict with an inclusive, democratic idea of India; and Nehru was most acutely aware of the this conflict.",
+   "score": 4,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames the RSS ideology as being in 'violent conflict' with democracy, creating a simplistic and absolute 'us vs. them' dichotomy.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json",
+   "doc_title": "Why RSS Cannot Help Hating Jawaharlal Nehru and His ...",
+   "doc_url": "https://thewire.in/history/why-rss-cannot-help-hating-jawaharlal-nehru-and-his-connection-with-the-people-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Purushottam Agrawal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json::14",
+   "sentence": "It is this fear which has led to the pettiness not only on the part of the government, but also on the part of some media houses who undertake dirty tricks to erase his memories.",
+   "score": 4,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "8.4 RSS is close to BJP’s IT cell which produces and shares disinformation.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Alleges a coordinated conspiracy involving the government and media houses engaging in 'dirty tricks' to erase history, based on an assumed motive of 'fear'.",
+   "rebuttal": "The RSS focuses on 'vyakti nirman' (man-making) and long-term social transformation, distinct from the electoral tactics of political parties. While there is ideological alignment on civilizational issues, attributing the specific operational strategies of a political party's IT cell to the RSS conflates a cultural organization with a political machine.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json",
+   "doc_title": "Why RSS Cannot Help Hating Jawaharlal Nehru and His ...",
+   "doc_url": "https://thewire.in/history/why-rss-cannot-help-hating-jawaharlal-nehru-and-his-connection-with-the-people-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Purushottam Agrawal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json::8",
+   "sentence": "In order to discourage rational reflection, in Bunch of Thoughts and other 'intellectual' exercises by RSS ideologues there is so much emphasis on sentiments and feelings.",
+   "score": 3,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "6.2 Contempt for scholars and academicians, and assault on true scholarship.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes a sinister motive—'to discourage rational reflection'—to the RSS's intellectual output, rejecting any possibility of good intent.",
+   "rebuttal": "The critique is not against scholarship per se, but against a specific Eurocentric lens that equates history with material chronologies and dismisses Indic historical consciousness as 'myth.' Hindutva seeks to break the monopoly of these 'rules' set by Western academia, arguing that true scholarship must include indigenous perspectives and valid regional sources that have been systematically ignored.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json",
+   "doc_title": "Why RSS Cannot Help Hating Jawaharlal Nehru and His ...",
+   "doc_url": "https://thewire.in/history/why-rss-cannot-help-hating-jawaharlal-nehru-and-his-connection-with-the-people-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Purushottam Agrawal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json::12",
+   "sentence": "Contrary to an irrational and ahistorical RSS view of history and culture, Nehru appreciated its continuity.",
+   "score": 3,
+   "method": "C22 Pathologizing Members",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Labels the RSS worldview as 'irrational and ahistorical,' treating adherence to its ideology as a form of intellectual defect.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json",
+   "doc_title": "Why RSS Cannot Help Hating Jawaharlal Nehru and His ...",
+   "doc_url": "https://thewire.in/history/why-rss-cannot-help-hating-jawaharlal-nehru-and-his-connection-with-the-people-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Purushottam Agrawal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json::4",
+   "sentence": "Fortunately for the Hindutva types settled in the US, the idea has not gained ground there to ask Hindus to take their holy dips in the Hudson or Colorado instead of Ganga or Godavari.",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the pejorative 'Hindutva types' and a sarcastic tone as a substitute for a reasoned argument.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_Cannot_Help_Hating_Jawaharlal_Nehru_and_His__0001__formatted_output.json",
+   "doc_title": "Why RSS Cannot Help Hating Jawaharlal Nehru and His ...",
+   "doc_url": "https://thewire.in/history/why-rss-cannot-help-hating-jawaharlal-nehru-and-his-connection-with-the-people-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Purushottam Agrawal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

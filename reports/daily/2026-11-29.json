@@ -1,0 +1,211 @@
+{
+ "type": "daily",
+ "period": "2026-11-29",
+ "previous_period": "2026-11-28",
+ "range": [
+  "2026-11-29",
+  "2026-11-29"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:34:43",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 4
+  },
+  "severity": {
+   "low": 1,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [
+   {
+    "site": "news18.com",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "JUSTNOW | “RSS-ன் திட்டத்திற்கு ஆதரவாக ...",
+    "url": "https://www.google.com/goto?url=CAESlwEBxCJF1-I7Q_BD7Izawq6oZLHV1QhpHdQyheFhmlarGlvmWnYtxDAF_2SqIUfmlN9tVNmhHQqNVrLaY7Ia3bXuPorI13Pr0uuzLYDUGcZmNAiOBljrIbOFb2tqBYYKGzrVoG_9qC8TWfRAbRWx6gWznNCxoX-P8WGmvVKsx90OQpw9J5YA3okrtfpiUBW4xbb4M6LMA5Vo&gsessionid=3Nh44cfYSe5UZTFQdy1fLNC8ng9gdnfYAMW1QXafJwimu294wbtWxA",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 4.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.0,
+   "prev": 0,
+   "diff": 4.0,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "JUSTNOW____RSS-__0001__formatted_output.json::1#0",
+   "sentence": "RSS-ன் திட்டத்திற்கு ஆதரவாக நிற்பவர்தான் எட்டப்பன்",
+   "score": 4,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly labels anyone supporting the RSS agenda as an 'Ettappan' (traitor), making an unsubstantiated accusation of treason.",
+   "rebuttal": "The characterisation advanced by Manickam Tagore, equating support for the Rashtriya Swayamsevak Sangh (RSS) with being an 'Ettappan'—a historical epithet for betrayal—is unfounded and misrepresents the philosophy of national integration. The historical figure of Ettappan aided foreign British colonial forces against native resistance. In stark contrast, the RSS is an indigenous, voluntary socio-cultural organisation founded to overcome colonial fragmentation and foster cohesive patriotism across India. As articulated in its philosophical foundations and Deendayal Upadhyaya's Integral Humanism, the RSS conceives of India not as competing regional entities, but as an organic civilizational organism (rashtra) bound by a shared cultural continuum. Far from undermining regional identities, the RSS actively celebrates and integrates regional heritages—recognising Tamil Nadu's profound spiritual, literary, and historical contributions as central pillars of Bharat's civilizational matrix. Framing alignment with national unity or democratic participation as 'treason' reduces constructive nation-building to partisan rhetoric, incorrectly projecting colonial-era collaboration onto an indigenous movement dedicated to national integrity.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Manickam Tagore"
+   ],
+   "red_flag": false,
+   "slur": true,
+   "source_file": "JUSTNOW____RSS-__0001__formatted_output.json",
+   "doc_title": "JUSTNOW | “RSS-ன் திட்டத்திற்கு ஆதரவாக ...",
+   "doc_url": "https://www.google.com/goto?url=CAESlwEBxCJF1-I7Q_BD7Izawq6oZLHV1QhpHdQyheFhmlarGlvmWnYtxDAF_2SqIUfmlN9tVNmhHQqNVrLaY7Ia3bXuPorI13Pr0uuzLYDUGcZmNAiOBljrIbOFb2tqBYYKGzrVoG_9qC8TWfRAbRWx6gWznNCxoX-P8WGmvVKsx90OQpw9J5YA3okrtfpiUBW4xbb4M6LMA5Vo&gsessionid=3Nh44cfYSe5UZTFQdy1fLNC8ng9gdnfYAMW1QXafJwimu294wbtWxA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Manickam Tagore"
+   ],
+   "doc_score": 4.0,
+   "site": "news18.com",
+   "pub_date": "2026-11-29",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

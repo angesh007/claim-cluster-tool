@@ -1,0 +1,323 @@
+{
+ "type": "daily",
+ "period": "2019-04-02",
+ "previous_period": "2019-04-01",
+ "range": [
+  "2019-04-02",
+  "2019-04-02"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:37",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 4
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 4,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.25,
+   "max": 6
+  },
+  "severity": {
+   "low": 0,
+   "medium": 3,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 4
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 4
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "The RSS Stands for Principles That Are in Violation of ...",
+    "url": "https://m.thewire.in/article/communalism/the-rss-stands-for-principles-that-are-in-violation-of-the-indian-constitution",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 6.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.25,
+   "prev": 0,
+   "diff": 5.25,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "The_RSS_Stands_for_Principles_That_Are_in_Violation_of__0001__formatted_output.json::3",
+   "sentence": "This has also generated social violence by some of its adherents.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a direct accusation linking the RSS's principles to 'social violence' without providing any specific, verifiable evidence within the text.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_Stands_for_Principles_That_Are_in_Violation_of__0001__formatted_output.json",
+   "doc_title": "The RSS Stands for Principles That Are in Violation of ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-rss-stands-for-principles-that-are-in-violation-of-the-indian-constitution",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Hamid Ansari",
+    "A.G. Noorani",
+    "thewire.in"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2019-04-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_RSS_Stands_for_Principles_That_Are_in_Violation_of__0001__formatted_output.json::1",
+   "sentence": "In his latest book, The RSS: A Menace to India , we have another tome of over 500 pages with its contents diligently distilled.",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The author introduces and implicitly endorses a book that labels the RSS a 'Menace,' which is highly vituperative language.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_Stands_for_Principles_That_Are_in_Violation_of__0001__formatted_output.json",
+   "doc_title": "The RSS Stands for Principles That Are in Violation of ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-rss-stands-for-principles-that-are-in-violation-of-the-indian-constitution",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Hamid Ansari",
+    "A.G. Noorani",
+    "thewire.in"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2019-04-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_RSS_Stands_for_Principles_That_Are_in_Violation_of__0001__formatted_output.json::2",
+   "sentence": "seeks to subjugate and homogenise the ethnic pluralities by establishing the hegemony of an imagined cultural mainstream.",
+   "score": 5,
+   "method": "A19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [],
+   "reasoning": "By quoting and endorsing the view that Hindutva's goal is to 'subjugate,' the author attributes a sinister and malicious intent to the ideology.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_Stands_for_Principles_That_Are_in_Violation_of__0001__formatted_output.json",
+   "doc_title": "The RSS Stands for Principles That Are in Violation of ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-rss-stands-for-principles-that-are-in-violation-of-the-indian-constitution",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Hamid Ansari",
+    "A.G. Noorani",
+    "thewire.in"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2019-04-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_RSS_Stands_for_Principles_That_Are_in_Violation_of__0001__formatted_output.json::4",
+   "sentence": "a camouflage for assimilation and homogenisation, a device for erasing the richness and diversity of our land, of converting civic nationalism into cultural nationalism and our liberal democracy into an ethnic one.",
+   "score": 5,
+   "method": "A19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [],
+   "reasoning": "The use of terms like 'camouflage' and 'device for erasing' attributes a deceptive and sinister ulterior motive to the RSS's entire project.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_Stands_for_Principles_That_Are_in_Violation_of__0001__formatted_output.json",
+   "doc_title": "The RSS Stands for Principles That Are in Violation of ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-rss-stands-for-principles-that-are-in-violation-of-the-indian-constitution",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Hamid Ansari",
+    "A.G. Noorani",
+    "thewire.in"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2019-04-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

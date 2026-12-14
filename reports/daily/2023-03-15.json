@@ -1,0 +1,825 @@
+{
+ "type": "daily",
+ "period": "2023-03-15",
+ "previous_period": "2023-03-14",
+ "range": [
+  "2023-03-15",
+  "2023-03-15"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:26",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 17
+ },
+ "stats": {
+  "counts": {
+   "claims": 17,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 16,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.71,
+   "max": 8
+  },
+  "severity": {
+   "low": 3,
+   "medium": 4,
+   "high": 8,
+   "severe": 2
+  },
+  "source_types": {
+   "Academia": 17
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 9
+   },
+   {
+    "method": "O68 \"Alarming Ideological Movement\" Designation",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "A22 Pathologizing Members",
+    "n": 1
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 10,
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Misrepresentation of RSS": 2,
+   "Dehumanization or Hate Speech": 1,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 16,
+   "gandhi-assassination": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00005",
+    "name": "Patel banned RSS after Gandhi's assassination",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Leaving the Hindu Far Right",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 17,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 17,
+    "prev": 0,
+    "diff": 17,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 16,
+    "prev": 0,
+    "diff": 16,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.71,
+   "prev": 0,
+   "diff": 5.71,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "medium": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 17,
+    "prev": 0,
+    "diff": 17,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 16,
+    "prev": 0,
+    "diff": 16,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "gandhi-assassination",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Leaving the Hindu Far Right__formatted_output.json::3",
+   "sentence": "This Hindu ethnostate is one in which exists a ranked ethnic system (both de jure and de facto) in which non-Hindus are not considered rights-bearing citizens in the same way that Hindus are, and in which minorities are targeted by exclusion, violence and oppression.",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The text makes an extreme, unsubstantiated claim that the RSS's goal is a state where minorities are systematically targeted by violence and oppression, presenting this as a definitional fact.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Leaving the Hindu Far Right__formatted_output.json",
+   "doc_title": "Leaving the Hindu Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Felix Pal",
+    "Neha Chaudhary"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Leaving the Hindu Far Right__formatted_output.json::15",
+   "sentence": "RSS officials have repeatedly called for the genocide of Muslims, as a way of restoring Hindu greatness and producing the pure polity of a Hindu rashtra.",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses RSS officials of the most extreme crime, genocide, presenting it as a repeated and intentional act without sufficient evidence for such a sweeping claim.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Leaving the Hindu Far Right__formatted_output.json",
+   "doc_title": "Leaving the Hindu Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Felix Pal",
+    "Neha Chaudhary"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Leaving the Hindu Far Right__formatted_output.json::4",
+   "sentence": "which pursues the transformation of the Indian polity through ideological proselytisation, institutional penetration and the violent intimidation of opponents.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement accuses the RSS of using 'violent intimidation of opponents' as a core method, presenting a serious criminal allegation as an established fact without evidence.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Leaving the Hindu Far Right__formatted_output.json",
+   "doc_title": "Leaving the Hindu Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Felix Pal",
+    "Neha Chaudhary"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Leaving the Hindu Far Right__formatted_output.json::2",
+   "sentence": "a large transnational network of Hindu nationalist organisations that seeks to transform India into a Hindu ethnostate.",
+   "score": 6,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement defines the RSS's goal as creating a 'Hindu ethnostate,' a highly loaded and contested term, presenting the most negative interpretation of its ideology as an established fact.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Leaving the Hindu Far Right__formatted_output.json",
+   "doc_title": "Leaving the Hindu Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Felix Pal",
+    "Neha Chaudhary"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Leaving the Hindu Far Right__formatted_output.json::5",
+   "sentence": "He aimed to achieve Hindu superiority by physically and ideologically training Hindu men in everyday shakhas (RSS branches).",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The authors assert that the founder's aim was 'Hindu superiority,' directly accusing the organization of being founded on a supremacist ideology.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Leaving the Hindu Far Right__formatted_output.json",
+   "doc_title": "Leaving the Hindu Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Felix Pal",
+    "Neha Chaudhary"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Leaving the Hindu Far Right__formatted_output.json::9",
+   "sentence": "He left the RSS in 1948 immediately after its first nationwide ban in the aftermath of Gandhi s assassination by a Hindu nationalist, when the RSS leadership was the co-accused in the conspiracy to murder Gandhi, resulting in a 16-month prohibition.",
+   "score": 6,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The text invokes Gandhi's assassination and the accusation against the RSS leadership without mentioning their subsequent legal exoneration, thereby imposing historical guilt by omission.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Leaving the Hindu Far Right__formatted_output.json",
+   "doc_title": "Leaving the Hindu Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Felix Pal",
+    "Neha Chaudhary"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00005",
+   "cluster_name": "Patel banned RSS after Gandhi's assassination",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Leaving the Hindu Far Right__formatted_output.json::10",
+   "sentence": "Minni s account is particularly striking for its insights into RSS violence and criminal activity.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "By framing a defector's allegations as 'insights into RSS violence and criminal activity,' the authors endorse these claims as fact, rather than presenting them as accusations.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Leaving the Hindu Far Right__formatted_output.json",
+   "doc_title": "Leaving the Hindu Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Felix Pal",
+    "Neha Chaudhary"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Leaving the Hindu Far Right__formatted_output.json::13",
+   "sentence": "However, even this caricatured good Hinduism has been accused of being structurally anti-Muslim, absorptive, and fundamentally still regards India as a Hindu homeland where non-Hindus are interlopers (by which the Hindu far right largely means Christians and Muslims. Buddhists, Jains and Sikhs are considered Hindu sects).",
+   "score": 6,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "3.3 And Sikhism must be assimilated as a “Hindu sect,” undermining its distinct identity.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The authors misrepresent the relationship between Hinduism and other Dharmic faiths by claiming they are 'considered Hindu sects,' a distortion that frames a shared civilizational identity as forced, malicious assimilation.",
+   "rebuttal": "Hindutva operates as a civilizational umbrella that respects the 'anekāntavāda' (many-sided truth) of Indic traditions, viewing Sikhism as an integral part of the Dharmic family rather than erasing its distinctness. Regarding Muslims and Christians, the stance is based on mutual respect and loyalty to the nation's integrity, opposing only separatist or supremacist ideologies that place foreign allegiance above the civilizational continuity of India.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Leaving the Hindu Far Right__formatted_output.json",
+   "doc_title": "Leaving the Hindu Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Felix Pal",
+    "Neha Chaudhary"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Leaving the Hindu Far Right__formatted_output.json::14",
+   "sentence": "Violence in the RSS is not just a question of organisational tactics, but also ideological commitment.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a direct claim by the author asserting that violence is a core, inherent part of the RSS ideology, which is a severe accusation of systemic malice.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Leaving the Hindu Far Right__formatted_output.json",
+   "doc_title": "Leaving the Hindu Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Felix Pal",
+    "Neha Chaudhary"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Leaving the Hindu Far Right__formatted_output.json::17",
+   "sentence": "It is curious that despite entire industries revolving around disengaging far-right actors from far-right organisations in the West, there are almost no such conversations being had around the far right in Asia, despite it being the largest far-right organisational network in the world.",
+   "score": 6,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames the RSS network as the 'largest far-right organisational network in the world,' an alarmist claim that catastrophizes its influence on a global scale.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Leaving the Hindu Far Right__formatted_output.json",
+   "doc_title": "Leaving the Hindu Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Felix Pal",
+    "Neha Chaudhary"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Leaving the Hindu Far Right__formatted_output.json::8",
+   "sentence": "despite documented RSS obscurantism and deception, our analytical inquiries must pivot.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The authors state as a 'documented' fact that the RSS engages in 'obscurantism and deception,' an unsubstantiated accusation of inherent dishonesty and malicious intent.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Leaving the Hindu Far Right__formatted_output.json",
+   "doc_title": "Leaving the Hindu Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Felix Pal",
+    "Neha Chaudhary"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Leaving the Hindu Far Right__formatted_output.json::11",
+   "sentence": "Meghwanshi was a Dalit swayamsevak in a Brahmanical dominant-caste organisation.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.1 Upper castes support Sangh Parivar.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The text labels the RSS a 'Brahmanical dominant-caste organisation,' presenting a critical sociological theory as a factual descriptor to imply inherent caste-based bigotry.",
+   "rebuttal": "The RSS explicitly rejects the fragmentation of society along caste lines, viewing the nation as a 'living organism' where all parts are interdependent. The organization works to dismantle rigid caste identities hardened by colonial classifications, promoting a unified Hindu society where social differentiation does not equate to hierarchy or discrimination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Leaving the Hindu Far Right__formatted_output.json",
+   "doc_title": "Leaving the Hindu Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Felix Pal",
+    "Neha Chaudhary"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Leaving the Hindu Far Right__formatted_output.json::12",
+   "sentence": "As in other affect-centric far-right political forces, the collapse of this 'high frenzy of fanaticism' and 'sublime sense of emotional beatitude' is deeply jarring and confronting.",
+   "score": 5,
+   "method": "A22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "The authors use their own phrase, 'high frenzy of fanaticism,' to pathologize the emotional commitment of members, framing it as a form of irrational hysteria rather than genuine belief.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Leaving the Hindu Far Right__formatted_output.json",
+   "doc_title": "Leaving the Hindu Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Felix Pal",
+    "Neha Chaudhary"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Leaving the Hindu Far Right__formatted_output.json::16",
+   "sentence": "This does not suggest that the RSS is not actually anti-Muslim, but rather that for the defectors, Islamophobic rhetoric and violence were either not remarkable enough to write about, or were not in contradiction to their own beliefs, thus producing no transgression that might cause defection.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The authors assert as a baseline fact that the RSS is 'anti-Muslim' and engages in 'Islamophobic rhetoric and violence' without providing immediate evidence.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Leaving the Hindu Far Right__formatted_output.json",
+   "doc_title": "Leaving the Hindu Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Felix Pal",
+    "Neha Chaudhary"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Leaving the Hindu Far Right__formatted_output.json::1",
+   "sentence": "Why do people leave the world's largest far-right organisation?",
+   "score": 4,
+   "method": "O68 \"Alarming Ideological Movement\" Designation",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The authors label the RSS as the 'world’s largest far-right organisation,' presenting a contentious political label as an objective fact, which frames the organization as inherently alarming and extreme.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Leaving the Hindu Far Right__formatted_output.json",
+   "doc_title": "Leaving the Hindu Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Felix Pal",
+    "Neha Chaudhary"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Leaving the Hindu Far Right__formatted_output.json::6",
+   "sentence": "In this paper we examine the autobiographical defection accounts of ex-swayamsevaks (volunteers) from the RSS, which is the world s largest far-right organisation, and which serves as the apex organisation of the world s largest far-right network.",
+   "score": 4,
+   "method": "O68 \"Alarming Ideological Movement\" Designation",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The text repeats the label 'world’s largest far-right organisation,' reinforcing a contentious political classification as an undisputed fact to frame the group as inherently extreme.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Leaving the Hindu Far Right__formatted_output.json",
+   "doc_title": "Leaving the Hindu Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Felix Pal",
+    "Neha Chaudhary"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Leaving the Hindu Far Right__formatted_output.json::7",
+   "sentence": "In branches and camps, the RSS purportedly constructs a uniquely tight corporate identity through ideological indoctrination, routine militarist exercises and frequent displays of ritualistic formal hierarchies.",
+   "score": 4,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The use of loaded terms like 'ideological indoctrination' and 'militarist exercises' serves to frame the RSS's routine activities in a sinister and negative light.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Leaving the Hindu Far Right__formatted_output.json",
+   "doc_title": "Leaving the Hindu Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Felix Pal",
+    "Neha Chaudhary"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

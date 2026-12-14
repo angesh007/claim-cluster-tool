@@ -1,0 +1,354 @@
+{
+ "type": "daily",
+ "period": "2018-07-21",
+ "previous_period": "2018-07-20",
+ "range": [
+  "2018-07-21",
+  "2018-07-21"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:19",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 5
+ },
+ "stats": {
+  "counts": {
+   "claims": 5,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.2,
+   "max": 8
+  },
+  "severity": {
+   "low": 1,
+   "medium": 0,
+   "high": 3,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 5
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 5,
+   "Misrepresentation of RSS": 2
+  },
+  "themes": {
+   "unclustered": 5
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "'Those Who Can't Build a Tent, Want to Build Country'",
+    "url": "https://www.news18.com/news/politics/mamata-banerjee-attacks-narendra-modi-govt-and-bjp-says-those-who-cant-build-a-tent-want-to-build-country-1819165.html",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 9.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.2,
+   "prev": 0,
+   "diff": 6.2,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Those_Who_Can_t_Build_a_Tent__Want_to_Build_Country__0001__formatted_output.json::3",
+   "sentence": "BJP is worse than Mussolini (Benito Mussolini) and Hitler (Adolf Hitler).",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3 Just like Nazism / Zionism / Taliban / other extremist groups.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes an extreme, direct, and unqualified comparison of the BJP (contextually linked to RSS) to fascist and Nazi dictators.",
+   "rebuttal": "This comparison is historically and ideologically flawed. The ideologies of Fascism and Nazism were rooted in European concepts of racial supremacy, state totalitarianism, and militaristic expansionism. In contrast, the BJP's philosophy is guided by Integral Humanism, which envisions a decentralized, pluralistic society where the individual and collective are harmonized. Hindutva is not racial but civilizational, asserting a cultural identity rooted in a shared heritage and ethos, inclusive of all who consider India their motherland. Unlike the top-down, state-centric model of fascism, the RSS focuses on character-building and social cohesion in civil society. The core Indic principles of 'anekāntavāda' (many-sided truth) and pluralism are fundamentally incompatible with the monolithic and exclusionary doctrines of Hitler and Mussolini. This label is a polemical distortion, not a credible political analysis.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Those_Who_Can_t_Build_a_Tent__Want_to_Build_Country__0001__formatted_output.json",
+   "doc_title": "'Those Who Can't Build a Tent, Want to Build Country'",
+   "doc_url": "https://www.news18.com/news/politics/mamata-banerjee-attacks-narendra-modi-govt-and-bjp-says-those-who-cant-build-a-tent-want-to-build-country-1819165.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mamata Banerjee",
+    "news18.com"
+   ],
+   "doc_score": 9.0,
+   "site": "",
+   "pub_date": "2018-07-21",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Those_Who_Can_t_Build_a_Tent__Want_to_Build_Country__0001__formatted_output.json::1",
+   "sentence": "the saffron party along with Rashtriya Swayamsevak Sangh (RSS) was creating 'Talibanis' among people.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3 Just like Nazism / Zionism / Taliban / other extremist groups.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly and without qualification compares the RSS to the Taliban, an extremist terrorist group, to assign guilt by association.",
+   "rebuttal": "This comparison is inaccurate and fundamentally misunderstands the philosophy of the RSS. The RSS is founded on the Indic civilizational principle of 'sarva dharma sambhāva' (equal respect for all paths), which promotes a pluralistic and inclusive society. This worldview, rooted in concepts like 'Vasudhaiva Kutumbakam' (the world is one family), is the antithesis of the Taliban's violent, exclusivist, and theocratic ideology which rejects diversity. The RSS's extensive social work through affiliates like Seva Bharati serves all communities without discrimination in education, health, and disaster relief. This focus on nation-building and social cohesion is diametrically opposed to the destructive and sectarian agenda of the Taliban. The accusation is a baseless polemic that ignores the core principles and widespread constructive work of the Sangh.",
+   "rebuttal_source": "https://vskbharat.com",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Those_Who_Can_t_Build_a_Tent__Want_to_Build_Country__0001__formatted_output.json",
+   "doc_title": "'Those Who Can't Build a Tent, Want to Build Country'",
+   "doc_url": "https://www.news18.com/news/politics/mamata-banerjee-attacks-narendra-modi-govt-and-bjp-says-those-who-cant-build-a-tent-want-to-build-country-1819165.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mamata Banerjee",
+    "news18.com"
+   ],
+   "doc_score": 9.0,
+   "site": "",
+   "pub_date": "2018-07-21",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Those_Who_Can_t_Build_a_Tent__Want_to_Build_Country__0001__formatted_output.json::2",
+   "sentence": "Those who have their hands smeared in blood of communal violence are running the country.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a direct but unsubstantiated accusation that the ruling party, linked to the RSS, is responsible for murder through communal violence.",
+   "rebuttal": "This is a baseless allegation that ignores the consistent position of the RSS against violence and its extensive role in nation-building and relief work. The organization’s philosophy, articulated by thinkers like M.S. Golwalkar, emphasizes 'national cohesion' over hatred or suppression. Whenever communal tensions have arisen, RSS swayamsevaks have often been at the forefront of relief and rehabilitation efforts, serving victims irrespective of their community. For instance, during the 1984 anti-Sikh riots, RSS workers were widely acknowledged for protecting Sikh families. The organization's primary focus is on social service (seva), cultural preservation, and character building. Attributing isolated criminal acts by individuals to an entire organization of millions, which has never been convicted of systemic violence, is a politically motivated falsehood designed to malign a cultural movement.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Those_Who_Can_t_Build_a_Tent__Want_to_Build_Country__0001__formatted_output.json",
+   "doc_title": "'Those Who Can't Build a Tent, Want to Build Country'",
+   "doc_url": "https://www.news18.com/news/politics/mamata-banerjee-attacks-narendra-modi-govt-and-bjp-says-those-who-cant-build-a-tent-want-to-build-country-1819165.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mamata Banerjee",
+    "news18.com"
+   ],
+   "doc_score": 9.0,
+   "site": "",
+   "pub_date": "2018-07-21",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Those_Who_Can_t_Build_a_Tent__Want_to_Build_Country__0001__formatted_output.json::4",
+   "sentence": "They only believe in danga (riot) and hatred.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Presents a blanket, unsubstantiated accusation that the organization's sole belief system is based on violence and hatred.",
+   "rebuttal": "This claim is directly contradicted by the foundational principles and extensive work of the RSS and its affiliates. The organization's core mission is 'nation-building through character-building,' which is advanced through social harmony ('samajik samrasta') and selfless service ('seva'). RSS activists are engaged in over 1,70,000 service projects across India in fields like education, healthcare, rural development, and vocational training, benefiting millions irrespective of caste or creed. During natural disasters, RSS volunteers are consistently among the first responders, providing relief to all affected communities. The philosophy of 'Integral Humanism' seeks to create a harmonious and integrated society, rejecting conflict. Portraying an organization dedicated to service and social cohesion as one believing only in riots and hatred is a gross misrepresentation of its century-long record of constructive social work.",
+   "rebuttal_source": "https://www.sevabharati.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Those_Who_Can_t_Build_a_Tent__Want_to_Build_Country__0001__formatted_output.json",
+   "doc_title": "'Those Who Can't Build a Tent, Want to Build Country'",
+   "doc_url": "https://www.news18.com/news/politics/mamata-banerjee-attacks-narendra-modi-govt-and-bjp-says-those-who-cant-build-a-tent-want-to-build-country-1819165.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mamata Banerjee",
+    "news18.com"
+   ],
+   "doc_score": 9.0,
+   "site": "",
+   "pub_date": "2018-07-21",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Those_Who_Can_t_Build_a_Tent__Want_to_Build_Country__0001__formatted_output.json::5",
+   "sentence": "They are lootera (robbers) party,",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the party of being criminals ('robbers') without providing any specific, verifiable evidence.",
+   "rebuttal": "This accusation is contrary to the core economic and political philosophy guiding the BJP, which is rooted in Deendayal Upadhyaya’s concept of 'Antyodaya'—the upliftment of the last person in society. This principle is fundamentally about ethical governance and ensuring that the benefits of development reach the most marginalized, which is the antithesis of 'looting'. The ideology of Integral Humanism rejects unchecked materialism and advocates for a balanced, sustainable, and ethical economic model that serves the entire society, not just a few. The focus on probity, character-building among public workers, and service to the nation ('Rashtra Seva') are central tenets of the RSS ethos that informs the party's governance ideals. The 'lootera' charge is a baseless slander that ignores the foundational, service-oriented ideology of the organization.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Those_Who_Can_t_Build_a_Tent__Want_to_Build_Country__0001__formatted_output.json",
+   "doc_title": "'Those Who Can't Build a Tent, Want to Build Country'",
+   "doc_url": "https://www.news18.com/news/politics/mamata-banerjee-attacks-narendra-modi-govt-and-bjp-says-those-who-cant-build-a-tent-want-to-build-country-1819165.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mamata Banerjee",
+    "news18.com"
+   ],
+   "doc_score": 9.0,
+   "site": "",
+   "pub_date": "2018-07-21",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

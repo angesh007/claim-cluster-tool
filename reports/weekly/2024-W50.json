@@ -1,0 +1,290 @@
+{
+ "type": "weekly",
+ "period": "2024-W50",
+ "previous_period": "2024-W49",
+ "range": [
+  "2024-12-09",
+  "2024-12-15"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:55",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "body (published line)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.67,
+   "max": 5
+  },
+  "severity": {
+   "low": 1,
+   "medium": 2,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Academia": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality:",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Examining_the_Intervention_of_",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 3,
+    "doc_score": 5.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.67,
+   "prev": 0,
+   "diff": 4.67,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Examining_the_Intervention_of___formatted_output.json::1",
+   "sentence": "The narrative of the sacred cow, which has been a core demand of the Hindutva supporters, has laid the ground for the emergence of cow protection vigilantes who are known to have unleashed violence and even committed murders on the mere suspicion of beef consumption, storage, and transportation.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality:",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The sentence directly links the 'narrative of the sacred cow' from Hindutva supporters to the emergence of 'vigilantes' who have 'committed murders,' presenting a causal link to criminality as fact.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Examining_the_Intervention_of___formatted_output.json",
+   "doc_title": "Examining_the_Intervention_of_",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Vineeth Thomas",
+    "Chandana Deka",
+    "Aparajitha Raja",
+    "Arsha V Sathyan"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2024-12-10",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Examining_the_Intervention_of___formatted_output.json::3",
+   "sentence": "Modi's policies, despite their economic benefits, have accommodated sectarian elements within his party, fostering a narrative of Hindu supremacy both within India and on the global stage.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality:",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The sentence makes the direct claim that government policies are 'fostering a narrative of Hindu supremacy,' which is an accusation of promoting bigotry.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Examining_the_Intervention_of___formatted_output.json",
+   "doc_title": "Examining_the_Intervention_of_",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Vineeth Thomas",
+    "Chandana Deka",
+    "Aparajitha Raja",
+    "Arsha V Sathyan"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2024-12-10",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Examining_the_Intervention_of___formatted_output.json::2",
+   "sentence": "The verdict seemingly endorses majoritarian politics by entrusting the central government with the responsibility of establishing a Hindu religious trust for the construction of the Ram temple.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The sentence interprets a Supreme Court verdict's implementation as an endorsement of 'majoritarian politics,' attributing a negative political motive to a legal outcome.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Examining_the_Intervention_of___formatted_output.json",
+   "doc_title": "Examining_the_Intervention_of_",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Vineeth Thomas",
+    "Chandana Deka",
+    "Aparajitha Raja",
+    "Arsha V Sathyan"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2024-12-10",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

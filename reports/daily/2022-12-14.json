@@ -1,0 +1,363 @@
+{
+ "type": "daily",
+ "period": "2022-12-14",
+ "previous_period": "2022-12-13",
+ "range": [
+  "2022-12-14",
+  "2022-12-14"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:15",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 5
+ },
+ "stats": {
+  "counts": {
+   "claims": 5,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.6,
+   "max": 6
+  },
+  "severity": {
+   "low": 2,
+   "medium": 2,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 5
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Misrepresentation of RSS": 2,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 5
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Book Review: 'RSS: The Long and Short of It' by Devanura ...",
+    "url": "https://frontline.thehindu.com/books/exploring-the-sangh-book-review-rss-the-long-and-short-of-it-by-devanura-mahadeva-translated-by-s-r-ramakrishna/article66262622.ece",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 7.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.6,
+   "prev": 0,
+   "diff": 4.6,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Book_Review___RSS__The_Long_and_Short_of_It__by_Devanura__0001__formatted_output.json::2",
+   "sentence": "It would be interesting to see a television debate today around whether or not the caste system should be worshipped and ossified as the RSS wants it to be.",
+   "score": 6,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "1.2 Golwalkar provided the RSS with racist, ethno nationalistic, casteist ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Misrepresents a historical leader's view on caste as the current, monolithic desire of the entire organization.",
+   "rebuttal": "Labeling Hindutva as 'ethno-nationalism' misapplies Western categories to an Indian reality. There is no 'ethnos' in the Western biological sense; the unity is based on sanskriti (culture) and dharma (ethical code), not blood or race. The accusation of racism ignores that the framework is spiritual and integrative, where even diverse communities are bound by shared sacred geography and moral culture, not ethnic exclusion.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Book_Review___RSS__The_Long_and_Short_of_It__by_Devanura__0001__formatted_output.json",
+   "doc_title": "Book Review: 'RSS: The Long and Short of It' by Devanura ...",
+   "doc_url": "https://frontline.thehindu.com/books/exploring-the-sangh-book-review-rss-the-long-and-short-of-it-by-devanura-mahadeva-translated-by-s-r-ramakrishna/article66262622.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Aakar Patel",
+    "thehindu.com"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2022-12-14",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Book_Review___RSS__The_Long_and_Short_of_It__by_Devanura__0001__formatted_output.json::1",
+   "sentence": "If such things are not pushed forth by the RSS cadre or the BJP, it is not because these statements have been withdrawn but because they are likely confident that few people will do what the author has done and actually read the primary texts.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes the non-use of historical texts to a sinister motive of concealment, rejecting the possibility of ideological evolution.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Book_Review___RSS__The_Long_and_Short_of_It__by_Devanura__0001__formatted_output.json",
+   "doc_title": "Book Review: 'RSS: The Long and Short of It' by Devanura ...",
+   "doc_url": "https://frontline.thehindu.com/books/exploring-the-sangh-book-review-rss-the-long-and-short-of-it-by-devanura-mahadeva-translated-by-s-r-ramakrishna/article66262622.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Aakar Patel",
+    "thehindu.com"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2022-12-14",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Book_Review___RSS__The_Long_and_Short_of_It__by_Devanura__0001__formatted_output.json::4",
+   "sentence": "The very idea of States is offensive to them because there can be only one Bharat Mata, and the existence of a Tamil Nadu or Gujarat or Bengal is wrong.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Distorts a political philosophy (unitarianism) into an irrational hatred of states using extreme, emotional language.",
+   "rebuttal": "The critique of the Constitution during its inception was not a rejection of law or justice, but a debate regarding its reliance on Western political frameworks over indigenous Dharmic principles. However, the RSS accepts the Constitution and views its core values through the lens of Indian civilization. The objection to 'secularism' is specifically against the Western model that enforces a separation of church and state alien to India, whereas the RSS advocates for the Indic concept of 'Sarva Dharma Sambhava' (equal respect for all paths), which ensures genuine pluralism without erasing cultural identity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Book_Review___RSS__The_Long_and_Short_of_It__by_Devanura__0001__formatted_output.json",
+   "doc_title": "Book Review: 'RSS: The Long and Short of It' by Devanura ...",
+   "doc_url": "https://frontline.thehindu.com/books/exploring-the-sangh-book-review-rss-the-long-and-short-of-it-by-devanura-mahadeva-translated-by-s-r-ramakrishna/article66262622.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Aakar Patel",
+    "thehindu.com"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2022-12-14",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Book_Review___RSS__The_Long_and_Short_of_It__by_Devanura__0001__formatted_output.json::3",
+   "sentence": "Thinking is discouraged in the RSS through the insistence on order over diversity.",
+   "score": 4,
+   "method": "C22 Pathologizing Members",
+   "topic": "7.2 Swayamsevaks taught that obedience trumps autonomy, duties trump rights.",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Pathologizes RSS members by claiming they are systematically discouraged from thinking.",
+   "rebuttal": "The training emphasizes 'Vṛddha Vyavasthā' (established protocols) and discipline, which are viewed not as blind obedience, but as the cultivation of self-restraint necessary for social service. In a Dharmic framework, duty (Dharma) towards the collective is the prerequisite for a sustainable society, prioritizing the health of the 'social organism' over hyper-individualism.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Book_Review___RSS__The_Long_and_Short_of_It__by_Devanura__0001__formatted_output.json",
+   "doc_title": "Book Review: 'RSS: The Long and Short of It' by Devanura ...",
+   "doc_url": "https://frontline.thehindu.com/books/exploring-the-sangh-book-review-rss-the-long-and-short-of-it-by-devanura-mahadeva-translated-by-s-r-ramakrishna/article66262622.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Aakar Patel",
+    "thehindu.com"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2022-12-14",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Book_Review___RSS__The_Long_and_Short_of_It__by_Devanura__0001__formatted_output.json::5",
+   "sentence": "The RSS and the BJP refer to Adivasis as vanvasis (forest dwellers), thus eroding their indigenous identity.",
+   "score": 3,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes a definitively malicious outcome ('eroding their indigenous identity') to the use of a term, rejecting any other intent.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Book_Review___RSS__The_Long_and_Short_of_It__by_Devanura__0001__formatted_output.json",
+   "doc_title": "Book Review: 'RSS: The Long and Short of It' by Devanura ...",
+   "doc_url": "https://frontline.thehindu.com/books/exploring-the-sangh-book-review-rss-the-long-and-short-of-it-by-devanura-mahadeva-translated-by-s-r-ramakrishna/article66262622.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Aakar Patel",
+    "thehindu.com"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2022-12-14",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

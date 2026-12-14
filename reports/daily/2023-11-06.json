@@ -1,0 +1,609 @@
+{
+ "type": "daily",
+ "period": "2023-11-06",
+ "previous_period": "2023-11-05",
+ "range": [
+  "2023-11-06",
+  "2023-11-06"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:47",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 12
+ },
+ "stats": {
+  "counts": {
+   "claims": 12,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 12,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.42,
+   "max": 7
+  },
+  "severity": {
+   "low": 3,
+   "medium": 3,
+   "high": 6,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 12
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 6
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "B8 Misappropriation of Symbols and Practices",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 7,
+   "Misrepresentation of RSS": 3,
+   "Negative Stereotyping of RSS": 2,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 12
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Mohan Bhagwat May Quote Ambedkar, But RSS Is Polar ...",
+    "url": "https://m.thewire.in/article/history/mohan-bhagwat-ambedkar-rss-polar-opposite-ideology",
+    "source_type": "Media",
+    "claims": 12,
+    "doc_score": 9.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.42,
+   "prev": 0,
+   "diff": 5.42,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json::7",
+   "sentence": "Interestingly, the Sangh parivar oversaw the demolition of the Babri masjid on December 6, the death anniversary of Ambedkar, a tactical move to undermine the importance of this day for democratic values.",
+   "score": 7,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "N/A N/A",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement promotes a conspiracy theory by attributing a sinister, hidden tactical motive to the timing of the Babri Masjid demolition.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json",
+   "doc_title": "Mohan Bhagwat May Quote Ambedkar, But RSS Is Polar ...",
+   "doc_url": "https://m.thewire.in/article/history/mohan-bhagwat-ambedkar-rss-polar-opposite-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani - thewire.in"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-11-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json::10",
+   "sentence": "While paying lip service to the Indian constitution, ideologues of Hindu majoritarianism argue that India is a 'civilisational state' (symbol for caste and gender hierarchical values in scriptures like Manusmriti) where the constitution should be secondary!",
+   "score": 7,
+   "method": "B8 Misappropriation of Symbols and Practices",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The statement misappropriates the term 'civilisational state,' defining it as a sinister symbol for caste and gender hierarchy, and falsely claims it implies the constitution is secondary.",
+   "rebuttal": "The critique of the Constitution during its inception was not a rejection of law or justice, but a debate regarding its reliance on Western political frameworks over indigenous Dharmic principles. However, the RSS accepts the Constitution and views its core values through the lens of Indian civilization. The objection to 'secularism' is specifically against the Western model that enforces a separation of church and state alien to India, whereas the RSS advocates for the Indic concept of 'Sarva Dharma Sambhava' (equal respect for all paths), which ensures genuine pluralism without erasing cultural identity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json",
+   "doc_title": "Mohan Bhagwat May Quote Ambedkar, But RSS Is Polar ...",
+   "doc_url": "https://m.thewire.in/article/history/mohan-bhagwat-ambedkar-rss-polar-opposite-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani - thewire.in"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-11-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json::3",
+   "sentence": "As such, the struggle for social justice which initially came up in the form of the 'Non-Brahmin Movement' in the Nagpur area of Vidarbha was one of the major reasons for the landlord-Brahmin alliance of this region to form RSS.",
+   "score": 6,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "1.5 Golwalkar/RSS Hindu unity is fake because leaders are mostly upper caste",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement attributes the very formation of the RSS to a sinister, reactionary motive of opposing a social justice movement.",
+   "rebuttal": "The RSS framework envisions a 'living organism rooted in dharma' where every community contributes to the collective good, moving beyond the Western dichotomy of majority vs. minority or caste conflict. The goal is social harmony to unify diverse sects and communities under a shared ethos. The organization actively works to dismantle the rigid communal identities hardened by colonial policies, aiming for an organic cultural unity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json",
+   "doc_title": "Mohan Bhagwat May Quote Ambedkar, But RSS Is Polar ...",
+   "doc_url": "https://m.thewire.in/article/history/mohan-bhagwat-ambedkar-rss-polar-opposite-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani - thewire.in"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-11-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json::6",
+   "sentence": "Through word-of-mouth propaganda, these provisions were undermined and defamed by right-wing leaders, which led to anti-Dalit violence in Gujarat in 1980-1981 and again in 1985.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The statement makes an unsubstantiated accusation linking propaganda from 'right-wing leaders' directly to specific instances of anti-Dalit violence.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json",
+   "doc_title": "Mohan Bhagwat May Quote Ambedkar, But RSS Is Polar ...",
+   "doc_url": "https://m.thewire.in/article/history/mohan-bhagwat-ambedkar-rss-polar-opposite-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani - thewire.in"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-11-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json::8",
+   "sentence": "on the contrary, the politics of majoritarianism has spread hatred against minorities, leading to violence and polarisation.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The statement directly accuses 'majoritarianism' (which the author equates with the RSS) of spreading hatred and causing violence.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json",
+   "doc_title": "Mohan Bhagwat May Quote Ambedkar, But RSS Is Polar ...",
+   "doc_url": "https://m.thewire.in/article/history/mohan-bhagwat-ambedkar-rss-polar-opposite-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani - thewire.in"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-11-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json::9",
+   "sentence": "Hindu majoritarian politics attempts to maintain the caste hierarchy in newer terminologies.",
+   "score": 6,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.1 Upper castes support Sangh Parivar.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement rejects any good intent by claiming the entire political project is an attempt to maintain caste hierarchy under a new guise.",
+   "rebuttal": "The RSS explicitly rejects the fragmentation of society along caste lines, viewing the nation as a 'living organism' where all parts are interdependent. The organization works to dismantle rigid caste identities hardened by colonial classifications, promoting a unified Hindu society where social differentiation does not equate to hierarchy or discrimination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json",
+   "doc_title": "Mohan Bhagwat May Quote Ambedkar, But RSS Is Polar ...",
+   "doc_url": "https://m.thewire.in/article/history/mohan-bhagwat-ambedkar-rss-polar-opposite-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani - thewire.in"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-11-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json::1",
+   "sentence": "the RSS stands for the status quo and the revival of the hierarchical value system of pre-modern times.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement attributes a sinister motive to the RSS, claiming it stands for reviving a pre-modern hierarchical system, rejecting any possibility of good intent.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json",
+   "doc_title": "Mohan Bhagwat May Quote Ambedkar, But RSS Is Polar ...",
+   "doc_url": "https://m.thewire.in/article/history/mohan-bhagwat-ambedkar-rss-polar-opposite-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani - thewire.in"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-11-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json::4",
+   "sentence": "This is the current dominant ideology of the RSS led by Bhagwat as Narendra Modi has come forward to defend it by asking what is wrong with majoritarianism.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The statement misrepresents the RSS's ideology as the 'unbridled rule of the majority community,' a demonizing oversimplification.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json",
+   "doc_title": "Mohan Bhagwat May Quote Ambedkar, But RSS Is Polar ...",
+   "doc_url": "https://m.thewire.in/article/history/mohan-bhagwat-ambedkar-rss-polar-opposite-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani - thewire.in"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-11-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json::12",
+   "sentence": "This is a clever ploy meant purely for electoral purposes.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement dismisses any engagement with Ambedkar's ideas as a 'clever ploy,' rejecting any possibility of good intent in favor of a sinister electoral motive.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json",
+   "doc_title": "Mohan Bhagwat May Quote Ambedkar, But RSS Is Polar ...",
+   "doc_url": "https://m.thewire.in/article/history/mohan-bhagwat-ambedkar-rss-polar-opposite-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani - thewire.in"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-11-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json::2",
+   "sentence": "Usually, the response of RSS types to Ambedkar's quest for equality has been to oppose his efforts at an ideological level under the garb of 'our glorious past'.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'under the garb of' alleges a deceptive and sinister motive behind their ideological positions, rejecting any possibility of a genuine stance.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json",
+   "doc_title": "Mohan Bhagwat May Quote Ambedkar, But RSS Is Polar ...",
+   "doc_url": "https://m.thewire.in/article/history/mohan-bhagwat-ambedkar-rss-polar-opposite-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani - thewire.in"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-11-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json::5",
+   "sentence": "The orthodox forces led by the RSS frontally attacked it.",
+   "score": 4,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "5.1 RSS is patriarchal with misogynistic ideology, subordinates women to traditional roles, glorifies male dominance, and resists gender equality.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The statement uses biased framing to portray the RSS as the leader of regressive 'orthodox forces' against women's equality.",
+   "rebuttal": "The RSS worldview is rooted in Indian philosophy which venerates the feminine principle as 'Shakti' (power/energy). The organization supports the Rashtra Sevika Samiti, an autonomous women's organization, which empowers women to be leaders and nation-builders. The focus is on the complementarity of roles within the family and society to ensure stability, rather than Western concepts of gender struggle.",
+   "rebuttal_source": "https://www.rss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json",
+   "doc_title": "Mohan Bhagwat May Quote Ambedkar, But RSS Is Polar ...",
+   "doc_url": "https://m.thewire.in/article/history/mohan-bhagwat-ambedkar-rss-polar-opposite-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani - thewire.in"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-11-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json::11",
+   "sentence": "Cleverly, while being opposed to Ambedkar's ideology, the Sangh parivar is paying lip service to him and now even quoting him.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The use of 'Cleverly' and 'paying lip service' attributes a deceptive motive, rejecting any possibility of genuine respect or ideological engagement.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mohan_Bhagwat_May_Quote_Ambedkar__But_RSS_Is_Polar__0001__formatted_output.json",
+   "doc_title": "Mohan Bhagwat May Quote Ambedkar, But RSS Is Polar ...",
+   "doc_url": "https://m.thewire.in/article/history/mohan-bhagwat-ambedkar-rss-polar-opposite-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ram Puniyani - thewire.in"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-11-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

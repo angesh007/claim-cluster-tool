@@ -1,0 +1,712 @@
+{
+ "type": "weekly",
+ "period": "2025-W46",
+ "previous_period": "2025-W45",
+ "range": [
+  "2025-11-10",
+  "2025-11-16"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:18",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 5,
+  "gemini (high)": 9
+ },
+ "stats": {
+  "counts": {
+   "claims": 14,
+   "documents": 2,
+   "clusters": 0,
+   "unclustered_claims": 14,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 3.5,
+   "max": 5
+  },
+  "severity": {
+   "low": 11,
+   "medium": 3,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 14
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 5
+   }
+  ],
+  "methods": [
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 4
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 4
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   },
+   {
+    "method": "C29 Catastrophizing and Alarmism",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 8,
+   "Fear-Mongering (\"hindutva\")": 8,
+   "Dehumanization or Hate Speech": 3,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 14
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "The genesis of the RSS, and its history of mystery - India Today",
+    "url": "https://www.indiatoday.in/india/story/the-genesis-of-the-rashtriya-swayamsevak-sangh-and-its-history-of-mystery-hedgewar-savarkar-bhagwat-2816769-2025-11-10",
+    "source_type": "Media",
+    "claims": 9,
+    "doc_score": 7.0
+   },
+   {
+    "title": "RSS Lobbying In US Via Firm Also Representing Pakistan ...",
+    "url": "https://m.thewire.in/article/diplomacy/rss-lobbying-capitol-hill-via-firm-pakistan-row-questions",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 6.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 3.5,
+   "prev": 0,
+   "diff": 3.5,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS_Lobbying_In_US_Via_Firm_Also_Representing_Pakistan__0001__formatted_output.json::1",
+   "sentence": "This is hardly the first time that the RSS - with its long tradition of betraying the freedom movement, opposing Mahatma Gandhi and Dr. Ambedkar, and attacking the Constitution and the national flag of India - has betrayed national interest.",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS of a 'long tradition of betraying' India and attacking national symbols, which is an unsubstantiated accusation of treason.",
+   "rebuttal": "The characterisation advanced by Jairam Ramesh is not supported by the historical record. The RSS founder, Dr. K.B. Hedgewar, was an active Congressman and was imprisoned for his participation in the freedom struggle in 1921 and 1930. Mahatma Gandhi visited an RSS camp in Wardha in 1934, expressing appreciation for its discipline and absence of untouchability. Dr. B.R. Ambedkar also visited RSS camps, interacting with its leadership and noting the egalitarian environment among Swayamsevaks. The RSS has affirmed its allegiance to the Constitution of India, with its leadership stating it sees the document as an expression of India's civilizational values. The organisation formally adopted a resolution accepting the national flag as a condition for the lifting of the 1948 ban. While the RSS maintains reverence for the Bhagwa Dhwaj as its organisational symbol, it respects and hoists the Tiranga on national occasions.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2019/10/1/The-truth-about-Gandhiji-s-visit-to-RSS-Shakha.html",
+   "claim_attribution": [
+    "Jairam Ramesh"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_Lobbying_In_US_Via_Firm_Also_Representing_Pakistan__0001__formatted_output.json",
+   "doc_title": "RSS Lobbying In US Via Firm Also Representing Pakistan ...",
+   "doc_url": "https://m.thewire.in/article/diplomacy/rss-lobbying-capitol-hill-via-firm-pakistan-row-questions",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Jairam Ramesh",
+    "Audrey Truschke",
+    "Meghnad Bose"
+   ],
+   "doc_score": 6.0,
+   "site": "thewire.in",
+   "pub_date": "2025-11-13",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_Lobbying_In_US_Via_Firm_Also_Representing_Pakistan__0001__formatted_output.json::3",
+   "sentence": "It's new for India's far-right paramilitary RSS to directly lobby on Capitol Hill.",
+   "score": 5,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the loaded and derogatory terms 'far-right' and 'paramilitary' to describe the organization.",
+   "rebuttal": "The assertion by Audrey Truschke that it is 'new' for the RSS to lobby on Capitol Hill overlooks the long history of public engagement by affiliated organisations in the US. Groups inspired by RSS's philosophy, such as the Vishwa Hindu Parishad of America (VHPA) and the Hindu Swayamsevak Sangh (HSS), have been active for decades, focusing on cultural education, community service, and representing community interests. The 'paramilitary' label is also a mischaracterisation. As the internal document clarifies, RSS shakhas involve physical fitness, games, and the use of the lathi (stick) for symbolic and disciplinary purposes, akin to the Scouts or martial arts schools. There is no training with firearms or military combat drills, nor does the RSS function as a state security enforcement body. The activities are open, voluntary, and civilian in nature.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Audrey Truschke"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_Lobbying_In_US_Via_Firm_Also_Representing_Pakistan__0001__formatted_output.json",
+   "doc_title": "RSS Lobbying In US Via Firm Also Representing Pakistan ...",
+   "doc_url": "https://m.thewire.in/article/diplomacy/rss-lobbying-capitol-hill-via-firm-pakistan-row-questions",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Jairam Ramesh",
+    "Audrey Truschke",
+    "Meghnad Bose"
+   ],
+   "doc_score": 6.0,
+   "site": "thewire.in",
+   "pub_date": "2025-11-13",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_genesis_of_the_RSS__and_its_history_of_mystery_-_India_Today__0001__formatted_output.json::9",
+   "sentence": "Thus, a century after that secret meeting in Nagpur, the RSS remains what it was at birth-an organisation shrouded in discipline, myth, and deliberate mystery.",
+   "score": 5,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "2.5 RSS is a long-term, expansionist social project spanning decades, if not centuries to achieve their goal.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses loaded, negative words ('shrouded,' 'myth,' 'deliberate mystery') to create a sinister and conspiratorial final impression of the organization.",
+   "rebuttal": "The RSS is a long-term project aimed at the restoration of Swaraj (self-rule) at the level of consciousness and the preservation of a civilizational continuum. This is not 'expansionist' in an imperial sense but restorative. It aims to reconnect society with deep civilizational roots like desha and dharma that were eroded by colonization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_genesis_of_the_RSS__and_its_history_of_mystery_-_India_Today__0001__formatted_output.json",
+   "doc_title": "The genesis of the RSS, and its history of mystery - India Today",
+   "doc_url": "https://www.indiatoday.in/india/story/the-genesis-of-the-rashtriya-swayamsevak-sangh-and-its-history-of-mystery-hedgewar-savarkar-bhagwat-2816769-2025-11-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sayan Ganguly - indiatoday.in"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2025-11-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_Lobbying_In_US_Via_Firm_Also_Representing_Pakistan__0001__formatted_output.json::4",
+   "sentence": "It's bad news for America.",
+   "score": 4,
+   "method": "C29 Catastrophizing and Alarmism",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "Uses exaggerated, alarmist language to portray the RSS's influence as a direct threat to the US.",
+   "rebuttal": "The suggestion by Audrey Truschke that RSS engagement is 'bad news for America' frames the organisation's activities through a lens of threat, which is contrary to its stated purpose. The RSS and its affiliates present their international outreach as a means of promoting a pluralistic and dharmic worldview. This philosophy, as detailed in the internal document, is based on principles like 'sarva dharma sambhava' (equal respect for all paths). The global work of organisations like Sewa International, which is inspired by RSS ideals, focuses on disaster relief and humanitarian aid for all communities, irrespective of background. This engagement aims to foster cultural understanding and contribute positively to society through service (seva). The ideology promoted is one of cultural reciprocity and national cohesion, not intolerance or theocratic rule, which would not pose a threat to American democratic values.",
+   "rebuttal_source": "https://www.sevabharati.org",
+   "claim_attribution": [
+    "Audrey Truschke"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_Lobbying_In_US_Via_Firm_Also_Representing_Pakistan__0001__formatted_output.json",
+   "doc_title": "RSS Lobbying In US Via Firm Also Representing Pakistan ...",
+   "doc_url": "https://m.thewire.in/article/diplomacy/rss-lobbying-capitol-hill-via-firm-pakistan-row-questions",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Jairam Ramesh",
+    "Audrey Truschke",
+    "Meghnad Bose"
+   ],
+   "doc_score": 6.0,
+   "site": "thewire.in",
+   "pub_date": "2025-11-13",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_genesis_of_the_RSS__and_its_history_of_mystery_-_India_Today__0001__formatted_output.json::3",
+   "sentence": "But history suggests a more complex reality - one less about defiance of the British authority, and more about deliberate organisational design.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement dismisses the RSS's stated reason for secrecy (defiance of British) and attributes a more sinister, strategic motive ('deliberate organisational design').",
+   "rebuttal": "The RSS focused on consolidating Hindu society to ensure that once the British left, India would not be fragmented again. The strategy was to preserve organizational strength for the protection of society during the chaotic transition of power (Partition) rather than courting immediate arrest as an entity. This was a defensive cultural response to ensure survival and continuity against colonial forces.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_genesis_of_the_RSS__and_its_history_of_mystery_-_India_Today__0001__formatted_output.json",
+   "doc_title": "The genesis of the RSS, and its history of mystery - India Today",
+   "doc_url": "https://www.indiatoday.in/india/story/the-genesis-of-the-rashtriya-swayamsevak-sangh-and-its-history-of-mystery-hedgewar-savarkar-bhagwat-2816769-2025-11-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sayan Ganguly - indiatoday.in"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2025-11-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_genesis_of_the_RSS__and_its_history_of_mystery_-_India_Today__0001__formatted_output.json::6",
+   "sentence": "But these remain on the fringes, reflecting an enduring ambivalence within the parent body about how diversity fits into its notion of cultural nationalism based on Hindutva.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This dismisses outreach initiatives to Muslims as insignificant ('on the fringes') and attributes them to 'ambivalence' rather than genuine effort.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_genesis_of_the_RSS__and_its_history_of_mystery_-_India_Today__0001__formatted_output.json",
+   "doc_title": "The genesis of the RSS, and its history of mystery - India Today",
+   "doc_url": "https://www.indiatoday.in/india/story/the-genesis-of-the-rashtriya-swayamsevak-sangh-and-its-history-of-mystery-hedgewar-savarkar-bhagwat-2816769-2025-11-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sayan Ganguly - indiatoday.in"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2025-11-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_Lobbying_In_US_Via_Firm_Also_Representing_Pakistan__0001__formatted_output.json::2",
+   "sentence": "It is a pseudo-nationalist outfit.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the derogatory political label 'pseudo-nationalist' as an ad hominem attack.",
+   "rebuttal": "The label of a “pseudo-nationalist outfit,” as used by Jairam Ramesh, misinterprets the RSS's foundational concept of 'Rashtra'. This Indic idea of a nation is not based on Western models of linguistic or territorial nationalism but on a shared civilizational and cultural ethos rooted in dharma. The internal document clarifies that 'Rashtra' is a pre-colonial concept signifying a cultural-civilizational matrix, not a political state defined by ethnic or religious exclusion. Hindutva, as articulated by thinkers from Savarkar to Upadhyaya, is presented as a decolonial project to reclaim India's civilizational identity (svabhava) after centuries of foreign rule. It seeks to unify diverse communities under a shared cultural heritage. Therefore, this form of cultural nationalism is positioned not as a counterfeit, but as a more authentic and ancient expression of Indian nationhood than the post-colonial models adopted from the West.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Jairam Ramesh"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_Lobbying_In_US_Via_Firm_Also_Representing_Pakistan__0001__formatted_output.json",
+   "doc_title": "RSS Lobbying In US Via Firm Also Representing Pakistan ...",
+   "doc_url": "https://m.thewire.in/article/diplomacy/rss-lobbying-capitol-hill-via-firm-pakistan-row-questions",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Jairam Ramesh",
+    "Audrey Truschke",
+    "Meghnad Bose"
+   ],
+   "doc_score": 6.0,
+   "site": "thewire.in",
+   "pub_date": "2025-11-13",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_Lobbying_In_US_Via_Firm_Also_Representing_Pakistan__0001__formatted_output.json::5#4",
+   "sentence": "🚨 The RSS is lying.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Constitutes an ad hominem attack on the organization's character by directly accusing it of lying.",
+   "rebuttal": "The broad accusation of lying, as articulated by Meghnad Bose, fails to acknowledge the RSS's perspective on history as a reclamation of suppressed narratives. The organisation's view, outlined in the internal document, is that colonial and Marxist historiography systematically distorted India's past, downplaying Hindu resistance to invasions and erasing the continuity of its civilizational identity. From this standpoint, the RSS's re-emphasis on indigenous sources, oral traditions, and epic-historical narratives (itihasa) is not a fabrication of facts but a necessary correction of a biased, Eurocentric historical record. This process seeks to restore what it considers a more authentic civilizational memory. Accusations of falsehood often arise from a fundamental disagreement over what constitutes valid historical evidence and perspective, rather than from deliberate deception by the organisation.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Meghnad Bose"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_Lobbying_In_US_Via_Firm_Also_Representing_Pakistan__0001__formatted_output.json",
+   "doc_title": "RSS Lobbying In US Via Firm Also Representing Pakistan ...",
+   "doc_url": "https://m.thewire.in/article/diplomacy/rss-lobbying-capitol-hill-via-firm-pakistan-row-questions",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Jairam Ramesh",
+    "Audrey Truschke",
+    "Meghnad Bose"
+   ],
+   "doc_score": 6.0,
+   "site": "thewire.in",
+   "pub_date": "2025-11-13",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_genesis_of_the_RSS__and_its_history_of_mystery_-_India_Today__0001__formatted_output.json::2",
+   "sentence": "This provided a basic legal framework and made them accountable to the provisions of the Indian Constitution, at least on paper.",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "7.4 Lack of Transparency and Accountability: Operating as a non-registered society with opaque funding (allegedly from diaspora donations), the RSS evades scrutiny, with critics pointing to unverified foreign ties.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'at least on paper' suggests their accountability is superficial and not genuine, implying they operate outside the law in practice.",
+   "rebuttal": "The RSS operates on the traditional principle of 'Guru Dakshina,' where funds are voluntarily contributed by members annually, ensuring the organization remains self-reliant and independent of state or corporate control. This decentralized funding model is internal and transparent to its members. Allegations of opaque foreign ties contradict the organization's core philosophy of Swadeshi (indigenous self-reliance).",
+   "rebuttal_source": "https://www.rss.org/Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_genesis_of_the_RSS__and_its_history_of_mystery_-_India_Today__0001__formatted_output.json",
+   "doc_title": "The genesis of the RSS, and its history of mystery - India Today",
+   "doc_url": "https://www.indiatoday.in/india/story/the-genesis-of-the-rashtriya-swayamsevak-sangh-and-its-history-of-mystery-hedgewar-savarkar-bhagwat-2816769-2025-11-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sayan Ganguly - indiatoday.in"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2025-11-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_genesis_of_the_RSS__and_its_history_of_mystery_-_India_Today__0001__formatted_output.json::4",
+   "sentence": "It allowed the Sangh to grow organically through local shakhas, schools and networks - invisible to both colonial and later democratic oversight.",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "7.4 Lack of Transparency and Accountability: Operating as a non-registered society with opaque funding (allegedly from diaspora donations), the RSS evades scrutiny, with critics pointing to unverified foreign ties.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'invisible to... democratic oversight' frames their growth as inherently anti-democratic and secretive, implying a sinister purpose.",
+   "rebuttal": "The RSS operates on the traditional principle of 'Guru Dakshina,' where funds are voluntarily contributed by members annually, ensuring the organization remains self-reliant and independent of state or corporate control. This decentralized funding model is internal and transparent to its members. Allegations of opaque foreign ties contradict the organization's core philosophy of Swadeshi (indigenous self-reliance).",
+   "rebuttal_source": "https://www.rss.org/Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_genesis_of_the_RSS__and_its_history_of_mystery_-_India_Today__0001__formatted_output.json",
+   "doc_title": "The genesis of the RSS, and its history of mystery - India Today",
+   "doc_url": "https://www.indiatoday.in/india/story/the-genesis-of-the-rashtriya-swayamsevak-sangh-and-its-history-of-mystery-hedgewar-savarkar-bhagwat-2816769-2025-11-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sayan Ganguly - indiatoday.in"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2025-11-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_genesis_of_the_RSS__and_its_history_of_mystery_-_India_Today__0001__formatted_output.json::5",
+   "sentence": "The initial members had to take a vow that was almost like a Hindu religious ritual, making membership primarily a sectarian privilege.",
+   "score": 3,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "2.3 Exclusion of members of other Indian religious groups",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The term 'sectarian privilege' is a loaded phrase that negatively frames a membership ritual as exclusionary and elitist.",
+   "rebuttal": "The dharma accepts multiple paths and does not claim exclusivity. Hindutva advocates 'mutual respect'—minorities are respected provided there is reciprocity and loyalty to the nation’s integrity. The criticism of specific groups is based on anti-national separatist ideologies or refusal to respect the native civilization, not on their theology or method of worship.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_genesis_of_the_RSS__and_its_history_of_mystery_-_India_Today__0001__formatted_output.json",
+   "doc_title": "The genesis of the RSS, and its history of mystery - India Today",
+   "doc_url": "https://www.indiatoday.in/india/story/the-genesis-of-the-rashtriya-swayamsevak-sangh-and-its-history-of-mystery-hedgewar-savarkar-bhagwat-2816769-2025-11-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sayan Ganguly - indiatoday.in"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2025-11-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_genesis_of_the_RSS__and_its_history_of_mystery_-_India_Today__0001__formatted_output.json::7",
+   "sentence": "He was selected to address criticisms of upper-caste dominance and expand outreach to backward classes.",
+   "score": 3,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.1 Upper castes support Sangh Parivar.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes the selection of a non-Brahmin chief to a reactive PR motive ('to address criticisms') rather than a genuine commitment to change.",
+   "rebuttal": "The RSS explicitly rejects the fragmentation of society along caste lines, viewing the nation as a 'living organism' where all parts are interdependent. The organization works to dismantle rigid caste identities hardened by colonial classifications, promoting a unified Hindu society where social differentiation does not equate to hierarchy or discrimination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_genesis_of_the_RSS__and_its_history_of_mystery_-_India_Today__0001__formatted_output.json",
+   "doc_title": "The genesis of the RSS, and its history of mystery - India Today",
+   "doc_url": "https://www.indiatoday.in/india/story/the-genesis-of-the-rashtriya-swayamsevak-sangh-and-its-history-of-mystery-hedgewar-savarkar-bhagwat-2816769-2025-11-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sayan Ganguly - indiatoday.in"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2025-11-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_genesis_of_the_RSS__and_its_history_of_mystery_-_India_Today__0001__formatted_output.json::1",
+   "sentence": "Like its rolls, the finances too were a mystery.",
+   "score": 2,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "7.4 Lack of Transparency and Accountability: Operating as a non-registered society with opaque funding (allegedly from diaspora donations), the RSS evades scrutiny, with critics pointing to unverified foreign ties.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The word 'mystery' is used to imply sinister or hidden financial dealings without making a direct, falsifiable claim.",
+   "rebuttal": "The RSS operates on the traditional principle of 'Guru Dakshina,' where funds are voluntarily contributed by members annually, ensuring the organization remains self-reliant and independent of state or corporate control. This decentralized funding model is internal and transparent to its members. Allegations of opaque foreign ties contradict the organization's core philosophy of Swadeshi (indigenous self-reliance).",
+   "rebuttal_source": "https://www.rss.org/Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_genesis_of_the_RSS__and_its_history_of_mystery_-_India_Today__0001__formatted_output.json",
+   "doc_title": "The genesis of the RSS, and its history of mystery - India Today",
+   "doc_url": "https://www.indiatoday.in/india/story/the-genesis-of-the-rashtriya-swayamsevak-sangh-and-its-history-of-mystery-hedgewar-savarkar-bhagwat-2816769-2025-11-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sayan Ganguly - indiatoday.in"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2025-11-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_genesis_of_the_RSS__and_its_history_of_mystery_-_India_Today__0001__formatted_output.json::8",
+   "sentence": "KS Sudarshan (2000-2009), a Kannadiga Brahmin from Karnataka (non-Maharashtrian), was appointed to maintain momentum on inclusivity.",
+   "score": 2,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.1 Upper castes support Sangh Parivar.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes an appointment to a strategic motive ('maintain momentum on inclusivity') rather than merit, implying it's a calculated move for appearances.",
+   "rebuttal": "The RSS explicitly rejects the fragmentation of society along caste lines, viewing the nation as a 'living organism' where all parts are interdependent. The organization works to dismantle rigid caste identities hardened by colonial classifications, promoting a unified Hindu society where social differentiation does not equate to hierarchy or discrimination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_genesis_of_the_RSS__and_its_history_of_mystery_-_India_Today__0001__formatted_output.json",
+   "doc_title": "The genesis of the RSS, and its history of mystery - India Today",
+   "doc_url": "https://www.indiatoday.in/india/story/the-genesis-of-the-rashtriya-swayamsevak-sangh-and-its-history-of-mystery-hedgewar-savarkar-bhagwat-2816769-2025-11-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sayan Ganguly - indiatoday.in"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2025-11-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

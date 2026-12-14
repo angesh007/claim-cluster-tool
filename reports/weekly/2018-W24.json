@@ -1,0 +1,294 @@
+{
+ "type": "weekly",
+ "period": "2018-W24",
+ "previous_period": "2018-W23",
+ "range": [
+  "2018-06-11",
+  "2018-06-17"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:25:59",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 2
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 6
+  },
+  "severity": {
+   "low": 1,
+   "medium": 0,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 2
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 2
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Congress revamps Seva Dal to 'counter' RSS",
+    "url": "https://www.indiatoday.in/india/story/congress-revamps-seva-dal-to-counter-rss-1257897-2018-06-11",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 6.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 8,
+    "diff": -6,
+    "pct": -75.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 6,
+    "diff": -4,
+    "pct": -66.7
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 3.88,
+   "diff": 1.12,
+   "pct": 28.9
+  },
+  "severity": {
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 6,
+    "diff": -5,
+    "pct": -83.3
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 8,
+    "diff": -6,
+    "pct": -75.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "Contextual Tone": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 6,
+    "diff": -4,
+    "pct": -66.7
+   },
+   "low-value": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "political-attack": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "low-value",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "political-attack",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "Congress_revamps_Seva_Dal_to__counter__RSS__0001__formatted_output.json::2",
+   "sentence": "RSS spreads violence; we spread peace.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a direct and unsubstantiated accusation of criminality, claiming the organization's purpose is to spread violence without providing evidence.",
+   "rebuttal": "This claim fundamentally misrepresents the RSS's character and activities. The RSS is a social and cultural organization, not a violent one, dedicated to character-building and national service. Its daily gatherings ('shakhas') involve yoga, games, intellectual discussions, and patriotic songs, which are peaceful and open to public observation. The INTERNAL DOCUMENT clarifies that the lathi (stick) is used for disciplined, symbolic drills, akin to scout movements, not for armed combat. The organization has consistently and officially condemned violence. Its primary mission is demonstrated through the vast, peaceful social service network of affiliates like Seva Bharati, which provides disaster relief, education, and healthcare to all Indians, irrespective of caste or creed. Labeling a service-oriented cultural movement as violent is a politically motivated falsehood intended to delegitimize its constructive work.",
+   "rebuttal_source": "https://www.rssfacts.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Congress_revamps_Seva_Dal_to__counter__RSS__0001__formatted_output.json",
+   "doc_title": "Congress revamps Seva Dal to 'counter' RSS",
+   "doc_url": "https://www.indiatoday.in/india/story/congress-revamps-seva-dal-to-counter-rss-1257897-2018-06-11",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Deepali Singh - indiatoday.in"
+   ],
+   "doc_score": 6.25,
+   "site": "",
+   "pub_date": "2018-06-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Congress_revamps_Seva_Dal_to__counter__RSS__0001__formatted_output.json::1",
+   "sentence": "On October 2, we would launch our own Swatch Bharat Mission and ensure that both filth on streets and in some leaders' mind is cleaned.",
+   "score": 4,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The text uses the vituperative term 'filth' to describe the minds of political opponents, which is a form of emotionally charged invective.",
+   "rebuttal": "This statement aligns with the RSS's long-standing emphasis on 'seva' (selfless service) and social reform. The RSS has been a vocal and active supporter of the Swachh Bharat Abhiyan since its inception. Swayamsevaks regularly organize and participate in cleanliness drives across the nation, viewing physical cleanliness as a civic duty and an expression of patriotism. The reference to cleaning \"filth... in some leaders' mind\" is a metaphorical call for ideological integrity and probity in public life. It reflects the RSS's core mission of 'vyakti nirman' (character building) and fostering national duty, selfless service, and integrity. The aim is to cleanse the political sphere of corruption, divisiveness, and anti-national sentiments, which the organization views as detrimental to the nation's health. This dual focus on physical and ethical cleanliness is central to its vision for a strong Bharat.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Congress_revamps_Seva_Dal_to__counter__RSS__0001__formatted_output.json",
+   "doc_title": "Congress revamps Seva Dal to 'counter' RSS",
+   "doc_url": "https://www.indiatoday.in/india/story/congress-revamps-seva-dal-to-counter-rss-1257897-2018-06-11",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Deepali Singh - indiatoday.in"
+   ],
+   "doc_score": 6.25,
+   "site": "",
+   "pub_date": "2018-06-12",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

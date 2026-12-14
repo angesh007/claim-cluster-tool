@@ -1,0 +1,990 @@
+{
+ "type": "weekly",
+ "period": "2025-W38",
+ "previous_period": "2025-W37",
+ "range": [
+  "2025-09-15",
+  "2025-09-21"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:08",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "body (published line)": 14,
+  "gemini (high)": 4
+ },
+ "stats": {
+  "counts": {
+   "claims": 18,
+   "documents": 2,
+   "clusters": 7,
+   "unclustered_claims": 10,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.5,
+   "max": 8
+  },
+  "severity": {
+   "low": 3,
+   "medium": 5,
+   "high": 9,
+   "severe": 1
+  },
+  "source_types": {
+   "Academia": 18
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 6
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 3
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "C18 Denial of Phobia's Existence as a Phobic Act",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "D31 Attribution of All Societal Ills",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 10,
+   "Misrepresentation of RSS": 5,
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Blaming RSS for Societal Problems": 2,
+   "Dehumanization or Hate Speech": 2
+  },
+  "themes": {
+   "unclustered": 10,
+   "diaspora-abroad": 5,
+   "hindu-supremacy": 3,
+   "victimhood-narrative": 1,
+   "gandhi-assassination": 1,
+   "citizenship-caa": 1,
+   "majoritarianism-ethnic-democracy": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00371",
+    "name": "Hindu supremacist ideology fosters far-right alliances",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00004",
+    "name": "Hindutva = Hindu supremacy",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00100",
+    "name": "Hindu and white supremacist alliance",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00229",
+    "name": "HAF funded by Hindu supremacists",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00080",
+    "name": "'Hinduphobia' as false victimhood",
+    "n": 1,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00001",
+    "name": "Godse was an RSS member",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00017",
+    "name": "NRC-CAA makes Muslims second-class",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Confronting a pro-hindutva multiracial right with solidarity",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 14,
+    "doc_score": 10.0
+   },
+   {
+    "title": "The world’s most powerful volunteers",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 4,
+    "doc_score": 6.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 18,
+    "prev": 0,
+    "diff": 18,
+    "pct": null
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.5,
+   "prev": 0,
+   "diff": 5.5,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "medium": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 18,
+    "prev": 0,
+    "diff": 18,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "diaspora-abroad": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "citizenship-caa": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "majoritarianism-ethnic-democracy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "victimhood-narrative": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "diaspora-abroad",
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "victimhood-narrative",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "majoritarianism-ethnic-democracy",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "citizenship-caa",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json::12",
+   "sentence": "Like the 'reverse racism' claims made by white supremacist critics of critical race theory, Hindu supremacists opposing critical caste theory also invoke victimhood by propagating a false narrative of 'Hinduphobia.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct, unqualified comparison of 'Hindu supremacists' to 'white supremacist critics' to assign guilt by association and shut down debate.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json",
+   "doc_title": "Confronting a pro-hindutva multiracial right with solidarity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Prachi Patankar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-09-19",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00080",
+   "cluster_name": "'Hinduphobia' as false victimhood",
+   "tags": [
+    "diaspora-abroad",
+    "victimhood-narrative"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json::5",
+   "sentence": "The alliance between Hindu supremacists and white supremacists is grounded in a shared Islamophobia.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct, unqualified comparison between 'Hindu supremacists' and 'white supremacists' and attributes their alliance to a shared bigotry.",
+   "rebuttal": "The RSS ideology is rooted in 'Integral Humanism' and 'cultural nationalism,' which emphasize social harmony and 'mutual respect.' Charges of intolerance are projections of Western exclusionary histories onto a Dharmic framework that accepts pluralism ('Sarva Dharma Sambhava'). Furthermore, the organization actively promotes the role of women through parallel structures like the Rashtra Sevika Samiti.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json",
+   "doc_title": "Confronting a pro-hindutva multiracial right with solidarity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Prachi Patankar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-09-19",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00100",
+   "cluster_name": "Hindu and white supremacist alliance",
+   "tags": [
+    "diaspora-abroad"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json::9",
+   "sentence": "Hindutva operatives have invented a new category called 'Hinduphobia,' weaponizing it as a reactionary weapon against anti-discrimination policies and other progressive measures.",
+   "score": 7,
+   "method": "C18 Denial of Phobia's Existence as a Phobic Act",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Explicitly denies the legitimacy of 'Hinduphobia' by claiming it was 'invented' and 'weaponized,' thus denying the existence of the prejudice it describes.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json",
+   "doc_title": "Confronting a pro-hindutva multiracial right with solidarity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Prachi Patankar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-09-19",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json::2",
+   "sentence": "Brahmanism is the fundamental ideology that governs caste supremacy, and which also underpins Hindu supremacy.",
+   "score": 6,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents a simplistic and demonizing reduction of Brahmanism, misrepresenting it as solely an ideology of supremacy to underpin the author's claims about Hindutva.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json",
+   "doc_title": "Confronting a pro-hindutva multiracial right with solidarity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Prachi Patankar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-09-19",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json::3",
+   "sentence": "Hindu supremacy, or 'Hindutva', embodies a political movement aimed at enshrining the superiority of a numerical minority of dominant-caste Hindus.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Defines Hindutva (the ideology linked to RSS) as being explicitly aimed at enshrining 'superiority,' a direct accusation of bigotry presented as fact.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json",
+   "doc_title": "Confronting a pro-hindutva multiracial right with solidarity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Prachi Patankar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-09-19",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00004",
+   "cluster_name": "Hindutva = Hindu supremacy",
+   "tags": [
+    "hindu-supremacy"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json::6",
+   "sentence": "Hindutva operatives have embedded themselves within global anti-Muslim networks.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Presents a conspiratorial narrative of 'operatives' embedding themselves in 'global anti-Muslim networks' without specific, falsifiable evidence.",
+   "rebuttal": "The RSS ideology is rooted in 'Integral Humanism' and 'cultural nationalism,' which emphasize social harmony and 'mutual respect.' Charges of intolerance are projections of Western exclusionary histories onto a Dharmic framework that accepts pluralism ('Sarva Dharma Sambhava'). Furthermore, the organization actively promotes the role of women through parallel structures like the Rashtra Sevika Samiti.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json",
+   "doc_title": "Confronting a pro-hindutva multiracial right with solidarity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Prachi Patankar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-09-19",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json::8",
+   "sentence": "HAF has continued to work with and receiving funding from Hindu supremacists, defended the Modi regime on Capitol Hill, and advanced the movement's casteism and anti-Muslim bigotry within America (Joshi 2024).",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses an organization of advancing 'casteism and anti-Muslim bigotry,' presenting this as an established fact.",
+   "rebuttal": "The RSS ideology is rooted in 'Integral Humanism' and 'cultural nationalism,' which emphasize social harmony and 'mutual respect.' Charges of intolerance are projections of Western exclusionary histories onto a Dharmic framework that accepts pluralism ('Sarva Dharma Sambhava'). Furthermore, the organization actively promotes the role of women through parallel structures like the Rashtra Sevika Samiti.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json",
+   "doc_title": "Confronting a pro-hindutva multiracial right with solidarity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Prachi Patankar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-09-19",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00229",
+   "cluster_name": "HAF funded by Hindu supremacists",
+   "tags": [
+    "diaspora-abroad"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json::11",
+   "sentence": "With that platform, they can then deny caste discrimination and spread anti-Muslim and anti-Sikh conspiracy theories and hate.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a direct, unsubstantiated accusation that Hindutva-aligned groups spread 'conspiracy theories and hate' against multiple communities.",
+   "rebuttal": "The RSS ideology is rooted in 'Integral Humanism' and 'cultural nationalism,' which emphasize social harmony and 'mutual respect.' Charges of intolerance are projections of Western exclusionary histories onto a Dharmic framework that accepts pluralism ('Sarva Dharma Sambhava'). Furthermore, the organization actively promotes the role of women through parallel structures like the Rashtra Sevika Samiti.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json",
+   "doc_title": "Confronting a pro-hindutva multiracial right with solidarity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Prachi Patankar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-09-19",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json::13",
+   "sentence": "This reflects the growing ties between the Hindutva right and the white- nationalist right.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Creates a simplistic equivalency by directly linking the 'Hindutva right' with the 'white-nationalist right' without nuanced analysis.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json",
+   "doc_title": "Confronting a pro-hindutva multiracial right with solidarity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Prachi Patankar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-09-19",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00371",
+   "cluster_name": "Hindu supremacist ideology fosters far-right alliances",
+   "tags": [
+    "diaspora-abroad",
+    "hindu-supremacy"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The world’s most powerful volunteers__formatted_output.json::3",
+   "sentence": "Many Muslims live, in practice, as second-class citizens.",
+   "score": 6,
+   "method": "D31 Attribution of All Societal Ills",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "Attributes the alleged status of Muslims as 'second-class citizens' directly to the success of the RSS's mission, scapegoating the organization for a major societal problem.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The world’s most powerful volunteers__formatted_output.json",
+   "doc_title": "The world’s most powerful volunteers",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "The Economist"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2025-09-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00017",
+   "cluster_name": "NRC-CAA makes Muslims second-class",
+   "tags": [
+    "citizenship-caa",
+    "majoritarianism-ethnic-democracy"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json::1",
+   "sentence": "The rise of Hindu supremacist ideology, particularly through networks with the Bharatiya Janata Party (BJP) and Rashtriya Swayamsevak Sangh (RSS), has fostered alliances with far-right movements in the U.S.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly labels RSS as promoting 'Hindu supremacist ideology' and equates its alliances with 'far-right movements,' an unsubstantiated accusation of malice.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json",
+   "doc_title": "Confronting a pro-hindutva multiracial right with solidarity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Prachi Patankar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-09-19",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00371",
+   "cluster_name": "Hindu supremacist ideology fosters far-right alliances",
+   "tags": [
+    "diaspora-abroad",
+    "hindu-supremacy"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json::4",
+   "sentence": "It seeks to condense various faith traditions into a rigid and exclusionary interpretation of Hinduism.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.3 Exclusion of members of other Indian religious groups",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes a sinister motive to the movement, claiming its goal is to create a 'rigid and exclusionary' interpretation, rejecting any possibility of a good-faith synthesis.",
+   "rebuttal": "The dharma accepts multiple paths and does not claim exclusivity. Hindutva advocates 'mutual respect'—minorities are respected provided there is reciprocity and loyalty to the nation’s integrity. The criticism of specific groups is based on anti-national separatist ideologies or refusal to respect the native civilization, not on their theology or method of worship.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json",
+   "doc_title": "Confronting a pro-hindutva multiracial right with solidarity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Prachi Patankar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-09-19",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json::7",
+   "sentence": "Yet it has deep ties to Hindutva ideology and networks, and has been linked to spreading misinformation about Sikh Americans.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "8.4 RSS is close to BJP’s IT cell which produces and shares disinformation.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses an organization linked to Hindutva of the malicious act of 'spreading misinformation' without providing evidence within the immediate context.",
+   "rebuttal": "The RSS focuses on 'vyakti nirman' (man-making) and long-term social transformation, distinct from the electoral tactics of political parties. While there is ideological alignment on civilizational issues, attributing the specific operational strategies of a political party's IT cell to the RSS conflates a cultural organization with a political machine.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json",
+   "doc_title": "Confronting a pro-hindutva multiracial right with solidarity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Prachi Patankar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-09-19",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json::14",
+   "sentence": "For their part, anti-hate progressives will continue to challenge both the multi-racial far right and those haters masquerading in a more liberal multicultural guise.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Labels ideological opponents (contextually, Hindutva groups) as 'haters masquerading,' a direct accusation of malice and deception.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json",
+   "doc_title": "Confronting a pro-hindutva multiracial right with solidarity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Prachi Patankar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-09-19",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The world’s most powerful volunteers__formatted_output.json::2",
+   "sentence": "The RSS was banned in 1948, when a former member assassinated Mahatma Gandhi.",
+   "score": 5,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Invokes Gandhi's assassination by a former member to imply organizational guilt, a classic method of imposing perpetual blame despite legal exoneration.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The world’s most powerful volunteers__formatted_output.json",
+   "doc_title": "The world’s most powerful volunteers",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "The Economist"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2025-09-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00001",
+   "cluster_name": "Godse was an RSS member",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "The world’s most powerful volunteers__formatted_output.json::1",
+   "sentence": "Some of the organisation's early leaders professed admiration for European fascists.",
+   "score": 4,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Selectively highlights a controversial historical claim about admiration for fascists to negatively frame the organization's origins.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The world’s most powerful volunteers__formatted_output.json",
+   "doc_title": "The world’s most powerful volunteers",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "The Economist"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2025-09-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json::10",
+   "sentence": "These 'Modi Democrats' don't see a contradiction between their support for the far- right BJP in India and the left-of-center Democratic Party in America.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "13.2 Condemnation, blacklisting and cancelling of any public figure, academic, or politician simply for attending an RSS event, giving them an interview, or engaging in dialogue, regardless of the content that was uttered.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the pejorative label ‘Modi Democrats’ as a substitute for a nuanced argument, alongside a simplistic equation of the BJP with the 'far-right'.",
+   "rebuttal": "This advocacy reflects the philosophy of 'Integral Humanism,' which seeks to harmonize material progress with spiritual well-being. It rejects the notion that modernization requires Westernization, arguing instead that India can advance technologically while remaining anchored in its own ethical and cultural roots.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Confronting a pro-hindutva multiracial right with solidarity__formatted_output.json",
+   "doc_title": "Confronting a pro-hindutva multiracial right with solidarity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Prachi Patankar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-09-19",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The world’s most powerful volunteers__formatted_output.json::4",
+   "sentence": "The RSS is fuelled both by confidence and paranoia.",
+   "score": 3,
+   "method": "C22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Pathologizes the organization's motivations by attributing them to a psychological state ('paranoia') rather than treating them as ideological convictions.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The world’s most powerful volunteers__formatted_output.json",
+   "doc_title": "The world’s most powerful volunteers",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "The Economist"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2025-09-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

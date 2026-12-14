@@ -1,0 +1,1438 @@
+{
+ "type": "weekly",
+ "period": "2024-W31",
+ "previous_period": "2024-W30",
+ "range": [
+  "2024-07-29",
+  "2024-08-04"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:46",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 28
+ },
+ "stats": {
+  "counts": {
+   "claims": 28,
+   "documents": 3,
+   "clusters": 8,
+   "unclustered_claims": 20,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.43,
+   "max": 8
+  },
+  "severity": {
+   "low": 6,
+   "medium": 8,
+   "high": 12,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 25,
+   "Politicians": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 4
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 4
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 3
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 3
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "D28 Guilt by Association",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 12,
+   "Misrepresentation of RSS": 10,
+   "Fear-Mongering (\"hindutva\")": 8,
+   "Blaming RSS for Societal Problems": 6,
+   "Dehumanization or Hate Speech": 3,
+   "Guilt by Association": 1
+  },
+  "themes": {
+   "unclustered": 20,
+   "gandhi-assassination": 3,
+   "golwalkar-savarkar": 2,
+   "extremist-label": 1,
+   "institutions-capture": 1,
+   "political-attack": 1,
+   "hindu-supremacy": 1,
+   "anti-muslim-minorities": 1,
+   "nazi-fascist-comparison": 1,
+   "parallel-deep-state": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00022",
+    "name": "RSS oath puts Hindutva above nation",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00027",
+    "name": "RSS member civil servants can't be loyal",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00005",
+    "name": "Patel banned RSS after Gandhi's assassination",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00358",
+    "name": "Golwalkar: non-Hindus wholly subordinated",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00006",
+    "name": "Golwalkar admired Hitler's treatment of minorities",
+    "n": 1,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00088",
+    "name": "RSS 'poison' led to Gandhi's death",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00114",
+    "name": "RSS celebrated Gandhi's death with sweets",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00099",
+    "name": "RSS is a secretive organisation",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "The Now-Lifted Ban on RSS, an Edifice Built on Hatred and ...",
+    "url": "https://m.thewire.in/article/communalism/the-now-lifted-ban-on-rss-an-edifice-built-on-hatred-and-bigotry-was-justified",
+    "source_type": "Media",
+    "claims": 14,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Why RSS is a political organisation — and shouldn't be ...",
+    "url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 10.0
+   },
+   {
+    "title": "'Ban' on govt employees taking part in RSS activities ...",
+    "url": "https://indianexpress.com/article/political-pulse/bjp-ideology-national-interest-opposition-rss-9468297/",
+    "source_type": "Politicians",
+    "claims": 3,
+    "doc_score": 7.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 28,
+    "prev": 26,
+    "diff": 2,
+    "pct": 7.7
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 3,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 8,
+    "prev": 7,
+    "diff": 1,
+    "pct": 14.3
+   },
+   "unclustered_claims": {
+    "cur": 20,
+    "prev": 12,
+    "diff": 8,
+    "pct": 66.7
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 5.43,
+   "prev": 5.27,
+   "diff": 0.16,
+   "pct": 3.0
+  },
+  "severity": {
+   "high": {
+    "cur": 12,
+    "prev": 11,
+    "diff": 1,
+    "pct": 9.1
+   },
+   "medium": {
+    "cur": 8,
+    "prev": 8,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "low": {
+    "cur": 6,
+    "prev": 6,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 25,
+    "prev": 26,
+    "diff": -1,
+    "pct": -3.8
+   },
+   "Politicians": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 12,
+    "prev": 14,
+    "diff": -2,
+    "pct": -14.3
+   },
+   "Misrepresentation of RSS": {
+    "cur": 10,
+    "prev": 3,
+    "diff": 7,
+    "pct": 233.3
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 8,
+    "prev": 5,
+    "diff": 3,
+    "pct": 60.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 5,
+    "diff": -2,
+    "pct": -40.0
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 20,
+    "prev": 12,
+    "diff": 8,
+    "pct": 66.7
+   },
+   "gandhi-assassination": {
+    "cur": 3,
+    "prev": 3,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "golwalkar-savarkar": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "hindu-supremacy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "parallel-deep-state": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "flag-constitution": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "freedom-struggle-british": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "parallel-deep-state",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "institutions-capture",
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   {
+    "theme": "political-attack",
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json::7",
+   "sentence": "In his book ( We or Our Nationhood Defined , 1938), Golwalkar also justified Hitler's genocide of Jews expressing his mindset to do the same for India's Muslims and other minority communities:",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct, unqualified accusation of genocidal intent by equating a leader's views with Hitler's actions, a severe form of demonization.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json",
+   "doc_title": "The Now-Lifted Ban on RSS, an Edifice Built on Hatred and ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-now-lifted-ban-on-rss-an-edifice-built-on-hatred-and-bigotry-was-justified",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00006",
+   "cluster_name": "Golwalkar admired Hitler's treatment of minorities",
+   "tags": [
+    "anti-muslim-minorities",
+    "golwalkar-savarkar",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::2",
+   "sentence": "the RSS has now become a state within the state - much like the dreaded Schutzstaffel.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The statement makes a direct, unqualified comparison of the RSS to the Nazi SS ('Schutzstaffel').",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Ban__on_govt_employees_taking_part_in_RSS_activities__0001__formatted_output.json::3",
+   "sentence": "No civil servant can be loyal to the nation if he is a member of RSS.",
+   "score": 7,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Categorically denies the possibility of national loyalty for any RSS member, a definitive dual loyalty accusation.",
+   "rebuttal": "This claim is unfounded as the RSS is a cultural organization, not a political party, and it functions entirely within the bounds of the Indian Constitution. RSS leaders have repeatedly expressed utmost reverence for the Constitution. The organization's work focuses on character-building, social service, and fostering patriotism—qualities that strengthen a citizen's commitment to the nation. A civil servant's membership in the RSS involves participation in nation-building activities, which complements their official duties. The Sangh does not have a parallel command structure or enforcement role that would conflict with state loyalty. Its emphasis on selfless service, demonstrated through extensive relief work by affiliates like Seva Bharati, cultivates a sense of duty that aligns perfectly with the responsibilities of a public servant dedicated to the nation.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Ban__on_govt_employees_taking_part_in_RSS_activities__0001__formatted_output.json",
+   "doc_title": "'Ban' on govt employees taking part in RSS activities ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/bjp-ideology-national-interest-opposition-rss-9468297/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "Liz Mathew",
+    "Sujit Bisoyi ",
+    "PTI ",
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00027",
+   "cluster_name": "RSS member civil servants can't be loyal",
+   "tags": [
+    "institutions-capture",
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json::4",
+   "sentence": "H.B. Hedgewar, the founder of Rashtriya Swayamsevak Sangh (RSS), had openly declared that its aim was not to oppose the British and join the movement for independence but to oppose the yavana-snakes (Muslims), who are the real enemies.",
+   "score": 7,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Attributes dehumanizing language ('yavana-snakes') to the founder to frame the organization's core purpose as inherently hateful.",
+   "rebuttal": "The RSS was founded to address the root cause of India's weakness—lack of national unity—which was seen as essential for sustaining freedom. RSS volunteers (Swayamsevaks) participated in various movements, including the 1930 Jungle Satyagraha. The organization focused on 'man-making' to create a disciplined society capable of achieving and maintaining Swaraj (self-rule), viewing independence as a civilizational restoration beyond just the transfer of political power.",
+   "rebuttal_source": "https://www.archivesofrss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json",
+   "doc_title": "The Now-Lifted Ban on RSS, an Edifice Built on Hatred and ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-now-lifted-ban-on-rss-an-edifice-built-on-hatred-and-bigotry-was-justified",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json::9",
+   "sentence": "Such is the venom of hatred and bigotry around which the colossal edifice of the RSS was built which continues to be in full display as manifested in the Haridwar genocide call in December 2021.",
+   "score": 7,
+   "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Uses vituperative language ('venom of hatred') and directly attributes a 'genocide call' by a fringe group to the RSS.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json",
+   "doc_title": "The Now-Lifted Ban on RSS, an Edifice Built on Hatred and ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-now-lifted-ban-on-rss-an-edifice-built-on-hatred-and-bigotry-was-justified",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Ban__on_govt_employees_taking_part_in_RSS_activities__0001__formatted_output.json::2",
+   "sentence": "Every RSS member takes an oath that puts Hindutva above the nation.",
+   "score": 6,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes an unsubstantiated factual claim about an RSS oath to assert that its members place ideology above the nation.",
+   "rebuttal": "This misinterprets the RSS oath (Pratijna). A swayamsevak pledges to work for the 'sarvangeen unnat' (all-round progress) of the 'Hindu Rashtra'. Within the Sangh's framework, 'Hindu Rashtra' is not a theocratic state superior to the Indian nation, but the nation's cultural and civilizational soul. It refers to the continuum of a civilization rooted in dharma. The oath is a lifelong commitment to strengthen this national foundation, which is seen as essential for India's unity, integrity, and prosperity. It is an expression of cultural nationalism, viewing service to the nation's core identity as the highest form of patriotism. Therefore, the oath reinforces commitment to the nation by dedicating oneself to its cultural essence, not by placing an ideology above it.",
+   "rebuttal_source": "https://www.rssfacts.org/the-rss-pratijna-a-vow-of-allegiance/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Ban__on_govt_employees_taking_part_in_RSS_activities__0001__formatted_output.json",
+   "doc_title": "'Ban' on govt employees taking part in RSS activities ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/bjp-ideology-national-interest-opposition-rss-9468297/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "Liz Mathew",
+    "Sujit Bisoyi ",
+    "PTI ",
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00022",
+   "cluster_name": "RSS oath puts Hindutva above nation",
+   "tags": [
+    "extremist-label"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json::1",
+   "sentence": "Sardar Patel was right in banning the RSS in 1948, which was responsible for violence during the Partition and assassination of Mahatma Gandhi.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly blames the RSS for Gandhi's assassination, a debunked historical claim, to build a negative narrative.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json",
+   "doc_title": "The Now-Lifted Ban on RSS, an Edifice Built on Hatred and ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-now-lifted-ban-on-rss-an-edifice-built-on-hatred-and-bigotry-was-justified",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00005",
+   "cluster_name": "Patel banned RSS after Gandhi's assassination",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json::5",
+   "sentence": "The non-Hindu people in Hindustan must adopt the Hindu culture and language, must learn to respect and hold in reverence Hindu religion, must entertain no idea but those of the glorification of Hindu race and culture... They may stay in the country wholly subordinate to the Hindu nation, claim nothing, deserve no privileges far less any preferential treatment, not even citizen's rights.",
+   "score": 6,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents a historical quote from a single text as the definitive and current ideology of the organization to portray it as extremist.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json",
+   "doc_title": "The Now-Lifted Ban on RSS, an Edifice Built on Hatred and ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-now-lifted-ban-on-rss-an-edifice-built-on-hatred-and-bigotry-was-justified",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00358",
+   "cluster_name": "Golwalkar: non-Hindus wholly subordinated",
+   "tags": [
+    "golwalkar-savarkar",
+    "hindu-supremacy"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json::6",
+   "sentence": "It is the same Golwalkar who had also given this dastardly call: \"Hindus, don't waste your energy fighting the British; save your energy to fight our internal enemies that are Muslims, Christians and Communists.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Uses a contested historical quote, framed as a 'dastardly call', to build a false narrative of anti-national and hateful intent.",
+   "rebuttal": "The RSS was founded to address the root cause of India's weakness—lack of national unity—which was seen as essential for sustaining freedom. RSS volunteers (Swayamsevaks) participated in various movements, including the 1930 Jungle Satyagraha. The organization focused on 'man-making' to create a disciplined society capable of achieving and maintaining Swaraj (self-rule), viewing independence as a civilizational restoration beyond just the transfer of political power.",
+   "rebuttal_source": "https://www.archivesofrss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json",
+   "doc_title": "The Now-Lifted Ban on RSS, an Edifice Built on Hatred and ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-now-lifted-ban-on-rss-an-edifice-built-on-hatred-and-bigotry-was-justified",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json::8",
+   "sentence": "With their plans to make Muslims second-rate citizens in independent India, RSS and Hindu Mahasabha bear a major responsibility for partition and the horrors that ensued.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes an unsubstantiated and false historical claim that the RSS bears 'major responsibility for partition'.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json",
+   "doc_title": "The Now-Lifted Ban on RSS, an Edifice Built on Hatred and ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-now-lifted-ban-on-rss-an-edifice-built-on-hatred-and-bigotry-was-justified",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json::11",
+   "sentence": "All their (RSS) speeches were full of communal poison.... As a final result of the poison, the country had to suffer the sacrifice of the valuable life of Gandhiji.",
+   "score": 6,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Selectively quotes a historical figure to reinforce the debunked myth of RSS responsibility for Gandhi's death, omitting exculpatory context.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json",
+   "doc_title": "The Now-Lifted Ban on RSS, an Edifice Built on Hatred and ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-now-lifted-ban-on-rss-an-edifice-built-on-hatred-and-bigotry-was-justified",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00088",
+   "cluster_name": "RSS 'poison' led to Gandhi's death",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json::12",
+   "sentence": "Opposition turned more severe, when the RSS men expressed joy and distributed sweets after Gandhiji's death.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents a well-known but unsubstantiated myth as a factual statement to demonize the organization's members.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json",
+   "doc_title": "The Now-Lifted Ban on RSS, an Edifice Built on Hatred and ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-now-lifted-ban-on-rss-an-edifice-built-on-hatred-and-bigotry-was-justified",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00114",
+   "cluster_name": "RSS celebrated Gandhi's death with sweets",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::4",
+   "sentence": "Behind the benign facade of social service and cultural revivalism, it has been involved in fanning communal divisions and widening cultural fault lines with the sole objective of controlling political power for its electoral arm, the BJP.",
+   "score": 6,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement dismisses positive actions ('social service') as a 'benign facade' for sinister motives.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::9",
+   "sentence": "Reward and punishment will both be decided by the local shakha.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement makes a direct claim of a secret, parallel power structure ('decided by the local shakha') controlling the state.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Ban__on_govt_employees_taking_part_in_RSS_activities__0001__formatted_output.json::1",
+   "sentence": "instead of aligning only to Bharat Mata's interests, the BJP is leading them towards keeping ideological interests first,",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses those following the ideology of prioritizing it over the nation's interests ('Bharat Mata').",
+   "rebuttal": "This claim creates a false dichotomy between ideological goals and national interests. For the RSS and its affiliates, the ideology of Hindutva is the very pathway to serving Bharat Mata. The Sangh's stated mission is to take the nation to a state of 'Param Vaibhav' (pinnacle of glory) by organizing society on the basis of its timeless cultural values. This ideology is not seen as a narrow political interest but as the articulation of the nation's essential civilizational character. As per Deendayal Upadhyaya's Integral Humanism, the goal is national cohesion and holistic progress rooted in India's own ethos. Therefore, acting in accordance with this ideology is considered the most profound way to protect and advance the true interests of the nation, or Bharat Mata.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Ban__on_govt_employees_taking_part_in_RSS_activities__0001__formatted_output.json",
+   "doc_title": "'Ban' on govt employees taking part in RSS activities ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/bjp-ideology-national-interest-opposition-rss-9468297/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "Liz Mathew",
+    "Sujit Bisoyi ",
+    "PTI ",
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json::2",
+   "sentence": "The communal outfit propagates the same hatred and violence to this day.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Uses the slur 'communal outfit' and makes an unsubstantiated claim that the organization propagates hatred and violence.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json",
+   "doc_title": "The Now-Lifted Ban on RSS, an Edifice Built on Hatred and ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-now-lifted-ban-on-rss-an-edifice-built-on-hatred-and-bigotry-was-justified",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json::3",
+   "sentence": "A history loaded with violence, hate and bigotry",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This section header makes a sweeping, unsubstantiated accusation that characterizes the organization's entire history as negative.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json",
+   "doc_title": "The Now-Lifted Ban on RSS, an Edifice Built on Hatred and ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-now-lifted-ban-on-rss-an-edifice-built-on-hatred-and-bigotry-was-justified",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json::13",
+   "sentence": "Sadhvi Annapurnas of this world prove that even now communal poison is in full flow probably with more intensity.",
+   "score": 5,
+   "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Misattributes the actions of a fringe individual to the entire movement to claim 'communal poison is in full flow'.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json",
+   "doc_title": "The Now-Lifted Ban on RSS, an Edifice Built on Hatred and ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-now-lifted-ban-on-rss-an-edifice-built-on-hatred-and-bigotry-was-justified",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json::14",
+   "sentence": "Can the nation and its government be handed over to such venom?",
+   "score": 5,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "N/A N/A",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses alarmist rhetoric and vituperative language ('venom') to portray the organization as an existential threat.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json",
+   "doc_title": "The Now-Lifted Ban on RSS, an Edifice Built on Hatred and ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-now-lifted-ban-on-rss-an-edifice-built-on-hatred-and-bigotry-was-justified",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::1",
+   "sentence": "the RSS now infiltrates every facet of our lives, undermining merit for ideology.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement claims a total, secret takeover ('infiltrates every facet') of society, which is a grand conspiracy theory.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::7",
+   "sentence": "The recent order of the government removing the ban on government employees from participating in the activities of the RSS will spell doom for whatever remains of a free and fair bureaucracy.",
+   "score": 5,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "N/A N/A",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement uses exaggerated, apocalyptic language ('spell doom') to describe a policy change.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::10",
+   "sentence": "Will government employees who must uphold the Constitution, be able to do so without fear of upsetting the Shakha Karyawah, Nagar Karyawah, Zilla Karyawah or a Vibhag Karyawah?",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The rhetorical question implies that government employees' loyalty to the RSS will supersede their constitutional duty.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json::10",
+   "sentence": "If Hindu Mahasabha could be so virulent what could be said of the main outfit?",
+   "score": 4,
+   "method": "D28 Guilt by Association",
+   "topic": "13.1 Conflations: RSS founders, present day leaders, RSS, sangh Parivar, Hindutva ideology – any flaws identified with one of these is automatically projected on all of them.",
+   "categories": [
+    "Guilt by Association"
+   ],
+   "reasoning": "Uses a rhetorical question to condemn the RSS by associating it with another group labeled as 'virulent'.",
+   "rebuttal": "Western academic categories often impose 'alien molds' on Indian reality, distorting fluid social structures like 'varna' and 'jati' into rigid hierarchies. Challenging these narratives is an act of intellectual decolonization, aiming to present a truthful picture of India's organic social order.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Now-Lifted_Ban_on_RSS__an_Edifice_Built_on_Hatred_and__0001__formatted_output.json",
+   "doc_title": "The Now-Lifted Ban on RSS, an Edifice Built on Hatred and ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-now-lifted-ban-on-rss-an-edifice-built-on-hatred-and-bigotry-was-justified",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-07-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::3",
+   "sentence": "This hydra-headed slippery organisation called the RSS has always been highly secretive.",
+   "score": 4,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The statement uses vituperative language ('hydra-headed') to demonize the organization.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00099",
+   "cluster_name": "RSS is a secretive organisation",
+   "tags": [
+    "parallel-deep-state"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::8",
+   "sentence": "From now on, just the attire of a bureaucrat will ensure his posting to the position and place of his choice.",
+   "score": 4,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "N/A N/A",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement makes a sweeping, unsubstantiated claim about bureaucratic corruption based on attire, which is a form of alarmism.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::11",
+   "sentence": "Will the Indian National Congress be allowed to use any of its frontal organisations to officially infiltrate government offices?",
+   "score": 4,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement uses the loaded term 'infiltrate' in a rhetorical question to frame political activity as a sinister conspiracy.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::5",
+   "sentence": "Disowning those forces that get caught indulging in undesirable activities becomes easy in the absence of a publicly available membership register.",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement uses innuendo to suggest the organization has a deliberate policy to disown members who are caught in undesirable activities.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json::6",
+   "sentence": "The RSS is as cultural as Spic Macay is political.",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The statement uses sarcasm as a substitute for argument to dismiss the organization's stated purpose.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_is_a_political_organisation___and_shouldn_t_be__0001__formatted_output.json",
+   "doc_title": "Why RSS is a political organisation — and shouldn't be ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-bureaucracy-infiltration-9479147/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pawan Khera - Indian National Congress",
+    "indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-08-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "type": "weekly",
+ "period": "2026-W49",
+ "previous_period": "2026-W48",
+ "range": [
+  "2026-11-30",
+  "2026-12-06"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:42",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 2,
+   "clusters": 1,
+   "unclustered_claims": 2,
+   "red_flags": 1,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 2,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [
+   {
+    "site": "news18.com",
+    "n": 2
+   },
+   {
+    "site": "thewire.in",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   },
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1,
+   "Fear-Mongering (\"hindutva\")": 1,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 2,
+   "flag-constitution": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00091",
+    "name": "Hindutva against the Constitution",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "“RSS-ன் திட்டத்திற்கு ஆதரவாக நிற்பவர் 21-ஆம் ...",
+    "url": "https://www.google.com/goto?url=CAESygEBxCJF16cZxXpp7cTHH70U23dld0EHfyBfUam_ukPk5v1ijoJdr4WBR6DPkvv3nQp3JkOua-qB_mqJQzdJJ5Hkk1xjYxtzGG2cQn9PFdT0xPR38dZ9Q0JlQaE0CPP5aAa9Z8IbQnLlaehowLhGy-u5kE75bOJ_OqA0hhCBxmeTQBTT_-yaxrtCjXHPeePYlf-FilwK5M_CNPXFnMSfZwfQD656jAkXDlwdYbE_EvnKnBJ5DU1JnbmGJ1sC-siaZCGPnbveAIWmoE-s&gsessionid=3Nh44cfYSe5UZTFQdy1fLNC8ng9gdnfYAMW1QXafJwimu294wbtWxA",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   },
+   {
+    "title": "The Many Dangers of the BJP's Politics Over Delimitation ...",
+    "url": "https://m.thewire.in/article/politics/the-many-dangers-of-the-bjps-politics-over-delimitation-that-every-indian-should-worry-about",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 4.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 14,
+    "diff": -11,
+    "pct": -78.6
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 8,
+    "diff": -6,
+    "pct": -75.0
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 12,
+    "diff": -10,
+    "pct": -83.3
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 6,
+    "diff": -5,
+    "pct": -83.3
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   }
+  },
+  "avg_score": {
+   "cur": 4.0,
+   "prev": 4.14,
+   "diff": -0.14,
+   "pct": -3.4
+  },
+  "severity": {
+   "low": {
+    "cur": 2,
+    "prev": 9,
+    "diff": -7,
+    "pct": -77.8
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 4,
+    "diff": -3,
+    "pct": -75.0
+   },
+   "high": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 14,
+    "diff": -11,
+    "pct": -78.6
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 10,
+    "diff": -9,
+    "pct": -90.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 12,
+    "diff": -10,
+    "pct": -83.3
+   },
+   "flag-constitution": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "caste-brahminism": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "freedom-struggle-british": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "golwalkar-savarkar": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "political-attack": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "flag-constitution",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "caste-brahminism",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "political-attack",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "RSS-_________________________________21-__0001__formatted_output.json::1#0",
+   "sentence": "RSS-ன் திட்டத்திற்கு ஆதரவாக நிற்பவர் - 21-ஆம் நூற்றாண்டின் எட்டப்பன்.",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly labels anyone supporting the RSS as an 'Ettappan' (a historical traitor/betrayer), unsubstantiatedly accusing them of treason against the nation.",
+   "rebuttal": "The characterisation advanced by Manickam Tagore, which equates support for the Rashtriya Swayamsevak Sangh (RSS) with treasonous historical figures like Ettappan, is unfounded and mischaracterises the organisation’s foundational mission. The RSS’s vision, as articulated across its ideological literature and institutional history, is rooted in cultural nationalism, social harmony (samrasta), and civilizational rejuvenation. Far from undermining national sovereignty, the RSS emphasises undivided allegiance to the territorial integrity and civilizational continuum of Bharat, viewing the entire society as a unified, living organism rooted in dharma. Swayamsevaks have historically dedicated themselves to civic welfare, national defense assistance, and non-discriminatory disaster relief across the country, exemplified by widespread humanitarian efforts through organisations such as Seva Bharati. Labelling citizens or democratically elected representatives who support these cultural, decolonial, and civic objectives as traitors relies on rhetorical stigmatisation rather than an objective evaluation of the RSS’s patriotic and constitutionally compliant nation-building work.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Manickam Tagore"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "RSS-_________________________________21-__0001__formatted_output.json",
+   "doc_title": "“RSS-ன் திட்டத்திற்கு ஆதரவாக நிற்பவர் 21-ஆம் ...",
+   "doc_url": "https://www.google.com/goto?url=CAESygEBxCJF16cZxXpp7cTHH70U23dld0EHfyBfUam_ukPk5v1ijoJdr4WBR6DPkvv3nQp3JkOua-qB_mqJQzdJJ5Hkk1xjYxtzGG2cQn9PFdT0xPR38dZ9Q0JlQaE0CPP5aAa9Z8IbQnLlaehowLhGy-u5kE75bOJ_OqA0hhCBxmeTQBTT_-yaxrtCjXHPeePYlf-FilwK5M_CNPXFnMSfZwfQD656jAkXDlwdYbE_EvnKnBJ5DU1JnbmGJ1sC-siaZCGPnbveAIWmoE-s&gsessionid=3Nh44cfYSe5UZTFQdy1fLNC8ng9gdnfYAMW1QXafJwimu294wbtWxA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Manickam Tagore"
+   ],
+   "doc_score": 5.25,
+   "site": "news18.com",
+   "pub_date": "2026-11-30",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Many_Dangers_of_the_BJP_s_Politics_Over_Delimitation__0001__formatted_output.json::1",
+   "sentence": "Its ideological vision is not in favour of the secular and pluralistic foundations of the constitution.",
+   "score": 4,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders 'detested the Constitution of India' historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Explicitly claims that the ideological vision of the RSS opposes the secular and pluralistic foundations of the constitution.",
+   "rebuttal": "The characterisation advanced by Muneer in The Wire is contradicted by the foundational philosophy and official positions of the RSS. Far from opposing constitutional pluralism, the RSS views India's pluralistic ethos as civilizational, rooted in the Indic principles of anekāntavāda (multi-dimensional truth) and sarva dharma sambhāva (equal respect for all paths), which long predate Western political concepts. As articulated in Deendayal Upadhyaya's Integral Humanism, the nation is conceived not as an exclusionary majoritarian entity, but as a living organic order where diverse communities harmoniously coexist. Furthermore, the RSS has repeatedly affirmed its unequivocal allegiance to the Constitution of India. In his landmark 2018 Vigyan Bhawan address, RSS Sarsanghchalak Mohan Bhagwat explicitly endorsed the Constitution as the supreme consensus document of the nation and reiterated that Hindutva is inherently inclusive: \"Hindutva does not exclude Muslims; the day it is said that Muslims are not wanted, it will no longer be Hindutva.\" The RSS rejects theocratic statehood and majoritarian hegemony, advocating instead for civic equality, lawful governance, and mutual respect within a plural Bharat.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Muneer",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "The_Many_Dangers_of_the_BJP_s_Politics_Over_Delimitation__0001__formatted_output.json",
+   "doc_title": "The Many Dangers of the BJP's Politics Over Delimitation ...",
+   "doc_url": "https://m.thewire.in/article/politics/the-many-dangers-of-the-bjps-politics-over-delimitation-that-every-indian-should-worry-about",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Muneer",
+    "The Wire"
+   ],
+   "doc_score": 4.0,
+   "site": "thewire.in",
+   "pub_date": "2026-11-30",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00091",
+   "cluster_name": "Hindutva against the Constitution",
+   "tags": [
+    "flag-constitution"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "RSS-_________________________________21-__0001__formatted_output.json::2#1",
+   "sentence": "21-ஆம் நூற்றாண்டில் RSS-ன் அரசியல் திட்டத்திற்கு நாடாளுமன்றத்தில் ஆதரவாக நிற்பவர் யார்? அந்தத் திட்டத்திற்கு எதிராக ஜனநாயகத்திற்காகப் போராடுபவர் யார்?",
+   "score": 3,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Constructs a binary dichotomy asserting that one is either supporting the RSS's political project or fighting for democracy.",
+   "rebuttal": "The assertion advanced by Manickam Tagore establishes a false dichotomy between democratic governance and parliamentary support for policies aligned with the Rashtriya Swayamsevak Sangh (RSS). The RSS is a voluntary, cultural, and civilian movement committed to the Indian Constitution, while legislators who resonate with its civilizational philosophy participate through direct, popular electoral mandates. Describing legislative advocacy for cultural nationalism as an assault on democracy contradicts the reality of India’s constitutional parliamentary process. Moreover, the historical record demonstrates that the RSS actively defended Indian democracy during its greatest peril—the Emergency of 1975–1977. Thousands of swayamsevaks resisted the authoritarian suspension of civil liberties, enduring mass arrests, censorship, and harsh detentions under draconian laws to restore democratic institutions. Rather than seeking to subvert democracy, the RSS advocates for a participative, pluralistic social order (rashtra) grounded in ethical governance (dharma), decentralized social responsibility, and constitutional rule of law.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [
+    "Manickam Tagore"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS-_________________________________21-__0001__formatted_output.json",
+   "doc_title": "“RSS-ன் திட்டத்திற்கு ஆதரவாக நிற்பவர் 21-ஆம் ...",
+   "doc_url": "https://www.google.com/goto?url=CAESygEBxCJF16cZxXpp7cTHH70U23dld0EHfyBfUam_ukPk5v1ijoJdr4WBR6DPkvv3nQp3JkOua-qB_mqJQzdJJ5Hkk1xjYxtzGG2cQn9PFdT0xPR38dZ9Q0JlQaE0CPP5aAa9Z8IbQnLlaehowLhGy-u5kE75bOJ_OqA0hhCBxmeTQBTT_-yaxrtCjXHPeePYlf-FilwK5M_CNPXFnMSfZwfQD656jAkXDlwdYbE_EvnKnBJ5DU1JnbmGJ1sC-siaZCGPnbveAIWmoE-s&gsessionid=3Nh44cfYSe5UZTFQdy1fLNC8ng9gdnfYAMW1QXafJwimu294wbtWxA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Manickam Tagore"
+   ],
+   "doc_score": 5.25,
+   "site": "news18.com",
+   "pub_date": "2026-11-30",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

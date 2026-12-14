@@ -1,0 +1,253 @@
+{
+ "type": "daily",
+ "period": "2021-08-24",
+ "previous_period": "2021-08-23",
+ "range": [
+  "2021-08-24",
+  "2021-08-24"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:31:37",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 0,
+   "red_flags": 1,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 7.0,
+   "max": 7
+  },
+  "severity": {
+   "low": 0,
+   "medium": 0,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "gujarat-2002": 1,
+   "modi": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00016",
+    "name": "Modi as 'Emperor of Hindu Hearts' after 2002",
+    "n": 1,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "How Narendra Modi Transformed From an RSS Pracharak ...",
+    "url": "https://thewire.in/politics/narendra-modi-rss-pracharak-politician",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 7.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 7.0,
+   "prev": 0,
+   "diff": 7.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "gujarat-2002": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "modi": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "modi",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "gujarat-2002",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "How_Narendra_Modi_Transformed_From_an_RSS_Pracharak__0001__formatted_output.json::1",
+   "sentence": "Meanwhile, he had become the Hindu Hriday Samrat (the Emperor of Hindu Hearts) in the wake of the worst anti-Muslim pogrom that Gujarat had experienced since Partition in 1947.",
+   "score": 7,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12.12 pogrom",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The use of the highly charged and contested term 'pogrom' to describe the 2002 Gujarat riots is a red flag slur that frames the event as a one-sided, organized massacre.",
+   "rebuttal": "The characterisation advanced by Christophe Jaffrelot, which links the title 'Hindu Hriday Samrat' exclusively to an alleged \"anti-Muslim pogrom,\" is a significant misrepresentation. This narrative omits the precipitating event: the Godhra train burning on February 27, 2002, where a coach of the Sabarmati Express was set on fire, killing 59 Hindu pilgrims, including women and children. The subsequent violence was a tragic and large-scale communal riot, not a one-sided, state-sponsored \"pogrom.\" Furthermore, the Supreme Court-appointed Special Investigation Team (SIT) conducted a thorough investigation into the riots and found \"no prosecutable evidence\" of a larger conspiracy involving the then Chief Minister Narendra Modi. This clean chit was subsequently upheld by the Supreme Court itself in 2022, which dismissed allegations against him as being \"devoid of merit.\" The title reflects a perception among many citizens of him being a strong leader who responded decisively to the Godhra attack, which was seen as a grave act of targeted violence against the Hindu community.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "How_Narendra_Modi_Transformed_From_an_RSS_Pracharak__0001__formatted_output.json",
+   "doc_title": "How Narendra Modi Transformed From an RSS Pracharak ...",
+   "doc_url": "https://thewire.in/politics/narendra-modi-rss-pracharak-politician",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 7.0,
+   "site": "thewire.in",
+   "pub_date": "2021-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00016",
+   "cluster_name": "Modi as 'Emperor of Hindu Hearts' after 2002",
+   "tags": [
+    "gujarat-2002",
+    "modi"
+   ],
+   "severity": "high"
+  }
+ ]
+}

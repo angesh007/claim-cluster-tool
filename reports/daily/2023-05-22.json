@@ -1,0 +1,526 @@
+{
+ "type": "daily",
+ "period": "2023-05-22",
+ "previous_period": "2023-05-21",
+ "range": [
+  "2023-05-22",
+  "2023-05-22"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:30",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 10
+ },
+ "stats": {
+  "counts": {
+   "claims": 10,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 10,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.9,
+   "max": 8
+  },
+  "severity": {
+   "low": 0,
+   "medium": 4,
+   "high": 5,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 10
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 7
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "C29 Catastrophizing and Alarmism",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 8,
+   "Misrepresentation of RSS": 1,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 10
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Communal Textbooks, Teachers Who Brought Down Babri",
+    "url": "https://m.thewire.in/article/communalism/communal-textbooks-teachers-who-brought-down-babri-how-rss-schools-create-hindutva-foot-soldiers",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.9,
+   "prev": 0,
+   "diff": 5.9,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "medium": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json::10",
+   "sentence": "So, whenever there is a communal riot, all the students will rise up as Kattar Hindus. They prepare us for that day.",
+   "score": 8,
+   "method": "C29 Catastrophizing and Alarmism",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [],
+   "reasoning": "The article concludes with this quote, framing the entire school system as a production line for violent rioters, which is an extreme and alarmist conclusion.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json",
+   "doc_title": "Communal Textbooks, Teachers Who Brought Down Babri",
+   "doc_url": "https://m.thewire.in/article/communalism/communal-textbooks-teachers-who-brought-down-babri-how-rss-schools-create-hindutva-foot-soldiers",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Astha Savyasachi - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-05-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json::6",
+   "sentence": "The CABE Committee noted that much of the material in the so-called Sanskrit Jnan series taught in the RSS-run schools is \"designed to promote bigotry and religious fanaticism in the name of inculcating knowledge of culture in the young generation.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.1 RSS shakhas brainwash against minorities",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The author presents a quote accusing the curriculum of being intentionally 'designed to promote bigotry and religious fanaticism,' framing malice as the core purpose.",
+   "rebuttal": "Shakhas focus on 'Vṛddha Vyavasthā'—traditional protocols of discipline, patriotism, and character building. The goal is 'national cohesion,' not hatred. Calling the transmission of indigenous cultural values 'brainwashing' reveals a bias where only Western-approved education is seen as neutral, while Dharmic education is stigmatized as indoctrination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json",
+   "doc_title": "Communal Textbooks, Teachers Who Brought Down Babri",
+   "doc_url": "https://m.thewire.in/article/communalism/communal-textbooks-teachers-who-brought-down-babri-how-rss-schools-create-hindutva-foot-soldiers",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Astha Savyasachi - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-05-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json::1",
+   "sentence": "The Wire looked into the Vidya Bharati schools and their curriculum, which look designed to promote communal hatred and produce RSS footsoldiers.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.1 RSS shakhas brainwash against minorities",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the curriculum of being intentionally 'designed to promote communal hatred' and uses the dehumanizing term 'footsoldiers'.",
+   "rebuttal": "Shakhas focus on 'Vṛddha Vyavasthā'—traditional protocols of discipline, patriotism, and character building. The goal is 'national cohesion,' not hatred. Calling the transmission of indigenous cultural values 'brainwashing' reveals a bias where only Western-approved education is seen as neutral, while Dharmic education is stigmatized as indoctrination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json",
+   "doc_title": "Communal Textbooks, Teachers Who Brought Down Babri",
+   "doc_url": "https://m.thewire.in/article/communalism/communal-textbooks-teachers-who-brought-down-babri-how-rss-schools-create-hindutva-foot-soldiers",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Astha Savyasachi - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-05-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json::2",
+   "sentence": "Vidya Bharati schools across the country use false claims, cultural indoctrination and consistent anti-Muslim rhetoric to instil Hindutva ideology in young minds.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Presents sweeping accusations of systemic malice ('anti-Muslim rhetoric', 'indoctrination') as established fact without providing immediate, verifiable evidence.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json",
+   "doc_title": "Communal Textbooks, Teachers Who Brought Down Babri",
+   "doc_url": "https://m.thewire.in/article/communalism/communal-textbooks-teachers-who-brought-down-babri-how-rss-schools-create-hindutva-foot-soldiers",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Astha Savyasachi - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-05-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json::4",
+   "sentence": "Bhonsala Military School (BMS) in Nagpur has been linked to various attacks by Hindu extremists in the recent past.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly links an RSS-associated school to terrorism ('attacks by Hindu extremists'), creating guilt by association for the entire organization.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json",
+   "doc_title": "Communal Textbooks, Teachers Who Brought Down Babri",
+   "doc_url": "https://m.thewire.in/article/communalism/communal-textbooks-teachers-who-brought-down-babri-how-rss-schools-create-hindutva-foot-soldiers",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Astha Savyasachi - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-05-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json::9",
+   "sentence": "It further translates into an unabashed and butch display of armed strength by the Hindu right-wing aimed at browbeating the religious minorities in the area.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The author interprets a parade as being explicitly 'aimed at browbeating the religious minorities,' assigning malicious intent without evidence.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json",
+   "doc_title": "Communal Textbooks, Teachers Who Brought Down Babri",
+   "doc_url": "https://m.thewire.in/article/communalism/communal-textbooks-teachers-who-brought-down-babri-how-rss-schools-create-hindutva-foot-soldiers",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Astha Savyasachi - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-05-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json::3",
+   "sentence": "This was not the first time that a school run by the RSS was accused of indoctrinating its students with Islamophobia and other undemocratic, unconstitutional and intolerant beliefs.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.1 RSS shakhas brainwash against minorities",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Frames the school's purpose as 'indoctrinating' students with 'Islamophobia' and 'intolerant beliefs,' presenting these as factual outcomes rather than contested claims.",
+   "rebuttal": "Shakhas focus on 'Vṛddha Vyavasthā'—traditional protocols of discipline, patriotism, and character building. The goal is 'national cohesion,' not hatred. Calling the transmission of indigenous cultural values 'brainwashing' reveals a bias where only Western-approved education is seen as neutral, while Dharmic education is stigmatized as indoctrination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json",
+   "doc_title": "Communal Textbooks, Teachers Who Brought Down Babri",
+   "doc_url": "https://m.thewire.in/article/communalism/communal-textbooks-teachers-who-brought-down-babri-how-rss-schools-create-hindutva-foot-soldiers",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Astha Savyasachi - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-05-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json::5",
+   "sentence": "These books make unabashed efforts to gradually suffuse the concept of Hindu supremacy into the minds of students.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The author uses the highly charged term 'Hindu supremacy' to define the educational content, presenting a negative interpretation as a factual summary.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json",
+   "doc_title": "Communal Textbooks, Teachers Who Brought Down Babri",
+   "doc_url": "https://m.thewire.in/article/communalism/communal-textbooks-teachers-who-brought-down-babri-how-rss-schools-create-hindutva-foot-soldiers",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Astha Savyasachi - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-05-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json::7",
+   "sentence": "It spreads Hindutva propaganda masquerading as history, 'Delhi's Qutb Minar is even today famous in his (Qutbuddin Aibak) name.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Characterizes the educational material as 'propaganda masquerading as history,' which implies deliberate deception and falsification.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json",
+   "doc_title": "Communal Textbooks, Teachers Who Brought Down Babri",
+   "doc_url": "https://m.thewire.in/article/communalism/communal-textbooks-teachers-who-brought-down-babri-how-rss-schools-create-hindutva-foot-soldiers",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Astha Savyasachi - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-05-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json::8",
+   "sentence": "From students to foot soldiers",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This section heading uses the dehumanizing and militaristic term 'foot soldiers' to describe students, stripping them of agency.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Communal_Textbooks__Teachers_Who_Brought_Down_Babri__0001__formatted_output.json",
+   "doc_title": "Communal Textbooks, Teachers Who Brought Down Babri",
+   "doc_url": "https://m.thewire.in/article/communalism/communal-textbooks-teachers-who-brought-down-babri-how-rss-schools-create-hindutva-foot-soldiers",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Astha Savyasachi - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-05-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

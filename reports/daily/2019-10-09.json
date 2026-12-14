@@ -1,0 +1,243 @@
+{
+ "type": "daily",
+ "period": "2019-10-09",
+ "previous_period": "2019-10-08",
+ "range": [
+  "2019-10-09",
+  "2019-10-09"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:58",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 2
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.5,
+   "max": 5
+  },
+  "severity": {
+   "low": 1,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 2
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2
+  },
+  "themes": {
+   "unclustered": 2
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Mohan Bhagwat's Speech: Have the Tables Turned on RSS?",
+    "url": "https://thewire.in/politics/mohan-bhagwat-speech-rss-dussehra",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 5,
+    "diff": -3,
+    "pct": -60.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 5,
+    "diff": -3,
+    "pct": -60.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.5,
+   "prev": 5.2,
+   "diff": -0.7,
+   "pct": -13.5
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "high": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 5,
+    "diff": -3,
+    "pct": -60.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 4,
+    "diff": -2,
+    "pct": -50.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 5,
+    "diff": -3,
+    "pct": -60.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Mohan_Bhagwat_s_Speech__Have_the_Tables_Turned_on_RSS__0001__formatted_output.json::1",
+   "sentence": "entirely giving a miss to multiple cases of Muslims and Dalits having been killed in broad daylight by Hindutva supporters.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses 'Hindutva supporters' as a group of committing multiple murders, presenting this as an established fact being deliberately ignored.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mohan_Bhagwat_s_Speech__Have_the_Tables_Turned_on_RSS__0001__formatted_output.json",
+   "doc_title": "Mohan Bhagwat's Speech: Have the Tables Turned on RSS?",
+   "doc_url": "https://thewire.in/politics/mohan-bhagwat-speech-rss-dussehra",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2019-10-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Mohan_Bhagwat_s_Speech__Have_the_Tables_Turned_on_RSS__0001__formatted_output.json::2",
+   "sentence": "Instead, he sought to see those killings as an import from Christianity and Islam, conveniently shifting the blame to Abrahamic religions - something clearly arising out of traditional Hindutva bias.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Attributes a political argument to an inherent 'bias' within the Hindutva ideology, presenting bigotry as a core, established trait.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mohan_Bhagwat_s_Speech__Have_the_Tables_Turned_on_RSS__0001__formatted_output.json",
+   "doc_title": "Mohan Bhagwat's Speech: Have the Tables Turned on RSS?",
+   "doc_url": "https://thewire.in/politics/mohan-bhagwat-speech-rss-dussehra",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2019-10-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

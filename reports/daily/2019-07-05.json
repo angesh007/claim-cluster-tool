@@ -1,0 +1,875 @@
+{
+ "type": "daily",
+ "period": "2019-07-05",
+ "previous_period": "2019-07-04",
+ "range": [
+  "2019-07-05",
+  "2019-07-05"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:47",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "body (published line)": 19
+ },
+ "stats": {
+  "counts": {
+   "claims": 19,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 19,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.95,
+   "max": 8
+  },
+  "severity": {
+   "low": 3,
+   "medium": 6,
+   "high": 6,
+   "severe": 4
+  },
+  "source_types": {
+   "Academia": 19
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 6
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 3
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 3
+   },
+   {
+    "method": "C21 Collective Guilt and Punishment",
+    "n": 1
+   },
+   {
+    "method": "B8 Misappropriation of Symbols and Practices",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "C24 Denial of Agency and Self-Interpretation",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 10,
+   "Misrepresentation of RSS": 6,
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Dehumanization or Hate Speech": 3,
+   "Justification of Harm/Discrimination": 1,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 19
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "The Women of the Hindutva brigade",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 19,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 19,
+    "prev": 0,
+    "diff": 19,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 19,
+    "prev": 0,
+    "diff": 19,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.95,
+   "prev": 0,
+   "diff": 5.95,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "medium": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "severe": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 19,
+    "prev": 0,
+    "diff": 19,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 19,
+    "prev": 0,
+    "diff": 19,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::4",
+   "sentence": "The complicity has also involved an informed assent to such brutalities against Muslim women as gang rapes and the tearing open ofpregnant wombs in Bhopal and Surat in December 1992 and January 1993",
+   "score": 8,
+   "method": "C21 Collective Guilt and Punishment",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "Assigns collective guilt and 'informed assent' for horrific, specific atrocities to a broad group of women without evidence, which is a severe form of demonization.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::9",
+   "sentence": "Since all fascist movements cast their men as able soldiers and killers, their women are invariably asked to ensure exceptionally healthy bodies that would guarantee the production of the most efficient combatants.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly equates the movement with fascism and uses dehumanizing language by framing its men as 'killers' and women as producers of 'combatants'.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::13",
+   "sentence": "Even the new public role as priestesses of the cult of bloodshed, however, has been ahard-won victory.",
+   "score": 8,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses extreme, emotionally charged invective ('priestesses of the cult of bloodshed') to dehumanize and demonize women leaders.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::17",
+   "sentence": "Riots are, therefore, structured into the very logic of the Hindutva's long-term mobilizational strategy.",
+   "score": 8,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Promotes a grand conspiracy theory by claiming that riots are a deliberate, integral part of the movement's long-term strategy.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::2",
+   "sentence": "In this article I shall explore the location ofwomen within this neofascist movement' through a study of the women's wing ofthe RSS, the Rashtra Sevika Samiti.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.0 Just like Nazism / Zionism / Taliban / other extremist groups.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author explicitly labels the entire movement as 'neofascist,' a direct and unqualified equivalence to an extremist ideology.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::6",
+   "sentence": "As a counterpoint to such developments within the family itself, the Samiti has methodically fed its members on the intoxicating prospects of an apocalyptic violence against the enemies of the community, an impending battle that requires single-minded preparation from all activists and that promises equalparticipation to the women's contingent.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.1 RSS shakhas brainwash against minorities",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the Samiti of systematically indoctrinating its members for 'apocalyptic violence,' attributing a sinister and violent motive to their training.",
+   "rebuttal": "Shakhas focus on 'Vṛddha Vyavasthā'—traditional protocols of discipline, patriotism, and character building. The goal is 'national cohesion,' not hatred. Calling the transmission of indigenous cultural values 'brainwashing' reveals a bias where only Western-approved education is seen as neutral, while Dharmic education is stigmatized as indoctrination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::19",
+   "sentence": "At the same time, this limited yet real empowerment leads them to a complicity with fascist intolerance and violence, toward the creation of an authoritarian, antidemocratic social and political order.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly links the women's empowerment to 'complicity with fascist intolerance and violence,' reinforcing the simplistic and ahistorical equivalency.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::5",
+   "sentence": "women establishingthemselves aspolitical subjectsthrough an agenda ofhatred and brutality against a besieged minority.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Characterizes the entire political agenda of the subjects as one of 'hatred and brutality,' a sweeping demonization of their intent.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::8",
+   "sentence": "The Samiti seeks to deepen the conformist character of its constituency by diverting their attention away from concern about victims ofsocial oppression and their own class/caste complicity with existing orders of power relations to an alleged nonconcretized notion ofMuslim oppression of Hindu women through the ages.",
+   "score": 6,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes a sinister motive (diverting attention from their own social complicity) to the organization's focus on historical grievances, denying any possibility of genuine concern.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::15",
+   "sentence": "For many decades now, myths about an insatiable Muslim lust for the Hindu woman has been one ofthe staples of RSS propaganda, and selective memories of rape during the Partition riots are invoked and kept alive with great diligence.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Accuses the RSS of deliberately creating and propagating 'myths' and using historical trauma ('selective memories of rape') as propaganda tools.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::1",
+   "sentence": "The Vishwa Hindu Parishad (VHP) mobilizes religious institutions and personages, and in recent years has been in charge of coordinating a violent campaign against Indian Muslims.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the VHP, an RSS affiliate, of the crime of 'coordinating a violent campaign' without providing immediate, specific evidence.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::3",
+   "sentence": "large numbers of women have been extremely active and visible, not only in the rallies and campaigns but even in the actual episodes ofviolent attacks against Muslims:",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a broad, unsubstantiated claim that 'large numbers of women' have participated in 'violent attacks against Muslims'.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::11",
+   "sentence": "let the women fulfill their training schedule for it has always had a marked martial cast, with its worship of the armed Durga,* its military training, and its constant invocation of the theme of war,",
+   "score": 5,
+   "method": "B8 Misappropriation of Symbols and Practices",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Misappropriates the 'worship of the armed Durga' by decontextualizing it and presenting it solely as part of a 'martial cast' and preparation for 'war'.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::12",
+   "sentence": "Although women come out on the streets and scream for violence, and even engage in it, the reins of the campaign remain surely and inexorably in the hands of an all-male squad.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a blanket accusation that women in the movement 'scream for violence, and even engage in it' without providing specific evidence.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::14",
+   "sentence": "The Hindutva movement, then, positively depends on an unreformed Muslim patriarchy.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes a cynical and sinister motive, suggesting the movement's existence relies on the continuation of another community's social problems.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::16",
+   "sentence": "The Hindu woman is given an externalized enemy to focus on that helps obliterate and displace personal and immediate experiences of oppression within the family.",
+   "score": 5,
+   "method": "C22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Pathologizes members' political motivations as a psychological coping mechanism to avoid dealing with their own domestic oppression, denying them genuine political agency.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::7",
+   "sentence": "This mode ofprogress does not expose the women of the Hindutva brigade to polluting lower class/caste milieus or take them away from familial environs.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.1 Upper castes support Sangh Parivar.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Uses the loaded term 'polluting' to describe lower class/caste milieus, thereby attributing a casteist and bigoted worldview to the organization's strategy.",
+   "rebuttal": "The RSS explicitly rejects the fragmentation of society along caste lines, viewing the nation as a 'living organism' where all parts are interdependent. The organization works to dismantle rigid caste identities hardened by colonial classifications, promoting a unified Hindu society where social differentiation does not equate to hierarchy or discrimination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::10",
+   "sentence": "In a sense, the dazzling visibility of that spectacular triad of women-Sadvi Rithambara, Uma Bharati, and Vijayraje Scindia-is meant to blind us to the very crucial absence of women inthe heart ofeffective action and thinking.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "5.3 The RSS has Rashtra Sevika Samiti (women's wing) merely as a token",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes a deceptive and sinister motive ('meant to blind us') to the prominence of women leaders, rejecting any possibility of genuine leadership roles.",
+   "rebuttal": "The Rashtra Sevika Samiti is one of the largest voluntary women's organizations in the world, with its own independent leadership, shakhas, and activities. Dismissing a massive organization of dedicated women volunteers as a 'token' undermines their agency and significant contributions to social work, education, and cultural preservation over decades.",
+   "rebuttal_source": "https://grokipedia.com/page/Rashtriya_Swayamsevak_Sangh",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The Women of the Hindutva brigade__formatted_output.json::18",
+   "sentence": "Women are, therefore, not responding to a call of eternal Hindu feelings, but to certain contemporary transformations that are grafted onto a crucial cluster ofHindu institutions-temples, big religious foundations, and monastic establishments that are now acting as auxiliaries ofpolitical parties and organizations.",
+   "score": 4,
+   "method": "C24 Denial of Agency and Self-Interpretation",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Denies the members' agency and self-stated religious motivations, reinterpreting their actions as responses to institutional manipulation by political parties.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Women of the Hindutva brigade__formatted_output.json",
+   "doc_title": "The Women of the Hindutva brigade",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tanika Sarkar"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-07-05",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

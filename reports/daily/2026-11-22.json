@@ -1,0 +1,290 @@
+{
+ "type": "daily",
+ "period": "2026-11-22",
+ "previous_period": "2026-11-21",
+ "range": [
+  "2026-11-22",
+  "2026-11-22"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:34:35",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 0,
+   "red_flags": 1,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 4
+  },
+  "severity": {
+   "low": 1,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [
+   {
+    "site": "news18.com",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "caste-brahminism": 1,
+   "political-attack": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00171",
+    "name": "RSS leaders characterized as casteist and chauvinist",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Rahul Gandhi Targets BJP-RSS Over Hindu Traditions ...",
+    "url": "https://www.google.com/goto?url=CAESzwEBxCJF11hqSJMMubF_DQUuZvwkSKkLv3Wr4byv2r4qWalfk6bYoIyAhJeWMG9Zn19IZmfntZVI2vXCADAfcHLD2Ykbvw5_KhPtQJZb907FF6Ge7yTAIrLiZA5W8HvnwMmrGXI0M-cSQfwHFdT4kZVkHTo4eHHO5T1pyM3c5wWqqtajJQmDd5opQ_etfS_2MC9yy1pL4Xn7Qcxzp6C03pvnqgZHn2mNOoTOSyhrxDEBs2G0HFWw61dHTeekSyHWr1BHUBO7i00vI7UrVBuxnWI&gsessionid=3Nh44cfYSe5UZTFQdy1fLNC8ng9gdnfYAMW1QXafJwimu294wbtWxA",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 4.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 7,
+    "diff": -6,
+    "pct": -85.7
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "unclustered_claims": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   }
+  },
+  "avg_score": {
+   "cur": 4.0,
+   "prev": 5.29,
+   "diff": -1.29,
+   "pct": -24.4
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "high": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 7,
+    "diff": -6,
+    "pct": -85.7
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 4,
+    "diff": -3,
+    "pct": -75.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "caste-brahminism": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "unclustered": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "caste-brahminism",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "extremist-label",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "Rahul_Gandhi_Targets_BJP-RSS_Over_Hindu_Traditions__0001__formatted_output.json::1",
+   "sentence": "uncouth, greedy, casteist male chauvinists",
+   "score": 4,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "5.1 RSS is patriarchal with misogynistic ideology, subordinates women to traditional roles, glorifies male dominance, and resists gender equality.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses explicit derogatory slurs and ad hominem vituperation, branding the RSS as uncouth, greedy, casteist male chauvinists.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi labelling the Rashtriya Swayamsevak Sangh (RSS) as “uncouth, greedy, casteist male chauvinists” is contradicted by historical record and institutional practice. Far from being casteist, the RSS has from its inception pursued Samajik Samrasta (social harmony), completely discarding caste identifiers and hierarchy in its daily shakhas—an egalitarian environment acknowledged by both Mahatma Gandhi (1934) and Dr. B.R. Ambedkar (1939) upon visiting RSS camps. The allegation of male chauvinism ignores the Indic spiritual veneration of Stree Shakti—exemplified by Ardhanarishvara, which embodies the ontological equality of the feminine and masculine—as well as the autonomous Rashtra Sevika Samiti, founded in 1936 to cultivate female leadership, strength, and social self-reliance. Furthermore, labelling the organisation 'greedy' directly conflicts with its ethos of selfless service (seva) and ascetic dedication, exemplified by full-time pracharaks who take vows of austerity and celibacy, alongside extensive disaster-relief, healthcare, and educational initiatives operated without commercial motive. Such characterisations represent rhetorical political polemics that misrepresent a voluntary cultural movement committed to character-building and social cohesion.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "Rahul_Gandhi_Targets_BJP-RSS_Over_Hindu_Traditions__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi Targets BJP-RSS Over Hindu Traditions ...",
+   "doc_url": "https://www.google.com/goto?url=CAESzwEBxCJF11hqSJMMubF_DQUuZvwkSKkLv3Wr4byv2r4qWalfk6bYoIyAhJeWMG9Zn19IZmfntZVI2vXCADAfcHLD2Ykbvw5_KhPtQJZb907FF6Ge7yTAIrLiZA5W8HvnwMmrGXI0M-cSQfwHFdT4kZVkHTo4eHHO5T1pyM3c5wWqqtajJQmDd5opQ_etfS_2MC9yy1pL4Xn7Qcxzp6C03pvnqgZHn2mNOoTOSyhrxDEBs2G0HFWw61dHTeekSyHWr1BHUBO7i00vI7UrVBuxnWI&gsessionid=3Nh44cfYSe5UZTFQdy1fLNC8ng9gdnfYAMW1QXafJwimu294wbtWxA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 4.0,
+   "site": "news18.com",
+   "pub_date": "2026-11-22",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00171",
+   "cluster_name": "RSS leaders characterized as casteist and chauvinist",
+   "tags": [
+    "caste-brahminism",
+    "political-attack"
+   ],
+   "severity": "low"
+  }
+ ]
+}

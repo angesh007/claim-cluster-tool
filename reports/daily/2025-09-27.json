@@ -1,0 +1,219 @@
+{
+ "type": "daily",
+ "period": "2025-09-27",
+ "previous_period": "2025-09-26",
+ "range": [
+  "2025-09-27",
+  "2025-09-27"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:33:48",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (medium)": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 1,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 7.0,
+   "max": 7
+  },
+  "severity": {
+   "low": 0,
+   "medium": 0,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [
+   {
+    "site": "m.thewire.in",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Sangh Patiently Accumulated Power Without a Führer, But Modi Cult ...",
+    "url": "https://m.thewire.in/article/communalism/rss-at-100-sangh-undoing-modi-fuhrer-jaffrelot-varadarajan",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 7.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 7.0,
+   "prev": 0,
+   "diff": 7.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Sangh_Patiently_Accumulated_Power_Without_a_F_hrer__But_Modi_Cult__0001__formatted_output.json::1",
+   "sentence": "Sangh Patiently Accumulated Power Without a Führer, But Modi Cult ...",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The headline uses the term 'Führer,' a title exclusively associated with Adolf Hitler, to frame the discussion about the Sangh and Modi, creating a direct, though rhetorically structured, comparison to Nazism.",
+   "rebuttal": "The characterisation advanced by The Wire, which employs terms like 'Führer', fundamentally misrepresents the leadership structure and ethos of the Rashtriya Swayamsevak Sangh (RSS). The RSS does not operate on a dictatorial 'leader principle'. Instead, its highest decision-making body is the Akhil Bharatiya Pratinidhi Sabha (ABPS), a large council of representatives from across the country that meets to decide the organisation's policies and programs. The Sarkaryavah (General Secretary), who is the executive head, is elected by this body. The Sarsanghchalak's role is that of a guide and mentor ('margdarshak'), not a supreme commander with absolute authority. This collective and consultative model is the antithesis of a Fuhrer-led structure. Furthermore, describing a democratically elected Prime Minister as part of a 'cult' overlooks the distinction between the RSS, a socio-cultural organisation, and the BJP, an autonomous political party. While ideologically aligned, the RSS does not direct political appointments or governance, a fact affirmed by its own leadership.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2023/3/17/369791.html/amp",
+   "claim_attribution": [
+    "The Wire"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Sangh_Patiently_Accumulated_Power_Without_a_F_hrer__But_Modi_Cult__0001__formatted_output.json",
+   "doc_title": "Sangh Patiently Accumulated Power Without a Führer, But Modi Cult ...",
+   "doc_url": "https://m.thewire.in/article/communalism/rss-at-100-sangh-undoing-modi-fuhrer-jaffrelot-varadarajan",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 7.0,
+   "site": "m.thewire.in",
+   "pub_date": "2025-09-27",
+   "pub_date_source": "gemini (medium)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  }
+ ]
+}

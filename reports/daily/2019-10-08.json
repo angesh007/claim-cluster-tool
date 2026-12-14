@@ -1,0 +1,347 @@
+{
+ "type": "daily",
+ "period": "2019-10-08",
+ "previous_period": "2019-10-07",
+ "range": [
+  "2019-10-08",
+  "2019-10-08"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:57",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 5
+ },
+ "stats": {
+  "counts": {
+   "claims": 5,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.2,
+   "max": 6
+  },
+  "severity": {
+   "low": 1,
+   "medium": 2,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 5
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 4
+   },
+   {
+    "method": "B8 Misappropriation of Symbols and Practices",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 4,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 5
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "In Deepa Dhanraj's 1984 film on Hyderabad riots, a record ...",
+    "url": "https://www.firstpost.com/long-reads/in-deepa-dhanrajs-1984-film-on-hyderabad-riots-a-record-of-early-signs-of-communalism-in-indian-politics-7466891.html",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 7.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.2,
+   "prev": 0,
+   "diff": 5.2,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "In_Deepa_Dhanraj_s_1984_film_on_Hyderabad_riots__a_record__0001__formatted_output.json::3",
+   "sentence": "the new forms of Hindu supremacist mobilisation in Hyderabad",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Uses the term 'Hindu supremacist mobilisation' as a factual descriptor, presenting a systemic accusation of bigotry without evidence.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "In_Deepa_Dhanraj_s_1984_film_on_Hyderabad_riots__a_record__0001__formatted_output.json",
+   "doc_title": "In Deepa Dhanraj's 1984 film on Hyderabad riots, a record ...",
+   "doc_url": "https://www.firstpost.com/long-reads/in-deepa-dhanrajs-1984-film-on-hyderabad-riots-a-record-of-early-signs-of-communalism-in-indian-politics-7466891.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2019-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "In_Deepa_Dhanraj_s_1984_film_on_Hyderabad_riots__a_record__0001__formatted_output.json::5",
+   "sentence": "close-up documentation of the political leaders and hate speeches",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Categorically labels the speeches of political leaders (including BJP) as 'hate speeches,' presenting a serious accusation as an established fact.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "In_Deepa_Dhanraj_s_1984_film_on_Hyderabad_riots__a_record__0001__formatted_output.json",
+   "doc_title": "In Deepa Dhanraj's 1984 film on Hyderabad riots, a record ...",
+   "doc_url": "https://www.firstpost.com/long-reads/in-deepa-dhanrajs-1984-film-on-hyderabad-riots-a-record-of-early-signs-of-communalism-in-indian-politics-7466891.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2019-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "In_Deepa_Dhanraj_s_1984_film_on_Hyderabad_riots__a_record__0001__formatted_output.json::1",
+   "sentence": "What we filmed in 1984 was a process of supremacist politics in action.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly labels a political process as 'supremacist' without providing immediate, specific evidence, presenting a bigotry claim as fact.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "In_Deepa_Dhanraj_s_1984_film_on_Hyderabad_riots__a_record__0001__formatted_output.json",
+   "doc_title": "In Deepa Dhanraj's 1984 film on Hyderabad riots, a record ...",
+   "doc_url": "https://www.firstpost.com/long-reads/in-deepa-dhanrajs-1984-film-on-hyderabad-riots-a-record-of-early-signs-of-communalism-in-indian-politics-7466891.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2019-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "In_Deepa_Dhanraj_s_1984_film_on_Hyderabad_riots__a_record__0001__formatted_output.json::4",
+   "sentence": "dispensing rhetoric of political speech fuelled with communalist and fundamentalist ideologies.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Labels political speech from a BJP leader as being fueled by 'communalist' ideology, an unsubstantiated accusation of malice.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "In_Deepa_Dhanraj_s_1984_film_on_Hyderabad_riots__a_record__0001__formatted_output.json",
+   "doc_title": "In Deepa Dhanraj's 1984 film on Hyderabad riots, a record ...",
+   "doc_url": "https://www.firstpost.com/long-reads/in-deepa-dhanrajs-1984-film-on-hyderabad-riots-a-record-of-early-signs-of-communalism-in-indian-politics-7466891.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2019-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "In_Deepa_Dhanraj_s_1984_film_on_Hyderabad_riots__a_record__0001__formatted_output.json::2",
+   "sentence": "large Ganesh idols cast in militant forms",
+   "score": 4,
+   "method": "B8 Misappropriation of Symbols and Practices",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Frames religious symbols (Ganesh idols) as inherently aggressive ('militant forms'), decontextualizing them to imply violence.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "In_Deepa_Dhanraj_s_1984_film_on_Hyderabad_riots__a_record__0001__formatted_output.json",
+   "doc_title": "In Deepa Dhanraj's 1984 film on Hyderabad riots, a record ...",
+   "doc_url": "https://www.firstpost.com/long-reads/in-deepa-dhanrajs-1984-film-on-hyderabad-riots-a-record-of-early-signs-of-communalism-in-indian-politics-7466891.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2019-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

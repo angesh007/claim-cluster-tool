@@ -1,0 +1,1014 @@
+{
+ "type": "weekly",
+ "period": "2025-W44",
+ "previous_period": "2025-W43",
+ "range": [
+  "2025-10-27",
+  "2025-11-02"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:16",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 21
+ },
+ "stats": {
+  "counts": {
+   "claims": 21,
+   "documents": 1,
+   "clusters": 3,
+   "unclustered_claims": 16,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.14,
+   "max": 8
+  },
+  "severity": {
+   "low": 7,
+   "medium": 8,
+   "high": 4,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 21
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 7
+   },
+   {
+    "method": "19 Rejection of Any Possibility of Good Intent",
+    "n": 4
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   },
+   {
+    "method": "22 Pathologizing Members",
+    "n": 2
+   },
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 9,
+   "Dehumanization or Hate Speech": 7,
+   "Misrepresentation of RSS": 6,
+   "Fear-Mongering (\"hindutva\")": 6
+  },
+  "themes": {
+   "unclustered": 16,
+   "caste-brahminism": 4,
+   "hindu-rashtra": 2,
+   "nazi-fascist-comparison": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00420",
+    "name": "RSS rests on Brahminical supremacy",
+    "n": 2,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00419",
+    "name": "Non-Brahmins cannot be true nationals in Hindu nation",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00093",
+    "name": "RSS: longest-running fascist movement",
+    "n": 1,
+    "avg_score": 8.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+    "url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+    "source_type": "Media",
+    "claims": 21,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 21,
+    "prev": 6,
+    "diff": 15,
+    "pct": 250.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "unclustered_claims": {
+    "cur": 16,
+    "prev": 5,
+    "diff": 11,
+    "pct": 220.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.14,
+   "prev": 4.5,
+   "diff": 0.64,
+   "pct": 14.2
+  },
+  "severity": {
+   "medium": {
+    "cur": 8,
+    "prev": 2,
+    "diff": 6,
+    "pct": 300.0
+   },
+   "low": {
+    "cur": 7,
+    "prev": 3,
+    "diff": 4,
+    "pct": 133.3
+   },
+   "high": {
+    "cur": 4,
+    "prev": 1,
+    "diff": 3,
+    "pct": 300.0
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 21,
+    "prev": 0,
+    "diff": 21,
+    "pct": null
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 6,
+    "prev": 3,
+    "diff": 3,
+    "pct": 100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 6,
+    "prev": 3,
+    "diff": 3,
+    "pct": 100.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 16,
+    "prev": 5,
+    "diff": 11,
+    "pct": 220.0
+   },
+   "caste-brahminism": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "caste-brahminism",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "hindu-rashtra",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "gandhi-assassination",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::1",
+   "sentence": "The purveyors of Hindutva majoritarian ethno-national supremacism have been the oldest and the longest fascist movement in the world.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly labels Hindutva as a 'fascist movement' and 'ethno-national supremacism' without evidence or nuance.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00093",
+   "cluster_name": "RSS: longest-running fascist movement",
+   "tags": [
+    "nazi-fascist-comparison"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::19",
+   "sentence": "While Muslims and Christians are excluded because their punyabhumi is not in India, non-Brahmins are sub-ordinated or executed since they ostensibly don't have punya to own this bhumi.",
+   "score": 8,
+   "method": "7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Makes an extreme and unsubstantiated accusation of criminality, claiming the ideology supports the 'execution' of non-Brahmins.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::4",
+   "sentence": "In that Indian version of a fascist manifesto, Savarkar advocated that Hindutva is not Hinduism which is one among the many religions that originated from this geographical entity.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Labels a foundational text as an 'Indian version of a fascist manifesto' to assign guilt by association.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::14",
+   "sentence": "Thus, RSS and the BJP are hegemonising Brahminism by philosophical justification of caste inequality, cloaked in moral language.",
+   "score": 6,
+   "method": "7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.1 Upper castes support Sangh Parivar.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Makes a strong, unsubstantiated claim that the organizations are actively justifying 'caste inequality' through deceptive language.",
+   "rebuttal": "The RSS explicitly rejects the fragmentation of society along caste lines, viewing the nation as a 'living organism' where all parts are interdependent. The organization works to dismantle rigid caste identities hardened by colonial classifications, promoting a unified Hindu society where social differentiation does not equate to hierarchy or discrimination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::17",
+   "sentence": "Their vision of Bhāratīyatā equates Indian-ness with Brahminism, and their concept of Hindutva transforms the anti-caste, rationalist, and humanist teachings of Buddha, Basava, and Ambedkar into forms of \"treachery.",
+   "score": 6,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "1.2 Golwalkar provided the RSS with racist, ethno nationalistic, casteist ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Grossly misrepresents the ideology by claiming it equates Indian identity with Brahminism and labels anti-caste teachings as 'treachery'.",
+   "rebuttal": "Labeling Hindutva as 'ethno-nationalism' misapplies Western categories to an Indian reality. There is no 'ethnos' in the Western biological sense; the unity is based on sanskriti (culture) and dharma (ethical code), not blood or race. The accusation of racism ignores that the framework is spiritual and integrative, where even diverse communities are bound by shared sacred geography and moral culture, not ethnic exclusion.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::18",
+   "sentence": "Thus a true Sramana - a term which includes Muslims and Christians - can not be a true national in a Brahmanical Hindu Nation.",
+   "score": 6,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Creates a false binary where certain religious groups are inherently excluded from being 'true nationals' under the RSS vision.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00419",
+   "cluster_name": "Non-Brahmins cannot be true nationals in Hindu nation",
+   "tags": [
+    "caste-brahminism",
+    "hindu-rashtra"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::2",
+   "sentence": "The ideological foundations of the RSS and Savarkar's Hindutva rest upon Brahminical supremacy, not cultural inclusivity.",
+   "score": 5,
+   "method": "7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "1.2 Golwalkar provided the RSS with racist, ethno nationalistic, casteist ideology.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Asserts the core ideology is 'Brahminical supremacy' as an established fact without providing immediate evidence.",
+   "rebuttal": "Labeling Hindutva as 'ethno-nationalism' misapplies Western categories to an Indian reality. There is no 'ethnos' in the Western biological sense; the unity is based on sanskriti (culture) and dharma (ethical code), not blood or race. The accusation of racism ignores that the framework is spiritual and integrative, where even diverse communities are bound by shared sacred geography and moral culture, not ethnic exclusion.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00420",
+   "cluster_name": "RSS rests on Brahminical supremacy",
+   "tags": [
+    "caste-brahminism"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::6",
+   "sentence": "But the Savarkarite Hindutva will at once cunningly acknowledge the Indian origin of non-Brahmin and anti-Brahmnical religions, and also negate it or subordinate it to the Brahmin under the Hindutva garb.",
+   "score": 5,
+   "method": "19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Accuses Hindutva of 'cunningly' feigning inclusivity with the sinister ulterior motive of subordinating other religions.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::8",
+   "sentence": "It was bereft of any substantial anti-colonial content in it.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes the debunked claim that the movement lacked any anti-colonial substance, a form of historical falsification.",
+   "rebuttal": "The RSS was founded to address the root cause of India's weakness—lack of national unity—which was seen as essential for sustaining freedom. RSS volunteers (Swayamsevaks) participated in various movements, including the 1930 Jungle Satyagraha. The organization focused on 'man-making' to create a disciplined society capable of achieving and maintaining Swaraj (self-rule), viewing independence as a civilizational restoration beyond just the transfer of political power.",
+   "rebuttal_source": "https://www.archivesofrss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::9",
+   "sentence": "This notion defined Indian-ness (Bhāratīyatā) not in civic or territorial terms but through cultural, racial, and religious homogeneity.",
+   "score": 5,
+   "method": "7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "1.4 RSS views Hindu as a Race",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Accuses the ideology of being based on 'racial' homogeneity, which is a serious and unsubstantiated charge of bigotry.",
+   "rebuttal": "Savarkar and RSS leadership defined Hindutva as a cultural and geographical unity ('common nation, common civilization'), explicitly distinguishing it from religious dogmatism. The term 'Hindu' in this context refers to a civilizational identity open to all who regard India as their ancestral and sacred land, regardless of their specific mode of worship. It is a civilizational category, not a biological race.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::10",
+   "sentence": "Yet, in practice, Hindutva has functioned as an ideological instrument to glorify Brahminism while subordinating all other religions to it.",
+   "score": 5,
+   "method": "19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Denies any positive aspect by claiming Hindutva's sole practical function is to 'glorify Brahminism' and subordinate others.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::15",
+   "sentence": "He notes that contemporary political figures, including Narendra Modi, have echoed this logic by describing sanitation workers as \"karmayogis\" who find divinity in their hereditary vocation.",
+   "score": 5,
+   "method": "19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Misrepresents the term 'karmayogi' to imply a sinister motive of glorifying and enforcing hereditary, caste-based roles.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::16",
+   "sentence": "Thus the ideological foundations of the RSS and Savarkar's Hindutva rest upon Brahminical supremacy, not cultural inclusivity.",
+   "score": 5,
+   "method": "7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "1.2 Golwalkar provided the RSS with racist, ethno nationalistic, casteist ideology.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Repeats the unsubstantiated assertion that the ideology's foundation is 'Brahminical supremacy,' framing it as a factual conclusion.",
+   "rebuttal": "Labeling Hindutva as 'ethno-nationalism' misapplies Western categories to an Indian reality. There is no 'ethnos' in the Western biological sense; the unity is based on sanskriti (culture) and dharma (ethical code), not blood or race. The accusation of racism ignores that the framework is spiritual and integrative, where even diverse communities are bound by shared sacred geography and moral culture, not ethnic exclusion.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00420",
+   "cluster_name": "RSS rests on Brahminical supremacy",
+   "tags": [
+    "caste-brahminism"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::20",
+   "sentence": "Hence, a non-Brahmin cannot become a legitimate Hindu in a Brahmin nation.",
+   "score": 5,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "1.5 Golwalkar/RSS Hindu unity is fake because leaders are mostly upper caste",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Creates a false dichotomy by asserting that non-Brahmins are barred from being 'legitimate' Hindus within the RSS framework.",
+   "rebuttal": "The RSS framework envisions a 'living organism rooted in dharma' where every community contributes to the collective good, moving beyond the Western dichotomy of majority vs. minority or caste conflict. The goal is social harmony to unify diverse sects and communities under a shared ethos. The organization actively works to dismantle the rigid communal identities hardened by colonial policies, aiming for an organic cultural unity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00419",
+   "cluster_name": "Non-Brahmins cannot be true nationals in Hindu nation",
+   "tags": [
+    "caste-brahminism",
+    "hindu-rashtra"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::3",
+   "sentence": "One could be its reliance on the Brahminical hegemony and the deeply entrenched caste system.",
+   "score": 4,
+   "method": "7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.1 Upper castes support Sangh Parivar.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Attributes the organization's success to a reliance on 'Brahminical hegemony' and the caste system.",
+   "rebuttal": "The RSS explicitly rejects the fragmentation of society along caste lines, viewing the nation as a 'living organism' where all parts are interdependent. The organization works to dismantle rigid caste identities hardened by colonial classifications, promoting a unified Hindu society where social differentiation does not equate to hierarchy or discrimination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::5",
+   "sentence": "This cunning and co-optive interpretation of history was a ploy to undermine historical facts of Indian civilisation.",
+   "score": 4,
+   "method": "7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Attributes malicious intent ('cunning', 'ploy') to the organization's interpretation of history.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::7",
+   "sentence": "During the colonial period and in the wake of the anti-colonial movement, Brahminism invented and redefined for itself a political Hindutva based on the Brahminical hegemonic culture.",
+   "score": 4,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "1.2 Golwalkar provided the RSS with racist, ethno nationalistic, casteist ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Frames Hindutva not as an organic ideology but as a manipulative invention of 'Brahminism' to maintain hegemony.",
+   "rebuttal": "Labeling Hindutva as 'ethno-nationalism' misapplies Western categories to an Indian reality. There is no 'ethnos' in the Western biological sense; the unity is based on sanskriti (culture) and dharma (ethical code), not blood or race. The accusation of racism ignores that the framework is spiritual and integrative, where even diverse communities are bound by shared sacred geography and moral culture, not ethnic exclusion.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::11",
+   "sentence": "Over a period of time, this myth of Hindutva inclusivity has gained currency even among some non-Brahmin who feel they are proud Hindus, despite being sub-ordinate to the Brahminical hegemonic order.",
+   "score": 4,
+   "method": "22 Pathologizing Members",
+   "topic": "1.5 Golwalkar/RSS Hindu unity is fake because leaders are mostly upper caste",
+   "categories": [],
+   "reasoning": "Pathologizes non-Brahmin supporters as deluded followers of a 'myth' who are unaware of their own subordination.",
+   "rebuttal": "The RSS framework envisions a 'living organism rooted in dharma' where every community contributes to the collective good, moving beyond the Western dichotomy of majority vs. minority or caste conflict. The goal is social harmony to unify diverse sects and communities under a shared ethos. The organization actively works to dismantle the rigid communal identities hardened by colonial policies, aiming for an organic cultural unity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::13",
+   "sentence": "Savarkar thus recasts historical violence against Buddhists as a legitimate defence of the Hindu nation.",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Accuses a key figure of deliberately recasting historical violence, implying malicious historical revisionism.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::21",
+   "sentence": "To have contrary illusion is not only self-deception but a profound act of betrayal - a betrayal of Buddha, of Basava, and of the egalitarian spirit of Śramaṇa India.",
+   "score": 4,
+   "method": "22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "Pathologizes any support for the ideology as a mental failing ('illusion', 'self-deception'), denying members' agency.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json::12",
+   "sentence": "At this juncture, it is necessary to interrogate Hindutva and expose its hypocrisy.",
+   "score": 3,
+   "method": "19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames the entire ideology as inherently deceptive ('hypocrisy') and in need of exposure, precluding any good intent.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Buddha_and_Basava_Are_Anti-Nationals_in_the_Brahminical__Hindu__0001__formatted_output.json",
+   "doc_title": "Buddha and Basava Are Anti-Nationals in the Brahminical 'Hindu ...",
+   "doc_url": "https://m.thewire.in/article/communalism/buddha-and-basava-are-anti-nationals-in-the-brahminical-hindu-nation-of-the-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shivasundar - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-31",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

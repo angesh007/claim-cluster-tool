@@ -1,0 +1,430 @@
+{
+ "type": "daily",
+ "period": "2025-10-20",
+ "previous_period": "2025-10-19",
+ "range": [
+  "2025-10-20",
+  "2025-10-20"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:33:57",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 6
+ },
+ "stats": {
+  "counts": {
+   "claims": 6,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.5,
+   "max": 6
+  },
+  "severity": {
+   "low": 3,
+   "medium": 2,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Academia": 6
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 2
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Misrepresentation of RSS": 3,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 5,
+   "gandhi-assassination": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00001",
+    "name": "Godse was an RSS member",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 6,
+    "doc_score": 7.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.5,
+   "prev": 0,
+   "diff": 4.5,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "gandhi-assassination",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India__formatted_output.json::6",
+   "sentence": "The revised high-school textbook no longer says that the RSS was banned for a time after Gandhi's assassination and has cut references to the assassin's Hindu-nationalist beliefs.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "10.2 Textbook edits and “saffronisation” of education – marginalize Mughal history, Removal of RSS links to Gandhi assassination",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author presents as fact that RSS influence has led to the deliberate removal of negative historical information from textbooks, a serious accusation of promoting a falsified historical narrative.",
+   "rebuttal": "Removing links to Gandhi's assassination aligns with factual accuracy, as the Kapur Commission cleared the RSS of involvement. Regarding Mughal history, the focus is shifting to highlight indigenous governance and resistance, correcting a historical imbalance that glorified invaders while ignoring native empires. This is a decolonial project to assert the continuity of the Indian nation.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India__formatted_output.json",
+   "doc_title": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tripti Lahiri",
+    "Shan Li"
+   ],
+   "doc_score": 7.25,
+   "site": "",
+   "pub_date": "2025-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India__formatted_output.json::2",
+   "sentence": "People schooled in the RSS's thinking have risen to become members of parliament, state leaders, university deans and judges, and sit on government bodies.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement presents a narrative of widespread, systemic infiltration of all key state and civil institutions as an established fact, aligning with grand conspiracy theories of a takeover.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India__formatted_output.json",
+   "doc_title": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tripti Lahiri",
+    "Shan Li"
+   ],
+   "doc_score": 7.25,
+   "site": "",
+   "pub_date": "2025-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India__formatted_output.json::4",
+   "sentence": "Christians and Muslims, whom it sees as the descendants of former Hindus, must accept this culture as their own, it argues.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The sentence misrepresents a complex ideological position as a coercive demand ('must accept'), framing the RSS's worldview as inherently intolerant and aimed at forced assimilation.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India__formatted_output.json",
+   "doc_title": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tripti Lahiri",
+    "Shan Li"
+   ],
+   "doc_score": 7.25,
+   "site": "",
+   "pub_date": "2025-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India__formatted_output.json::1",
+   "sentence": "India's Rashtriya Swayamsevak Sangh, a right-wing Hindu group once banned following the assassination of Mahatma Gandhi by a Hindu nationalist, is stepping out of the shadows and flexing its power.",
+   "score": 4,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The sentence immediately links the RSS to Gandhi's assassination and the subsequent ban, a classic method of imposing historical guilt without providing the full context of legal exoneration.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India__formatted_output.json",
+   "doc_title": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tripti Lahiri",
+    "Shan Li"
+   ],
+   "doc_score": 7.25,
+   "site": "",
+   "pub_date": "2025-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India__formatted_output.json::3",
+   "sentence": "The group was banned briefly in 1948 after former member Nathuram Godse assassinated Gandhi.",
+   "score": 4,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This is a repetition of the theme, again directly linking the ban to the assassination by a 'former member' to reinforce guilt by association.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India__formatted_output.json",
+   "doc_title": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tripti Lahiri",
+    "Shan Li"
+   ],
+   "doc_score": 7.25,
+   "site": "",
+   "pub_date": "2025-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00001",
+   "cluster_name": "Godse was an RSS member",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India__formatted_output.json::5",
+   "sentence": "The RSS's official publication praised the university's announcement last year of a new security-studies center that will study Maratha King Shivaji, a 17th-century ruler who has been glorified by Hindu nationalists for battling the Mughal emperor Aurangzeb.",
+   "score": 3,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "9.5 RSS reveres polarizing historical figures like Savarkar",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The phrase 'glorified by Hindu nationalists' is a biased framing that selectively attributes reverence for a major historical figure to a specific political group, implying their motives are purely political.",
+   "rebuttal": "Savarkar is honored for defining Hindutva as a 'nationality' and for his sacrifices in the freedom struggle. His work provided the intellectual framework for decolonization, asserting that India is a 'common nation' with a shared history. Reverence for him is an acknowledgment of his role in reclaiming Indian selfhood, distinct from modern political controversies.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India__formatted_output.json",
+   "doc_title": "How a Right-Wing Hindu Group Went From Fringe to Mainstream in India",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Tripti Lahiri",
+    "Shan Li"
+   ],
+   "doc_score": 7.25,
+   "site": "",
+   "pub_date": "2025-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

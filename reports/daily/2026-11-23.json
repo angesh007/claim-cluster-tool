@@ -1,0 +1,346 @@
+{
+ "type": "daily",
+ "period": "2026-11-23",
+ "previous_period": "2026-11-22",
+ "range": [
+  "2026-11-23",
+  "2026-11-23"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:34:36",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 2,
+   "clusters": 1,
+   "unclustered_claims": 2,
+   "red_flags": 1,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 3.33,
+   "max": 4
+  },
+  "severity": {
+   "low": 3,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 2
+   },
+   {
+    "site": "news18.com",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Dehumanization or Hate Speech": 2,
+   "Blaming RSS for Societal Problems": 1,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 2,
+   "caste-brahminism": 1,
+   "political-attack": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00171",
+    "name": "RSS leaders characterized as casteist and chauvinist",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Kalady Sanskrit University Students End Hunger Strike as ...",
+    "url": "https://m.thewire.in/article/rights/kalady-sanskrit-university-students-end-hunger-strike-as-kerala-hc-quashes-their-suspension",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 3.25
+   },
+   {
+    "title": "Shiva-Parvati Row, BJP-RSS Jibe & Sonia-Rajiv Remark",
+    "url": "https://www.news18.com/videos/india/rahul-vs-himanta-shiva-parvati-row-bjp-rss-jibe-sonia-rajiv-remark-bjp-vs-congress-10436753.html",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 4.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "avg_score": {
+   "cur": 3.33,
+   "prev": 4.0,
+   "diff": -0.67,
+   "pct": -16.8
+  },
+  "severity": {
+   "low": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "caste-brahminism": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "political-attack": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Shiva-Parvati_Row__BJP-RSS_Jibe___Sonia-Rajiv_Remark__0001__formatted_output.json::1",
+   "sentence": "Congress leader and Leader of Opposition Rahul Gandhi has called the BJP and RSS \"uncouth, greedy, casteist male chauvinists\", accusing them of having no understanding of India's spiritual and religious traditions.",
+   "score": 4,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "5.1 RSS is patriarchal with misogynistic ideology, subordinates women to traditional roles, glorifies male dominance, and resists gender equality.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses direct derogatory slurs and pejorative labeling ('uncouth, greedy, casteist male chauvinists') against the RSS.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi describing the RSS and BJP as \"casteist male chauvinists\" devoid of spiritual understanding is contradicted by the movement's foundational tenets and operational record. Far from being casteist, the RSS promotes Samajik Samrasta (social harmony), deliberately rejecting caste hierarchies in daily shakhas where volunteers dine, train, and organize as equals—an egalitarian practice personally observed and commended by figures such as Dr. B.R. Ambedkar and Mahatma Gandhi. Accusations of chauvinism disregard the Rashtra Sevika Samiti, established in 1936 with the encouragement of RSS founder Dr. K.B. Hedgewar as India's largest autonomous women's volunteer organisation dedicated to female self-reliance and leadership. Spiritually, the RSS's ethos is derived from Swami Vivekananda's Vedantic service and Deendayal Upadhyaya's Integral Humanism, which emphasize selfless societal service (seva), the organic unity of society, and ethical responsibility rooted in dharma. This Indic worldview explicitly rejects both materialist greed and birth-based discrimination in favour of civilizational harmony and moral self-realisation.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "Shiva-Parvati_Row__BJP-RSS_Jibe___Sonia-Rajiv_Remark__0001__formatted_output.json",
+   "doc_title": "Shiva-Parvati Row, BJP-RSS Jibe & Sonia-Rajiv Remark",
+   "doc_url": "https://www.news18.com/videos/india/rahul-vs-himanta-shiva-parvati-row-bjp-rss-jibe-sonia-rajiv-remark-bjp-vs-congress-10436753.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 4.0,
+   "site": "news18.com",
+   "pub_date": "2026-11-23",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00171",
+   "cluster_name": "RSS leaders characterized as casteist and chauvinist",
+   "tags": [
+    "caste-brahminism",
+    "political-attack"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Kalady_Sanskrit_University_Students_End_Hunger_Strike_as__0001__formatted_output.json::1",
+   "sentence": "Even if we fail in life, we will not surrender to the RSS,\" said the protesting students after the order reversing their suspension, reports Maktoob Media .",
+   "score": 3,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "N/A N/A",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Catastrophizes a university disciplinary issue into an apocalyptic struggle of refusing to surrender to the RSS even at the cost of failing in life.",
+   "rebuttal": "The assertion framing campus student protests as a refusal to \"surrender to the RSS\" inappropriately conflates an internal university disciplinary dispute with a socio-cultural organisation. The Rashtriya Swayamsevak Sangh (RSS) is a voluntary civil society movement dedicated to character building, social reform, and civic service; it possesses no administrative, statutory, or disciplinary authority over higher education institutions. In the incident at the Sree Sankaracharya University of Sanskrit, the suspension of students and subsequent judicial interventions by the Kerala High Court pertained entirely to campus conduct rules, university statutes, and administrative inquiries. Invoking the RSS in standard campus disciplinary controversies is a well-worn rhetorical manoeuvre employed by partisan student groups to politicise institutional grievances and deflect from code-of-conduct proceedings. Neither the university administration nor the judicial process involved the RSS in any operational or structural capacity. Portraying institutional governance and court-regulated administrative processes as an ideological confrontation with the RSS misrepresents the movement's civic nature and distorts routine university governance.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Anonymous"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Kalady_Sanskrit_University_Students_End_Hunger_Strike_as__0001__formatted_output.json",
+   "doc_title": "Kalady Sanskrit University Students End Hunger Strike as ...",
+   "doc_url": "https://m.thewire.in/article/rights/kalady-sanskrit-university-students-end-hunger-strike-as-kerala-hc-quashes-their-suspension",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anonymous",
+    "M.V. Govindan"
+   ],
+   "doc_score": 3.25,
+   "site": "thewire.in",
+   "pub_date": "2026-11-23",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Kalady_Sanskrit_University_Students_End_Hunger_Strike_as__0001__formatted_output.json::2",
+   "sentence": "He said the word \"apologise\" was a reminder of the Sangh Parivar's past.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the demand for an apology as a mocking pejorative innuendo targeting the Sangh Parivar's past.",
+   "rebuttal": "The characterisation advanced by M.V. Govindan, claiming that demanding an apology is reminiscent of the \"Sangh Parivar's past,\" relies on a partisan historical caricature rather than factual history. This polemic typically misrepresents the legal petitions submitted by nationalist figures like Vinayak Damodar Savarkar during his brutal incarceration in the Andaman Cellular Jail. Submitting formal petitions under British colonial jurisprudence was an established legal mechanism utilised by numerous freedom fighters across ideological lines to secure release, maintain morale, and resume public resistance outside prison walls. Savarkar explicitly sought general amnesties for all political detainees rather than individual compromises. Furthermore, the organizational history of the RSS demonstrates consistent resistance to state repression. During the 1975–1977 Internal Emergency, tens of thousands of RSS swayamsevaks formed the backbone of the underground resistance, enduring prolonged imprisonment, severe torture, and unlawful bans without compromise until democratic freedoms were restored. Equating campus disciplinary accountability with slurs on the Sangh’s record represents political rhetoric rather than objective history.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "M.V. Govindan"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Kalady_Sanskrit_University_Students_End_Hunger_Strike_as__0001__formatted_output.json",
+   "doc_title": "Kalady Sanskrit University Students End Hunger Strike as ...",
+   "doc_url": "https://m.thewire.in/article/rights/kalady-sanskrit-university-students-end-hunger-strike-as-kerala-hc-quashes-their-suspension",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anonymous",
+    "M.V. Govindan"
+   ],
+   "doc_score": 3.25,
+   "site": "thewire.in",
+   "pub_date": "2026-11-23",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

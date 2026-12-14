@@ -1,0 +1,2298 @@
+{
+ "type": "daily",
+ "period": "2022-05-23",
+ "previous_period": "2022-05-22",
+ "range": [
+  "2022-05-23",
+  "2022-05-23"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:31:55",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "filename": 54
+ },
+ "stats": {
+  "counts": {
+   "claims": 54,
+   "documents": 1,
+   "clusters": 28,
+   "unclustered_claims": 24,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.85,
+   "max": 8
+  },
+  "severity": {
+   "low": 21,
+   "medium": 16,
+   "high": 15,
+   "severe": 2
+  },
+  "source_types": {
+   "Academia": 54
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 10
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 8
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 8
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 6
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 4
+   },
+   {
+    "method": "D28 Guilt by Association",
+    "n": 3
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 2
+   },
+   {
+    "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+    "n": 2
+   },
+   {
+    "method": "D25.1 Systematic Partnership Termination Demands",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 25,
+   "Misrepresentation of RSS": 17,
+   "Fear-Mongering (\"hindutva\")": 16,
+   "Justification of Harm/Discrimination": 5,
+   "Dehumanization or Hate Speech": 4,
+   "Guilt by Association": 3,
+   "Blaming RSS for Societal Problems": 2
+  },
+  "themes": {
+   "unclustered": 24,
+   "diaspora-abroad": 14,
+   "history-distortion": 7,
+   "anti-muslim-minorities": 4,
+   "sangh-network": 4,
+   "communal-violence": 4,
+   "caste-brahminism": 3,
+   "nazi-fascist-comparison": 2,
+   "victimhood-narrative": 2,
+   "hindu-supremacy": 1,
+   "vigilantes-militias": 1,
+   "extremist-label": 1,
+   "institutions-capture": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00018",
+    "name": "Hindu nationalist content in US textbooks",
+    "n": 3,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00148",
+    "name": "Hindutva inspired by Nazi treatment of Jews",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00203",
+    "name": "Hindutva like white nationalism",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00239",
+    "name": "'Hindu grievance' narratives",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00396",
+    "name": "Fascism-inspired Sangh Parivar",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00180",
+    "name": "Sangh connected to vigilante violence",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00386",
+    "name": "Upper-caste dominance, misogyny",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00257",
+    "name": "Lynching and criminalising minorities",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "hninfluenceusa",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 54,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 54,
+    "prev": 0,
+    "diff": 54,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 28,
+    "prev": 0,
+    "diff": 28,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 24,
+    "prev": 0,
+    "diff": 24,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.85,
+   "prev": 0,
+   "diff": 4.85,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 21,
+    "prev": 0,
+    "diff": 21,
+    "pct": null
+   },
+   "medium": {
+    "cur": 16,
+    "prev": 0,
+    "diff": 16,
+    "pct": null
+   },
+   "high": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 54,
+    "prev": 0,
+    "diff": 54,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 25,
+    "prev": 0,
+    "diff": 25,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 17,
+    "prev": 0,
+    "diff": 17,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 16,
+    "prev": 0,
+    "diff": 16,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 24,
+    "prev": 0,
+    "diff": 24,
+    "pct": null
+   },
+   "diaspora-abroad": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   },
+   "history-distortion": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "sangh-network": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "caste-brahminism": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "victimhood-narrative": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "vigilantes-militias": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "diaspora-abroad",
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   },
+   {
+    "theme": "history-distortion",
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   {
+    "theme": "sangh-network",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "caste-brahminism",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "20220523_hninfluenceusa.json::8",
+   "sentence": "Forms of ethnic cleansing in Assam43, 44 and genocidal45 actions against Muslim-majority Kashmir.46, 47",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is an extreme and unsubstantiated accusation of the highest order of criminality (ethnic cleansing, genocide), presented as a factual occurrence.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00190",
+   "cluster_name": "Ethnic cleansing in Assam and Kashmir",
+   "tags": [
+    "anti-muslim-minorities",
+    "communal-violence"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::47",
+   "sentence": "Hindu nationalists' tactics appear similar to those used by other right-wing groups, as observed by scholars, such as those of white supremacists, Neo-Nazis, Chinese nationalists, and Israeli right-wing adherents.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct, unqualified comparison of 'Hindu nationalists' to Neo-Nazis and white supremacists, using false analogy to assign guilt by association.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::1",
+   "sentence": "Hindutva's treatment of Muslims in India was inspired in part by Nazism's treatment of Jews4- a statement supported by contemporaneous records and scholarly research.5, 6",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The sentence makes a direct, unqualified comparison of Hindutva's actions to Nazism, presenting it as a scholarly supported fact.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00148",
+   "cluster_name": "Hindutva inspired by Nazi treatment of Jews",
+   "tags": [
+    "nazi-fascist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::4",
+   "sentence": "These fascism-inspired groups, called the Sangh Parivar (Sangh family, or the Sangh), operate a vast social ecosystem throughout India.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "9.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The text labels the Sangh Parivar as 'fascism-inspired,' a direct and unqualified comparison to an extremist ideology.",
+   "rebuttal": "Comparing the RSS to Fascism or Nazism imposes 'alien molds' on an Indian reality. The RSS structure is decentralized and volunteer-based, rooted in 'dharma' (duty) and 'family' concepts, not the totalitarian state worship of European fascism. Its goal is 'cultural nationalism' and 'swaraj' (self-rule), which is fundamentally different from Western authoritarian expansionism.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00396",
+   "cluster_name": "Fascism-inspired Sangh Parivar",
+   "tags": [
+    "nazi-fascist-comparison",
+    "sangh-network"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::48",
+   "sentence": "the development of forms of bonding and social assertions that employ virulent forms of xenophobia, racism, casteism, misogyny and/or Islamophobia;",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the groups of employing 'virulent forms' of bigotry as an inherent characteristic, presenting this as established fact without specific, verifiable evidence in the context.",
+   "rebuttal": "The RSS ideology is rooted in 'Integral Humanism' and 'cultural nationalism,' which emphasize social harmony and 'mutual respect.' Charges of intolerance are projections of Western exclusionary histories onto a Dharmic framework that accepts pluralism ('Sarva Dharma Sambhava'). Furthermore, the organization actively promotes the role of women through parallel structures like the Rashtra Sevika Samiti.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00089",
+   "cluster_name": "Xenophobia, casteism, Islamophobia",
+   "tags": [
+    "diaspora-abroad"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::54",
+   "sentence": "The next steps will require strengthening and building progressive organizations and infrastructure for monitoring and challenging such groups, enabling accountability for possible wrongdoing, energizing groups that do healing work with survivors and victims of gendered Islamophobic and casteist violence, working with other anti-extremism organizations to make it easier for people who wish to become whistleblowers or to leave Hindu nationalist groups and seek accountability to do so, and expanding networks of solidarity with pro-pluralism, pro-people's rights, and pro-democracy groups in South Asia and the United States.",
+   "score": 7,
+   "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "This is a direct and comprehensive call to action for a coordinated campaign of 'monitoring and challenging' the targeted groups, which constitutes incitement to systemic ostracism and discrimination.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::2",
+   "sentence": "Hindutva, or Hindu nationalism, is like white nationalism7,8 in that it believes that a single social group should have political dominance in a nation-state: in this case, Hindu nationalists dream of an upper-caste, Hindus-first India.9",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "9.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The text makes a direct equivalence between Hindu nationalism and white nationalism, a form of guilt by association.",
+   "rebuttal": "Comparing the RSS to Fascism or Nazism imposes 'alien molds' on an Indian reality. The RSS structure is decentralized and volunteer-based, rooted in 'dharma' (duty) and 'family' concepts, not the totalitarian state worship of European fascism. Its goal is 'cultural nationalism' and 'swaraj' (self-rule), which is fundamentally different from Western authoritarian expansionism.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00203",
+   "cluster_name": "Hindutva like white nationalism",
+   "tags": [
+    "diaspora-abroad",
+    "hindu-supremacy"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::7",
+   "sentence": "Lynching and criminalizing minorities (especially Muslims, Dalits, and Christians);30",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement presents 'lynching and criminalizing minorities' as a factual and defining action of the broader movement being described, which is a severe accusation of criminality.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00257",
+   "cluster_name": "Lynching and criminalising minorities",
+   "tags": [
+    "anti-muslim-minorities",
+    "communal-violence"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::14",
+   "sentence": "In 2017, news media reported that the RSS's health wing, Arogya Bharati, launched an apparent eugenics project to help parents bear a \"customised child.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author frames a health initiative as a 'eugenics project,' a term directly associated with Nazism, to create a sinister and ahistorical equivalence.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00212",
+   "cluster_name": "RSS eugenics project (Arogya Bharati)",
+   "tags": [
+    "sangh-network"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::20",
+   "sentence": "Hindu nationalists reportedly claim that Hindus are indigenous to the subcontinent, as part of its nativist and anti-minority discourses, despite wide-ranging evidence across multiple disciplines to the contrary.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The author dismisses a historical claim and labels the associated discourse as 'nativist and anti-minority,' attributing bigotry as the core motivation.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00198",
+   "cluster_name": "Hindus-indigenous claim as nativism",
+   "tags": [
+    "history-distortion"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::22",
+   "sentence": "Historically, academics in India and abroad have challenged the Sangh's efforts to police who is a \"Hindu,\" as well as its use of a mythologized glorious Hindu past to manufacture grievance politics against Muslims and Christians in the present and the invisibilization of Dalits and tribal/indigenous persons.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author uses loaded phrases like 'police who is a Hindu' and 'manufacture grievance politics' to endorse a highly negative and unsubstantiated view.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::24",
+   "sentence": "Physical violence and threats of physical violence by Hindu nationalists are less common in the United States, but still present.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a direct claim by the author attributing criminality (physical violence) to 'Hindu nationalists' as a group, presenting it as an established fact.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00283",
+   "cluster_name": "Hindu nationalist violence in the US",
+   "tags": [
+    "diaspora-abroad"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::26",
+   "sentence": "In India, Hindu nationalists have appeared to weaponize Indian criminal law on defamation to target scholars that challenge Hindu nationalist's mythologized version of history.",
+   "score": 6,
+   "method": "L38 \"Lawfare\" or Vexatious Litigation",
+   "topic": "6.3 Harassment of scholars and fight against academic freedom including through legal actions, doxxing of academics.",
+   "categories": [],
+   "reasoning": "The author uses the loaded term 'weaponize' and repeats the 'mythologized version of history' trope, framing legitimate legal action as an illegitimate attack.",
+   "rebuttal": "Legal action is a legitimate, democratic tool for seeking redress against defamation or the malicious spread of misinformation. Challenging scholars who propagate historical distortions is an exercise of the community's right to protect its civilizational integrity. It is an attempt to introduce plurality into an academic environment that has long excluded dharmic epistemologies.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00219",
+   "cluster_name": "Defamation law used against scholars",
+   "tags": [
+    "institutions-capture"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::28",
+   "sentence": "As of 2021, its stance on caste in the United States appears to be: it stands with the caste-privileged, while continuing to claim targeting and victimhood for the caste-privileged.",
+   "score": 6,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author invalidates the group's experience ('claim targeting and victimhood') and mislabels them as siding with oppressors ('stands with the caste-privileged').",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00145",
+   "cluster_name": "US Hindu groups side with caste-privileged",
+   "tags": [
+    "caste-brahminism",
+    "diaspora-abroad"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::44",
+   "sentence": "With the arrival of the Biden-Harris administration in January 2021, there was hope among observers that a new U.S. White House will be able to join other democratic countries and coalitions to urge India to change its trajectory away from authoritarianism and normalized atrocities.",
+   "score": 6,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "N/A N/A",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses exaggerated, apocalyptic language ('authoritarianism and normalized atrocities') to describe India's trajectory, creating a sense of moral panic.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::45",
+   "sentence": "...hope fades as the [Biden-Harris] administration's attention appears to be turning toward China and Russia through 2021, even as escalations of anti-Muslim sentiment in India reached the stage of large crowds pledging to kill Muslims to \"protect\" India, led by Hindu religious leaders.",
+   "score": 6,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses extreme examples of hate speech to create an atmosphere of imminent genocide, framing the situation in the most alarming terms possible.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00107",
+   "cluster_name": "Crowds pledging to kill Muslims",
+   "tags": [
+    "anti-muslim-minorities",
+    "communal-violence"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::50",
+   "sentence": "Will they vet their political appointees with connections to the Sangh, as numerous civil society groups have requested?",
+   "score": 6,
+   "method": "D39 Economic and Professional Blacklisting",
+   "topic": "N/A N/A",
+   "categories": [
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "This is a call to action for professional discrimination, suggesting individuals should be vetted (and implicitly disqualified) from jobs based on their affiliations.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::3",
+   "sentence": "It is alive in \"Hindu grievance\" narratives that demonize Muslims, 12 Christians, 13 and other targeted communities, and provides justifications for caste-14 and gender-based forms of control and violence against Dalits15 and other caste-oppressed groups.16",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The sentence accuses the ideology of actively demonizing religious minorities and justifying violence, attributing malicious intent without specific evidence in the immediate context.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00239",
+   "cluster_name": "'Hindu grievance' narratives",
+   "tags": [
+    "anti-muslim-minorities",
+    "victimhood-narrative"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::6",
+   "sentence": "The Sangh's vision \"combines cultural nationalism and political strategies aiming at flagrant social dominance by the upper castes, rapid economic development, cultural conservatism, intensified misogyny, and a firm grip on the instruments of state power.\"20",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.1 Upper castes support Sangh Parivar.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The author uses a quote to assert that the Sangh's core vision is malicious, aiming for 'flagrant social dominance' and 'intensified misogyny'.",
+   "rebuttal": "The RSS explicitly rejects the fragmentation of society along caste lines, viewing the nation as a 'living organism' where all parts are interdependent. The organization works to dismantle rigid caste identities hardened by colonial classifications, promoting a unified Hindu society where social differentiation does not equate to hierarchy or discrimination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00386",
+   "cluster_name": "Upper-caste dominance, misogyny",
+   "tags": [
+    "caste-brahminism"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::10",
+   "sentence": "cultivating a community that sees the world through a prism that ignores or supports Hindu nationalist violence and discrimination.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This sentence accuses the community of being cultivated to support 'violence and discrimination,' attributing malicious intent and complicity in criminality.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00174",
+   "cluster_name": "Community blind to Hindu nationalist violence",
+   "tags": [
+    "diaspora-abroad"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::11",
+   "sentence": "a set of strategies similar to those used by diasporic Hindu nationalism.",
+   "score": 5,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "9.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This sentence equates the strategies of Hindu nationalism with Russian election interference and 'lie/myth-based social networks,' creating a false equivalency.",
+   "rebuttal": "Comparing the RSS to Fascism or Nazism imposes 'alien molds' on an Indian reality. The RSS structure is decentralized and volunteer-based, rooted in 'dharma' (duty) and 'family' concepts, not the totalitarian state worship of European fascism. Its goal is 'cultural nationalism' and 'swaraj' (self-rule), which is fundamentally different from Western authoritarian expansionism.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::13",
+   "sentence": "The Sangh has an enormous number of development and disaster relief organizations, which often lay what scholars call the \"brickwork for hate and civil polarization.\"162",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The author uses a quote to frame all relief and development work as having a sinister ulterior motive: creating 'hate and civil polarization'.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00382",
+   "cluster_name": "Sangh charities as 'brickwork for hate'",
+   "tags": [
+    "sangh-network"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::15",
+   "sentence": "As noted by research, these youth camps and programs often harness the frustration and pain Hindu Americans experience when targeted by U.S. racism and direct their energies toward a worldview that conflates Hindu nationalism with Hinduism and cultivates anti-Muslim and anti-Christian sentiments toward minority communities in India.224",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.1 RSS shakhas brainwash against minorities",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The sentence asserts that youth programs are designed to 'cultivate anti-Muslim and anti-Christian sentiments,' a direct accusation of malicious intent and bigotry.",
+   "rebuttal": "Shakhas focus on 'Vṛddha Vyavasthā'—traditional protocols of discipline, patriotism, and character building. The goal is 'national cohesion,' not hatred. Calling the transmission of indigenous cultural values 'brainwashing' reveals a bias where only Western-approved education is seen as neutral, while Dharmic education is stigmatized as indoctrination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00144",
+   "cluster_name": "US youth camps exploit racism experience",
+   "tags": [
+    "diaspora-abroad"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::16",
+   "sentence": "Such \"Hindu victim\" and anti-Muslim discourse likely aids Hindu nationalists in attracting adherents from Hindu targets of racism in the U.S., while providing an opening for Hindu nationalists to ally with other Islamophobic right-wing groups, a process seemingly underway between the Government of India and Europe's right-wing politicians.234",
+   "score": 5,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "9.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This sentence creates guilt by association, claiming Hindu nationalists are allying with 'Islamophobic right-wing groups' to imply ideological equivalence.",
+   "rebuttal": "Comparing the RSS to Fascism or Nazism imposes 'alien molds' on an Indian reality. The RSS structure is decentralized and volunteer-based, rooted in 'dharma' (duty) and 'family' concepts, not the totalitarian state worship of European fascism. Its goal is 'cultural nationalism' and 'swaraj' (self-rule), which is fundamentally different from Western authoritarian expansionism.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00313",
+   "cluster_name": "'Hindu victim' discourse in the US",
+   "tags": [
+    "diaspora-abroad",
+    "victimhood-narrative"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::18",
+   "sentence": "The operation of Hindutva depends on the circulation of a mythologized South Asian history;",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This is the author's direct claim, dismissing an entire historical perspective as inherently false ('mythologized') without evidence.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00359",
+   "cluster_name": "Mythologised history",
+   "tags": [
+    "history-distortion"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::19",
+   "sentence": "Hindu nationalists' efforts to \"whitewash caste\" in U.S. textbooks sometimes tried to dismiss the concerns of Dalit activists by labeling them as Christian missionaries;",
+   "score": 5,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author uses the loaded term 'whitewash caste' to attribute malicious intent (covering up oppression) rather than describing a differing viewpoint.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00039",
+   "cluster_name": "'Whitewashing caste' in US textbooks",
+   "tags": [
+    "caste-brahminism",
+    "diaspora-abroad"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::23",
+   "sentence": "In terms of academic caliber, Hindu nationalist groups have struggled to compete with respected and established scholars like Irfan Habib, Tanikar Sarkar, and Romila Thapar, often confronting them in two ways: the first, through funding academic programs and academics that may be friendly to Hindu nationalism's mythologized, glorious Hindu past.",
+   "score": 5,
+   "method": "C22 Pathologizing Members",
+   "topic": "6.2 Contempt for scholars and academicians, and assault on true scholarship.",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This statement pathologizes an entire group as having lower 'academic caliber' and uses the 'mythologized' trope to dismiss their historical perspective.",
+   "rebuttal": "The critique is not against scholarship per se, but against a specific Eurocentric lens that equates history with material chronologies and dismisses Indic historical consciousness as 'myth.' Hindutva seeks to break the monopoly of these 'rules' set by Western academia, arguing that true scholarship must include indigenous perspectives and valid regional sources that have been systematically ignored.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00222",
+   "cluster_name": "Hindu nationalist scholars can't compete",
+   "tags": [
+    "history-distortion"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::25",
+   "sentence": "Through its grantmaking, Uberoi Foundation appears to be a part of the infrastructure of this culture of hostility, as is the same case with Infinity Foundation donors.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "6.3 Harassment of scholars and fight against academic freedom including through legal actions, doxxing of academics.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The author accuses the foundation's grantmaking of being part of an 'infrastructure' for a 'culture of hostility,' rejecting any possibility of good intent.",
+   "rebuttal": "Legal action is a legitimate, democratic tool for seeking redress against defamation or the malicious spread of misinformation. Challenging scholars who propagate historical distortions is an exercise of the community's right to protect its civilizational integrity. It is an attempt to introduce plurality into an academic environment that has long excluded dharmic epistemologies.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::27",
+   "sentence": "A civil lawsuit achieves objectives in addition to winning settlement funds: it enables Hindu nationalist groups to perform a dramatic and muscular public action for its base and drains education officials and academics of resources over a small portion of California textbooks, further incentivizing the academics and officials to simply give in to the Sangh during the next round of textbook revisions.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "L38 \"Lawfare\" or Vexatious Litigation",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The author dismisses the stated legal claims and instead attributes sinister ulterior motives like draining resources and intimidation, rejecting any good intent.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::29",
+   "sentence": "The HAF's work, using the language of human rights and multiculturalism, has allowed it to gain platforms and partnerships with legitimate civil and human rights groups, such as the Leadership Conference on Civil and Human Rights, where the HAF is a coalition member.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This sentence implies that HAF's use of human rights language is a deceptive tactic to infiltrate 'legitimate' groups, thereby rejecting any possibility of good intent.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00343",
+   "cluster_name": "HAF uses human-rights language",
+   "tags": [
+    "diaspora-abroad"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::49",
+   "sentence": "Will U.S. government bodies monitor relevant Sangh groups on U.S. soil?",
+   "score": 5,
+   "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "This is a call to action for government surveillance, a form of discrimination, based on the report's negative framing of the groups.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::51",
+   "sentence": "How will U.S. universities and state boards of education equip themselves to protect faculty and educators and stand up to Hindu nationalist funding and pressures in the areas of Indian and South Asian history, and \"Dharmic\" or \"Vedic\" studies?",
+   "score": 5,
+   "method": "D25.1 Systematic Partnership Termination Demands",
+   "topic": "6.3 Harassment of scholars and fight against academic freedom including through legal actions, doxxing of academics.",
+   "categories": [
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "This is a call for academic institutions to 'stand up to' (i.e., reject) funding and engagement from specific groups, framing them as an inherent threat.",
+   "rebuttal": "Legal action is a legitimate, democratic tool for seeking redress against defamation or the malicious spread of misinformation. Challenging scholars who propagate historical distortions is an exercise of the community's right to protect its civilizational integrity. It is an attempt to introduce plurality into an academic environment that has long excluded dharmic epistemologies.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::52",
+   "sentence": "What will rights coalitions and interfaith platforms that have accepted HAF and other Sangh-affiliated organizations as part of their membership, such as the Leadership Conference on Civil and Human Rights, do with that relationship?",
+   "score": 5,
+   "method": "D25.1 Systematic Partnership Termination Demands",
+   "topic": "13.3 Condemnation, blacklisting and cancelling of anyone associating with or cites work by Sangh parivar organizations (e.g., VHP, Seva Bharati, Vidya Bharati, Samskrit Bharati, Vanvasi Kalyan Ashram).Example – If you learn Sanskrit through Samskrita Bharati you are considered a Sanghi, since Samasrita Bharati is a Sangh Parivar organization. (Need a comprehensive list of Sangh Parivar organizations.)",
+   "categories": [
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "This is a rhetorical question inciting organizations to sever ties with Sangh-affiliated groups, promoting institutional ostracism.",
+   "rebuttal": "Organizations like Samskrita Bharati or Seva Bharati are dedicated to constructive social goals like promoting Sanskrit and serving marginalized communities ('Seva'). Stigmatizing these cultural and educational efforts solely based on their ideological affiliation is a disservice to the tangible benefits they provide to society and cultural preservation.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::5",
+   "sentence": "Human rights groups, scholars, and journalists have reported on the Sangh's connections to vigilante \"violence, intimidation and the enforcement of morality and majoritarian 'standards,'\"17 sometimes in collusion with police.18, 19",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This sentence accuses the Sangh of connections to 'vigilante' violence and intimidation, presenting criminality as a fact.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00180",
+   "cluster_name": "Sangh connected to vigilante violence",
+   "tags": [
+    "communal-violence",
+    "vigilantes-militias"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::12",
+   "sentence": "The RSS implements men-only paramilitary and ideological training141 in 57,000+ chapters in India, according to an RSS representative.142",
+   "score": 4,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The use of the term 'paramilitary' is a loaded descriptor intended to evoke comparisons to extremist or fascist groups without nuanced analysis.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00377",
+   "cluster_name": "Men-only paramilitary training in shakhas",
+   "tags": [
+    "extremist-label"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::17",
+   "sentence": "As discussed by other activists and scholars, Sangh development and education programs have been alleged to be part of the capillaries of social polarization and demonization of minorities in India.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This sentence interprets all development and education programs as having a sinister motive: the 'demonization of minorities'.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00139",
+   "cluster_name": "Sangh welfare programmes polarise society",
+   "tags": [
+    "sangh-network"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::21",
+   "sentence": "Purchasing a Place for Hindutva in Academia: Grants and Endowments",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This heading frames academic funding as inherently illegitimate ('Purchasing a Place'), rejecting any possibility of genuine academic interest or good intent.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::30",
+   "sentence": "In 2017, he wrote to California's State Board of Education in support HAF and the Hindu Education Foundation's efforts to insert Hindu nationalist content into California textbooks.",
+   "score": 4,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Labels educational content as 'Hindu nationalist' pejoratively, framing the advocacy as inherently negative without describing the content itself.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00018",
+   "cluster_name": "Hindu nationalist content in US textbooks",
+   "tags": [
+    "diaspora-abroad",
+    "history-distortion"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::32",
+   "sentence": "Revising U.S. textbooks to include Hindu nationalist content was a goal of HAF and other Sangh groups at least since 2005, per scholarly and news reporting.",
+   "score": 4,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Frames the goal of revising textbooks as inserting 'Hindu nationalist content,' a pejorative label used to delegitimize the effort without discussing substance.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C02971",
+   "cluster_name": "HAF goal: Hindutva content in US textbooks",
+   "tags": [
+    "diaspora-abroad",
+    "history-distortion"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::33",
+   "sentence": "Inserting Hindu nationalist histories into U.S. textbooks",
+   "score": 4,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Uses the pejorative label 'Hindu nationalist histories' to frame textbook revisions as illegitimate without providing evidence about the content.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00018",
+   "cluster_name": "Hindu nationalist content in US textbooks",
+   "tags": [
+    "diaspora-abroad",
+    "history-distortion"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::34",
+   "sentence": "Supported Hindu nationalist content in U.S. textbooks.",
+   "score": 4,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Repeatedly uses the pejorative label 'Hindu nationalist content' to characterize textbook advocacy as inherently negative.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00018",
+   "cluster_name": "Hindu nationalist content in US textbooks",
+   "tags": [
+    "diaspora-abroad",
+    "history-distortion"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::40",
+   "sentence": "One strange note is that PYP Yog Foundation, though its stated primary goal is to spread awareness of yoga's practice, apparently gave significant portions of its annual expenses to disaster relief in India",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Labels a charitable act (disaster relief) as 'strange,' automatically interpreting a positive action as having a suspicious ulterior motive.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::41",
+   "sentence": "While disaster relief is clearly a charitable category of work, such a drastic departure from the stated mission of the group and how those funds were used warrant further investigation.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames a positive action (disaster relief) as a 'drastic departure' that is suspicious and warrants investigation, rejecting the possibility of good intent.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::53",
+   "sentence": "Will independent journalists be able to report on Hindutva and its projects without repeating and amplifying its narratives and messaging?",
+   "score": 4,
+   "method": "B15.1 Propaganda Mandate Framing",
+   "topic": "8.1 RSS magazines serve as RSS mouthpieces for RSS's cultural nationalism",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Asserts that to 'properly' report on Hindutva, one must avoid its own narratives, positioning its self-representation as inherently false propaganda.",
+   "rebuttal": "RSS publications articulate a worldview centered on 'cultural nationalism,' which is a decolonial project aimed at reclaiming self-respect and continuity after colonial fragmentation. Labeling internal communication as 'propaganda' dismisses the legitimate right of a civilizational movement to express its perspective and counter the 'colonial distortions' prevalent in mainstream narratives.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::9",
+   "sentence": "To \"saffronize\" is to bring an institution or social sector into closer alignment with Hindu nationalism.61",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The author defines and uses the politically charged, derogatory term 'saffronize' as a substitute for neutral language.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::31",
+   "sentence": "He attended a 2019 Chicago celebration for the founding of the RSS.",
+   "score": 3,
+   "method": "D28 Guilt by Association",
+   "topic": "13.2 Condemnation, blacklisting and cancelling of any public figure, academic, or politician simply for attending an RSS event, giving them an interview, or engaging in dialogue, regardless of the content that was uttered.",
+   "categories": [
+    "Guilt by Association"
+   ],
+   "reasoning": "Presents the act of attending an RSS event as part of a list of negative actions, condemning the individual by association.",
+   "rebuttal": "This advocacy reflects the philosophy of 'Integral Humanism,' which seeks to harmonize material progress with spiritual well-being. It rejects the notion that modernization requires Westernization, arguing instead that India can advance technologically while remaining anchored in its own ethical and cultural roots.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::35",
+   "sentence": "Hindu Nationalist Influence Tactics on the U.S. Officials (Selected), 2014-2021",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The word 'Tactics' frames standard political activities like lobbying and outreach as sinister and manipulative.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::37",
+   "sentence": "After the lifting the ban, however, Modi and Hindu nationalism were mainstreamed on the world stage.",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The word 'mainstreamed' is used pejoratively, suggesting that Hindu nationalism is an illegitimate ideology that should have remained on the fringes.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::38",
+   "sentence": "A clue to the Biden-Harris administration's relationship to Hindu nationalism is the possible appointment of Sangh-affiliated individuals as officials in the administration.",
+   "score": 3,
+   "method": "D28 Guilt by Association",
+   "topic": "13.2 Condemnation, blacklisting and cancelling of any public figure, academic, or politician simply for attending an RSS event, giving them an interview, or engaging in dialogue, regardless of the content that was uttered.",
+   "categories": [
+    "Guilt by Association"
+   ],
+   "reasoning": "Frames the appointment of 'Sangh-affiliated individuals' as an inherently negative 'clue' or problem, condemning them by association.",
+   "rebuttal": "This advocacy reflects the philosophy of 'Integral Humanism,' which seeks to harmonize material progress with spiritual well-being. It rejects the notion that modernization requires Westernization, arguing instead that India can advance technologically while remaining anchored in its own ethical and cultural roots.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00449",
+   "cluster_name": "Sangh-affiliated individuals in Biden-Harris administration",
+   "tags": [
+    "diaspora-abroad"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::39",
+   "sentence": "This section provides brief notes on four persons with Hindu nationalist affiliations in, or close to, the Biden-Harris administration.",
+   "score": 3,
+   "method": "D28 Guilt by Association",
+   "topic": "13.2 Condemnation, blacklisting and cancelling of any public figure, academic, or politician simply for attending an RSS event, giving them an interview, or engaging in dialogue, regardless of the content that was uttered.",
+   "categories": [
+    "Guilt by Association"
+   ],
+   "reasoning": "Uses the label 'Hindu nationalist affiliations' to cast suspicion on individuals and delegitimize them based on their associations.",
+   "rebuttal": "This advocacy reflects the philosophy of 'Integral Humanism,' which seeks to harmonize material progress with spiritual well-being. It rejects the notion that modernization requires Westernization, arguing instead that India can advance technologically while remaining anchored in its own ethical and cultural roots.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::42",
+   "sentence": "HAF's partnership with the PHRRP itself appears strange, as PHRRP is not a tax-exempt group in India or the U.S., per its donations webpage, and HAF is already a tax-exempt organization that has been actively raising funds for Pakistani Hindu refugees via its website",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses the word 'strange' to cast suspicion on a partnership for refugee relief, implying a hidden, negative motive without making a direct claim.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::43",
+   "sentence": "The question raised is why the HAF was facilitating the transfer of funds through an organization that self-identifies as not tax-exempt.",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses a rhetorical question to create an atmosphere of suspicion and imply financial misconduct without making a direct, falsifiable claim.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::36",
+   "sentence": "HAF: Funding and Influence of the U.S. Sangh",
+   "score": 2,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The term 'Influence' is used within the report's overall negative framing to imply a sinister or illegitimate agenda.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "20220523_hninfluenceusa.json::46",
+   "sentence": "In this landscape is the Sangh's proliferating network of groups influencing multitudes of social sectors across India, the U.S. and other parts of the world.",
+   "score": 2,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "2.5 RSS is a long-term, expansionist social project spanning decades, if not centuries to achieve their goal.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The word 'proliferating' is used to suggest a dangerous, uncontrolled spread, like a disease, creating a sense of ominous expansion.",
+   "rebuttal": "The RSS is a long-term project aimed at the restoration of Swaraj (self-rule) at the level of consciousness and the preservation of a civilizational continuum. This is not 'expansionist' in an imperial sense but restorative. It aims to reconnect society with deep civilizational roots like desha and dharma that were eroded by colonization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "20220523_hninfluenceusa.json",
+   "doc_title": "hninfluenceusa",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Jasa Macher"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-23",
+   "pub_date_source": "filename",
+   "detected_at": "2026-03-12",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

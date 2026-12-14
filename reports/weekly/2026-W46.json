@@ -1,0 +1,1492 @@
+{
+ "type": "weekly",
+ "period": "2026-W46",
+ "previous_period": "2026-W45",
+ "range": [
+  "2026-11-09",
+  "2026-11-15"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:38",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 31
+ },
+ "stats": {
+  "counts": {
+   "claims": 31,
+   "documents": 10,
+   "clusters": 3,
+   "unclustered_claims": 25,
+   "red_flags": 11,
+   "slurs": 2
+  },
+  "score": {
+   "avg": 4.61,
+   "max": 6
+  },
+  "severity": {
+   "low": 14,
+   "medium": 13,
+   "high": 4,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 31
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 17
+   },
+   {
+    "site": "indiatoday.in",
+    "n": 5
+   },
+   {
+    "site": "thewire.in",
+    "n": 5
+   },
+   {
+    "site": "news18.com",
+    "n": 4
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 14
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 4
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "D34 Imposing a Singular, Negative Definition on \"Hindutva\"",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 20,
+   "Fear-Mongering (\"hindutva\")": 6,
+   "Misrepresentation of RSS": 4,
+   "Blaming RSS for Societal Problems": 3,
+   "Dehumanization or Hate Speech": 1,
+   "Guilt by Association": 1
+  },
+  "themes": {
+   "unclustered": 25,
+   "hindu-rashtra": 3,
+   "hindu-supremacy": 3,
+   "media-trolls": 2,
+   "freedom-struggle-british": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00077",
+    "name": "RSS promotes cultural and religious fundamentalism",
+    "n": 3,
+    "avg_score": 4.67
+   },
+   {
+    "id": "C00384",
+    "name": "Sangh websites spread abuse against Nehru",
+    "n": 2,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00013",
+    "name": "RSS played no role in freedom struggle",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Former CBI chief Nageswara Rao: 'RSS-BJP use Hindutva ...",
+    "url": "https://www.google.com/goto?url=CAESvwEBxCJF133oTQaw3AhpLNJ9VenQyY9rwSH5nzOVehnaw1psH4uD8C_IwrjYhTOu-ybkmVkTQpQNhHYwmbc9qP12DAHh_E2c2xDwyWtgcTXSuLPVbCG55uyZyVVnOqytVgRolue4kDco8apUxRhPbP4YeJZuugAmD9JNpw69Ba9wmPeAtd3WDQVmF1qaaPFxvBCqD9BpxOIK6I-EyOMXRYO6hELI0iMRLbn-BMqpY1nwoJ5327hJl5IHH4Jv7n22DQ&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+    "source_type": "Media",
+    "claims": 6,
+    "doc_score": 7.25
+   },
+   {
+    "title": "Priyank Kharge vs Tejasvi Surya over claim of RSS links ...",
+    "url": "https://www.google.com/goto?url=CAESwQEBxCJF1zGONPoekrtJQQ-_-6Gc0jR6AH32iujXkGlm8vyeygwxVGmivdEO7sLJt02Eg6gCOVkoLDCFgz70J4OaP3gf2wBCdpP6l1C2Cqj26WJ8NXIELD_gyE6V2rA55wAOd1BFXxEZjH6wSKEJNzfltO9njWDqIOCnZwoJXmONFVnYdkUJqMr-9-hriix-TQ6dKHkcdMSLVrtFVkiY0VGX9JBjfaXUcp-T7a_pdNoFqS0QVl2n4QjBGHXr4U_4y7zd&gsessionid=rLOnec0xdWO9BzcjbF67zqOpq6k_hiaTq4yOcs5FWqwungDgLgmdRg",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 7.0
+   },
+   {
+    "title": "Sonia Gandhi's Tutorial to Narendra Modi on Indian ...",
+    "url": "https://www.google.com/goto?url=CAESqgEBxCJF1zsQa0mHMxd_ycTMjKRzDaQ-GMYc9R0hHdzeXtsVyiadnLhlDXPcKvzcIX3hI4ohtLSIEfIMg7MTN1QKl0vbPfUUF3MHSOEa3igDMVfmqyQwIcoYlKPPEfGyDFpBO_wTgqWxL18LjqtqruhbEA00O2DwnkILY-YusV6K300jvADQCZZfAORBzHdJN9S5ov8h8pQNdFwn1hF8l0HK9UMjIXu46E6Gzg&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 6.0
+   },
+   {
+    "title": "Narendra Modi avoids eye contact during meetings, Sonia ...",
+    "url": "https://indianexpress.com/article/india/sonia-gandhi-memoir-belonging-pm-narendra-modi-interaction-10957479/",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 5.5
+   },
+   {
+    "title": "Sonia Gandhi understands Modi's 'discomfort' with elite ...",
+    "url": "https://www.google.com/goto?url=CAESvQEBxCJF1_NTWHKhxDHseTET3AcqhljDjANX0wLvp7J507SZnZimeStECet91jWloH10JJl_EtaGehWM8cudz5ATPnT4RpgTs6WhXmsFZzSt2uXcfJGGpAoCUE52WDHlTyMLZApa2cb7gGrxK0rXLJADRw6ymI7NdzGNoPXcgpkuiKalo0elzTBb71YGqNNFnqtbgIsKCWY6Eclk69alb0OmeGnlFkpChad8_yx0tPbcgFFpaZ9C2HuANngMAqE&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 5.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 31,
+    "prev": 20,
+    "diff": 11,
+    "pct": 55.0
+   },
+   "documents": {
+    "cur": 10,
+    "prev": 4,
+    "diff": 6,
+    "pct": 150.0
+   },
+   "clusters": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   },
+   "unclustered_claims": {
+    "cur": 25,
+    "prev": 18,
+    "diff": 7,
+    "pct": 38.9
+   },
+   "red_flags": {
+    "cur": 11,
+    "prev": 7,
+    "diff": 4,
+    "pct": 57.1
+   },
+   "slurs": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "avg_score": {
+   "cur": 4.61,
+   "prev": 4.75,
+   "diff": -0.14,
+   "pct": -2.9
+  },
+  "severity": {
+   "low": {
+    "cur": 14,
+    "prev": 6,
+    "diff": 8,
+    "pct": 133.3
+   },
+   "medium": {
+    "cur": 13,
+    "prev": 12,
+    "diff": 1,
+    "pct": 8.3
+   },
+   "high": {
+    "cur": 4,
+    "prev": 2,
+    "diff": 2,
+    "pct": 100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 31,
+    "prev": 20,
+    "diff": 11,
+    "pct": 55.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 20,
+    "prev": 9,
+    "diff": 11,
+    "pct": 122.2
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 6,
+    "prev": 8,
+    "diff": -2,
+    "pct": -25.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 4,
+    "prev": 5,
+    "diff": -1,
+    "pct": -20.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 3,
+    "prev": 5,
+    "diff": -2,
+    "pct": -40.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 25,
+    "prev": 18,
+    "diff": 7,
+    "pct": 38.9
+   },
+   "hindu-rashtra": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "media-trolls": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "freedom-struggle-british": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "flag-constitution": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "hindu-supremacy",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "hindu-rashtra",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "media-trolls",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "Factually_Flawed___Sonia_Gandhi_s_Memoir_Faces_Flak_For__0001__formatted_output.json::1",
+   "sentence": "But beyond the disputed dates lies a much bigger political argument which reflects Gandhi's assertion that the Rashtriya Swayamsevak Sangh (RSS) dreamt of a 'Hindu nation' that would 'replace India's constitutional identity' and relegate Muslims and Christians to second-class citizenship.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly attributes malicious intent to the RSS by asserting without evidence that it seeks to replace constitutional identity and relegate religious minorities to second-class citizenship.",
+   "rebuttal": "The assertion advanced by Sonia Gandhi that the RSS envisions a ‘Hindu nation’ designed to replace India’s constitutional identity and relegate minorities to second-class status fundamentally mischaracterises the Sangh’s civilizational framework. The RSS conceives of ‘Rashtra’ not as an exclusionary theocracy or Western-style ethno-state, but as an ancient cultural continuum rooted in dharma, pluralism, and mutual respect. As foundational thinkers emphasized, Hindutva represents civilizational belonging rather than theological dogma; Vinayak Damodar Savarkar explicitly noted that Hindutva is 'not a word of religion but of nationality', while Deendayal Upadhyaya’s *Integral Humanism* rejected Western majoritarian dichotomies in favour of an organic, plural dharmic order. Far from subverting constitutional guarantees, the RSS affirms equality before the law and national cohesion. As M.S. Golwalkar articulated in *Bunch of Thoughts*, the movement seeks unity rather than the suppression of any community. The Sangh consistently recognizes Indian Muslims and Christians as sharing common ancestry and soil with all Indians, upholding equal rights while expecting reciprocal civilizational loyalty, making claims of relegated citizenship groundless.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Factually_Flawed___Sonia_Gandhi_s_Memoir_Faces_Flak_For__0001__formatted_output.json",
+   "doc_title": "'Factually Flawed': Sonia Gandhi's Memoir Faces Flak For ...",
+   "doc_url": "https://www.google.com/goto?url=CAESugEBxCJF16TvleidsCuBJ8fSiqMIAxKts-BlsBYPVbjhBeIljBhtGu1CPBfOLt4G3SjMPWfUGYB8-k-2ljpHh_BM3bQyiQWhXLhLTvZdf9ZhkjQZxISoHBnN52FywL4UGdZDx4JTls-l8XthkiIlSKv6zEjaCJcNICeQPGc4H8BMrRZYuR6jw1JDo5xauVZU0MPT_YeLn6QKOUm5Is9A1_MTHKdLs7-VNOeIm73NuzTm4zkdI7R5bJoRxsw&gsessionid=sZdiLZmuYdcb-IYe7E1K1r_HpQGdA8_Ryb1dblknkd5LynvN-08IKA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi"
+   ],
+   "doc_score": 6.25,
+   "site": "news18.com",
+   "pub_date": "2026-11-11",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json::3",
+   "sentence": "Pseudo-secularism and pseudo-Hindutva are two sides of the same anti-India and anti-Hindu coin.",
+   "score": 6,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly labels the RSS and BJP as 'anti-India' and 'anti-Hindu' without factual substantiation.",
+   "rebuttal": "The claim by M Nageswara Rao equating 'pseudo-Hindutva' with 'pseudo-secularism' as two sides of an anti-India and anti-Hindu coin constructs a false equivalence. Pseudo-secularism in post-independence India was characterised by the imposition of European political frameworks that fostered communal vote-bank politics and fragmented the organic unity of society. In contrast, Hindutva is rooted in an Indic civilizational framework centered on dharma, mutual respect, and pluralism (anekāntavāda). As Deendayal Upadhyaya outlined in Integral Humanism, the Indic nation is an organic living whole rather than a mechanistic competition between majority and minority blocs. Hindutva seeks the decolonial reclamation of shared ancestry and cultural integrity for all Indians, explicitly rejecting majoritarian dominance and theological exclusivism. Conflating this civilizational renaissance with divisive politics misrecognizes its core objective of fostering national unity and safeguarding India's dharmic heritage.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "M Nageswara Rao"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json",
+   "doc_title": "Former CBI chief Nageswara Rao: 'RSS-BJP use Hindutva ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvwEBxCJF133oTQaw3AhpLNJ9VenQyY9rwSH5nzOVehnaw1psH4uD8C_IwrjYhTOu-ybkmVkTQpQNhHYwmbc9qP12DAHh_E2c2xDwyWtgcTXSuLPVbCG55uyZyVVnOqytVgRolue4kDco8apUxRhPbP4YeJZuugAmD9JNpw69Ba9wmPeAtd3WDQVmF1qaaPFxvBCqD9BpxOIK6I-EyOMXRYO6hELI0iMRLbn-BMqpY1nwoJ5327hJl5IHH4Jv7n22DQ&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M Nageswara Rao"
+   ],
+   "doc_score": 7.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json::6",
+   "sentence": "I call them Hindu drohis - traitors to Hindus.",
+   "score": 6,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Applies a direct pejorative label of treason ('Hindu drohis' / traitors) to RSS leadership and affiliates.",
+   "rebuttal": "The characterisation advanced by M Nageswara Rao labeling the RSS and its affiliated organisations as 'Hindu drohis' (traitors to Hindus) is unfounded and misconstrues the foundational purpose of the Sangh movement. Far from compromising Hindu interests, the RSS operates as a civilizational and cultural movement dedicated to the consolidation, social cohesion, and revitalization of Hindu society. As articulated in Deendayal Upadhyaya’s Integral Humanism (1965), the Indic nation (rashtra) is not a transactional or competitive political construct, but an organic entity rooted in dharma, collective welfare, and civilizational continuity. Through its daily shakha system, grassroots social service, and cultural initiatives, the RSS actively works to dismantle caste fault lines, instill civic patriotism, and preserve indigenous heritage against prolonged colonial and ideological deracination. Labeling this constructive civilizational project as 'treason' reduces an enduring decolonial effort—focused on reclaiming svabhava (own-being), cultural self-respect, and civilizational memory—to narrow factional grievances. The movement's primary objective remains the sustained preservation, unity, and flourishing of dharmic society.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "M Nageswara Rao"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json",
+   "doc_title": "Former CBI chief Nageswara Rao: 'RSS-BJP use Hindutva ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvwEBxCJF133oTQaw3AhpLNJ9VenQyY9rwSH5nzOVehnaw1psH4uD8C_IwrjYhTOu-ybkmVkTQpQNhHYwmbc9qP12DAHh_E2c2xDwyWtgcTXSuLPVbCG55uyZyVVnOqytVgRolue4kDco8apUxRhPbP4YeJZuugAmD9JNpw69Ba9wmPeAtd3WDQVmF1qaaPFxvBCqD9BpxOIK6I-EyOMXRYO6hELI0iMRLbn-BMqpY1nwoJ5327hJl5IHH4Jv7n22DQ&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M Nageswara Rao"
+   ],
+   "doc_score": 7.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Priyank_Kharge_vs_Tejasvi_Surya_over_claim_of_RSS_links__0001__formatted_output.json::3",
+   "sentence": "He also alleged that the same forces were responsible for Mahatma Gandhi's assassination.",
+   "score": 6,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Invokes the assassination of Mahatma Gandhi to impose collective guilt and criminal complicity on the Sangh.",
+   "rebuttal": "Priyank Kharge's claim that the same forces were responsible for the assassination of Mahatma Gandhi is contradicted by definitive judicial and historical records. As documented in the internal record, Nathuram Godse carried out the assassination as an individual alongside a small circle of independent conspirators, without any institutional authorization, directive, or sanction from the RSS. The comprehensive inquiry conducted by the Justice J.L. Kapur Commission (1969) thoroughly examined the conspiracy and explicitly concluded that there was no evidence implicating the RSS as an organisation in Gandhi's assassination. Furthermore, subsequent judicial proceedings and Government of India decisions resulted in the lifting of the post-assassination ban on the organisation after no institutional complicity could be proven. Reasserting institutional blame against the RSS conflates individual criminal actions with an entire organisation, disregarding both judicial acquittals and the findings of state-appointed commissions.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Priyank Kharge"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Priyank_Kharge_vs_Tejasvi_Surya_over_claim_of_RSS_links__0001__formatted_output.json",
+   "doc_title": "Priyank Kharge vs Tejasvi Surya over claim of RSS links ...",
+   "doc_url": "https://www.google.com/goto?url=CAESwQEBxCJF1zGONPoekrtJQQ-_-6Gc0jR6AH32iujXkGlm8vyeygwxVGmivdEO7sLJt02Eg6gCOVkoLDCFgz70J4OaP3gf2wBCdpP6l1C2Cqj26WJ8NXIELD_gyE6V2rA55wAOd1BFXxEZjH6wSKEJNzfltO9njWDqIOCnZwoJXmONFVnYdkUJqMr-9-hriix-TQ6dKHkcdMSLVrtFVkiY0VGX9JBjfaXUcp-T7a_pdNoFqS0QVl2n4QjBGHXr4U_4y7zd&gsessionid=rLOnec0xdWO9BzcjbF67zqOpq6k_hiaTq4yOcs5FWqwungDgLgmdRg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Priyank Kharge"
+   ],
+   "doc_score": 7.0,
+   "site": "indiatoday.in",
+   "pub_date": "2026-11-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Factually_Flawed___Sonia_Gandhi_s_Memoir_Faces_Flak_For__0001__formatted_output.json::2",
+   "sentence": "Gandhi detailed a 'conspiracy to dismiss the elected prime minister' in 1987, pointing directly to an alliance between an embattled President Giani Zail Singh, a prominent Mumbai business house, a media baron, and the \"RSS operating in the shadows\".",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Alleges an unprovable, secret conspiracy involving the RSS operating in the shadows alongside corporate and state actors to dismiss an elected prime minister.",
+   "rebuttal": "The claim advanced by Sonia Gandhi alleging an RSS-backed conspiracy to dismiss the elected prime minister in 1987 is historically groundless and unsupported by the archival record. Comprehensive contemporary reporting, historical scholarship, and testimonies from key figures—including President Giani Zail Singh’s press secretary Tarlochan Singh, journalist Arun Shourie, and former Prime Minister P.V. Narasimha Rao—demonstrate that the 1987 constitutional impasse was driven entirely by acute internal executive frictions. The rift stemmed from Prime Minister Rajiv Gandhi’s strained communication with Rashtrapati Bhavan regarding constitutional duties under Article 78, public fallout from the Bofors scandal, and intense maneuvering by dissident Congress leaders like V.C. Shukla. The RSS played no role in presidential deliberations, political intrigue among Congress dissidents, or rivalries involving Mumbai business houses and media owners. Depicting the RSS as 'operating in the shadows' to orchestrate a constitutional dismissal retroactively projects external subversion onto what was thoroughly an internal governmental crisis and intra-party dispute.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Factually_Flawed___Sonia_Gandhi_s_Memoir_Faces_Flak_For__0001__formatted_output.json",
+   "doc_title": "'Factually Flawed': Sonia Gandhi's Memoir Faces Flak For ...",
+   "doc_url": "https://www.google.com/goto?url=CAESugEBxCJF16TvleidsCuBJ8fSiqMIAxKts-BlsBYPVbjhBeIljBhtGu1CPBfOLt4G3SjMPWfUGYB8-k-2ljpHh_BM3bQyiQWhXLhLTvZdf9ZhkjQZxISoHBnN52FywL4UGdZDx4JTls-l8XthkiIlSKv6zEjaCJcNICeQPGc4H8BMrRZYuR6jw1JDo5xauVZU0MPT_YeLn6QKOUm5Is9A1_MTHKdLs7-VNOeIm73NuzTm4zkdI7R5bJoRxsw&gsessionid=sZdiLZmuYdcb-IYe7E1K1r_HpQGdA8_Ryb1dblknkd5LynvN-08IKA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi"
+   ],
+   "doc_score": 6.25,
+   "site": "news18.com",
+   "pub_date": "2026-11-11",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json::2",
+   "sentence": "They have no concern for India, Sanatana Dharma, Hindutva or Hindus.",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Alleges without evidence that the RSS-BJP has complete disloyalty and lack of concern for India and Hindus.",
+   "rebuttal": "The assertion made by M Nageswara Rao that the RSS and BJP have no genuine concern for India, Sanatana Dharma, Hindutva, or Hindus is contradicted by extensive historical and institutional evidence. The fundamental mission of the RSS has consistently focused on preserving the Indic civilizational continuum and protecting dharmic values from external erosion and internal fragmentation. On the ground, the Sangh Parivar maintains vast networks of social, educational, and developmental initiatives, including Sewa Bharati and Ekal Vidyalayas, which serve marginalized Hindu and tribal communities across the country. Politically and culturally, the movement has consistently pursued longstanding Hindu civilizational priorities, including the historic reconstruction of the Ram Janmabhoomi temple, the rejuvenation of sacred pilgrimage corridors such as Kashi Vishwanath and Ujjain Mahakal, and the constitutional integration of Jammu and Kashmir. These tangible achievements reflect a sustained, institutional commitment to the civilizational integrity of Bharat and the welfare of Hindu society.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "M Nageswara Rao"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json",
+   "doc_title": "Former CBI chief Nageswara Rao: 'RSS-BJP use Hindutva ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvwEBxCJF133oTQaw3AhpLNJ9VenQyY9rwSH5nzOVehnaw1psH4uD8C_IwrjYhTOu-ybkmVkTQpQNhHYwmbc9qP12DAHh_E2c2xDwyWtgcTXSuLPVbCG55uyZyVVnOqytVgRolue4kDco8apUxRhPbP4YeJZuugAmD9JNpw69Ba9wmPeAtd3WDQVmF1qaaPFxvBCqD9BpxOIK6I-EyOMXRYO6hELI0iMRLbn-BMqpY1nwoJ5327hJl5IHH4Jv7n22DQ&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M Nageswara Rao"
+   ],
+   "doc_score": 7.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json::4",
+   "sentence": "The RSS-BJP are actually stealing Hindu money.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS and BJP of criminal theft of Hindu money without providing verifiable evidence.",
+   "rebuttal": "The allegation by M Nageswara Rao that the RSS and BJP are 'stealing Hindu money' is factually unsubstantiated. This charge frequently arises from disputes surrounding government control of Hindu temples, which actually originated under colonial-era statutes like the Madras Hindu Religious and Charitable Endowments Act and laws enacted by early non-BJP state administrations. Far from profiting from temple wealth, the RSS and senior BJP leaders have explicitly supported the demand for temple autonomy, advocating that Hindu shrines should be managed democratically by devotees, trusts, and spiritual bodies rather than state bureaucracies. Furthermore, the RSS functions entirely on voluntary contributions (guru dakshina) from its swayamsevaks and maintains registered, audited charitable organizations dedicated to public welfare and disaster relief. Neither the RSS nor the BJP has institutional access to temple revenues or Hindu collective funds, making allegations of theft legally and factually groundless.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "M Nageswara Rao"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json",
+   "doc_title": "Former CBI chief Nageswara Rao: 'RSS-BJP use Hindutva ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvwEBxCJF133oTQaw3AhpLNJ9VenQyY9rwSH5nzOVehnaw1psH4uD8C_IwrjYhTOu-ybkmVkTQpQNhHYwmbc9qP12DAHh_E2c2xDwyWtgcTXSuLPVbCG55uyZyVVnOqytVgRolue4kDco8apUxRhPbP4YeJZuugAmD9JNpw69Ba9wmPeAtd3WDQVmF1qaaPFxvBCqD9BpxOIK6I-EyOMXRYO6hELI0iMRLbn-BMqpY1nwoJ5327hJl5IHH4Jv7n22DQ&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M Nageswara Rao"
+   ],
+   "doc_score": 7.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json::5",
+   "sentence": "Under the Adityanath regime, they have been looting the Ram Mandir.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Levels an unsubstantiated accusation of criminal looting of a religious institution against the RSS-linked government.",
+   "rebuttal": "The accusation made by M Nageswara Rao that the Ram Mandir has been looted under the Yogi Adityanath administration is entirely baseless. The construction and financial administration of the Ram Janmabhoomi temple are not handled by the Uttar Pradesh government, but by the Shri Ram Janmabhoomi Teerth Kshetra, an independent, autonomous trust constituted under the direct directives of the Supreme Court of India. The Trust's financial transactions, donations, and property acquisitions are conducted digitally, managed through advanced accounting software developed by Tata Consultancy Services (TCS), and audited by reputed chartered accountants. In instances where localized irregularities or unauthorized attempts to siphon funds have been suspected, the Adityanath administration responded with swift law-enforcement measures, constituting a Special Investigation Team (SIT) to investigate, file chargesheets, and secure accountability. The resources donated by devotees remain rigorously protected and exclusively committed to the temple complex and related public infrastructure.",
+   "rebuttal_source": "https://www.pgurus.com",
+   "claim_attribution": [
+    "M Nageswara Rao"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json",
+   "doc_title": "Former CBI chief Nageswara Rao: 'RSS-BJP use Hindutva ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvwEBxCJF133oTQaw3AhpLNJ9VenQyY9rwSH5nzOVehnaw1psH4uD8C_IwrjYhTOu-ybkmVkTQpQNhHYwmbc9qP12DAHh_E2c2xDwyWtgcTXSuLPVbCG55uyZyVVnOqytVgRolue4kDco8apUxRhPbP4YeJZuugAmD9JNpw69Ba9wmPeAtd3WDQVmF1qaaPFxvBCqD9BpxOIK6I-EyOMXRYO6hELI0iMRLbn-BMqpY1nwoJ5327hJl5IHH4Jv7n22DQ&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M Nageswara Rao"
+   ],
+   "doc_score": 7.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Narendra_Modi_avoids_eye_contact_during_meetings__Sonia__0001__formatted_output.json::3",
+   "sentence": "She attributes this hostility to Modi's ideological conditioning within the RSS, which, in her view, has turned an exclusionary and rigid interpretation of Hinduism into a political programme.",
+   "score": 5,
+   "method": "D34 Imposing a Singular, Negative Definition on \"Hindutva\"",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Reduces RSS ideological conditioning entirely to an exclusionary and rigid political programme of hostility.",
+   "rebuttal": "The assertion made by Sonia Gandhi that Narendra Modi's RSS conditioning fosters an exclusionary and rigid political programme misrepresents the foundational philosophy of the Rashtriya Swayamsevak Sangh. The RSS does not advance a rigid or dogmatic theological interpretation; Hinduism has historically functioned as an open-architecture civilization encompassing diverse traditions, philosophies, and ways of life. Ideologues like Deendayal Upadhyaya articulated Integral Humanism, which rejects both Western majoritarianism and rigid totalitarianism, emphasizing harmonious social cohesion where every community participates in the national collective. The RSS's daily shakhas focus on civic character-building (vyakti nirman), self-discipline, and dedicated community service (sewa), rather than political indoctrination. RSS leadership, including M. S. Golwalkar, consistently affirmed that Indian Muslims and Christians share the same ancestral bloodline and cultural heritage, advocating mutual respect and civilizational belonging rather than exclusion. Prime Minister Modi's governance reflects these principles through universal, non-discriminatory welfare delivery (Sabka Saath, Sabka Vikas), which serves every citizen regardless of religion, directly contradicting the charge of an exclusionary agenda.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Narendra_Modi_avoids_eye_contact_during_meetings__Sonia__0001__formatted_output.json",
+   "doc_title": "Narendra Modi avoids eye contact during meetings, Sonia ...",
+   "doc_url": "https://indianexpress.com/article/india/sonia-gandhi-memoir-belonging-pm-narendra-modi-interaction-10957479/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi"
+   ],
+   "doc_score": 5.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Priyank_Kharge_vs_Tejasvi_Surya_over_claim_of_RSS_links__0001__formatted_output.json::1",
+   "sentence": "Responding to Surya on X, Kharge alleged that investigations by the Special Investigation Team (SIT) and the Central Bureau of Investigation (CBI) into the murders of Lankesh, Kalburgi, Dabholkar and activist Govind Pansare had traced the accused to \"clandestine networks\" linked to the Rashtriya Swayamsevak Sangh (RSS).",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "6.1 high-profile boycotts, censorship demands, attacks, threats, and harassment of journalists, academics, artists and filmmakers (death threats, legal notices, online mobs).",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly claims the RSS is linked to clandestine networks responsible for the assassination of journalists and activists.",
+   "rebuttal": "The assertion advanced by Karnataka minister Priyank Kharge linking the Rashtriya Swayamsevak Sangh (RSS) to the murders of Gauri Lankesh, M.M. Kalburgi, Narendra Dabholkar, and Govind Pansare is not substantiated by official investigative records. Chargesheets submitted before judicial authorities by the Special Investigation Team (SIT) and the Central Bureau of Investigation (CBI) identify specific individuals affiliated with radical fringe organisations, notably Sanatan Sanstha and Hindu Janajagruti Samiti. Crucially, neither the SIT nor the CBI has named the RSS as an accused entity, co-conspirator, or institutional participant in these criminal proceedings. In response to these claims, representatives of the BJP and the RSS have emphasized that the organisation operates transparently as a civilian socio-cultural movement whose daily assemblies (shakhas) occur openly in public parks and community spaces. Conflating individual fringe actors with the RSS lacks evidentiary backing from the investigating agencies and conflates distinct entities without judicial corroboration.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Priyank Kharge"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Priyank_Kharge_vs_Tejasvi_Surya_over_claim_of_RSS_links__0001__formatted_output.json",
+   "doc_title": "Priyank Kharge vs Tejasvi Surya over claim of RSS links ...",
+   "doc_url": "https://www.google.com/goto?url=CAESwQEBxCJF1zGONPoekrtJQQ-_-6Gc0jR6AH32iujXkGlm8vyeygwxVGmivdEO7sLJt02Eg6gCOVkoLDCFgz70J4OaP3gf2wBCdpP6l1C2Cqj26WJ8NXIELD_gyE6V2rA55wAOd1BFXxEZjH6wSKEJNzfltO9njWDqIOCnZwoJXmONFVnYdkUJqMr-9-hriix-TQ6dKHkcdMSLVrtFVkiY0VGX9JBjfaXUcp-T7a_pdNoFqS0QVl2n4QjBGHXr4U_4y7zd&gsessionid=rLOnec0xdWO9BzcjbF67zqOpq6k_hiaTq4yOcs5FWqwungDgLgmdRg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Priyank Kharge"
+   ],
+   "doc_score": 7.0,
+   "site": "indiatoday.in",
+   "pub_date": "2026-11-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Priyank_Kharge_vs_Tejasvi_Surya_over_claim_of_RSS_links__0001__formatted_output.json::2",
+   "sentence": "He had alleged that people associated with the Sangh were behind the killings of Kalburgi, Lankesh and Dabholkar, and said the cases were progressing.",
+   "score": 5,
+   "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+   "topic": "6.1 high-profile boycotts, censorship demands, attacks, threats, and harassment of journalists, academics, artists and filmmakers (death threats, legal notices, online mobs).",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly holds the Sangh Parivar responsible for the murders of Kalburgi, Lankesh, and Dabholkar.",
+   "rebuttal": "Addressing Priyank Kharge's claim that individuals associated with the Sangh were responsible for the assassinations of Kalburgi, Lankesh, and Dabholkar, official legal findings clarify that Indian jurisprudence adjudicates culpability on individual evidence rather than broad ideological imputation. The formal charges filed across these investigations attribute these homicides to specific rogue networks operating independently of mainstream socio-cultural bodies. The RSS does not operate clandestine wings or violent arms, nor does it maintain tactical combat units; its activities are civilian, voluntary, and rooted in community service, disaster relief, and character development. RSS spokespersons and legal counsel have repeatedly noted that attempts to assign institutional responsibility to the Sangh for isolated crimes committed by third parties are unsubstantiated by court records. Guilt in criminal jurisprudence requires demonstrable links of command, conspiracy, and execution, none of which have been established against the RSS in these murder cases.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Priyank Kharge"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Priyank_Kharge_vs_Tejasvi_Surya_over_claim_of_RSS_links__0001__formatted_output.json",
+   "doc_title": "Priyank Kharge vs Tejasvi Surya over claim of RSS links ...",
+   "doc_url": "https://www.google.com/goto?url=CAESwQEBxCJF1zGONPoekrtJQQ-_-6Gc0jR6AH32iujXkGlm8vyeygwxVGmivdEO7sLJt02Eg6gCOVkoLDCFgz70J4OaP3gf2wBCdpP6l1C2Cqj26WJ8NXIELD_gyE6V2rA55wAOd1BFXxEZjH6wSKEJNzfltO9njWDqIOCnZwoJXmONFVnYdkUJqMr-9-hriix-TQ6dKHkcdMSLVrtFVkiY0VGX9JBjfaXUcp-T7a_pdNoFqS0QVl2n4QjBGHXr4U_4y7zd&gsessionid=rLOnec0xdWO9BzcjbF67zqOpq6k_hiaTq4yOcs5FWqwungDgLgmdRg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Priyank Kharge"
+   ],
+   "doc_score": 7.0,
+   "site": "indiatoday.in",
+   "pub_date": "2026-11-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Sonia_Gandhi_s_Tutorial_to_Narendra_Modi_on_Indian__0001__formatted_output.json::1",
+   "sentence": "It affirmed a fundamentalism in which his faith and culture superseded all others.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS-constructed ideology of affirming a fundamentalism of religious and cultural supremacy.",
+   "rebuttal": "The characterisation advanced by Sonia Gandhi that Hindutva affirms a 'fundamentalism' superseding all other faiths misinterprets its core philosophical framework. As detailed in foundational texts and ideological analyses, Hindutva is civilizational and cultural, not theological. Vinayak Damodar Savarkar explicitly observed that Hindutva is 'not a word of religion but of nationality,' separating theological Hinduism from civilizational belonging. Unlike exclusivist theological systems that assert a monopoly over divine truth and historically sought to subjugate non-believers, the Indic worldview is fundamentally pluralistic, grounded in principles like anekāntavāda (many-sided truth) and sarva dharma sambhāva (equal respect for all paths). M.S. Golwalkar emphasized in Bunch of Thoughts that the objective of Hindutva is national cohesion, mutual respect, and cultural integration, entirely devoid of religious suppression or hatred. India’s dharmic tradition does not possess an exclusive canon or lawgiver that mandates dominance over other faiths; instead, it provides an open-architecture civilizational umbrella that accommodates diverse sects, spiritual practices, and beliefs under a shared ethical ethos of dharma.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_s_Tutorial_to_Narendra_Modi_on_Indian__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi's Tutorial to Narendra Modi on Indian ...",
+   "doc_url": "https://www.google.com/goto?url=CAESqgEBxCJF1zsQa0mHMxd_ycTMjKRzDaQ-GMYc9R0hHdzeXtsVyiadnLhlDXPcKvzcIX3hI4ohtLSIEfIMg7MTN1QKl0vbPfUUF3MHSOEa3igDMVfmqyQwIcoYlKPPEfGyDFpBO_wTgqWxL18LjqtqruhbEA00O2DwnkILY-YusV6K300jvADQCZZfAORBzHdJN9S5ov8h8pQNdFwn1hF8l0HK9UMjIXu46E6Gzg&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi",
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "doc_score": 6.0,
+   "site": "thewire.in",
+   "pub_date": "2026-11-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00077",
+   "cluster_name": "RSS promotes cultural and religious fundamentalism",
+   "tags": [
+    "hindu-rashtra",
+    "hindu-supremacy"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Sonia_Gandhi_s_Tutorial_to_Narendra_Modi_on_Indian__0001__formatted_output.json::3",
+   "sentence": "It is this fabric, essential to our unity and freedom, that's now threatened by an authoritarian force bent upon changing the very nature of our country.",
+   "score": 5,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Catastrophizing narrative labeling the RSS an authoritarian force bent on destroying unity and freedom.",
+   "rebuttal": "Sonia Gandhi’s claim that an 'authoritarian force' threatens the fabric of Indian unity and freedom misrepresents the democratic and civilizational character of the Hindu nationalist movement. Far from being an authoritarian project seeking to impose state control, Hindutva represents a decolonial assertion of svabhava (own-being) and swaraj (self-rule), reclaiming indigenous self-respect after centuries of colonial subjugation. The concept of Hindu Rashtra is neither theocratic nor dictatorial; as thinkers like Savarkar and Upadhyaya clarified, it denotes an inclusive cultural matrix governed by ethical dharma rather than priestly authority or coercive dogma. Furthermore, the RSS functions entirely within civilian society as a voluntary, transparent movement focused on character building, civic responsibility, and humanitarian relief, with no state-enforcement powers or paramilitary mechanisms. India’s freedom, pluralism, and fundamental democratic ethos are rooted in its ancient dharmic values of mutual coexistence and dialogue. Strengthening civilizational consciousness and national integrity enhances democratic resilience and cultural freedom, rather than undermining the nation’s diverse social fabric.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_s_Tutorial_to_Narendra_Modi_on_Indian__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi's Tutorial to Narendra Modi on Indian ...",
+   "doc_url": "https://www.google.com/goto?url=CAESqgEBxCJF1zsQa0mHMxd_ycTMjKRzDaQ-GMYc9R0hHdzeXtsVyiadnLhlDXPcKvzcIX3hI4ohtLSIEfIMg7MTN1QKl0vbPfUUF3MHSOEa3igDMVfmqyQwIcoYlKPPEfGyDFpBO_wTgqWxL18LjqtqruhbEA00O2DwnkILY-YusV6K300jvADQCZZfAORBzHdJN9S5ov8h8pQNdFwn1hF8l0HK9UMjIXu46E6Gzg&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi",
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "doc_score": 6.0,
+   "site": "thewire.in",
+   "pub_date": "2026-11-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Sonia_Gandhi_s_Tutorial_to_Narendra_Modi_on_Indian__0001__formatted_output.json::4",
+   "sentence": "It has inculcated in its cadre a commitment to an exclusionary, hardened version of Hinduism that has crafted into a political agenda.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of conditioning its cadre with an exclusionary, hardened version of Hinduism transformed into a political agenda.",
+   "rebuttal": "Addressing the claim by Sonia Gandhi that the RSS inculcates an 'exclusionary, hardened version of Hinduism' to serve a political agenda, the educational and philosophical work of the Sangh reflects character-building and civilizational integration rather than dogmatic indoctrination. In RSS shakhas, activities center on civic discipline, physical fitness, patriotism, and traditional ethical protocols (Vriddha Vyavastha) aimed at fostering social harmony. Ideologically, Hindutva rejects narrow religious exclusivity; it defines identity on civilizational grounds rather than theological orthodoxy. As M.S. Golwalkar stated, Indian Muslims and Christians share the same ancestral roots and bloodline as their Hindu brethren. Hindutva does not prescribe personal beliefs, rituals, or theological doctrines; its benchmark is mutual respect and loyalty to the shared motherland. The charge that this represents a 'hardened' or 'exclusionary' faith misapplies Western categories of religious fundamentalism to an open-architecture civilization that has historically absorbed and integrated diverse communities without forced conversion or doctrinal uniformity.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_s_Tutorial_to_Narendra_Modi_on_Indian__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi's Tutorial to Narendra Modi on Indian ...",
+   "doc_url": "https://www.google.com/goto?url=CAESqgEBxCJF1zsQa0mHMxd_ycTMjKRzDaQ-GMYc9R0hHdzeXtsVyiadnLhlDXPcKvzcIX3hI4ohtLSIEfIMg7MTN1QKl0vbPfUUF3MHSOEa3igDMVfmqyQwIcoYlKPPEfGyDFpBO_wTgqWxL18LjqtqruhbEA00O2DwnkILY-YusV6K300jvADQCZZfAORBzHdJN9S5ov8h8pQNdFwn1hF8l0HK9UMjIXu46E6Gzg&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi",
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "doc_score": 6.0,
+   "site": "thewire.in",
+   "pub_date": "2026-11-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Sonia_Gandhi_understands_Modi_s__discomfort__with_elite__0001__formatted_output.json::1",
+   "sentence": "It affirmed a fundamentalism in which his faith and culture superseded all others.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly characterizes the RSS-constructed ideology as fundamentalism that asserts cultural and religious supremacy over all others.",
+   "rebuttal": "The characterisation advanced by Sonia Gandhi that the RSS outlook represents a \"fundamentalism\" in which one faith and culture supersedes all others misinterprets Hindutva's civilizational, non-theological foundation. As detailed in the internal framework, Hindutva is not a Western-style religious fundamentalism or theocracy. Vinayak Damodar Savarkar explicitly noted that Hindutva is \"not a word of religion but of nationality\" (Essentials of Hindutva, 1923), distinguishing spiritual faith from civilizational and geographic belonging. Indic thought rests on pluralist tenets such as anekāntavāda (the multifaceted nature of truth) and sarva dharma sambhāva (equal respect for all paths). Unlike theological dogmas claiming exclusive salvation and promoting the suppression of non-believers, the dharmic framework rejects religious hegemony. Deendayal Upadhyaya's Integral Humanism (1965) envisioned Bharat as a living, organic civilizational family where diverse communities cohere through dharma, not majoritarian domination. Similarly, M.S. Golwalkar emphasized in Bunch of Thoughts (1966) that national cohesion relies on mutual cultural reciprocity rather than hostility. The movement affirms shared ancestry and cultural integrity for all indigenous communities, directly contradicting the charge of exclusionary religious fundamentalism.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_understands_Modi_s__discomfort__with_elite__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi understands Modi's 'discomfort' with elite ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvQEBxCJF1_NTWHKhxDHseTET3AcqhljDjANX0wLvp7J507SZnZimeStECet91jWloH10JJl_EtaGehWM8cudz5ATPnT4RpgTs6WhXmsFZzSt2uXcfJGGpAoCUE52WDHlTyMLZApa2cb7gGrxK0rXLJADRw6ymI7NdzGNoPXcgpkuiKalo0elzTBb71YGqNNFnqtbgIsKCWY6Eclk69alb0OmeGnlFkpChad8_yx0tPbcgFFpaZ9C2HuANngMAqE&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi"
+   ],
+   "doc_score": 5.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-11",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00077",
+   "cluster_name": "RSS promotes cultural and religious fundamentalism",
+   "tags": [
+    "hindu-rashtra",
+    "hindu-supremacy"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "What_made_Sonia_Gandhi_s_memoir_a_publisher_s_challenge__0001__formatted_output.json::2",
+   "sentence": "AI creations and deepfakes now appearing on it are likely to add credibility to its malicious concoctions.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "6.15 Conducting hate and disinformation campaigns",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of generating malicious concoctions and deceptive fabrications without verifiable evidence.",
+   "rebuttal": "The assertion made by Sonia Gandhi that the RSS utilizes AI creations and deepfakes to disseminate malicious narratives inverts the documented reality of digital misinformation in India. In practice, the RSS and its leadership have consistently been victims—rather than authors—of sophisticated AI-generated fabrications and deepfakes. Multiple independent fact-checkers, as well as the Press Information Bureau (PIB), have repeatedly debunked viral, synthetically manipulated videos that falsely attributed inflammatory remarks to RSS Sarsanghchalak Mohan Bhagwat, including fabricated claims regarding the armed forces and social policy. In response to these malicious disinformation campaigns, RSS representatives have lodged formal police complaints and cyber-crime FIRs against perpetrators who exploit artificial intelligence to tarnish the organization's public standing. The communication strategy of the RSS relies on transparent grassroots engagement, verified official statements, and authenticated publications like Organiser, actively disavowing deceptive digital tactics, deepfakes, and computational propaganda.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "What_made_Sonia_Gandhi_s_memoir_a_publisher_s_challenge__0001__formatted_output.json",
+   "doc_title": "What made Sonia Gandhi's memoir a publisher's challenge",
+   "doc_url": "https://www.google.com/goto?url=CAESwgEBxCJF18cC3mB_hZOW4SgAzv_NIeg4R4iDC23l_5jT1TmTOGJs-7zdYiTAfcTOU65zgAYFGtTNL6MZDDdzGmxu6cgAlxXOxakSlT8NCfHtcTYSEHdXUE526JM3eoP_ch_QKNBuAnmPGcJ3ty_iB8WylhU2dd18DQJCDdbyGqMbnRwq7pppHbaYL0AgaJ_RFF-cUEFr1c5CxH3YZRECXNZUFIt_1G8Ubr9G4BP7zVbjsGwfs8171KcaOzX1q9a_Yo4auQ&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi"
+   ],
+   "doc_score": 5.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "What_made_Sonia_Gandhi_s_memoir_a_publisher_s_challenge__0001__formatted_output.json::3",
+   "sentence": "In her concluding analysis, Gandhi writes that she has no doubt that the long-term design of the RSS of dominance and imposition of one religion, one religion and language will be resisted.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.5 RSS is a long-term, expansionist social project spanning decades, if not centuries to achieve their goal.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Attributes an unsubstantiated sinister agenda of long-term supremacist dominance and religious imposition to the RSS.",
+   "rebuttal": "The allegation advanced by Sonia Gandhi that the RSS seeks the “imposition of one religion... and language” misconstrues the fundamental tenets of Indic civilizational thought. As articulated in Deendayal Upadhyaya’s Integral Humanism, the Indic concept of Rashtra is not an exclusionary, European-style nation-state demanding monolithic uniformity, but a plural, organic entity rooted in dharma. The dharmic worldview rejects religious imposition, embracing anekāntavāda (many-sided truth) and mutual civilizational respect rather than theocratic conformity. Vinayak Damodar Savarkar explicitly clarified that Hindutva is not a theological doctrine but a civilizational and cultural identity uniting diverse traditions. Furthermore, the RSS does not seek linguistic homogenization. Instead, it actively champions the preservation, literature, and active usage of all indigenous Indian languages (Bharatiya bhashas), conducting its daily work across regional vernaculars. Far from aiming at cultural or linguistic dominance, the RSS envisions national integration through cultural reciprocity, acknowledging India’s ancient linguistic and spiritual pluralism as organic expressions of a single civilizational continuum.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "What_made_Sonia_Gandhi_s_memoir_a_publisher_s_challenge__0001__formatted_output.json",
+   "doc_title": "What made Sonia Gandhi's memoir a publisher's challenge",
+   "doc_url": "https://www.google.com/goto?url=CAESwgEBxCJF18cC3mB_hZOW4SgAzv_NIeg4R4iDC23l_5jT1TmTOGJs-7zdYiTAfcTOU65zgAYFGtTNL6MZDDdzGmxu6cgAlxXOxakSlT8NCfHtcTYSEHdXUE526JM3eoP_ch_QKNBuAnmPGcJ3ty_iB8WylhU2dd18DQJCDdbyGqMbnRwq7pppHbaYL0AgaJ_RFF-cUEFr1c5CxH3YZRECXNZUFIt_1G8Ubr9G4BP7zVbjsGwfs8171KcaOzX1q9a_Yo4auQ&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi"
+   ],
+   "doc_score": 5.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json::1",
+   "sentence": "Just as the Congress and Left-liberal parties use secularism as a slogan while practising pseudo-secularism, the RSS and BJP use Hindutva and Hindu identity as slogans to fool Hindus and get votes.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Accuses the RSS of using Hindutva as a deceptive slogan purely to fool people and obtain votes.",
+   "rebuttal": "The characterisation advanced by M Nageswara Rao that the RSS and BJP merely use Hindutva as an electoral slogan to deceive voters is historically and ideologically unfounded. Hindutva is not an opportunistic election strategy, but a foundational, century-old civilizational and decolonial project. As articulated by thinkers such as V. D. Savarkar in 1923 and Deendayal Upadhyaya in 1965, Hindutva represents an organic cultural nationalism that asserts India's civilizational identity (svabhava) against centuries of colonial deracination. The RSS was founded in 1925—decades prior to the establishment of post-independence electoral politics—as a voluntary, civilian movement dedicated to social cohesion, character-building, and cultural revitalization through its daily shakhas. While political misuse of rhetoric can occur in competitive democracy, Hindutva's core philosophy is anchored in dharma, civilizational continuity, and national integration, far transcending short-term electoral considerations.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "M Nageswara Rao"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json",
+   "doc_title": "Former CBI chief Nageswara Rao: 'RSS-BJP use Hindutva ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvwEBxCJF133oTQaw3AhpLNJ9VenQyY9rwSH5nzOVehnaw1psH4uD8C_IwrjYhTOu-ybkmVkTQpQNhHYwmbc9qP12DAHh_E2c2xDwyWtgcTXSuLPVbCG55uyZyVVnOqytVgRolue4kDco8apUxRhPbP4YeJZuugAmD9JNpw69Ba9wmPeAtd3WDQVmF1qaaPFxvBCqD9BpxOIK6I-EyOMXRYO6hELI0iMRLbn-BMqpY1nwoJ5327hJl5IHH4Jv7n22DQ&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M Nageswara Rao"
+   ],
+   "doc_score": 7.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "How_ABVP_is_training_Bengal_women_in_self-defence__0001__formatted_output.json::1",
+   "sentence": "BJP and RSS are continuously disturbing the campus fabric and trying to criminalise the campuses by ABVP, creating a situation which denounces the scope of girls attending campus life,\" Dey said.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses RSS and ABVP of attempting to criminalize campuses and harm women's access to education without providing verifiable evidence.",
+   "rebuttal": "The characterisation advanced by Debanjan Dey—alleging that the BJP, RSS, and ABVP criminalise campus environments and curtail the scope of female students—is contrary to the documented record of student activism in India. The Akhil Bharatiya Vidyarthi Parishad (ABVP) operates as an open, democratic student organisation focused on student welfare, democratic participation, and constructive national engagement. Far from marginalising female students, ABVP places women's safety, security, and academic participation at the core of its campus representation. Through flagship nationwide initiatives like 'Mission Sahasi', ABVP has provided self-defence and situational awareness training to hundreds of thousands of female students across Indian universities, actively fostering physical confidence and personal empowerment. Furthermore, female students frequently contest and win key executive positions on student union panels supported by ABVP, including central posts in Delhi University and other prominent institutions, while championing policies such as enhanced hostel availability, campus security, and gender-sensitised infrastructure. Labeling mainstream, democratic student organisation as campus criminalisation ignores tangible work done to create safe, supportive educational spaces for women.",
+   "rebuttal_source": "https://swarajyamag.com",
+   "claim_attribution": [
+    "Debanjan Dey"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "How_ABVP_is_training_Bengal_women_in_self-defence__0001__formatted_output.json",
+   "doc_title": "How ABVP is training Bengal women in self-defence",
+   "doc_url": "https://www.google.com/goto?url=CAESwwEBxCJF1ztAAZiWVuXOg3EifqxVat5bGYugwdby5uMvutsdVebdNccE3LDe2jqUp93oAYImBqcgmpg5yqyeTyM6t_q5cQ1I1Ot2UNsYimOoPDj5Ow_1iDd7LUov27yBJUeFWh_g4MP_NO_MJGHPpw0os9JwCbc7MBIoT6usFpkFcCB3iMOeR4EakjLwqpR_793pInU7PsbWEUFkHI_p-XI6ASqm_RABvFF1FiGkMpcb8uN0r8qd0bPXF8Wt65--0w4caMk&gsessionid=vqa7FHVKp4AyGhZXc8C7U60ezB23ZZGoimbN1MBp9qpaxXlQ1gqIdA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Debanjan Dey"
+   ],
+   "doc_score": 4.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-15",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Narendra_Modi_avoids_eye_contact_during_meetings__Sonia__0001__formatted_output.json::1",
+   "sentence": "She characterises it as one that places his faith and culture above others and gives primacy to hierarchy, order, and control.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses RSS ideology of promoting religious and cultural supremacy and hierarchical control without substantiating evidence.",
+   "rebuttal": "The characterisation advanced by Sonia Gandhi fundamentally misinterprets the dharmic framework of Hindutva. Hindutva does not elevate a theological faith above others or establish an authoritarian model of hierarchy and control. As articulated by Deendayal Upadhyaya in Integral Humanism (1965), India's civilizational ethos conceptualises the nation (rashtra) not as a mechanical aggregation or majoritarian hierarchy, but as an organic, living whole rooted in dharma. Unlike Abrahamic theological exclusivism, Indic thought is inherently pluralistic, founded on principles like anekāntavāda (many-sided truth) and sarva dharma sambhāva (equal respect for all spiritual paths). Vinayak Damodar Savarkar explicitly noted in 1923 that Hindutva is \"not a word of religion but of nationality,\" rejecting theocracy in favour of a shared cultural-civilizational matrix. Furthermore, M. S. Golwalkar clarified in Bunch of Thoughts (1966) that the objective of Hindutva is national cohesion based on mutual respect and cultural reciprocity, rather than the domination or suppression of minority faiths. Describing this civilizational inclusivity as an exercise in hierarchy and control imposes alien Western political categories onto an organic, non-dogmatic tradition.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Narendra_Modi_avoids_eye_contact_during_meetings__Sonia__0001__formatted_output.json",
+   "doc_title": "Narendra Modi avoids eye contact during meetings, Sonia ...",
+   "doc_url": "https://indianexpress.com/article/india/sonia-gandhi-memoir-belonging-pm-narendra-modi-interaction-10957479/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi"
+   ],
+   "doc_score": 5.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00077",
+   "cluster_name": "RSS promotes cultural and religious fundamentalism",
+   "tags": [
+    "hindu-rashtra",
+    "hindu-supremacy"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Narendra_Modi_avoids_eye_contact_during_meetings__Sonia__0001__formatted_output.json::2",
+   "sentence": "The Sangh Parivar internet sites are full of malicious abuse and falsehoods against Nehru, she writes.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a sweeping, unsubstantiated allegation attributing malicious abuse and falsehoods to Sangh Parivar platforms.",
+   "rebuttal": "The allegation advanced by Sonia Gandhi conflates critical historiographical and policy debate with \"malicious abuse and falsehoods.\" Intellectual platforms aligned with the Sangh Parivar engage in substantive, documented evaluations of Jawaharlal Nehru's governance, statecraft, and ideological worldview. Rather than engaging in personal abuse, these analyses examine significant policy decisions, such as the economic stagnation resulting from Soviet-style socialist central planning, the mishandling of the Jammu and Kashmir accession and subsequent UN referral, defense blunders culminating in the 1962 Sino-Indian conflict, and the entrenchment of colonial-era personal laws. As detailed in decolonial critiques of modern Indian historiography, post-independence narratives dominated by Marxist and Nehruvian frameworks often marginalised indigenous cultural heritage and suppressed diverse historical perspectives. Subjecting a founding prime minister's public administration, strategic calculations, and socio-economic doctrines to rigorous democratic scrutiny is a recognized exercise of free speech and intellectual decolonisation, not malice or fabrication.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Narendra_Modi_avoids_eye_contact_during_meetings__Sonia__0001__formatted_output.json",
+   "doc_title": "Narendra Modi avoids eye contact during meetings, Sonia ...",
+   "doc_url": "https://indianexpress.com/article/india/sonia-gandhi-memoir-belonging-pm-narendra-modi-interaction-10957479/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi"
+   ],
+   "doc_score": 5.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00384",
+   "cluster_name": "Sangh websites spread abuse against Nehru",
+   "tags": [
+    "media-trolls"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Priyank_Kharge_Defends_Tipu_Sultan__Targets_BJP__0001__formatted_output.json::1",
+   "sentence": "RSS Had No Role In India's Freedom Struggle",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Explicitly makes the false historical claim that the RSS had no role in India's freedom struggle.",
+   "rebuttal": "The assertion made by Priyank Kharge that the RSS had no role in India’s freedom struggle is historically unfounded. Dr. K.B. Hedgewar, the founder of the RSS, was actively engaged in anti-colonial resistance both before and after establishing the organisation in 1925. Previously associated with the revolutionary Anushilan Samiti and an active leader within the Indian National Congress in the Central Provinces, Dr. Hedgewar was imprisoned for sedition during the 1921 Non-Cooperation Movement. Following the Congress’s 1929 Purna Swaraj resolution, he issued a circular instructing all RSS shakhas to celebrate 26 January 1930 as Independence Day. Later that year, Hedgewar stepped down from administrative duties to participate directly in the Forest Satyagraha (Jungle Satyagraha) as part of the Civil Disobedience Movement, resulting in a nine-month term of rigorous imprisonment. Furthermore, during the 1942 Quit India Movement, numerous swayamsevaks participated actively and provided vital underground logistics and safe havens to prominent resistance leaders, including Nana Patil and Aruna Asaf Ali. The historical record demonstrates sustained participation by RSS leadership and cadres in India's struggle for independence.",
+   "rebuttal_source": "https://swarajyamag.com",
+   "claim_attribution": [
+    "Priyank Kharge"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Priyank_Kharge_Defends_Tipu_Sultan__Targets_BJP__0001__formatted_output.json",
+   "doc_title": "Priyank Kharge Defends Tipu Sultan, Targets BJP",
+   "doc_url": "https://www.news18.com/videos/breaking-news/rss-had-no-role-in-india-s-freedom-struggle-priyank-kharge-defends-tipu-sultan-targets-bjp-10420333.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Priyank Kharge"
+   ],
+   "doc_score": 4.0,
+   "site": "news18.com",
+   "pub_date": "2026-11-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00013",
+   "cluster_name": "RSS played no role in freedom struggle",
+   "tags": [
+    "freedom-struggle-british"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Priyank_Kharge_vs_Tejasvi_Surya_over_claim_of_RSS_links__0001__formatted_output.json::4",
+   "sentence": "Accusing the organisation of using anonymity to avoid accountability, he challenged Surya to get the RSS registered and offered to pay the registration fee himself.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "7.4 Lack of Transparency and Accountability: Operating as a non-registered society with opaque funding (allegedly from diaspora donations), the RSS evades scrutiny, with critics pointing to unverified foreign ties.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Suggests sinister intent by alleging that the RSS maintains anonymity specifically to evade legal accountability.",
+   "rebuttal": "Priyank Kharge's challenge regarding the registration of the RSS mischaracterises the Indian legal framework governing voluntary associations. Under Article 19(1)(c) of the Constitution of India, citizens possess the fundamental right to form associations, and there is no legal statute mandating that every voluntary, non-commercial cultural movement must register under the Societies Registration Act or incorporate as a juristic company. Legally and administratively, Indian courts and the Income Tax Department formally recognise the RSS as a 'Body of Individuals' (BOI), a recognised taxable and legal category. RSS Sarsanghchalak Mohan Bhagwat has pointed out that the organisation operates within the bounds of Indian constitutional law and has had its status confirmed through judicial scrutiny across multiple decades. Operating as an unincorporated body of individuals does not denote anonymity or lack of accountability; the RSS is fully amenable to Indian law, public regulations, and judicial oversight.",
+   "rebuttal_source": "https://swarajyamag.com",
+   "claim_attribution": [
+    "Priyank Kharge"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Priyank_Kharge_vs_Tejasvi_Surya_over_claim_of_RSS_links__0001__formatted_output.json",
+   "doc_title": "Priyank Kharge vs Tejasvi Surya over claim of RSS links ...",
+   "doc_url": "https://www.google.com/goto?url=CAESwQEBxCJF1zGONPoekrtJQQ-_-6Gc0jR6AH32iujXkGlm8vyeygwxVGmivdEO7sLJt02Eg6gCOVkoLDCFgz70J4OaP3gf2wBCdpP6l1C2Cqj26WJ8NXIELD_gyE6V2rA55wAOd1BFXxEZjH6wSKEJNzfltO9njWDqIOCnZwoJXmONFVnYdkUJqMr-9-hriix-TQ6dKHkcdMSLVrtFVkiY0VGX9JBjfaXUcp-T7a_pdNoFqS0QVl2n4QjBGHXr4U_4y7zd&gsessionid=rLOnec0xdWO9BzcjbF67zqOpq6k_hiaTq4yOcs5FWqwungDgLgmdRg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Priyank Kharge"
+   ],
+   "doc_score": 7.0,
+   "site": "indiatoday.in",
+   "pub_date": "2026-11-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Priyank_Kharge_vs_Tejasvi_Surya_over_claim_of_RSS_links__0001__formatted_output.json::5",
+   "sentence": "Who from the RSS or the BJP fought against the British? Those who fought against the British are patriots, aren't they?\" he asked.",
+   "score": 4,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Insinuates that members of the RSS and BJP lack patriotism by alleging they took no part in fighting the British.",
+   "rebuttal": "Priyank Kharge's query questioning the participation of RSS members in the Indian freedom struggle overlooks established historical records. The founder of the RSS, Dr. K.B. Hedgewar, was an active anti-colonial nationalist long before and after establishing the organisation. He participated in the revolutionary movement through the Anushilan Samiti and served as an active leader within the Indian National Congress. Dr. Hedgewar was imprisoned twice by the British colonial government: first in 1921 during the Non-Cooperation Movement, and again in 1930 during the Civil Disobedience Movement's Jungle Satyagraha. Swayamsevaks also participated in major anti-colonial actions, including local agitations during the 1942 Quit India Movement in regions like Chimur and Ashti. While the BJP was formed decades after independence in 1980, its ideological predecessor, the Bharatiya Jana Sangh (founded in 1951), was established by leaders like Dr. Syama Prasad Mookerjee, who played prominent roles in pre-independence national life.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [
+    "Priyank Kharge"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Priyank_Kharge_vs_Tejasvi_Surya_over_claim_of_RSS_links__0001__formatted_output.json",
+   "doc_title": "Priyank Kharge vs Tejasvi Surya over claim of RSS links ...",
+   "doc_url": "https://www.google.com/goto?url=CAESwQEBxCJF1zGONPoekrtJQQ-_-6Gc0jR6AH32iujXkGlm8vyeygwxVGmivdEO7sLJt02Eg6gCOVkoLDCFgz70J4OaP3gf2wBCdpP6l1C2Cqj26WJ8NXIELD_gyE6V2rA55wAOd1BFXxEZjH6wSKEJNzfltO9njWDqIOCnZwoJXmONFVnYdkUJqMr-9-hriix-TQ6dKHkcdMSLVrtFVkiY0VGX9JBjfaXUcp-T7a_pdNoFqS0QVl2n4QjBGHXr4U_4y7zd&gsessionid=rLOnec0xdWO9BzcjbF67zqOpq6k_hiaTq4yOcs5FWqwungDgLgmdRg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Priyank Kharge"
+   ],
+   "doc_score": 7.0,
+   "site": "indiatoday.in",
+   "pub_date": "2026-11-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Sonia_Gandhi_s_Tutorial_to_Narendra_Modi_on_Indian__0001__formatted_output.json::2",
+   "sentence": "The ideological forces behind Prime Minister Modi are undermining a system that for close to 80 years has held intact a diverse population, a tapestry of different languages, beliefs, and customs in a delicate web of unity.",
+   "score": 4,
+   "method": "D31 Attribution of All Societal Ills",
+   "topic": "16.3 Presenting Hindutva as the central or primary cause of intensified communal conflicts, deepening regional (e.g., north–south) divides, and renewed caste/class mobilisations, so that a wide “landscape of divisions” is laid almost entirely at its door.",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "Unsubstantiated claim blaming the ideological forces behind the Prime Minister (RSS) for undermining national diversity and societal cohesion.",
+   "rebuttal": "The assertion by Sonia Gandhi that the ideological forces aligned with Prime Minister Modi are undermining India’s diversity assumes that national unity is a fragile construct born solely out of post-colonial governance. However, Indic civilizational unity predates modern political systems by millennia. Texts such as the Rig Veda, Mahabharata, and Arthashastra conceptualise the Rashtra as an organic cultural order rooted in dharma and sanctified by sacred geography (Bharata Varsha), rather than a Westphalian state bound by uniform language or creed. Deendayal Upadhyaya’s philosophy of Integral Humanism explicitly rejects the Western dichotomy of majoritarianism versus minority competition, envisioning society as a living, pluralistic organism where varied traditions harmonise. The cultural nationalism promoted by the RSS and allied movements does not seek to homogenise India’s tapestry of languages, customs, and beliefs, but to decolonise national consciousness by revitalising common civilizational roots. Genuine national unity in India has historically derived strength from its Sanatana heritage, which inherently celebrates pluralism and regional variety without requiring assimilation into a monolithic mould.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_s_Tutorial_to_Narendra_Modi_on_Indian__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi's Tutorial to Narendra Modi on Indian ...",
+   "doc_url": "https://www.google.com/goto?url=CAESqgEBxCJF1zsQa0mHMxd_ycTMjKRzDaQ-GMYc9R0hHdzeXtsVyiadnLhlDXPcKvzcIX3hI4ohtLSIEfIMg7MTN1QKl0vbPfUUF3MHSOEa3igDMVfmqyQwIcoYlKPPEfGyDFpBO_wTgqWxL18LjqtqruhbEA00O2DwnkILY-YusV6K300jvADQCZZfAORBzHdJN9S5ov8h8pQNdFwn1hF8l0HK9UMjIXu46E6Gzg&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi",
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "doc_score": 6.0,
+   "site": "thewire.in",
+   "pub_date": "2026-11-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Sonia_Gandhi_s_Tutorial_to_Narendra_Modi_on_Indian__0001__formatted_output.json::5",
+   "sentence": "While the prime minister ruthlessly pushes the majoritarian agenda, the message of cultural synergy and equality coming from a person who was tormented by the BJP for her country of birth is significant.",
+   "score": 4,
+   "method": "G52 Treating Democratic Majority Representation as Illegitimate",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Employs the red-flag concept of majoritarianism to delegitimize the elected Prime Minister as ruthlessly pushing an antidemocratic agenda.",
+   "rebuttal": "Sanjay K. Jha’s claim in The Wire alleging that Prime Minister Narendra Modi 'ruthlessly pushes the majoritarian agenda' relies on Western political categories that do not reflect Indian civilizational reality. As Deendayal Upadhyaya articulated in Integral Humanism, the Indic polity does not view the nation as a crude numerical majority ruling over minorities, but as an organic whole where each community contributes to collective welfare. The Modi administration’s governance philosophy of 'Sabka Saath, Sabka Vikas, Sabka Vishwas' concretely operationalises this dharmic ethic, delivering public goods—such as housing, healthcare, clean water, and financial access—universally without regard to caste, creed, or religion. The political opposition to foreign-funded separatism or appeasement politics is not majoritarianism; rather, it affirms cultural synergy, equal citizenship, and mutual respect. Hindutva seeks to dismantle colonial-era communal divides and foster a unified national identity rooted in shared heritage, rather than pursuing exclusionary majoritarian domination.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_s_Tutorial_to_Narendra_Modi_on_Indian__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi's Tutorial to Narendra Modi on Indian ...",
+   "doc_url": "https://www.google.com/goto?url=CAESqgEBxCJF1zsQa0mHMxd_ycTMjKRzDaQ-GMYc9R0hHdzeXtsVyiadnLhlDXPcKvzcIX3hI4ohtLSIEfIMg7MTN1QKl0vbPfUUF3MHSOEa3igDMVfmqyQwIcoYlKPPEfGyDFpBO_wTgqWxL18LjqtqruhbEA00O2DwnkILY-YusV6K300jvADQCZZfAORBzHdJN9S5ov8h8pQNdFwn1hF8l0HK9UMjIXu46E6Gzg&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi",
+    "Sanjay K. Jha",
+    "The Wire"
+   ],
+   "doc_score": 6.0,
+   "site": "thewire.in",
+   "pub_date": "2026-11-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Sonia_Gandhi_understands_Modi_s__discomfort__with_elite__0001__formatted_output.json::2",
+   "sentence": "In that India, hierarchy, order and control are central.",
+   "score": 4,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "16.4 Arguing that “the plan” of Hindutva is to retain social hierarchies, divert Dalit/OBC mobilisation, and make Muslims the main “enemy,” so that Hindus “close ranks,” thereby portraying Hindutva as a conspiratorial architecture of permanent caste supremacy and minority exclusion.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents the RSS vision of India as fundamentally driven by social hierarchy, authoritarian order, and control.",
+   "rebuttal": "The assertion made by Sonia Gandhi that the RSS vision of India places \"hierarchy, order and control\" at its center mischaracterizes both its organic civilizational philosophy and its organizational reality. As articulated in Deendayal Upadhyaya’s Integral Humanism (1965), the Indian nation is conceptualized not as a mechanistic hierarchy enforced by state control, but as an organic, living matrix rooted in dharma, where diverse social groups function collaboratively for the collective good. Far from championing social hierarchy, the RSS has consistently advocated Samajik Samrasta (social harmony and equality), actively working across grassroots levels to eradicate caste discrimination, social stratifications, and untouchability. Organizationally, as noted in the internal framework, the RSS is a civilian, voluntary movement. Shakhas are public gatherings held in open grounds, where activities center on physical fitness, community values, and character development. Leadership and roles within the organization—such as swayamsevaks and pracharaks—are grounded in voluntary dedication, consensus, and moral credibility rather than authoritarian command hierarchies, coercive policing, or centralized control.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_understands_Modi_s__discomfort__with_elite__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi understands Modi's 'discomfort' with elite ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvQEBxCJF1_NTWHKhxDHseTET3AcqhljDjANX0wLvp7J507SZnZimeStECet91jWloH10JJl_EtaGehWM8cudz5ATPnT4RpgTs6WhXmsFZzSt2uXcfJGGpAoCUE52WDHlTyMLZApa2cb7gGrxK0rXLJADRw6ymI7NdzGNoPXcgpkuiKalo0elzTBb71YGqNNFnqtbgIsKCWY6Eclk69alb0OmeGnlFkpChad8_yx0tPbcgFFpaZ9C2HuANngMAqE&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi"
+   ],
+   "doc_score": 5.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-11",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Sonia_Gandhi_understands_Modi_s__discomfort__with_elite__0001__formatted_output.json::3",
+   "sentence": "The Sangh Parivar internet sites are full of malicious abuse and falsehoods against him.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "8.4 RSS is close to BJP’s IT cell which produces and shares disinformation.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes an unsubstantiated blanket accusation that Sangh Parivar internet spaces operate as distributors of malicious abuse and falsehoods.",
+   "rebuttal": "The allegation made by Sonia Gandhi that Sangh Parivar platforms engage in \"malicious abuse and falsehoods\" against Jawaharlal Nehru misrepresents substantive historiographical debate and democratic policy evaluation as slander. Sangh-affiliated intellectual platforms and publications, such as Organiser, engage in documented critiques of Nehruvian policies—specifically examining strategic decisions regarding Jammu and Kashmir, defense preparedness culminating in the 1962 Sino-Indian War, economic centralization, and the marginalization of indigenous cultural memory. Decolonizing historical analysis and re-evaluating official post-independence narratives through primary archives, inscriptions, and regional sources is a legitimate intellectual endeavor, not fabrication. Historically, RSS leadership maintained personal civility toward national leaders; former Sarsanghchalak M. S. Golwalkar famously discouraged personal attacks on Nehru, emphasizing national unity during geopolitical crises. Furthermore, when former President Pranab Mukherjee addressed the RSS headquarters in Nagpur in 2018, he cited Nehru's Discovery of India with profound respect, demonstrating that ideological critique of Nehru's governance framework by Sangh platforms is conducted within the bounds of democratic discourse rather than personal malice.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_understands_Modi_s__discomfort__with_elite__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi understands Modi's 'discomfort' with elite ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvQEBxCJF1_NTWHKhxDHseTET3AcqhljDjANX0wLvp7J507SZnZimeStECet91jWloH10JJl_EtaGehWM8cudz5ATPnT4RpgTs6WhXmsFZzSt2uXcfJGGpAoCUE52WDHlTyMLZApa2cb7gGrxK0rXLJADRw6ymI7NdzGNoPXcgpkuiKalo0elzTBb71YGqNNFnqtbgIsKCWY6Eclk69alb0OmeGnlFkpChad8_yx0tPbcgFFpaZ9C2HuANngMAqE&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi"
+   ],
+   "doc_score": 5.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-11",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00384",
+   "cluster_name": "Sangh websites spread abuse against Nehru",
+   "tags": [
+    "media-trolls"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "What_made_Sonia_Gandhi_s_memoir_a_publisher_s_challenge__0001__formatted_output.json::1",
+   "sentence": "The RSS propaganda machine has worked overtime for decades and seems never to take a day off - down to the present, when its rate of production and distribution has received a huge boost from social media.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "6.15 Conducting hate and disinformation campaigns",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Unsubstantiated accusation characterizing the RSS as a dedicated propaganda and disinformation machine.",
+   "rebuttal": "The characterisation advanced by Sonia Gandhi, describing the RSS as an overtime “propaganda machine,” misrepresents the organization's core nature and grassroots methodology. The RSS operates primarily through local, civilian assemblies (shakhas) conducted openly in public parks and community spaces, focusing on character building, civic discipline, cultural rootedness, and physical fitness. Rather than functioning as a political broadcasting apparatus, the RSS and its service affiliate, Seva Bharati, coordinate over 150,000 welfare and disaster relief initiatives across India in education, rural development, and healthcare, aiding citizens irrespective of religious or social background. As highlighted in civilizational scholarship, the tendency to disparage alternative indigenous worldviews as mere “indoctrination” or “propaganda” often reflects the uncritical adoption of Western and Marxist pedagogical frameworks that delegitimize dharmic civilizational perspectives. The RSS’s growing presence on contemporary media platforms is an organic reflection of civic engagement and public participation in civilizational discourse, rather than the orchestrated output of a centralized propaganda apparatus.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "What_made_Sonia_Gandhi_s_memoir_a_publisher_s_challenge__0001__formatted_output.json",
+   "doc_title": "What made Sonia Gandhi's memoir a publisher's challenge",
+   "doc_url": "https://www.google.com/goto?url=CAESwgEBxCJF18cC3mB_hZOW4SgAzv_NIeg4R4iDC23l_5jT1TmTOGJs-7zdYiTAfcTOU65zgAYFGtTNL6MZDDdzGmxu6cgAlxXOxakSlT8NCfHtcTYSEHdXUE526JM3eoP_ch_QKNBuAnmPGcJ3ty_iB8WylhU2dd18DQJCDdbyGqMbnRwq7pppHbaYL0AgaJ_RFF-cUEFr1c5CxH3YZRECXNZUFIt_1G8Ubr9G4BP7zVbjsGwfs8171KcaOzX1q9a_Yo4auQ&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi"
+   ],
+   "doc_score": 5.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "How_ABVP_is_training_Bengal_women_in_self-defence__0001__formatted_output.json::2",
+   "sentence": "If ABVP really wants to stand by the girl students, it must uphold these issues and prioritise them, other than imposing Manuvad.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "5.2 Roots are in Brahminical patriarchy, hence the exclusion of women from shakhas.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Deploys the pejorative slur 'Manuvad' to attack and dismiss the student organisation's initiative.",
+   "rebuttal": "The assertion made by Debanjan Dey that ABVP seeks to 'impose Manuvad' rather than support female students relies on ideological catchphrases that contradict both the organisation’s practical work and the philosophical foundation of the RSS. Hindutva and the RSS explicitly reject birth-based hierarchies, caste discrimination, and regressive social codes, drawing instead upon Deendayal Upadhyaya’s philosophy of Integral Humanism and an Indic ethos that views society as an organic, egalitarian family. In Indic civilizational thought, women are respected as vital participants in national reconstruction and social progress, rather than being confined to restrictive feudal orthodoxies. On college and university campuses, ABVP translates this ethos into concrete student-centric advocacy, prioritising female students' rights to affordable hostel accommodations, enhanced campus lighting, safety infrastructure, sanitised facilities, and accessible campus transport. By consistently championing practical student welfare issues and fostering women’s leadership across student bodies, the organisation works to expand female participation in higher education. Invoking the pejorative trope of 'Manuvad' merely caricatures positive student activism without engaging its actual programmatic priorities.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Debanjan Dey"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "How_ABVP_is_training_Bengal_women_in_self-defence__0001__formatted_output.json",
+   "doc_title": "How ABVP is training Bengal women in self-defence",
+   "doc_url": "https://www.google.com/goto?url=CAESwwEBxCJF1ztAAZiWVuXOg3EifqxVat5bGYugwdby5uMvutsdVebdNccE3LDe2jqUp93oAYImBqcgmpg5yqyeTyM6t_q5cQ1I1Ot2UNsYimOoPDj5Ow_1iDd7LUov27yBJUeFWh_g4MP_NO_MJGHPpw0os9JwCbc7MBIoT6usFpkFcCB3iMOeR4EakjLwqpR_793pInU7PsbWEUFkHI_p-XI6ASqm_RABvFF1FiGkMpcb8uN0r8qd0bPXF8Wt65--0w4caMk&gsessionid=vqa7FHVKp4AyGhZXc8C7U60ezB23ZZGoimbN1MBp9qpaxXlQ1gqIdA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Debanjan Dey"
+   ],
+   "doc_score": 4.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-15",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Sonia_Gandhi_s_Memoir_And_Pranab_Mukherjee_s_Political__0001__formatted_output.json::1",
+   "sentence": "Despite intense, public pleading and condemnation from top Congress leaders-who viewed the visit as a betrayal of secular ideals-Mukherjee went ahead, delivering a speech on Indian nationalism that further alienated him from the party brass.",
+   "score": 3,
+   "method": "D28 Guilt by Association",
+   "topic": "13.2 Condemnation, blacklisting and cancelling of any public figure, academic, or politician simply for attending an RSS event, giving them an interview, or engaging in dialogue, regardless of the content that was uttered.",
+   "categories": [
+    "Guilt by Association"
+   ],
+   "reasoning": "Condemns a public figure for attending an RSS event, treating engagement with the organization as an inherent betrayal of secular ideals.",
+   "rebuttal": "The assertion that former President Pranab Mukherjee’s June 2018 address at the Rashtriya Swayamsevak Sangh (RSS) headquarters in Nagpur represented a betrayal of secularism mischaracterises both his speech and the RSS’s civilizational philosophy. In his address, Mukherjee drew a clear distinction between the post-1648 Westphalian European model of the nation-state—predicated on uniform language, religion, and territory—and Indian nationalism, which emanates from ancient civilizational universalism, pluralism, and the ethos of *Vasudhaiva Kutumbakam*. This Indic conception of the *Rashtra* as a cultural and spiritual continuum, rather than a Western-style majoritarian or Westphalian construct, directly mirrors the foundational philosophy articulated by the RSS. Furthermore, Mukherjee paid respect to RSS founder Dr K.B. Hedgewar, writing in the visitor's book that he was a 'great son of Mother India'. At the same event, RSS Sarsanghchalak Mohan Bhagwat reiterated that the Sangh views all citizens as part of one national fabric regardless of diversity. Mukherjee's engagement demonstrated democratic dialogue and the Indic tradition of open civilizational consensus, refuting claims of ideological capitulation.",
+   "rebuttal_source": "https://swarajyamag.com",
+   "claim_attribution": [
+    "Anonymous"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_s_Memoir_And_Pranab_Mukherjee_s_Political__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi's Memoir And Pranab Mukherjee's Political ...",
+   "doc_url": "https://www.google.com/goto?url=CAES3QEBxCJF16KE_epdkh-rcHfUAsT__rfQ7ntrjvSO2Uxpmsp8GdaytCh6grCNcNKrMgZY6Z4reqsBwfvuV_ZCGzvqJdnTzuOeoiTBgDS4dUCQfniJuckfe4xJq6af18ORaprRvjEtN2Ue37oM1AADN9GAE358vlPyAkG6YUG0bHSR0WI7PPaljhUJ6Jv92qleQQQRvr-LhqLHfXFPI0KqnEuvVrskVPZXRBEm5M8KhZT3CMsePXhTLWdvLm35x2kIqNxdPwx4ULqJfYfLi-c2nL7pHurDsO5TPcTnoErJVg&gsessionid=yLJ4Pco97u5T40DmzhSeGvD6ra5vhoB2AoVSrkTLu0PhnUAv_81dSw",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anonymous"
+   ],
+   "doc_score": 3.0,
+   "site": "news18.com",
+   "pub_date": "2026-11-11",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

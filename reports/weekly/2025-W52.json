@@ -1,0 +1,211 @@
+{
+ "type": "weekly",
+ "period": "2025-W52",
+ "previous_period": "2025-W51",
+ "range": [
+  "2025-12-22",
+  "2025-12-28"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:23",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 4
+  },
+  "severity": {
+   "low": 1,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Row after row, how Digvijaya has rocked Cong's boat in ...",
+    "url": "https://indianexpress.com/article/political-pulse/row-after-row-how-digvijaya-has-rocked-congs-boat-in-the-past-10442385/",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 4.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.0,
+   "prev": 0,
+   "diff": 4.0,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Row_after_row__how_Digvijaya_has_rocked_Cong_s_boat_in__0001__formatted_output.json::1",
+   "sentence": "Digvijaya claimed that the ATS chief had told him that he had been receiving threat calls from Hindu extremists.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The sentence reports a claim by a politician accusing 'Hindu extremists', contextually linked to a Hindutva group, of criminal behavior (issuing threats) without substantiation.",
+   "rebuttal": "The assertion advanced by Digvijaya Singh regarding his conversation with the late ATS chief Hemant Karkare is directly contradicted by Mr. Karkare's own family. Kavita Karkare, his wife, repeatedly and publicly refuted the claim. She stated that her husband had never informed her of any such threats from Hindu organisations and condemned the politicisation of his sacrifice. [1, 4] In interviews, she clarified that while it was natural for groups to react when under investigation, it was wrong to link this to the 26/11 attacks, which she firmly attributed to Pakistani terrorists. [2, 8] Mrs. Karkare described the attempt to connect her husband's death to alleged threats from Hindu groups as a \"mockery of my husband's sacrifice for political gain\" and warned that such statements would only mislead people and benefit Pakistan. [4, 6, 8]",
+   "rebuttal_source": "https://www.indiatoday.in/india/story/kavita-karkare-rubbishes-digvijay-singhs-claim-125028-2010-12-11",
+   "claim_attribution": [
+    "Digvijaya Singh"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Row_after_row__how_Digvijaya_has_rocked_Cong_s_boat_in__0001__formatted_output.json",
+   "doc_title": "Row after row, how Digvijaya has rocked Cong's boat in ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/row-after-row-how-digvijaya-has-rocked-congs-boat-in-the-past-10442385/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Digvijaya Singh"
+   ],
+   "doc_score": 4.0,
+   "site": "indianexpress.com",
+   "pub_date": "2025-12-28",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "type": "weekly",
+ "period": "2020-W41",
+ "previous_period": "2020-W40",
+ "range": [
+  "2020-10-05",
+  "2020-10-11"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:26:40",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 2
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.5,
+   "max": 6
+  },
+  "severity": {
+   "low": 0,
+   "medium": 1,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 2
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1,
+   "Dehumanization or Hate Speech": 1,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 2
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "RSS, BJP see women as commodities: Prakash Ambedkar",
+    "url": "https://www.thehindu.com/news/national/rss-bjp-see-women-as-commodities-prakash-ambedkar/article32777033.ece",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 6.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 12,
+    "diff": -10,
+    "pct": -83.3
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 11,
+    "diff": -9,
+    "pct": -81.8
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.5,
+   "prev": 5.0,
+   "diff": 0.5,
+   "pct": 10.0
+  },
+  "severity": {
+   "high": {
+    "cur": 1,
+    "prev": 4,
+    "diff": -3,
+    "pct": -75.0
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "low": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 12,
+    "diff": -10,
+    "pct": -83.3
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 6,
+    "diff": -5,
+    "pct": -83.3
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 11,
+    "diff": -9,
+    "pct": -81.8
+   },
+   "political-attack": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "RSS__BJP_see_women_as_commodities__Prakash_Ambedkar__0001__formatted_output.json::2",
+   "sentence": "the mentality of the RSS-BJP throughout has been to propagate this notion of women as objects of consumption",
+   "score": 6,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "5.1 RSS is patriarchal with misogynistic ideology, subordinates women to traditional roles, glorifies male dominance, and resists gender equality.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement attributes a permanent, sinister motive ('mentality... throughout') and a dehumanizing ideology ('objects of consumption') to the RSS, rejecting any possibility of a different or positive view on women.",
+   "rebuttal": "The RSS worldview is rooted in Indian philosophy which venerates the feminine principle as 'Shakti' (power/energy). The organization supports the Rashtra Sevika Samiti, an autonomous women's organization, which empowers women to be leaders and nation-builders. The focus is on the complementarity of roles within the family and society to ensure stability, rather than Western concepts of gender struggle.",
+   "rebuttal_source": "https://www.rss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__BJP_see_women_as_commodities__Prakash_Ambedkar__0001__formatted_output.json",
+   "doc_title": "RSS, BJP see women as commodities: Prakash Ambedkar",
+   "doc_url": "https://www.thehindu.com/news/national/rss-bjp-see-women-as-commodities-prakash-ambedkar/article32777033.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Prakash Ambedkar",
+    "thehindu.com"
+   ],
+   "doc_score": 6.25,
+   "site": "",
+   "pub_date": "2020-10-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS__BJP_see_women_as_commodities__Prakash_Ambedkar__0001__formatted_output.json::1",
+   "sentence": "the Sangh and its political arm saw women only as \"commodities.",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "5.1 RSS is patriarchal with misogynistic ideology, subordinates women to traditional roles, glorifies male dominance, and resists gender equality.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The statement uses the dehumanizing term 'commodities' to describe how the RSS allegedly views women, which is a form of extreme invective.",
+   "rebuttal": "The RSS worldview is rooted in Indian philosophy which venerates the feminine principle as 'Shakti' (power/energy). The organization supports the Rashtra Sevika Samiti, an autonomous women's organization, which empowers women to be leaders and nation-builders. The focus is on the complementarity of roles within the family and society to ensure stability, rather than Western concepts of gender struggle.",
+   "rebuttal_source": "https://www.rss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__BJP_see_women_as_commodities__Prakash_Ambedkar__0001__formatted_output.json",
+   "doc_title": "RSS, BJP see women as commodities: Prakash Ambedkar",
+   "doc_url": "https://www.thehindu.com/news/national/rss-bjp-see-women-as-commodities-prakash-ambedkar/article32777033.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Prakash Ambedkar",
+    "thehindu.com"
+   ],
+   "doc_score": 6.25,
+   "site": "",
+   "pub_date": "2020-10-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

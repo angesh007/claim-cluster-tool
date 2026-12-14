@@ -1,0 +1,237 @@
+{
+ "type": "weekly",
+ "period": "2023-W19",
+ "previous_period": "2023-W18",
+ "range": [
+  "2023-05-08",
+  "2023-05-14"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:08",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 2
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 0,
+   "medium": 2,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 2
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2
+  },
+  "themes": {
+   "unclustered": 2
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Arrested DRDO Official Pradeep Kurulkar Is Active RSS ...",
+    "url": "https://www.ndtv.com/india-news/cong-alleges-drdo-official-held-by-ats-in-maharashtra-is-rss-volunteer-4021958",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Arrested_DRDO_Official_Pradeep_Kurulkar_Is_Active_RSS__0001__formatted_output.json::1",
+   "sentence": "it exposes the \"anti-national face\" of the RSS.",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly labels the entire RSS organization as 'anti-national' based on the alleged actions of a single individual.",
+   "rebuttal": "This claim misinterprets the RSS's foundational concept of \"Rashtra\" (nation). The RSS views the nation not as a mere political state but as an ancient cultural and civilizational entity rooted in dharma. Its stated mission is to reinvigorate this national spirit by organizing society and promoting a value-based life aligned with India's inherent ethos. This is expressed through shakhas that instill patriotism, discipline, and a spirit of social service. The RSS's nationalism is a decolonial project aimed at recovering civilizational self-confidence and strengthening the nation's social fabric. This vision is centered on cultural cohesion and the holistic progress of the nation, which is fundamentally a pro-national objective.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Arrested_DRDO_Official_Pradeep_Kurulkar_Is_Active_RSS__0001__formatted_output.json",
+   "doc_title": "Arrested DRDO Official Pradeep Kurulkar Is Active RSS ...",
+   "doc_url": "https://www.ndtv.com/india-news/cong-alleges-drdo-official-held-by-ats-in-maharashtra-is-rss-volunteer-4021958",
+   "doc_category": "Media",
+   "doc_authors": [
+    "ndtv.com"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2023-05-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Arrested_DRDO_Official_Pradeep_Kurulkar_Is_Active_RSS__0001__formatted_output.json::2",
+   "sentence": "The case.... exposes the lie and charade of the RSS being a so-called nationalistic organisation,",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Uses vituperative language ('lie and charade') to dismiss the organization's nationalism, thereby implying it is inherently anti-national.",
+   "rebuttal": "The accusation of nationalism being a “charade” is directly contradicted by decades of tangible, grassroots nation-building work by RSS volunteers. The organisation's nationalism is demonstrated through extensive 'Seva' (service) activities across the country. Through affiliates like Seva Bharati, RSS swayamsevaks run thousands of projects in education, health, rural development, and social welfare, particularly in remote and neglected areas. Their role in disaster relief, providing immediate aid to victims of floods, earthquakes, and other calamities irrespective of community, is widely acknowledged. This consistent, on-the-ground service, aimed at uplifting society and fostering social cohesion, represents the practical application of its nationalist ideology, proving a deep and functional commitment to the nation’s well-being.",
+   "rebuttal_source": "https://www.sevabharati.org/activity",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Arrested_DRDO_Official_Pradeep_Kurulkar_Is_Active_RSS__0001__formatted_output.json",
+   "doc_title": "Arrested DRDO Official Pradeep Kurulkar Is Active RSS ...",
+   "doc_url": "https://www.ndtv.com/india-news/cong-alleges-drdo-official-held-by-ats-in-maharashtra-is-rss-volunteer-4021958",
+   "doc_category": "Media",
+   "doc_authors": [
+    "ndtv.com"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2023-05-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "type": "daily",
+ "period": "2026-11-25",
+ "previous_period": "2026-11-24",
+ "range": [
+  "2026-11-25",
+  "2026-11-25"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:34:39",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 1,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 2.0,
+   "max": 2
+  },
+  "severity": {
+   "low": 1,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "BJP slams TN government over unlit lamp | India News",
+    "url": "https://www.google.com/goto?url=CAESowEBxCJF1528tExB4O76mVD08fFxn9K6m5PwCjXynFnnQcvvDOgGvU9CsB6jmKCOIF55Kw6oSZDmXdi-VrU9jrYLvllnEleDocma38IjuuRMEepVxEqb1g1421ik1sw9w6Wp5rmCJ2gzwG-iRFUTpkaORbjcyl3EM5GYNDm08XmO-8Vy6cqsVNhoVfkDAGo6A74dw-Sbe_6pEPzYPpaLTM_e9uRo&gsessionid=fiHIZ-0XoF7eY9gDXtIroImwRLJogkcXkqfN_5FxNuNZVXuaeXOisw",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 2.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "avg_score": {
+   "cur": 2.0,
+   "prev": 4.5,
+   "diff": -2.5,
+   "pct": -55.6
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "BJP_slams_TN_government_over_unlit_lamp___India_News__0001__formatted_output.json::1",
+   "sentence": "For some other wrong reasons, the Sanghis and RSS people want to divert the Thiruparankundram Deepam issue into a political controversy.",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Employs the political slur 'Sanghis' to demean RSS supporters.",
+   "rebuttal": "The assertion advanced by Manickam Tagore that the RSS and allied organisations are diverting the Thiruparankundram Deepam issue into a political controversy mischaracterises a lawful, civilisational effort to uphold religious heritage and judicial directives. The dispute centers on lighting the ceremonial Karthigai Deepam at the ancient Deepathoon (stone lamp pillar) atop Thiruparankundram hill in Madurai. Rather than creating an artificial political dispute, devotees pursued legal redress to protect customary worship, resulting in rulings by the Madras High Court and the Supreme Court affirming that the Deepam could be lit at the Deepathoon while rejecting administrative pretexts regarding law and order. Furthermore, RSS Sarsanghchalak Mohan Bhagwat explicitly noted that the matter is sub-judice, counselled patience, and stated that lawful awakening among local devotees in Tamil Nadu was sufficient to resolve the issue without national political escalation. Advocating for the implementation of binding Supreme Court orders and the preservation of sacred geography represents constitutional adherence and religious freedom, not political diversion.",
+   "rebuttal_source": "https://swarajyamag.com",
+   "claim_attribution": [
+    "Manickam Tagore"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "BJP_slams_TN_government_over_unlit_lamp___India_News__0001__formatted_output.json",
+   "doc_title": "BJP slams TN government over unlit lamp | India News",
+   "doc_url": "https://www.google.com/goto?url=CAESowEBxCJF1528tExB4O76mVD08fFxn9K6m5PwCjXynFnnQcvvDOgGvU9CsB6jmKCOIF55Kw6oSZDmXdi-VrU9jrYLvllnEleDocma38IjuuRMEepVxEqb1g1421ik1sw9w6Wp5rmCJ2gzwG-iRFUTpkaORbjcyl3EM5GYNDm08XmO-8Vy6cqsVNhoVfkDAGo6A74dw-Sbe_6pEPzYPpaLTM_e9uRo&gsessionid=fiHIZ-0XoF7eY9gDXtIroImwRLJogkcXkqfN_5FxNuNZVXuaeXOisw",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Manickam Tagore"
+   ],
+   "doc_score": 2.0,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-25",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

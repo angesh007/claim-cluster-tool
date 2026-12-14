@@ -1,0 +1,612 @@
+{
+ "type": "daily",
+ "period": "2026-11-20",
+ "previous_period": "2026-11-19",
+ "range": [
+  "2026-11-20",
+  "2026-11-20"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:34:32",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 8
+ },
+ "stats": {
+  "counts": {
+   "claims": 8,
+   "documents": 3,
+   "clusters": 2,
+   "unclustered_claims": 6,
+   "red_flags": 3,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.25,
+   "max": 6
+  },
+  "severity": {
+   "low": 0,
+   "medium": 6,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 8
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 5
+   },
+   {
+    "site": "thewire.in",
+    "n": 3
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "D34 Imposing a Singular, Negative Definition on \"Hindutva\"",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 4,
+   "Negative Stereotyping of RSS": 4,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 6,
+   "golwalkar-savarkar": 2,
+   "freedom-struggle-british": 1,
+   "anti-muslim-minorities": 1,
+   "nazi-fascist-comparison": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00441",
+    "name": "RSS ideologues collaborated with British colonial authorities",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00006",
+    "name": "Golwalkar admired Hitler's treatment of minorities",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Sonia Gandhi's Savarkar remarks trigger Shiv Sena ...",
+    "url": "https://www.google.com/goto?url=CAESvgEBxCJF14RhpVDXtM7vRXGfdHNLSIEkZ_IdVi92nVmDe9QlSiZjF5rXMCuFIdtc50kKnlTlxKhf7QXTc71t6uQ_JPb0Xgi9RC1sAXveu1oejApqpcJotwThlkg3XvkTctkyMW-4LuADPhwgJix_bJVzvMEVznYbyh_VJAed5p3gXZfHy9rl48q9Ei_FO6sXCR_7HSfbPvxGY3D4RzR99Xsgh0VL7vmk8XfukMuCpkPWoMfJci2GiCX8aFSD5n-a&gsessionid=vqa7FHVKp4AyGhZXc8C7U60ezB23ZZGoimbN1MBp9qpaxXlQ1gqIdA",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 7.0
+   },
+   {
+    "title": "What Transpired in Kolkata as SFI Bookstall Was Attacked",
+    "url": "https://www.google.com/goto?url=CAESygEBxCJF1yz9dM93ZKPP6Z1hsOtAQUZgTyLgZv63WkzNkACofaCzWfqE5TG4bLnnq8VwSm_2MuJuWY18UsfuSzTRcbOLoK2gJkmwSWetPOobOW0FZHY6VN-A8obMBX0px5HokNWbMKBPACGo-jXt_0TEsO2pLeTDG-2BiArTydch5w2GC9mxrHfTQEM_Sab8XZyErDSOPwNXMQrlAWSbunDjfXnCvMnuiITdOdKQoc_tc47RnM0tp2YzMfKk6NMn1IxvTlG5oxWSn17J&gsessionid=Y4I1S_asHI0iXGIdS-yUSUU1od0YlcwDceeDSOlWvUNd4RlK234gCA",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   },
+   {
+    "title": "West Bengal Governor R.N. Ravi Attends RSS Event, Calls ...",
+    "url": "https://m.thewire.in/article/politics/west-bengal-governor-r-n-ravi-attends-rss-event-calls-sangh-indias-shield-echoes-its-narrative",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 5.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 8,
+    "prev": 10,
+    "diff": -2,
+    "pct": -20.0
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "unclustered_claims": {
+    "cur": 6,
+    "prev": 9,
+    "diff": -3,
+    "pct": -33.3
+   },
+   "red_flags": {
+    "cur": 3,
+    "prev": 7,
+    "diff": -4,
+    "pct": -57.1
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 5.25,
+   "prev": 4.5,
+   "diff": 0.75,
+   "pct": 16.7
+  },
+  "severity": {
+   "medium": {
+    "cur": 6,
+    "prev": 4,
+    "diff": 2,
+    "pct": 50.0
+   },
+   "high": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "low": {
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 8,
+    "prev": 10,
+    "diff": -2,
+    "pct": -20.0
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 5,
+    "diff": -1,
+    "pct": -20.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 6,
+    "prev": 9,
+    "diff": -3,
+    "pct": -33.3
+   },
+   "golwalkar-savarkar": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "freedom-struggle-british": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "institutions-capture",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "Sonia_Gandhi_s_Savarkar_remarks_trigger_Shiv_Sena__0001__formatted_output.json::1",
+   "sentence": "While Congress freedom fighters were enduring assaults and imprisonment at the hands of the British rulers, senior ideologues of the RSS like Vinayak Damodar Savarkar were writing mercy petitions to their colonial masters, and their members were colluding with the British authorities as informers,\" Gandhi writes.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Falsely accuses RSS members of colluding with British authorities as informers during the freedom struggle.",
+   "rebuttal": "The characterisation advanced by Sonia Gandhi conflates distinct political entities and misrepresents the historical record. Vinayak Damodar Savarkar was the leader of the Hindu Mahasabha, not an ideologue or member of the Rashtriya Swayamsevak Sangh (RSS). The RSS was founded independently in 1925 by Dr. K.B. Hedgewar, who had himself been imprisoned twice by the British colonial administration for his active participation in the Congress-led Non-Cooperation Movement (1921) and the Forest Satyagraha (1930). Regarding Savarkar's petitions from the Cellular Jail in the Andaman Islands, these were formal legal petitions submitted under brutal penal conditions to obtain release and re-enter political life, a standard legal recourse utilised by numerous political prisoners of that era. Furthermore, the allegation that RSS members acted as British informers is entirely unsubstantiated; colonial intelligence records from the Home Department consistently kept the RSS under surveillance as an organisation outside colonial control.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_s_Savarkar_remarks_trigger_Shiv_Sena__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi's Savarkar remarks trigger Shiv Sena ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvgEBxCJF14RhpVDXtM7vRXGfdHNLSIEkZ_IdVi92nVmDe9QlSiZjF5rXMCuFIdtc50kKnlTlxKhf7QXTc71t6uQ_JPb0Xgi9RC1sAXveu1oejApqpcJotwThlkg3XvkTctkyMW-4LuADPhwgJix_bJVzvMEVznYbyh_VJAed5p3gXZfHy9rl48q9Ei_FO6sXCR_7HSfbPvxGY3D4RzR99Xsgh0VL7vmk8XfukMuCpkPWoMfJci2GiCX8aFSD5n-a&gsessionid=vqa7FHVKp4AyGhZXc8C7U60ezB23ZZGoimbN1MBp9qpaxXlQ1gqIdA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi"
+   ],
+   "doc_score": 7.0,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-20",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00441",
+   "cluster_name": "RSS ideologues collaborated with British colonial authorities",
+   "tags": [
+    "freedom-struggle-british",
+    "golwalkar-savarkar"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Sonia_Gandhi_s_Savarkar_remarks_trigger_Shiv_Sena__0001__formatted_output.json::3",
+   "sentence": "She also writes that the RSS's chief ideologues had expressed admiration for Hitler and his policies concerning minorities.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly invokes Hitler and Nazi policies on minorities to characterize and demonize RSS ideologues.",
+   "rebuttal": "Sonia Gandhi’s claim that RSS ideologues expressed admiration for Hitler's minority policies relies on selective readings of historical texts that do not reflect RSS doctrine. The controversial passages from the 1939 text 'We or Our Nationhood Defined' were officially disowned by the RSS, which clarified that the book was an abridged translation of G.D. Savarkar's work and did not represent the mature philosophy of M.S. Golwalkar or the Sangh. Golwalkar’s authoritative philosophy, articulated in 'Bunch of Thoughts' (1966), explicitly defines the RSS’s objective as national cohesion and cultural reciprocity, firmly rejecting hatred, suppression, and totalitarian concepts. Hindu civilizational thought is anchored in pluralism and spiritual equality, rendering the concept of racial or theological exclusivity fundamentally incompatible with its core tenets. Additionally, prominent Hindu nationalist figures, including V.D. Savarkar, publicly condemned Nazi anti-Semitism and supported the establishment of a Jewish homeland in Israel.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_s_Savarkar_remarks_trigger_Shiv_Sena__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi's Savarkar remarks trigger Shiv Sena ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvgEBxCJF14RhpVDXtM7vRXGfdHNLSIEkZ_IdVi92nVmDe9QlSiZjF5rXMCuFIdtc50kKnlTlxKhf7QXTc71t6uQ_JPb0Xgi9RC1sAXveu1oejApqpcJotwThlkg3XvkTctkyMW-4LuADPhwgJix_bJVzvMEVznYbyh_VJAed5p3gXZfHy9rl48q9Ei_FO6sXCR_7HSfbPvxGY3D4RzR99Xsgh0VL7vmk8XfukMuCpkPWoMfJci2GiCX8aFSD5n-a&gsessionid=vqa7FHVKp4AyGhZXc8C7U60ezB23ZZGoimbN1MBp9qpaxXlQ1gqIdA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi"
+   ],
+   "doc_score": 7.0,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-20",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00006",
+   "cluster_name": "Golwalkar admired Hitler's treatment of minorities",
+   "tags": [
+    "anti-muslim-minorities",
+    "golwalkar-savarkar",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Sonia_Gandhi_s_Savarkar_remarks_trigger_Shiv_Sena__0001__formatted_output.json::2",
+   "sentence": "In the same passage, she describes the RSS as having viewed the Congress and its values as the \"primary stumbling block\" in its design of a Hindu nation, with people of other faiths becoming second-class citizens.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of designing a Hindu nation where people of other faiths become second-class citizens.",
+   "rebuttal": "The assertion by Sonia Gandhi that the RSS designs a Hindu nation that reduces minorities to second-class citizens fundamentally misconstrues the movement's civilizational framework. In Indic philosophy, the concept of Rashtra is not an exclusionary theocracy or a majoritarian state, but an organic civilizational order rooted in dharma, which inherently encompasses anekāntavāda (plurality of truth) and sarva dharma sambhāva (equal respect for all faiths). As articulated by thinkers like Deendayal Upadhyaya in 'Integral Humanism' (1965), Hindutva rejects the Western dichotomy of majoritarianism versus minority subordination, conceptualising the nation instead as an integrated family where all communities share equal dignity. M.S. Golwalkar noted in 'Bunch of Thoughts' (1966) that Indian Muslims and Christians share the same ancestry and are civilizational kin, emphasizing national cohesion over suppression. The RSS's historical critique of the Congress focused on policies perceived as communal appeasement and the partition of India, not the denial of equal rights to any faith.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_s_Savarkar_remarks_trigger_Shiv_Sena__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi's Savarkar remarks trigger Shiv Sena ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvgEBxCJF14RhpVDXtM7vRXGfdHNLSIEkZ_IdVi92nVmDe9QlSiZjF5rXMCuFIdtc50kKnlTlxKhf7QXTc71t6uQ_JPb0Xgi9RC1sAXveu1oejApqpcJotwThlkg3XvkTctkyMW-4LuADPhwgJix_bJVzvMEVznYbyh_VJAed5p3gXZfHy9rl48q9Ei_FO6sXCR_7HSfbPvxGY3D4RzR99Xsgh0VL7vmk8XfukMuCpkPWoMfJci2GiCX8aFSD5n-a&gsessionid=vqa7FHVKp4AyGhZXc8C7U60ezB23ZZGoimbN1MBp9qpaxXlQ1gqIdA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi"
+   ],
+   "doc_score": 7.0,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-20",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Sonia_Gandhi_s_Savarkar_remarks_trigger_Shiv_Sena__0001__formatted_output.json::4",
+   "sentence": "She writes: \"A contrary vision, articulated by Gandhiji's contemporary Vinayak Damodar Savarkar, the founder of the ideology known as Hindutva, views India as primarily a nation where Hindus are supreme - an outlook espoused by the RSS, the BJP, and their numerous affiliates across the country known collectively as the 'Sangh Parivar', or 'Family of the RSS'.",
+   "score": 5,
+   "method": "D34 Imposing a Singular, Negative Definition on \"Hindutva\"",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Imposes a singular definition of supremacy onto Hindutva and accuses the RSS and Sangh Parivar of espousing Hindu supremacy.",
+   "rebuttal": "The characterisation presented by Sonia Gandhi that Hindutva envisions India primarily as a state of 'Hindu supremacy' misreads its foundational texts. In 'Essentials of Hindutva' (1923), V.D. Savarkar explicitly clarified that Hindutva is 'not a word of religion but of nationality', explicitly rejecting a theocracy governed by religious dogma or clerical authority. The RSS and the broader Sangh Parivar do not advocate theological or political supremacy over non-Hindus; rather, they conceptualise India as a cultural-civilizational matrix unified by shared history, geographic reverence, and dharmic heritage. In this framework, as elaborated by Deendayal Upadhyaya, the nation is not defined by demographic majoritarianism, but by an organic moral order that incorporates diverse communities under an umbrella of mutual respect. Hindutva seeks the decolonisation of national consciousness and civilizational self-assertion, rather than the domination or exclusion of non-Hindu citizens.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_s_Savarkar_remarks_trigger_Shiv_Sena__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi's Savarkar remarks trigger Shiv Sena ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvgEBxCJF14RhpVDXtM7vRXGfdHNLSIEkZ_IdVi92nVmDe9QlSiZjF5rXMCuFIdtc50kKnlTlxKhf7QXTc71t6uQ_JPb0Xgi9RC1sAXveu1oejApqpcJotwThlkg3XvkTctkyMW-4LuADPhwgJix_bJVzvMEVznYbyh_VJAed5p3gXZfHy9rl48q9Ei_FO6sXCR_7HSfbPvxGY3D4RzR99Xsgh0VL7vmk8XfukMuCpkPWoMfJci2GiCX8aFSD5n-a&gsessionid=vqa7FHVKp4AyGhZXc8C7U60ezB23ZZGoimbN1MBp9qpaxXlQ1gqIdA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi"
+   ],
+   "doc_score": 7.0,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-20",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Sonia_Gandhi_s_Savarkar_remarks_trigger_Shiv_Sena__0001__formatted_output.json::5",
+   "sentence": "She goes on to say that this ideology dismisses the constitutional rights of citizens as being opposed to the ethos of Hindu civilisation.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes an unsubstantiated claim that Hindutva ideology dismisses the constitutional rights of citizens.",
+   "rebuttal": "The assertion made by Sonia Gandhi that Hindutva dismisses the constitutional rights of citizens is directly contradicted by both the ideology's civilizational philosophy and its historical actions. In the Indic worldview, dharma embodies duty, righteousness, and cosmic harmony, providing the moral foundation for civic equality, natural justice, and the rule of law. Rather than standing opposed to constitutional rights, the RSS has consistently affirmed allegiance to the Indian Constitution and its democratic framework. When constitutional rights and civil liberties were suspended during the 1975–1977 Emergency, the RSS led the nationwide civil resistance movement; tens of thousands of its swayamsevaks and leaders were imprisoned under preventive detention laws while fighting to restore democratic governance and fundamental freedoms. The Sangh champions a constitutional framework that protects individual liberties while remaining rooted in India's indigenous civilizational values of pluralism and justice.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_s_Savarkar_remarks_trigger_Shiv_Sena__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi's Savarkar remarks trigger Shiv Sena ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvgEBxCJF14RhpVDXtM7vRXGfdHNLSIEkZ_IdVi92nVmDe9QlSiZjF5rXMCuFIdtc50kKnlTlxKhf7QXTc71t6uQ_JPb0Xgi9RC1sAXveu1oejApqpcJotwThlkg3XvkTctkyMW-4LuADPhwgJix_bJVzvMEVznYbyh_VJAed5p3gXZfHy9rl48q9Ei_FO6sXCR_7HSfbPvxGY3D4RzR99Xsgh0VL7vmk8XfukMuCpkPWoMfJci2GiCX8aFSD5n-a&gsessionid=vqa7FHVKp4AyGhZXc8C7U60ezB23ZZGoimbN1MBp9qpaxXlQ1gqIdA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sonia Gandhi"
+   ],
+   "doc_score": 7.0,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-20",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "West_Bengal_Governor_R_N__Ravi_Attends_RSS_Event__Calls__0001__formatted_output.json::1",
+   "sentence": "The Sangh and people associated with it have repeatedly faced allegations of involvement in violent incidents , including Gandhi's assassination and the demolition of the Babri masjid.",
+   "score": 5,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "15.11 Invoking Gandhi's assassination by a former RSS member without mentioning organizational exoneration to impose perpetual guilt.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Directly invokes Gandhi's assassination to link the RSS to violence without mentioning legal exonerations to impose perpetual collective guilt.",
+   "rebuttal": "The characterisation advanced by The Wire conflates politically motivated allegations with established legal and historical facts. Regarding the assassination of Mahatma Gandhi, the accusation of RSS involvement has been decisively and legally disproven. Nathuram Godse acted entirely as an individual based on his personal political convictions, without any institutional direction, authorization, or sanction from the RSS. Following a comprehensive multi-year inquiry, the Justice J.L. Kapur Commission (1966) concluded that there was no evidence demonstrating that the RSS as an organisation was involved in the conspiracy. Similarly, in the case of the demolition of the disputed structure in Ayodhya, the special Central Bureau of Investigation (CBI) court in September 2020 acquitted all accused persons, including prominent Sangh Parivar and BJP figures, explicitly establishing that the demolition was not pre-planned and that no criminal conspiracy existed. Persistently attributing institutional violence to the Sangh relies on partisan narratives that ignore the definitive findings and exonerations delivered by India's independent judicial commissions and courts.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "The Wire"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "West_Bengal_Governor_R_N__Ravi_Attends_RSS_Event__Calls__0001__formatted_output.json",
+   "doc_title": "West Bengal Governor R.N. Ravi Attends RSS Event, Calls ...",
+   "doc_url": "https://m.thewire.in/article/politics/west-bengal-governor-r-n-ravi-attends-rss-event-calls-sangh-indias-shield-echoes-its-narrative",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 5.0,
+   "site": "thewire.in",
+   "pub_date": "2026-11-20",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "What_Transpired_in_Kolkata_as_SFI_Bookstall_Was_Attacked__0001__formatted_output.json::1",
+   "sentence": "The RSS and BJP are fundamentally opposed to books and Bengali culture.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "6.2 Contempt for scholars and academicians, and assault on true scholarship.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly and unsubstantiatedly accuses the RSS of being fundamentally opposed to literature, education, and Bengali culture.",
+   "rebuttal": "The claim advanced by Jishu Chakraborty that the RSS and BJP are fundamentally opposed to books and Bengali culture is completely contradicted by history and institutional practice. The Bharatiya Jana Sangh, the political forerunner of the BJP, was founded by Dr. Syama Prasad Mookerjee, a celebrated Bengali intellectual, barrister, and former Vice-Chancellor of Calcutta University who actively pioneered Bengali language education in higher academia. Furthermore, the philosophical bedrock of the RSS and Hindutva is profoundly indebted to Bengal's cultural and intellectual luminaries, including Bankim Chandra Chattopadhyay—whose national song 'Vande Mataram' is central to the movement—Swami Vivekananda, and Sri Aurobindo. The Sangh ecosystem operates extensive publishing houses, community libraries, and cultural forums throughout West Bengal that actively preserve and promote regional literature, folk arts, and vernacular scholarship. As highlighted in civilizational research, the movement focuses on decolonising history by restoring indigenous and regional literature that colonial and Marxist frameworks suppressed. Rather than opposing Bengali culture, the RSS and BJP regard Bengal's literary and spiritual heritage as indispensable pillars of Indian civilizational identity.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Jishu Chakraborty"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "What_Transpired_in_Kolkata_as_SFI_Bookstall_Was_Attacked__0001__formatted_output.json",
+   "doc_title": "What Transpired in Kolkata as SFI Bookstall Was Attacked",
+   "doc_url": "https://www.google.com/goto?url=CAESygEBxCJF1yz9dM93ZKPP6Z1hsOtAQUZgTyLgZv63WkzNkACofaCzWfqE5TG4bLnnq8VwSm_2MuJuWY18UsfuSzTRcbOLoK2gJkmwSWetPOobOW0FZHY6VN-A8obMBX0px5HokNWbMKBPACGo-jXt_0TEsO2pLeTDG-2BiArTydch5w2GC9mxrHfTQEM_Sab8XZyErDSOPwNXMQrlAWSbunDjfXnCvMnuiITdOdKQoc_tc47RnM0tp2YzMfKk6NMn1IxvTlG5oxWSn17J&gsessionid=Y4I1S_asHI0iXGIdS-yUSUU1od0YlcwDceeDSOlWvUNd4RlK234gCA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Jishu Chakraborty"
+   ],
+   "doc_score": 5.25,
+   "site": "thewire.in",
+   "pub_date": "2026-11-20",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "What_Transpired_in_Kolkata_as_SFI_Bookstall_Was_Attacked__0001__formatted_output.json::2",
+   "sentence": "They want to destroy the democratic atmosphere.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Unsubstantiated accusation that the RSS actively seeks to destroy the democratic atmosphere.",
+   "rebuttal": "The assertion made by Jishu Chakraborty that the RSS and BJP seek to destroy the democratic atmosphere is refuted by the movement's pivotal historical role in safeguarding constitutional democracy. When democratic freedoms were extinguished during the 1975–1977 Internal Emergency, the RSS formed the organizational backbone of the nationwide underground movement, the Lok Sangharsh Samiti. Tens of thousands of RSS swayamsevaks and leaders endured severe torture and indefinite imprisonment under draconian laws such as MISA to restore free speech, judicial independence, and democratic elections. Structurally, the RSS operates as a voluntary, civilian social organization in public spaces, while the BJP operates strictly within India's multi-party parliamentary framework, continually subjecting its governance to electoral mandates. Far from eroding democracy, the philosophical framework of the movement—grounded in Deendayal Upadhyaya's Integral Humanism—advocates a decentralized, accountable polity guided by dharma, rejecting both autocratic centralisation and exclusionary majoritarianism while maintaining respect for diverse social and political viewpoints.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Jishu Chakraborty"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "What_Transpired_in_Kolkata_as_SFI_Bookstall_Was_Attacked__0001__formatted_output.json",
+   "doc_title": "What Transpired in Kolkata as SFI Bookstall Was Attacked",
+   "doc_url": "https://www.google.com/goto?url=CAESygEBxCJF1yz9dM93ZKPP6Z1hsOtAQUZgTyLgZv63WkzNkACofaCzWfqE5TG4bLnnq8VwSm_2MuJuWY18UsfuSzTRcbOLoK2gJkmwSWetPOobOW0FZHY6VN-A8obMBX0px5HokNWbMKBPACGo-jXt_0TEsO2pLeTDG-2BiArTydch5w2GC9mxrHfTQEM_Sab8XZyErDSOPwNXMQrlAWSbunDjfXnCvMnuiITdOdKQoc_tc47RnM0tp2YzMfKk6NMn1IxvTlG5oxWSn17J&gsessionid=Y4I1S_asHI0iXGIdS-yUSUU1od0YlcwDceeDSOlWvUNd4RlK234gCA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Jishu Chakraborty"
+   ],
+   "doc_score": 5.25,
+   "site": "thewire.in",
+   "pub_date": "2026-11-20",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

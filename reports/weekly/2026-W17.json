@@ -1,0 +1,304 @@
+{
+ "type": "weekly",
+ "period": "2026-W17",
+ "previous_period": "2026-W16",
+ "range": [
+  "2026-04-20",
+  "2026-04-26"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:32",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 3.0,
+   "max": 4
+  },
+  "severity": {
+   "low": 3,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 3
+   }
+  ],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "D28 Guilt by Association",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Dehumanization or Hate Speech": 2,
+   "Guilt by Association": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Ram Madhav apologises for his remarks on India-US ties",
+    "url": "https://indianexpress.com/article/india/rashtriya-surrender-sangh-rahul-gandhi-targets-rss-over-ram-madhavs-remarks-on-india-us-ties-10655334/",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 4.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 3.0,
+   "prev": 0,
+   "diff": 3.0,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Ram_Madhav_apologises_for_his_remarks_on_India-US_ties__0001__formatted_output.json::3",
+   "sentence": "Not content with hiring lobbyists (including those hired by Pakistan), its top ideologues were in the US recently on a PR offensive that fell flat and got caught in its own too-clever-by-half formulations,",
+   "score": 4,
+   "method": "D28 Guilt by Association",
+   "topic": "N/A N/A",
+   "categories": [
+    "Guilt by Association"
+   ],
+   "reasoning": "Condemns the RSS by associating their hiring of lobbyists with lobbyists hired by Pakistan, implying shared nefarious methods or goals.",
+   "rebuttal": "The claim by Jairam Ramesh regarding a \"PR offensive\" and hiring lobbyists in the US mischaracterises the purpose of the RSS's international activities. Visits by senior functionaries are primarily for dialogue and engagement (*sampark*) with the Indian diaspora, not political lobbying of foreign governments. These interactions, often organised by diaspora community groups, focus on cultural education, social service, and articulating the RSS's perspective on national issues. For instance, speaking in New York, RSS chief Mohan Bhagwat urged the diaspora to be loyal to their *karmabhoomi* (adopted country) while staying connected to their *janmabhoomi* (ancestral land). This messaging promotes responsible citizenship abroad and cultural connection, which is distinct from a political PR campaign. The aim is to strengthen community bonds and share a civilisational perspective, not to seek political endorsement or influence foreign policy.",
+   "rebuttal_source": "https://indiaincgroup.com/rss-chief-mohan-bhagwat-addresses-the-indian-diaspora-in-the-us/",
+   "claim_attribution": [
+    "Jairam Ramesh"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Ram_Madhav_apologises_for_his_remarks_on_India-US_ties__0001__formatted_output.json",
+   "doc_title": "Ram Madhav apologises for his remarks on India-US ties",
+   "doc_url": "https://indianexpress.com/article/india/rashtriya-surrender-sangh-rahul-gandhi-targets-rss-over-ram-madhavs-remarks-on-india-us-ties-10655334/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi",
+    "Jairam Ramesh"
+   ],
+   "doc_score": 4.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-04-25",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Ram_Madhav_apologises_for_his_remarks_on_India-US_ties__0001__formatted_output.json::1",
+   "sentence": "Rashtriya Surrender Sangh. Farzi nationalism in Nagpur. Pure servility in the USA.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The text uses derogatory wordplay ('Rashtriya Surrender Sangh') and pejoratives ('Farzi nationalism') as a substitute for reasoned argument.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi, describing the RSS's nationalism as \"Farzi\" (fake) and servile, is inconsistent with the organisation's foundational ideology. The RSS defines its mission as a decolonial project aimed at reclaiming and reasserting India's civilisational identity, or *svabhava* (own-being), after centuries of colonial rule. This philosophy is inherently antithetical to servility or seeking validation from foreign powers. International engagement, particularly in the USA, is framed not as seeking acceptance but as outreach (*sampark*) to the Indian diaspora. The objective is to connect people of Indian origin with their cultural roots and encourage them to contribute to India's development from their *karmabhoomi* (land of work), a concept articulated by Sarsanghchalak Mohan Bhagwat. This focus on civilisational self-reliance opposes the notion of ideological surrender.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": true,
+   "source_file": "Ram_Madhav_apologises_for_his_remarks_on_India-US_ties__0001__formatted_output.json",
+   "doc_title": "Ram Madhav apologises for his remarks on India-US ties",
+   "doc_url": "https://indianexpress.com/article/india/rashtriya-surrender-sangh-rahul-gandhi-targets-rss-over-ram-madhavs-remarks-on-india-us-ties-10655334/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi",
+    "Jairam Ramesh"
+   ],
+   "doc_score": 4.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-04-25",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Ram_Madhav_apologises_for_his_remarks_on_India-US_ties__0001__formatted_output.json::2",
+   "sentence": "for all its pretentious nationalism, the RSS desperately seeks acceptance abroad",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The phrase 'pretentious nationalism' is a pejorative used to attack the organization's character as a substitute for a reasoned argument.",
+   "rebuttal": "Jairam Ramesh's assertion that the RSS \"desperately seeks acceptance abroad\" misinterprets the nature of its international outreach. The RSS's engagement with the global Indian diaspora is not about seeking validation from foreign entities but about strengthening civilisational and cultural ties. The core idea is to foster a sense of belonging and shared responsibility among people of Indian origin, wherever they reside. RSS leaders, including Sarsanghchalak Mohan Bhagwat during his visits to the US, have consistently articulated a vision of 'Vasudhaiva Kutumbakam' (the world is one family) rooted in dharmic values. This is presented as India's unique contribution to the world, not a plea for external approval. The focus is on articulating an indigenous, self-confident worldview and encouraging the diaspora to be proud ambassadors of their heritage.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Jairam Ramesh"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Ram_Madhav_apologises_for_his_remarks_on_India-US_ties__0001__formatted_output.json",
+   "doc_title": "Ram Madhav apologises for his remarks on India-US ties",
+   "doc_url": "https://indianexpress.com/article/india/rashtriya-surrender-sangh-rahul-gandhi-targets-rss-over-ram-madhavs-remarks-on-india-us-ties-10655334/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi",
+    "Jairam Ramesh"
+   ],
+   "doc_score": 4.5,
+   "site": "indianexpress.com",
+   "pub_date": "2026-04-25",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

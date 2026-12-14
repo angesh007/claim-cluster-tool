@@ -1,0 +1,904 @@
+{
+ "type": "weekly",
+ "period": "2022-W42",
+ "previous_period": "2022-W41",
+ "range": [
+  "2022-10-17",
+  "2022-10-23"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:27:55",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 17
+ },
+ "stats": {
+  "counts": {
+   "claims": 17,
+   "documents": 2,
+   "clusters": 3,
+   "unclustered_claims": 13,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.59,
+   "max": 8
+  },
+  "severity": {
+   "low": 5,
+   "medium": 3,
+   "high": 7,
+   "severe": 2
+  },
+  "source_types": {
+   "Academia": 12,
+   "Media": 5
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 8
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 3
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 3
+   },
+   {
+    "method": "C17 Strategic Mislabeling to Silence and Invert Victimhood",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "D28 Guilt by Association",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 12,
+   "Misrepresentation of RSS": 3,
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Dehumanization or Hate Speech": 2,
+   "Guilt by Association": 1
+  },
+  "themes": {
+   "unclustered": 13,
+   "majoritarianism-ethnic-democracy": 2,
+   "anti-muslim-minorities": 1,
+   "golwalkar-savarkar": 1,
+   "nazi-fascist-comparison": 1,
+   "diaspora-abroad": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00167",
+    "name": "Hindu nationalists twist indigeneity for oppression",
+    "n": 2,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00014",
+    "name": "Golwalkar admired Nazi policies on Jews",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00100",
+    "name": "Hindu and white supremacist alliance",
+    "n": 1,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Hindutva appropriations of indigeneity",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 12,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Outrage as RSS leader says population balance disturbed ...",
+    "url": "https://www.indiatoday.in/india/story/outrage-as-rss-leader-dattatreya-hosabale-says-population-balance-disturbed-by-one-community-2287825-2022-10-20",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 6.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 17,
+    "prev": 5,
+    "diff": 12,
+    "pct": 240.0
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 13,
+    "prev": 5,
+    "diff": 8,
+    "pct": 160.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.59,
+   "prev": 5.8,
+   "diff": -0.21,
+   "pct": -3.6
+  },
+  "severity": {
+   "high": {
+    "cur": 7,
+    "prev": 2,
+    "diff": 5,
+    "pct": 250.0
+   },
+   "low": {
+    "cur": 5,
+    "prev": 1,
+    "diff": 4,
+    "pct": 400.0
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "Media": {
+    "cur": 5,
+    "prev": 5,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 12,
+    "prev": 2,
+    "diff": 10,
+    "pct": 500.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 3,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 13,
+    "prev": 5,
+    "diff": 8,
+    "pct": 160.0
+   },
+   "majoritarianism-ethnic-democracy": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "diaspora-abroad": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "majoritarianism-ethnic-democracy",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "diaspora-abroad",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Hindutva appropriations of indigeneity__formatted_output.json::6",
+   "sentence": "For example, an early twentieth-century Hindutva articulator, V. D. Savarkar, often invoked allegiance to the \"Fatherland\" (a term he borrowed from Nazi propaganda) to provoke an emotional, even violent, response in his followers.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement makes a direct, unqualified link between a term used by Savarkar and 'Nazi propaganda' and further accuses him of intentionally inciting violence.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindutva appropriations of indigeneity__formatted_output.json",
+   "doc_title": "Hindutva appropriations of indigeneity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-10-19",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Hindutva appropriations of indigeneity__formatted_output.json::8",
+   "sentence": "Other supporters of Hindu nationalism include the American Islamophobe Robert Spencer and the Norwegian terrorist Anders Breivik, who praised Hindutva extensively in his manifesto of violence.",
+   "score": 8,
+   "method": "D28 Guilt by Association",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Guilt by Association"
+   ],
+   "reasoning": "This is a severe form of guilt by association, condemning an entire ideology by linking it to a convicted mass-murdering terrorist.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindutva appropriations of indigeneity__formatted_output.json",
+   "doc_title": "Hindutva appropriations of indigeneity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-10-19",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Hindutva appropriations of indigeneity__formatted_output.json::5",
+   "sentence": "As M. S. Golwalkar-a mid-twentieth century Hindutva ideologue most well-known for praising Nazis-put it",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author selectively introduces a historical figure by framing him as 'most well-known for praising Nazis,' a deliberate tactic to assign guilt by association and demonize him.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindutva appropriations of indigeneity__formatted_output.json",
+   "doc_title": "Hindutva appropriations of indigeneity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-10-19",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00014",
+   "cluster_name": "Golwalkar admired Nazi policies on Jews",
+   "tags": [
+    "anti-muslim-minorities",
+    "golwalkar-savarkar",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindutva appropriations of indigeneity__formatted_output.json::9",
+   "sentence": "Hatred of Muslims is also a strong tether that connects Hindu nationalists with far-right groups across the world.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The statement presents 'Hatred of Muslims' as a factual, core characteristic of Hindu nationalists, which is a sweeping and unsubstantiated accusation of bigotry.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindutva appropriations of indigeneity__formatted_output.json",
+   "doc_title": "Hindutva appropriations of indigeneity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-10-19",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00100",
+   "cluster_name": "Hindu and white supremacist alliance",
+   "tags": [
+    "diaspora-abroad"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindutva appropriations of indigeneity__formatted_output.json::12",
+   "sentence": "Hindutva dishonesty regarding indigeneity is not a mere game of words but rather a blatant attempt to seize others' land, identities, and rights.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a severe and direct accusation of widespread criminal intent ('blatant attempt to seize others’ land, identities, and rights'), presented as a factual conclusion.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindutva appropriations of indigeneity__formatted_output.json",
+   "doc_title": "Hindutva appropriations of indigeneity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-10-19",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Hindutva appropriations of indigeneity__formatted_output.json::2",
+   "sentence": "Claiming indigeneity for the politically powerful, Hindu nationalists seek to disempower already precarious marginalized communities and use the implausible projection of themselves as oppressed to further harsh majoritarian goals.",
+   "score": 6,
+   "method": "C17 Strategic Mislabeling to Silence and Invert Victimhood",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This statement accuses Hindu nationalists of faking victimhood ('implausible projection of themselves as oppressed') to hide their true role as aggressors with 'harsh majoritarian goals'.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindutva appropriations of indigeneity__formatted_output.json",
+   "doc_title": "Hindutva appropriations of indigeneity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-10-19",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00167",
+   "cluster_name": "Hindu nationalists twist indigeneity for oppression",
+   "tags": [
+    "majoritarianism-ethnic-democracy"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindutva appropriations of indigeneity__formatted_output.json::3",
+   "sentence": "Both missionary efforts have been accompanied by land grabs, with the Adivasi fight ongoing to prevent their lands from being seized by a Hindu nationalist state.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This sentence presents a serious accusation of criminal activity ('land grabs', 'seized') as an established fact attributed to a 'Hindu nationalist state' without providing immediate evidence.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindutva appropriations of indigeneity__formatted_output.json",
+   "doc_title": "Hindutva appropriations of indigeneity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-10-19",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Hindutva appropriations of indigeneity__formatted_output.json::10",
+   "sentence": "a decided agenda of whitewashing the violent Hindutva project.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This phrase makes the blanket claim that the entire 'Hindutva project' is inherently 'violent,' presenting a systemic accusation of criminality as fact.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindutva appropriations of indigeneity__formatted_output.json",
+   "doc_title": "Hindutva appropriations of indigeneity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-10-19",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Hindutva appropriations of indigeneity__formatted_output.json::11",
+   "sentence": "As Hindu nationalists twist concepts meant to empower, like indigeneity, into tools for oppression, they impose robust material harms on Adivasis and other minoritized Indian communities.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The statement attributes malicious intent, claiming Hindu nationalists deliberately 'twist concepts... into tools for oppression' to cause harm.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindutva appropriations of indigeneity__formatted_output.json",
+   "doc_title": "Hindutva appropriations of indigeneity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-10-19",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00167",
+   "cluster_name": "Hindu nationalists twist indigeneity for oppression",
+   "tags": [
+    "majoritarianism-ethnic-democracy"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindutva appropriations of indigeneity__formatted_output.json::1",
+   "sentence": "More broadly, Hindutva ideology on indigeneity resonates with a global far-right agenda to enforce nativist policies and undercut multiculturalism.",
+   "score": 5,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The statement makes a direct, unqualified association of Hindutva ideology with a 'global far-right agenda,' a pejorative political label used to assign guilt by association.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindutva appropriations of indigeneity__formatted_output.json",
+   "doc_title": "Hindutva appropriations of indigeneity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-10-19",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Hindutva appropriations of indigeneity__formatted_output.json::4",
+   "sentence": "In general, Hindu and Christian nationalists seek to exploit, rather than preserve, natural resources (despite some Hindutva rhetoric to the contrary).",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement dismisses any potential for good intent by labeling it as mere 'rhetoric' and asserts that the true and only motive is sinister ('to exploit').",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindutva appropriations of indigeneity__formatted_output.json",
+   "doc_title": "Hindutva appropriations of indigeneity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-10-19",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json::4",
+   "sentence": "Saying that a community disturbs the population balance in view of elections is a failed attempt to create social frenzy",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Rejects any legitimate basis for the statement and attributes the sinister motive of creating 'social frenzy'.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json",
+   "doc_title": "Outrage as RSS leader says population balance disturbed ...",
+   "doc_url": "https://www.indiatoday.in/india/story/outrage-as-rss-leader-dattatreya-hosabale-says-population-balance-disturbed-by-one-community-2287825-2022-10-20",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 6.0,
+   "site": "",
+   "pub_date": "2022-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json::1",
+   "sentence": "in the name of a rising population, the RSS and the BJP are increasing communalism in the state.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of the malicious act of 'increasing communalism' without providing evidence in the immediate context.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json",
+   "doc_title": "Outrage as RSS leader says population balance disturbed ...",
+   "doc_url": "https://www.indiatoday.in/india/story/outrage-as-rss-leader-dattatreya-hosabale-says-population-balance-disturbed-by-one-community-2287825-2022-10-20",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 6.0,
+   "site": "",
+   "pub_date": "2022-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json::2",
+   "sentence": "Such statements are being made with the intention of doing politics of votes and to polarize.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Dismisses the stated concern about population and instead attributes the sinister motive of polarization for political gain.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json",
+   "doc_title": "Outrage as RSS leader says population balance disturbed ...",
+   "doc_url": "https://www.indiatoday.in/india/story/outrage-as-rss-leader-dattatreya-hosabale-says-population-balance-disturbed-by-one-community-2287825-2022-10-20",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 6.0,
+   "site": "",
+   "pub_date": "2022-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json::3",
+   "sentence": "Dattatreya Hosabole's statement is an attack on social harmony.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Frames a statement on population as a malicious 'attack on social harmony,' a serious charge of bigotry.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json",
+   "doc_title": "Outrage as RSS leader says population balance disturbed ...",
+   "doc_url": "https://www.indiatoday.in/india/story/outrage-as-rss-leader-dattatreya-hosabale-says-population-balance-disturbed-by-one-community-2287825-2022-10-20",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 6.0,
+   "site": "",
+   "pub_date": "2022-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json::5",
+   "sentence": "There is an attempt to spoil the atmosphere of the country with such things",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of maliciously attempting to 'spoil the atmosphere of the country'.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json",
+   "doc_title": "Outrage as RSS leader says population balance disturbed ...",
+   "doc_url": "https://www.indiatoday.in/india/story/outrage-as-rss-leader-dattatreya-hosabale-says-population-balance-disturbed-by-one-community-2287825-2022-10-20",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 6.0,
+   "site": "",
+   "pub_date": "2022-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Hindutva appropriations of indigeneity__formatted_output.json::7",
+   "sentence": "In 2022, Hindu nationalists announced that they were formulating a new constitution for this dystopic state that would include what is currently Pakistan and Bangladesh.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The use of the word 'dystopic' is an emotionally charged pejorative used as a substitute for a neutral description of the proposed state.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindutva appropriations of indigeneity__formatted_output.json",
+   "doc_title": "Hindutva appropriations of indigeneity",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-10-19",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

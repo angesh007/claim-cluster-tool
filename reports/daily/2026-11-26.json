@@ -1,0 +1,488 @@
+{
+ "type": "daily",
+ "period": "2026-11-26",
+ "previous_period": "2026-11-25",
+ "range": [
+  "2026-11-26",
+  "2026-11-26"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:34:40",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 6
+ },
+ "stats": {
+  "counts": {
+   "claims": 6,
+   "documents": 2,
+   "clusters": 1,
+   "unclustered_claims": 5,
+   "red_flags": 1,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 4.83,
+   "max": 6
+  },
+  "severity": {
+   "low": 2,
+   "medium": 3,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 6
+  },
+  "sites": [
+   {
+    "site": "news18.com",
+    "n": 3
+   },
+   {
+    "site": "thewire.in",
+    "n": 3
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 3,
+   "Misrepresentation of RSS": 2,
+   "Dehumanization or Hate Speech": 1,
+   "Blaming RSS for Societal Problems": 1,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 5,
+   "freedom-struggle-british": 1,
+   "golwalkar-savarkar": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00441",
+    "name": "RSS ideologues collaborated with British colonial authorities",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "संविधान दिवस पर पूर्व CM विजयन का RSS पर हमला, कहा- संघ ...",
+    "url": "https://www.google.com/goto?url=CAESlgEBxCJF18Mg32Tx8y6WgnfYwm1V0Rwte5pqSvfiathq_nVaHf147kCoS3yUuJC_i-o4rsCUO92f27J1lBW3UFJFWOIYzhpjXln75-0QPcAkK-yMtJQbDELwZW0jkn4o5ezSn1_EvhA2b8gFlLL1fukR0Ixt9bN8pdlZXtEG4He7BY-M5TBATg7RJ5_f6sfSDii-uH06zoE&gsessionid=jrPlwq1FiDtbHCkxNsCTBM721yWkQLWKE4RQe7XxlEdNRPnyy5BBPw",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 5.5
+   },
+   {
+    "title": "Sonia Gandhi's Memoirs Draw Right-Wing Outrage, but ...",
+    "url": "https://m.thewire.in/article/politics/sonia-gandhis-memoirs-draw-right-wing-outrage-but-her-critics-gloss-over-savarkars-real-legacy",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 1,
+    "diff": 4,
+    "pct": 400.0
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "avg_score": {
+   "cur": 4.83,
+   "prev": 2.0,
+   "diff": 2.83,
+   "pct": 141.5
+  },
+  "severity": {
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "low": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 1,
+    "diff": 4,
+    "pct": 400.0
+   },
+   "freedom-struggle-british": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Sonia_Gandhi_s_Memoirs_Draw_Right-Wing_Outrage__but__0001__formatted_output.json::2",
+   "sentence": "While Congress freedom fighters were fighting assaults and imprisonment at the hands of British rulers, senior ideologues of RSS like Vinayak Damodar Savarkar were writing mercy petitions to their colonial masters and their members were colluding with British authorities as informers.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Employs false historical claims that RSS members colluded as British informers and incorrectly labels Savarkar an RSS leader.",
+   "rebuttal": "The claim advanced by Sonia Gandhi conflates distinct historical organisations and mischaracterises both Savarkar and the RSS. First, Vinayak Damodar Savarkar was never an ideologue or member of the Rashtriya Swayamsevak Sangh; he led the Hindu Mahasabha, while the RSS was founded independently in 1925 by Dr. K.B. Hedgewar, who was himself imprisoned twice during Congress-led agitations (the 1921 Non-Cooperation Movement and the 1930 Jungle Satyagraha). Second, Savarkar’s clemency petitions submitted from the Cellular Jail in the Andamans—where he endured brutal hard labour under two consecutive life sentences—represented standard legal recourse for political prisoners seeking release, a practice Mahatma Gandhi himself endorsed in May 1920 in Young India when advocating for the Savarkar brothers' release under the Royal Amnesty. Third, the allegation that RSS members acted as \"informers\" colluding with the British is entirely unsubstantiated by primary sources. British Home Political records reveal that the colonial government kept the RSS under continuous intelligence surveillance, viewing its drills and discipline with persistent suspicion rather than treating it as an ally.",
+   "rebuttal_source": "https://swarajyamag.com",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_s_Memoirs_Draw_Right-Wing_Outrage__but__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi's Memoirs Draw Right-Wing Outrage, but ...",
+   "doc_url": "https://m.thewire.in/article/politics/sonia-gandhis-memoirs-draw-right-wing-outrage-but-her-critics-gloss-over-savarkars-real-legacy",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Indira Gandhi",
+    "Sonia Gandhi",
+    "Ram Puniyani",
+    "The Wire"
+   ],
+   "doc_score": 6.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00441",
+   "cluster_name": "RSS ideologues collaborated with British colonial authorities",
+   "tags": [
+    "freedom-struggle-british",
+    "golwalkar-savarkar"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "CM__________RSS_____________-__0001__formatted_output.json::2#1",
+   "sentence": "उन्होंने आरएसएस पर आरोप लगाया कि उसने अपनी सांप्रदायिक विचारधारा थोपने और लोकतांत्रिक संस्थाओं को कमजोर करने की कोशिशों से संविधान के लिए गंभीर खतरा पैदा कर रही हैं.",
+   "score": 5,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the pejorative term 'communalist' (सांप्रदायिक) while accusing the RSS of undermining democratic institutions and threatening the constitution.",
+   "rebuttal": "The claim raised by Pinarayi Vijayan that the RSS is weakening democratic institutions and imposing a communal ideology contradicts the organization's institutional character and civic philosophy. The RSS operates as an open, voluntary organization within civil society, conducting shakhas focused on character development, fitness, and community service rather than coercive political dominance or armed policing. Its conception of Hindutva is civilizational and cultural rather than communal or sectarian. It rejects theological exclusivism, recognizing multiple spiritual paths through the principle of sarva dharma sambhava and emphasizing mutual respect across all communities. Far from eroding democratic institutions, the RSS has historically stood to defend democratic norms against autocratic overreach, notably during the Emergency (1975–1977), when thousands of swayamsevaks endured imprisonment to restore constitutional freedoms and judicial independence. The organization consistently promotes democratic participation, civic vigilance, and the rule of law as essential elements for preserving the nation's integrity.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [
+    "Pinarayi Vijayan"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "CM__________RSS_____________-__0001__formatted_output.json",
+   "doc_title": "संविधान दिवस पर पूर्व CM विजयन का RSS पर हमला, कहा- संघ ...",
+   "doc_url": "https://www.google.com/goto?url=CAESlgEBxCJF18Mg32Tx8y6WgnfYwm1V0Rwte5pqSvfiathq_nVaHf147kCoS3yUuJC_i-o4rsCUO92f27J1lBW3UFJFWOIYzhpjXln75-0QPcAkK-yMtJQbDELwZW0jkn4o5ezSn1_EvhA2b8gFlLL1fukR0Ixt9bN8pdlZXtEG4He7BY-M5TBATg7RJ5_f6sfSDii-uH06zoE&gsessionid=jrPlwq1FiDtbHCkxNsCTBM721yWkQLWKE4RQe7XxlEdNRPnyy5BBPw",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pinarayi Vijayan"
+   ],
+   "doc_score": 5.5,
+   "site": "news18.com",
+   "pub_date": "2026-11-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Sonia_Gandhi_s_Memoirs_Draw_Right-Wing_Outrage__but__0001__formatted_output.json::1",
+   "sentence": "They're going to destroy the country.",
+   "score": 5,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses apocalyptic language to accuse the RSS of destroying the country without factual basis.",
+   "rebuttal": "The characterisation advanced by Indira Gandhi claiming that the RSS was \"going to destroy the country\" is unsupported by the historical record and reflects political rhetoric deployed during intense partisan confrontations, culminating in the 1975 Emergency. Far from seeking national destruction, the RSS has consistently mobilised for India's territorial integrity, national defence, and social cohesion. During both the 1962 Sino-Indian War and the 1965 Indo-Pakistani War, RSS swayamsevaks assisted the civil administration, managed logistics, directed traffic, and donated blood, earning Prime Minister Jawaharlal Nehru's recognition and an official invitation to march in the 1963 Republic Day parade. During the 1971 Bangladesh Liberation War, the RSS extended active civilian support to Prime Minister Indira Gandhi's own administration. Philosophically, the RSS views India not as a modern political contrivance to be divided, but as an ancient civilizational organism (Rashtra) rooted in dharma and mutual harmony. Through nationwide disaster relief operations and community initiatives like Seva Bharati, the organisation functions as a civilian movement dedicated to nation-building rather than subversion.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Indira Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_s_Memoirs_Draw_Right-Wing_Outrage__but__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi's Memoirs Draw Right-Wing Outrage, but ...",
+   "doc_url": "https://m.thewire.in/article/politics/sonia-gandhis-memoirs-draw-right-wing-outrage-but-her-critics-gloss-over-savarkars-real-legacy",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Indira Gandhi",
+    "Sonia Gandhi",
+    "Ram Puniyani",
+    "The Wire"
+   ],
+   "doc_score": 6.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Sonia_Gandhi_s_Memoirs_Draw_Right-Wing_Outrage__but__0001__formatted_output.json::3",
+   "sentence": "But Gandhi is on the dot about the mercy petitions Savarkar wrote and about the RSS helping the British in its war efforts.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly asserts as established fact that the RSS assisted the British colonial power in its war efforts.",
+   "rebuttal": "The assertion by Ram Puniyani in The Wire that Sonia Gandhi is accurate regarding the RSS aiding British war efforts is historically unfounded. The RSS as an organisation did not participate in, endorse, or assist the British war effort during the Second World War. Instead, the RSS remained strictly dedicated to internal cadre development and social work, maintaining organisational autonomy and attracting continual surveillance from colonial intelligence. Puniyani conflates the RSS with the Hindu Mahasabha; it was Savarkar, leading the Mahasabha, who advocated that Indian youth enlist in the British armed forces to acquire modern military training, a strategic calculation shared by several anti-colonial leaders of the era. Furthermore, characterising Savarkar's petitions from the Cellular Jail as collaboration ignores the formal legal context of conditional release under colonial rule, as well as the support he received from diverse nationalist leaders, including Mahatma Gandhi. The colonial administration never treated the RSS as an ally in its war machinery, remaining deeply wary of its expanding patriotic network.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Ram Puniyani",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_s_Memoirs_Draw_Right-Wing_Outrage__but__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi's Memoirs Draw Right-Wing Outrage, but ...",
+   "doc_url": "https://m.thewire.in/article/politics/sonia-gandhis-memoirs-draw-right-wing-outrage-but-her-critics-gloss-over-savarkars-real-legacy",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Indira Gandhi",
+    "Sonia Gandhi",
+    "Ram Puniyani",
+    "The Wire"
+   ],
+   "doc_score": 6.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "CM__________RSS_____________-__0001__formatted_output.json::1#0",
+   "sentence": "उन्होंने आरोप लगाया कि संघ परिवार की विचारधारा संविधान के लिए खतरा है.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly claims the Sangh Parivar's ideology poses an existential threat to the Indian Constitution without substantiation.",
+   "rebuttal": "The allegation made by Pinarayi Vijayan that the Sangh Parivar's ideology poses a threat to the Constitution misrepresents both the philosophical framework and public positions of the Rashtriya Swayamsevak Sangh (RSS). In its official public discourses, the RSS has consistently affirmed the Constitution of India as the supreme law of the land. RSS Sarsanghchalak Mohan Bhagwat has explicitly reiterated complete allegiance to the Constitution, its Preamble, and the democratic vision of social equality and fraternity formulated by Dr. B. R. Ambedkar. Within Hindutva’s civilizational framework, as articulated in Deendayal Upadhyaya’s Integral Humanism, the idea of the nation is not a theocratic state or a majoritarian autocracy, but a cultural organism rooted in dharma, which inherently upholds justice, righteousness, and pluralistic coexistence. Far from seeking to supplant constitutional governance with religious authority or priestly decrees, the RSS emphasizes civic duty, constitutional compliance, and national cohesion, demonstrating that its core philosophy functions within and actively reinforces India's constitutional framework.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [
+    "Pinarayi Vijayan"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "CM__________RSS_____________-__0001__formatted_output.json",
+   "doc_title": "संविधान दिवस पर पूर्व CM विजयन का RSS पर हमला, कहा- संघ ...",
+   "doc_url": "https://www.google.com/goto?url=CAESlgEBxCJF18Mg32Tx8y6WgnfYwm1V0Rwte5pqSvfiathq_nVaHf147kCoS3yUuJC_i-o4rsCUO92f27J1lBW3UFJFWOIYzhpjXln75-0QPcAkK-yMtJQbDELwZW0jkn4o5ezSn1_EvhA2b8gFlLL1fukR0Ixt9bN8pdlZXtEG4He7BY-M5TBATg7RJ5_f6sfSDii-uH06zoE&gsessionid=jrPlwq1FiDtbHCkxNsCTBM721yWkQLWKE4RQe7XxlEdNRPnyy5BBPw",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pinarayi Vijayan"
+   ],
+   "doc_score": 5.5,
+   "site": "news18.com",
+   "pub_date": "2026-11-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "CM__________RSS_____________-__0001__formatted_output.json::3#2",
+   "sentence": "पूर्व सीएम विजयन ने आरोप लगाया कि कॉरपोरेट हितों के समर्थन से संघ परिवार संघवाद को कमजोर करने और लोकतांत्रिक संस्थाओं को कमजोर करने की कोशिश कर रहा है, जिससे देश की बहुलतावादी नींव को खतरा है.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the Sangh Parivar of systematically seeking to destroy federalism, democratic institutions, and pluralism without evidence.",
+   "rebuttal": "The assertion by Pinarayi Vijayan that the Sangh Parivar collaborates with corporate interests to undermine federalism and damage India's pluralist foundations is contradicted by the socio-economic philosophy of the Sangh. Key affiliated movements, including the Bharatiya Mazdoor Sangh and Swadeshi Jagaran Manch, explicitly oppose corporate monopolies and unfettered crony capitalism, instead advancing Deendayal Upadhyaya’s doctrine of Integral Humanism. This framework prioritizes decentralized, grassroots economic empowerment (Swadeshi) and protects the interests of workers, artisans, and farmers over corporate concentration. Politically, the Sangh views India’s federal structure and rich regional diversity as natural, organic expressions of a shared civilizational continuum rather than conflicting political units. In the dharmic paradigm, pluralism is foundational through concepts such as anekantavada (many-sided truth), which predates modern political doctrines. Far from weakening federalism or plurality, the RSS actively promotes regional languages, local community institutions, and harmonious cooperation among states within India’s constitutional republic.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Pinarayi Vijayan"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "CM__________RSS_____________-__0001__formatted_output.json",
+   "doc_title": "संविधान दिवस पर पूर्व CM विजयन का RSS पर हमला, कहा- संघ ...",
+   "doc_url": "https://www.google.com/goto?url=CAESlgEBxCJF18Mg32Tx8y6WgnfYwm1V0Rwte5pqSvfiathq_nVaHf147kCoS3yUuJC_i-o4rsCUO92f27J1lBW3UFJFWOIYzhpjXln75-0QPcAkK-yMtJQbDELwZW0jkn4o5ezSn1_EvhA2b8gFlLL1fukR0Ixt9bN8pdlZXtEG4He7BY-M5TBATg7RJ5_f6sfSDii-uH06zoE&gsessionid=jrPlwq1FiDtbHCkxNsCTBM721yWkQLWKE4RQe7XxlEdNRPnyy5BBPw",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pinarayi Vijayan"
+   ],
+   "doc_score": 5.5,
+   "site": "news18.com",
+   "pub_date": "2026-11-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

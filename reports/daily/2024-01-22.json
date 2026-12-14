@@ -1,0 +1,895 @@
+{
+ "type": "daily",
+ "period": "2024-01-22",
+ "previous_period": "2024-01-21",
+ "range": [
+  "2024-01-22",
+  "2024-01-22"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:52",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 15
+ },
+ "stats": {
+  "counts": {
+   "claims": 15,
+   "documents": 1,
+   "clusters": 7,
+   "unclustered_claims": 8,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.53,
+   "max": 8
+  },
+  "severity": {
+   "low": 4,
+   "medium": 3,
+   "high": 6,
+   "severe": 2
+  },
+  "source_types": {
+   "Academia": 15
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 3
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "K62 Judicial Delegitimization via Capture Claims",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "A7 Appeal to Inappropriate Authority or Consensus",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 7,
+   "Blaming RSS for Societal Problems": 4,
+   "Negative Stereotyping of RSS": 3,
+   "Misrepresentation of RSS": 3,
+   "Dehumanization or Hate Speech": 2,
+   "Contextual Tone": 1
+  },
+  "themes": {
+   "unclustered": 8,
+   "ayodhya-mosques": 3,
+   "hindu-supremacy": 3,
+   "communal-violence": 1,
+   "hindu-rashtra": 1,
+   "institutions-capture": 1,
+   "citizenship-caa": 1,
+   "majoritarianism-ethnic-democracy": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00131",
+    "name": "Ayodhya as testament to Hindu supremacy",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00008",
+    "name": "RSS demolished Babri Masjid in 1992",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00327",
+    "name": "BJP remaking India as supremacist state",
+    "n": 1,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00185",
+    "name": "Modi undercut Supreme Court autonomy",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00070",
+    "name": "Hindu tradition reduced to hateful ideology",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00017",
+    "name": "NRC-CAA makes Muslims second-class",
+    "n": 1,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00132",
+    "name": "Ayodhya starts war on mosques",
+    "n": 1,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 15,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.53,
+   "prev": 0,
+   "diff": 5.53,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "low": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "ayodhya-mosques": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "citizenship-caa": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "majoritarianism-ethnic-democracy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "hindu-supremacy",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "ayodhya-mosques",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "majoritarianism-ethnic-democracy",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "hindu-rashtra",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json::5",
+   "sentence": "The BJP then began to remake democratic India into a Hindu supremacist state.",
+   "score": 8,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This is a direct and extreme accusation, using the pejorative 'supremacist' to claim the ruling party is transforming a democracy into an oppressive state.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json",
+   "doc_title": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00327",
+   "cluster_name": "BJP remaking India as supremacist state",
+   "tags": [
+    "hindu-rashtra",
+    "hindu-supremacy"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json::12",
+   "sentence": "Muslims are second-class citizens in Modi's India, regularly subjected to human rights violations.",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The statement makes the extreme and unsubstantiated claim that Muslims have been officially relegated to 'second-class citizens,' a severe accusation of systemic bigotry.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json",
+   "doc_title": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00017",
+   "cluster_name": "NRC-CAA makes Muslims second-class",
+   "tags": [
+    "citizenship-caa",
+    "majoritarianism-ethnic-democracy"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json::10",
+   "sentence": "Hindu supremacists have long sought to reduce the broad-based Hindu religious tradition to their hateful political ideology.",
+   "score": 7,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This sentence uses highly charged pejoratives like 'Hindu supremacists' and 'hateful political ideology' to demonize the entire movement and its ideology.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json",
+   "doc_title": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00070",
+   "cluster_name": "Hindu tradition reduced to hateful ideology",
+   "tags": [
+    "hindu-supremacy"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json::14",
+   "sentence": "And there are signs that the Ayodhya temple may only mark a new era of the Hindu supremacist war on mosques.",
+   "score": 7,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase combines the pejorative 'Hindu supremacist' with the alarmist framing of a 'war on mosques,' catastrophizing legal disputes into a violent conflict.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json",
+   "doc_title": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00132",
+   "cluster_name": "Ayodhya starts war on mosques",
+   "tags": [
+    "ayodhya-mosques"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json::1",
+   "sentence": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy",
+   "score": 6,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The title frames a religious monument as exclusively a symbol of political 'supremacy,' a pejorative term that shuts down other interpretations.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json",
+   "doc_title": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json::2",
+   "sentence": "and serves as the biggest political testament yet to Hindu supremacy over Indian Muslims.",
+   "score": 6,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase uses the pejorative 'Hindu supremacy' and frames the temple's existence as an act of domination over Muslims, creating a false dichotomy.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json",
+   "doc_title": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00131",
+   "cluster_name": "Ayodhya as testament to Hindu supremacy",
+   "tags": [
+    "ayodhya-mosques",
+    "hindu-supremacy"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json::6",
+   "sentence": "whose autonomy has been undercut by the Modi government",
+   "score": 6,
+   "method": "K62 Judicial Delegitimization via Capture Claims",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "The statement asserts as fact that the Supreme Court's autonomy has been compromised, delegitimizing the judiciary and implying institutional capture.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json",
+   "doc_title": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00185",
+   "cluster_name": "Modi undercut Supreme Court autonomy",
+   "tags": [
+    "institutions-capture"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json::15",
+   "sentence": "Such demolitions may unleash more violence on India's beleaguered Muslim minority, and further cement the feeling that the country is for Hindus, and Hindus alone.",
+   "score": 6,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The sentence uses alarmist language ('unleash more violence') and creates a false dichotomy by concluding the country will be 'for Hindus, and Hindus alone.'",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json",
+   "doc_title": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json::4",
+   "sentence": "After years of agitation, their efforts resulted in an explosion of Islamophobic violence on Dec. 6, 1992, when a Hindu mob numbering at least 75,000 descended on Ayodhya and dismantled the Babri Masjid, brick-by-brick.",
+   "score": 5,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The phrase 'explosion of Islamophobic violence' uses vituperative language to frame a complex event with a single, politically charged, and negative label.",
+   "rebuttal": "The RSS ideology is rooted in 'Integral Humanism' and 'cultural nationalism,' which emphasize social harmony and 'mutual respect.' Charges of intolerance are projections of Western exclusionary histories onto a Dharmic framework that accepts pluralism ('Sarva Dharma Sambhava'). Furthermore, the organization actively promotes the role of women through parallel structures like the Rashtra Sevika Samiti.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json",
+   "doc_title": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00008",
+   "cluster_name": "RSS demolished Babri Masjid in 1992",
+   "tags": [
+    "ayodhya-mosques",
+    "communal-violence"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json::9",
+   "sentence": "The Ayodhya temple's inauguration portends dark times ahead not just for India's Muslims but also many Hindus who remain committed to pluralism and tolerance.",
+   "score": 5,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'portends dark times ahead' is alarmist and catastrophizing, framing a specific event as the harbinger of a bleak future.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json",
+   "doc_title": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json::11",
+   "sentence": "The Ayodhya temple is a sizeable step toward that goal.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "By linking the temple directly to the previously stated 'hateful political ideology,' it attributes a purely sinister motive to its construction.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json",
+   "doc_title": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json::3",
+   "sentence": "Some imagined further historical wrongs associated with the Babri Masjid, including claiming that the mosque was built after Babur's general destroyed a Hindu temple at that location.",
+   "score": 4,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The use of 'imagined' dismisses and invalidates the historical claims and beliefs of Hindus regarding the temple's destruction as mere fantasy.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json",
+   "doc_title": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json::7",
+   "sentence": "and will finish what the BJP and other Hindu supremacists began more than 30 years ago by consecrating the Ayodhya temple surrounded by his Hindu nationalist peers.",
+   "score": 4,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The sentence uses the pejorative 'Hindu supremacists' to label the groups involved in the temple movement.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json",
+   "doc_title": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json::8",
+   "sentence": "in protest over what they rightly see as a consecration that is more a political ploy than a religious ceremony.",
+   "score": 3,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "By endorsing the view ('rightly see') that the consecration is merely a 'political ploy,' the author rejects any genuine religious intent behind the ceremony.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json",
+   "doc_title": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json::13",
+   "sentence": "Freedom House now classifies India-once heralded as the world's largest democracy-only \"partly free\" on account of the \"rise in persecution affecting the Muslim population.",
+   "score": 3,
+   "method": "A7 Appeal to Inappropriate Authority or Consensus",
+   "topic": "N/A N/A",
+   "categories": [
+    "Contextual Tone"
+   ],
+   "reasoning": "The author uses the classification from an external body (Freedom House) as an appeal to authority to validate the claim of widespread persecution.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy__formatted_output.json",
+   "doc_title": "The Ayodhya Temple Is a Giant Monument to Hindu Supremacy",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

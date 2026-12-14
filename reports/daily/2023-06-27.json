@@ -1,0 +1,316 @@
+{
+ "type": "daily",
+ "period": "2023-06-27",
+ "previous_period": "2023-06-26",
+ "range": [
+  "2023-06-27",
+  "2023-06-27"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:33",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.67,
+   "max": 6
+  },
+  "severity": {
+   "low": 0,
+   "medium": 1,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 1,
+   "Misrepresentation of RSS": 1,
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "unclustered": 2,
+   "gandhi-assassination": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00061",
+    "name": "Godse murder framed as 'people's wrath'",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Why RSS leaders nursed antipathy towards Mahatma Gandhi",
+    "url": "https://www.indiatoday.in/india-today-insight/story/why-rss-leaders-nursed-antipathy-towards-mahatma-gandhi-2398806-2023-06-27",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.67,
+   "prev": 0,
+   "diff": 5.67,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "gandhi-assassination",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Why_RSS_leaders_nursed_antipathy_towards_Mahatma_Gandhi__0001__formatted_output.json::1",
+   "sentence": "Godse, the man who assassinated Gandhi in Delhi on January 30, 1948, was a Sangh swayamsevak and had a living relationship with the RSS till the time he was executed on November 15, 1948 at the Ambala jail.",
+   "score": 6,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement imposes perpetual guilt by asserting Godse's active and continuous RSS membership until his death, a claim used to counter the organization's legal exoneration.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_leaders_nursed_antipathy_towards_Mahatma_Gandhi__0001__formatted_output.json",
+   "doc_title": "Why RSS leaders nursed antipathy towards Mahatma Gandhi",
+   "doc_url": "https://www.indiatoday.in/india-today-insight/story/why-rss-leaders-nursed-antipathy-towards-mahatma-gandhi-2398806-2023-06-27",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2023-06-27",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Why_RSS_leaders_nursed_antipathy_towards_Mahatma_Gandhi__0001__formatted_output.json::3",
+   "sentence": "As the author A.G. Noorani says, Godse represented \"the people\" and by implication, he perpetrated the murder as an expression of \"people's wrath\".",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The author uses another writer's interpretation, presented as the author's own conclusion ('by implication'), to make the grave accusation that the RSS mouthpiece was justifying Gandhi's murder.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_leaders_nursed_antipathy_towards_Mahatma_Gandhi__0001__formatted_output.json",
+   "doc_title": "Why RSS leaders nursed antipathy towards Mahatma Gandhi",
+   "doc_url": "https://www.indiatoday.in/india-today-insight/story/why-rss-leaders-nursed-antipathy-towards-mahatma-gandhi-2398806-2023-06-27",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2023-06-27",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00061",
+   "cluster_name": "Godse murder framed as 'people's wrath'",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Why_RSS_leaders_nursed_antipathy_towards_Mahatma_Gandhi__0001__formatted_output.json::2",
+   "sentence": "This statement in court was an attempt to ensure that his accomplices in the conspiracy would not be convicted.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author presents their own interpretation of Godse's motive as a definitive fact, dismissing his testimony as a strategic lie to reinforce a narrative of organizational guilt.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS_leaders_nursed_antipathy_towards_Mahatma_Gandhi__0001__formatted_output.json",
+   "doc_title": "Why RSS leaders nursed antipathy towards Mahatma Gandhi",
+   "doc_url": "https://www.indiatoday.in/india-today-insight/story/why-rss-leaders-nursed-antipathy-towards-mahatma-gandhi-2398806-2023-06-27",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2023-06-27",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

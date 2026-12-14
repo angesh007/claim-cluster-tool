@@ -1,0 +1,634 @@
+{
+ "type": "daily",
+ "period": "2019-07-09",
+ "previous_period": "2019-07-08",
+ "range": [
+  "2019-07-09",
+  "2019-07-09"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:48",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 11
+ },
+ "stats": {
+  "counts": {
+   "claims": 11,
+   "documents": 2,
+   "clusters": 3,
+   "unclustered_claims": 8,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.64,
+   "max": 6
+  },
+  "severity": {
+   "low": 5,
+   "medium": 5,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 11
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 4
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 6,
+   "Negative Stereotyping of RSS": 3,
+   "Fear-Mongering (\"hindutva\")": 2
+  },
+  "themes": {
+   "unclustered": 8,
+   "flag-constitution": 2,
+   "freedom-struggle-british": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00030",
+    "name": "RSS never accepted the Constitution",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00013",
+    "name": "RSS played no role in freedom struggle",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00021",
+    "name": "RSS didn't hoist Tricolour for 52 years",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Move to impose RSS's ideology: Congress objects ...",
+    "url": "https://www.indiatoday.in/india/story/move-to-impose-rss-s-ideology-congress-objects-to-nagpur-varsity-decision-on-changing-history-syllabus-1565654-2019-07-09",
+    "source_type": "Media",
+    "claims": 6,
+    "doc_score": 6.25
+   },
+   {
+    "title": "RSS's role in nation-building is now part of Maharashtra ...",
+    "url": "https://www.indiatoday.in/india/story/rss-role-in-nation-building-is-now-part-of-maharashtra-university-syllabus-1565443-2019-07-09",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 7.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.64,
+   "prev": 0,
+   "diff": 4.64,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "medium": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "freedom-struggle-british": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "flag-constitution",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS_s_role_in_nation-building_is_now_part_of_Maharashtra__0001__formatted_output.json::4",
+   "sentence": "wanted Manusmriti in lieu of constitution",
+   "score": 6,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement misrepresents the organization's ideology by claiming it wants to replace the constitution with Manusmriti, an extreme interpretation presented as fact.",
+   "rebuttal": "The critique of the Constitution during its inception was not a rejection of law or justice, but a debate regarding its reliance on Western political frameworks over indigenous Dharmic principles. However, the RSS accepts the Constitution and views its core values through the lens of Indian civilization. The objection to 'secularism' is specifically against the Western model that enforces a separation of church and state alien to India, whereas the RSS advocates for the Indic concept of 'Sarva Dharma Sambhava' (equal respect for all paths), which ensures genuine pluralism without erasing cultural identity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_s_role_in_nation-building_is_now_part_of_Maharashtra__0001__formatted_output.json",
+   "doc_title": "RSS's role in nation-building is now part of Maharashtra ...",
+   "doc_url": "https://www.indiatoday.in/india/story/rss-role-in-nation-building-is-now-part-of-maharashtra-university-syllabus-1565443-2019-07-09",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sachin Sawant",
+    "indiatoday.in"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2019-07-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Move_to_impose_RSS_s_ideology__Congress_objects__0001__formatted_output.json::1",
+   "sentence": "RSS has always been anti-Constitution",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is an unsubstantiated accusation that the RSS is against the nation's foundational legal document, framing it as anti-national.",
+   "rebuttal": "The critique of the Constitution during its inception was not a rejection of law or justice, but a debate regarding its reliance on Western political frameworks over indigenous Dharmic principles. However, the RSS accepts the Constitution and views its core values through the lens of Indian civilization. The objection to 'secularism' is specifically against the Western model that enforces a separation of church and state alien to India, whereas the RSS advocates for the Indic concept of 'Sarva Dharma Sambhava' (equal respect for all paths), which ensures genuine pluralism without erasing cultural identity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Move_to_impose_RSS_s_ideology__Congress_objects__0001__formatted_output.json",
+   "doc_title": "Move to impose RSS's ideology: Congress objects ...",
+   "doc_url": "https://www.indiatoday.in/india/story/move-to-impose-rss-s-ideology-congress-objects-to-nagpur-varsity-decision-on-changing-history-syllabus-1565654-2019-07-09",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anupriya Thakur - indiatoday.in"
+   ],
+   "doc_score": 6.25,
+   "site": "",
+   "pub_date": "2019-07-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00030",
+   "cluster_name": "RSS never accepted the Constitution",
+   "tags": [
+    "flag-constitution"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Move_to_impose_RSS_s_ideology__Congress_objects__0001__formatted_output.json::2",
+   "sentence": "has not played any role in India's freedom struggle",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement presents a contested historical claim as an absolute fact to delegitimize the organization.",
+   "rebuttal": "The RSS was founded to address the root cause of India's weakness—lack of national unity—which was seen as essential for sustaining freedom. RSS volunteers (Swayamsevaks) participated in various movements, including the 1930 Jungle Satyagraha. The organization focused on 'man-making' to create a disciplined society capable of achieving and maintaining Swaraj (self-rule), viewing independence as a civilizational restoration beyond just the transfer of political power.",
+   "rebuttal_source": "https://www.archivesofrss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Move_to_impose_RSS_s_ideology__Congress_objects__0001__formatted_output.json",
+   "doc_title": "Move to impose RSS's ideology: Congress objects ...",
+   "doc_url": "https://www.indiatoday.in/india/story/move-to-impose-rss-s-ideology-congress-objects-to-nagpur-varsity-decision-on-changing-history-syllabus-1565654-2019-07-09",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anupriya Thakur - indiatoday.in"
+   ],
+   "doc_score": 6.25,
+   "site": "",
+   "pub_date": "2019-07-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00013",
+   "cluster_name": "RSS played no role in freedom struggle",
+   "tags": [
+    "freedom-struggle-british"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_s_role_in_nation-building_is_now_part_of_Maharashtra__0001__formatted_output.json::1",
+   "sentence": "It is most divisive force which collaborated with British",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This is a direct accusation of collaborating with the British, a common historical claim used to build a negative narrative.",
+   "rebuttal": "The RSS focused on consolidating Hindu society to ensure that once the British left, India would not be fragmented again. The strategy was to preserve organizational strength for the protection of society during the chaotic transition of power (Partition) rather than courting immediate arrest as an entity. This was a defensive cultural response to ensure survival and continuity against colonial forces.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_s_role_in_nation-building_is_now_part_of_Maharashtra__0001__formatted_output.json",
+   "doc_title": "RSS's role in nation-building is now part of Maharashtra ...",
+   "doc_url": "https://www.indiatoday.in/india/story/rss-role-in-nation-building-is-now-part-of-maharashtra-university-syllabus-1565443-2019-07-09",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sachin Sawant",
+    "indiatoday.in"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2019-07-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_s_role_in_nation-building_is_now_part_of_Maharashtra__0001__formatted_output.json::2#1",
+   "sentence": "opposed freedom movement",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement makes the historical claim that the RSS opposed the freedom movement, which is a form of historical falsification to create a negative narrative.",
+   "rebuttal": "The RSS was founded to address the root cause of India's weakness—lack of national unity—which was seen as essential for sustaining freedom. RSS volunteers (Swayamsevaks) participated in various movements, including the 1930 Jungle Satyagraha. The organization focused on 'man-making' to create a disciplined society capable of achieving and maintaining Swaraj (self-rule), viewing independence as a civilizational restoration beyond just the transfer of political power.",
+   "rebuttal_source": "https://www.archivesofrss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_s_role_in_nation-building_is_now_part_of_Maharashtra__0001__formatted_output.json",
+   "doc_title": "RSS's role in nation-building is now part of Maharashtra ...",
+   "doc_url": "https://www.indiatoday.in/india/story/rss-role-in-nation-building-is-now-part-of-maharashtra-university-syllabus-1565443-2019-07-09",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sachin Sawant",
+    "indiatoday.in"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2019-07-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_s_role_in_nation-building_is_now_part_of_Maharashtra__0001__formatted_output.json::3",
+   "sentence": "didn't hoist Tricolor for 52 yrs calling it inauspicious",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This accusation is used to label the RSS as 'anti-national' without providing specific evidence or context.",
+   "rebuttal": "The RSS respects the Tricolor as the official flag of the political state. However, it reveres the Bhagwa Dhwaj (Saffron Flag) as the timeless symbol of the 'Rashtra' (civilizational nation) and its ancient culture, treating it as a 'Guru'. Distinguishing between the symbol of the state and the symbol of the civilization is not anti-national; rather, it acknowledges that the nation's existence predates the modern political entity formed in 1947.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_s_role_in_nation-building_is_now_part_of_Maharashtra__0001__formatted_output.json",
+   "doc_title": "RSS's role in nation-building is now part of Maharashtra ...",
+   "doc_url": "https://www.indiatoday.in/india/story/rss-role-in-nation-building-is-now-part-of-maharashtra-university-syllabus-1565443-2019-07-09",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sachin Sawant",
+    "indiatoday.in"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2019-07-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00021",
+   "cluster_name": "RSS didn't hoist Tricolour for 52 years",
+   "tags": [
+    "flag-constitution"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Move_to_impose_RSS_s_ideology__Congress_objects__0001__formatted_output.json::3",
+   "sentence": "including a chapter on RSS is nothing but BJP's strategy to impose RSS's ideology in education.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement dismisses any potential educational merit and attributes the action to a sinister ulterior motive of ideological imposition.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Move_to_impose_RSS_s_ideology__Congress_objects__0001__formatted_output.json",
+   "doc_title": "Move to impose RSS's ideology: Congress objects ...",
+   "doc_url": "https://www.indiatoday.in/india/story/move-to-impose-rss-s-ideology-congress-objects-to-nagpur-varsity-decision-on-changing-history-syllabus-1565654-2019-07-09",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anupriya Thakur - indiatoday.in"
+   ],
+   "doc_score": 6.25,
+   "site": "",
+   "pub_date": "2019-07-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Move_to_impose_RSS_s_ideology__Congress_objects__0001__formatted_output.json::4",
+   "sentence": "What is RSS's contribution in India's freedom struggle?",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This rhetorical question is used to assert that the RSS made no contribution, reinforcing a contested historical narrative as fact.",
+   "rebuttal": "The RSS was founded to address the root cause of India's weakness—lack of national unity—which was seen as essential for sustaining freedom. RSS volunteers (Swayamsevaks) participated in various movements, including the 1930 Jungle Satyagraha. The organization focused on 'man-making' to create a disciplined society capable of achieving and maintaining Swaraj (self-rule), viewing independence as a civilizational restoration beyond just the transfer of political power.",
+   "rebuttal_source": "https://www.archivesofrss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Move_to_impose_RSS_s_ideology__Congress_objects__0001__formatted_output.json",
+   "doc_title": "Move to impose RSS's ideology: Congress objects ...",
+   "doc_url": "https://www.indiatoday.in/india/story/move-to-impose-rss-s-ideology-congress-objects-to-nagpur-varsity-decision-on-changing-history-syllabus-1565654-2019-07-09",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anupriya Thakur - indiatoday.in"
+   ],
+   "doc_score": 6.25,
+   "site": "",
+   "pub_date": "2019-07-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Move_to_impose_RSS_s_ideology__Congress_objects__0001__formatted_output.json::5",
+   "sentence": "This is being done to just propogate RSS's ideology.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement rejects any legitimate purpose for the syllabus change, claiming its sole intent is sinister propaganda.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Move_to_impose_RSS_s_ideology__Congress_objects__0001__formatted_output.json",
+   "doc_title": "Move to impose RSS's ideology: Congress objects ...",
+   "doc_url": "https://www.indiatoday.in/india/story/move-to-impose-rss-s-ideology-congress-objects-to-nagpur-varsity-decision-on-changing-history-syllabus-1565654-2019-07-09",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anupriya Thakur - indiatoday.in"
+   ],
+   "doc_score": 6.25,
+   "site": "",
+   "pub_date": "2019-07-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Move_to_impose_RSS_s_ideology__Congress_objects__0001__formatted_output.json::6",
+   "sentence": "if the University wants to teach about RSS then it should also tell students why RSS was banned three times in the past.",
+   "score": 4,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement demands the inclusion of exclusively negative information to create a biased and incomplete narrative about the organization.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Move_to_impose_RSS_s_ideology__Congress_objects__0001__formatted_output.json",
+   "doc_title": "Move to impose RSS's ideology: Congress objects ...",
+   "doc_url": "https://www.indiatoday.in/india/story/move-to-impose-rss-s-ideology-congress-objects-to-nagpur-varsity-decision-on-changing-history-syllabus-1565654-2019-07-09",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anupriya Thakur - indiatoday.in"
+   ],
+   "doc_score": 6.25,
+   "site": "",
+   "pub_date": "2019-07-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_s_role_in_nation-building_is_now_part_of_Maharashtra__0001__formatted_output.json::5#4",
+   "sentence": "spreads hatred.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a direct and unsubstantiated accusation of malicious intent, presented as an established fact.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_s_role_in_nation-building_is_now_part_of_Maharashtra__0001__formatted_output.json",
+   "doc_title": "RSS's role in nation-building is now part of Maharashtra ...",
+   "doc_url": "https://www.indiatoday.in/india/story/rss-role-in-nation-building-is-now-part-of-maharashtra-university-syllabus-1565443-2019-07-09",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sachin Sawant",
+    "indiatoday.in"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2019-07-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

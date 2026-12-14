@@ -1,0 +1,543 @@
+{
+ "type": "daily",
+ "period": "2025-12-09",
+ "previous_period": "2025-12-08",
+ "range": [
+  "2025-12-09",
+  "2025-12-09"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:34:04",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 7
+ },
+ "stats": {
+  "counts": {
+   "claims": 7,
+   "documents": 1,
+   "clusters": 3,
+   "unclustered_claims": 4,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.0,
+   "max": 7
+  },
+  "severity": {
+   "low": 0,
+   "medium": 2,
+   "high": 5,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 7
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 7
+   }
+  ],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 4
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "A7 Appeal to Inappropriate Authority or Consensus",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 5,
+   "Blaming RSS for Societal Problems": 4,
+   "Negative Stereotyping of RSS": 1,
+   "Contextual Tone": 1
+  },
+  "themes": {
+   "unclustered": 4,
+   "institutions-capture": 3,
+   "political-attack": 1,
+   "hindu-rashtra": 1,
+   "parallel-deep-state": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00047",
+    "name": "BJP-RSS attack the right to vote",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00029",
+    "name": "RSS wants to destroy secular state and institutions",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00425",
+    "name": "RSS infiltrates and captures institutions",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "'We will come looking for you': In Lok Sabha, Rahul Gandhi ...",
+    "url": "https://indianexpress.com/article/india/lok-sabha-rahul-gandhi-law-pertaining-ec-will-be-changed-10411226/",
+    "source_type": "Media",
+    "claims": 7,
+    "doc_score": 8.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.0,
+   "prev": 0,
+   "diff": 6.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "parallel-deep-state": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "institutions-capture",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "political-attack",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "parallel-deep-state",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "hindu-rashtra",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json::5",
+   "sentence": "The next project after Gandhi-ji's assassination is to capture all institutions.",
+   "score": 7,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.5 RSS is a long-term, expansionist social project spanning decades, if not centuries to achieve their goal.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement promotes a grand conspiracy by linking the alleged plot to capture institutions directly to the historical event of Gandhi's assassination.",
+   "rebuttal": "Rahul Gandhi's claim of an institutional capture project post-Gandhi's assassination is historically unfounded and ignores judicial verdicts. The charge that the RSS was involved in Mahatma Gandhi's assassination has been legally and officially refuted. The Government of India's own investigation and subsequent legal proceedings found no evidence to implicate the organisation. This was conclusively affirmed by the Justice J.L. Kapur Commission of Inquiry in its 1969 report, which stated, “there is no evidence that the RSS as such was indulging in violent activities against Mahatma Gandhi or the top Congress leaders.” R.N. Banerjee, the Union Home Secretary at the time, also testified that the RSS had not been shown to have a hand in the murder. The narrative linking the RSS to the assassination has been consistently used for political purposes, but it lacks any factual or legal basis. Therefore, the premise for this alleged 'project' is false.",
+   "rebuttal_source": "https://vskbharat.com/rss-and-the-assassination-of-mahatma-a-few-historical-facts/",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json",
+   "doc_title": "'We will come looking for you': In Lok Sabha, Rahul Gandhi ...",
+   "doc_url": "https://indianexpress.com/article/india/lok-sabha-rahul-gandhi-law-pertaining-ec-will-be-changed-10411226/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2025-12-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json::6",
+   "sentence": "After the father of the nation was assassinated, his vision of an equal India had to be destroyed.",
+   "score": 7,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This sentence implies the RSS's goal was to destroy Gandhi's vision, directly linking this motive to his assassination to impose historical guilt.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi conflates two separate issues: the criminal act of an individual and the distinct philosophical vision of the RSS. The claim that the RSS was involved in Mahatma Gandhi's assassination is legally and historically false. The Justice Kapur Commission (1966-69), the most comprehensive official inquiry into the conspiracy, concluded there was no evidence of the RSS's collective involvement. Nathuram Godse had left the RSS long before the act, and he acted as part of a small, independent group. Furthermore, the RSS's vision for India is rooted in dharmic principles of equality and social harmony, such as *sarva dharma sambhāva* (equal respect for all paths). Thinkers like Deendayal Upadhyaya explicitly rejected Western majority-minority constructs, envisioning a nation where all communities contribute to a collective cultural life. The goal is national cohesion through cultural integration, not the destruction of equality.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json",
+   "doc_title": "'We will come looking for you': In Lok Sabha, Rahul Gandhi ...",
+   "doc_url": "https://indianexpress.com/article/india/lok-sabha-rahul-gandhi-law-pertaining-ec-will-be-changed-10411226/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2025-12-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json::2",
+   "sentence": "the Rashtriya Swayamsevak Sangh (RSS) was trying to destroy it by capturing every institution.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This sentence promotes a grand conspiracy theory that the RSS aims to capture 'every institution' in order to 'destroy' the nation.",
+   "rebuttal": "The assertion made by Rahul Gandhi that the RSS is trying to destroy the Constitution by capturing institutions misrepresents the organisation's official stance. RSS leadership has consistently and publicly affirmed its unwavering commitment to the Indian Constitution. Sarsanghchalak Mohan Bhagwat has emphasised that the RSS views the Constitution as a sacred commitment made by the people of India to themselves. The organisation interprets the Constitution not merely as a legal text, but as a document that reflects Bharat's ancient civilisational ethos of dharma, social harmony, and justice. This perspective posits that constitutional democracy and India's indigenous traditions are mutually reinforcing. Rather than seeking to destroy the constitution, the RSS advocates for a deeper understanding of its principles, viewing it as the foundational framework for national life, in harmony with the nation's cultural soul.",
+   "rebuttal_source": "https://www.rssfacts.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json",
+   "doc_title": "'We will come looking for you': In Lok Sabha, Rahul Gandhi ...",
+   "doc_url": "https://indianexpress.com/article/india/lok-sabha-rahul-gandhi-law-pertaining-ec-will-be-changed-10411226/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2025-12-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00029",
+   "cluster_name": "RSS wants to destroy secular state and institutions",
+   "tags": [
+    "hindu-rashtra",
+    "institutions-capture"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json::3",
+   "sentence": "Universities, CBI, ED, all have been captured. Bureaucrats who support the ideology of the RSS are placed in them,",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement presents an unproven plot of the RSS capturing multiple state institutions by placing loyal bureaucrats within them.",
+   "rebuttal": "The claim made by Rahul Gandhi about a systematic capture of institutions like the CBI and ED is a mischaracterisation of the role of RSS members, or 'swayamsevaks', in public life. The RSS encourages its members, as patriotic citizens, to be active in all spheres of society, including administration, academia, and public service. This participation is framed as a contribution to nation-building, not as an organised conspiracy to 'capture' institutions. Swayamsevaks who enter various fields do so through their individual merit and professional capabilities. Their presence in diverse sectors is seen as a natural outcome of an ideology that promotes selfless service and civic duty. To portray the individual professional journeys of those inspired by RSS's values as a centrally directed plot to undermine institutional autonomy is to misconstrue the nature of the organisation's work, which focuses on character-building and fostering national consciousness.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json",
+   "doc_title": "'We will come looking for you': In Lok Sabha, Rahul Gandhi ...",
+   "doc_url": "https://indianexpress.com/article/india/lok-sabha-rahul-gandhi-law-pertaining-ec-will-be-changed-10411226/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2025-12-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00425",
+   "cluster_name": "RSS infiltrates and captures institutions",
+   "tags": [
+    "institutions-capture",
+    "parallel-deep-state"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json::4",
+   "sentence": "So, it is always that the RSS has to capture every institution.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This sentence frames the alleged capture of 'every institution' as a perpetual and fundamental goal of the RSS, reinforcing a conspiracy theory.",
+   "rebuttal": "The statement by Rahul Gandhi that the RSS has a continuous project to 'capture every institution' misinterprets the organisation's philosophy. The RSS defines its work as 'vyakti nirman' (man-making) and 'samaj sangathan' (social organisation), aimed at instilling values of discipline, patriotism, and social service in individuals. These individuals, or swayamsevaks, are then encouraged to work in various fields of national life for the betterment of society. Their presence in different institutions is not the result of a top-down directive to seize control, but the natural consequence of motivated citizens excelling in their respective domains. The RSS views this organic presence as a positive contribution to national life, where individuals inspired by its ideology serve society through their professions. This is fundamentally different from a politically motivated 'capture' and is instead seen as a long-term cultural and social movement for national rejuvenation.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json",
+   "doc_title": "'We will come looking for you': In Lok Sabha, Rahul Gandhi ...",
+   "doc_url": "https://indianexpress.com/article/india/lok-sabha-rahul-gandhi-law-pertaining-ec-will-be-changed-10411226/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2025-12-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json::1",
+   "sentence": "Leader of the Opposition (LoP) Rahul Gandhi accused the RSS and the BJP of trying to attack the right to vote, which he said was an \"anti-national\" act",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The text accuses the RSS of committing an 'anti-national' act without providing specific evidence within the context.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi is inconsistent with the RSS's stated position. The RSS has consistently expressed its commitment to the Indian Constitution and its democratic processes. Sarsanghchalak Mohan Bhagwat has publicly affirmed this, stating, “We the people of Bharat have given ourselves this commitment to the Constitution,” and has emphasised the importance of constitutional literacy. The organisation sees the Constitution not as an alien document but as an expression of India's civilisational values of fraternity and social justice. This includes support for universal adult franchise and constitutional provisions like reservations for socially and educationally backward classes to ensure social justice. Therefore, the accusation that the RSS is attacking the right to vote is contrary to its official stance and public affirmations of faith in India's constitutional and democratic framework.",
+   "rebuttal_source": "https://www.rssfacts.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json",
+   "doc_title": "'We will come looking for you': In Lok Sabha, Rahul Gandhi ...",
+   "doc_url": "https://indianexpress.com/article/india/lok-sabha-rahul-gandhi-law-pertaining-ec-will-be-changed-10411226/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2025-12-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00047",
+   "cluster_name": "BJP-RSS attack the right to vote",
+   "tags": [
+    "institutions-capture",
+    "political-attack"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json::7",
+   "sentence": "Everybody knows how VCs (Vice-Chancellors) are placed in Indian universities today.",
+   "score": 5,
+   "method": "A7 Appeal to Inappropriate Authority or Consensus",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Contextual Tone"
+   ],
+   "reasoning": "This statement uses an appeal to a vague consensus ('Everybody knows') as a substitute for evidence to support the claim of institutional capture.",
+   "rebuttal": "The assertion made by Rahul Gandhi regarding Vice-Chancellor appointments frames a broader philosophical debate as a matter of partisan placements. For decades, India's educational institutions were dominated by a narrow intellectual framework, often rooted in Marxist and colonial paradigms, which systematically alienated students from India's civilisational heritage. What critics label as ideological placements is, in fact, an effort to restore intellectual and cultural balance. The aim is not to replace one dogma with another, but to decolonise the educational ecosystem and reconnect it with foundational Indian concepts of dharma and community. As argued by proponents of this shift, reclaiming and centering indigenous epistemologies is a necessary act of cultural self-assertion, not indoctrination. The discomfort expressed by some reflects a challenge to a long-held intellectual monopoly, rather than an objective critique of the appointments themselves.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "We_will_come_looking_for_you___In_Lok_Sabha__Rahul_Gandhi__0001__formatted_output.json",
+   "doc_title": "'We will come looking for you': In Lok Sabha, Rahul Gandhi ...",
+   "doc_url": "https://indianexpress.com/article/india/lok-sabha-rahul-gandhi-law-pertaining-ec-will-be-changed-10411226/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2025-12-09",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

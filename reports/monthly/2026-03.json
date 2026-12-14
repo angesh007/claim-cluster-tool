@@ -3,10 +3,11 @@
  "period": "2026-03",
  "previous_period": "2026-02",
  "date_basis": "publication date",
- "generated_at": "2026-12-15T00:05:10",
+ "generated_at": "2026-12-15T00:25:27",
  "coverage": {
   "claims_total": 3707,
   "claims_with_month": 2310,
+  "claims_day_precise": 1992,
   "claims_year_only": 504,
   "claims_undated": 893,
   "documents_total": 1155,
@@ -338,6 +339,7 @@
  ],
  "narrative": {
   "model": "gemini-2.5-pro",
+  "stale": true,
   "usage": {
    "calls": 1,
    "output_tokens": 904,
@@ -372,7 +374,6 @@
     "detail": "The 'political-attack' theme, which accounted for 8 claims in the previous month, dropped to zero in March, indicating a move away from direct political critique."
    }
   ],
-  "rhetorical_patterns": "The month's rhetoric was characterized by framing and fear amplification. The term 'Hindutva' was consistently used as a negative label to frame actions, associating it with 'cleansing', 'hate speech', and 'bomb attacks', as seen in claims from GN Devy and The Hindu. This pattern aligns with the surge in the 'Fear-Mongering' harm category. Narratives often escalated from specific allegations, such as historical misrepresentation, to broader, catastrophic societal outcomes, such as depriving an entire generation of a 'modern scientific perspective'. The most frequent rhetorical method was 'Rejection of Any Possibility of Good Intent' (5 instances), which presupposes malicious motives for any action taken by the organization or its affiliates. This was complemented by methods like 'Historical Falsification and Myth-Making' (3 instances) and 'Ominous Innuendo' (2 instances), creating a pervasive tone of accusation and suspicion that casts the subject as inherently deceptive and dangerous.",
-  "stale": true
+  "rhetorical_patterns": "The month's rhetoric was characterized by framing and fear amplification. The term 'Hindutva' was consistently used as a negative label to frame actions, associating it with 'cleansing', 'hate speech', and 'bomb attacks', as seen in claims from GN Devy and The Hindu. This pattern aligns with the surge in the 'Fear-Mongering' harm category. Narratives often escalated from specific allegations, such as historical misrepresentation, to broader, catastrophic societal outcomes, such as depriving an entire generation of a 'modern scientific perspective'. The most frequent rhetorical method was 'Rejection of Any Possibility of Good Intent' (5 instances), which presupposes malicious motives for any action taken by the organization or its affiliates. This was complemented by methods like 'Historical Falsification and Myth-Making' (3 instances) and 'Ominous Innuendo' (2 instances), creating a pervasive tone of accusation and suspicion that casts the subject as inherently deceptive and dangerous."
  }
 }

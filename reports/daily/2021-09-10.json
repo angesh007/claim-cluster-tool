@@ -1,0 +1,352 @@
+{
+ "type": "daily",
+ "period": "2021-09-10",
+ "previous_period": "2021-09-09",
+ "range": [
+  "2021-09-10",
+  "2021-09-10"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:31:40",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 2,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.33,
+   "max": 7
+  },
+  "severity": {
+   "low": 1,
+   "medium": 1,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 3
+  },
+  "themes": {
+   "diaspora-abroad": 1,
+   "media-trolls": 1,
+   "anti-muslim-minorities": 1,
+   "modi": 1,
+   "unclustered": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00286",
+    "name": "Hindu right-wingers attack academics",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00232",
+    "name": "BJP advances discriminatory Hindu nationalist policies",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "pen.org-Threats to Participants in Hindu Nationalism Conference Risk Silencing Academic Freedom",
+    "url": "",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 7.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 4,
+    "diff": -1,
+    "pct": -25.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.33,
+   "prev": 6.5,
+   "diff": -1.17,
+   "pct": -18.0
+  },
+  "severity": {
+   "high": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 4,
+    "diff": -1,
+    "pct": -25.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 3,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "diaspora-abroad": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "media-trolls": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "modi": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "unclustered": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "extremist-label": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "media-trolls",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "diaspora-abroad",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "extremist-label",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "pen.org-Threats to Participants in Hindu Nationalism Conference Risk Silencing Academic Freedom__formatted_output.json::3",
+   "sentence": "Right-wing groups targeting the conference have sent speakers and their young children death threats, made appeals to India's home minister to take action against India-based speakers, and sent millions of emails pressuring co-sponsoring universities to back out of the conference.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "6.1 high-profile boycotts, censorship demands, attacks, threats, and harassment of journalists, academics, artists and filmmakers (death threats, legal notices, online mobs).",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes severe, unsubstantiated accusations of criminal acts (death threats to children) against a broad category of 'Right-wing groups', which serves to demonize them.",
+   "rebuttal": "Public pressure and consumer activism are legitimate responses when events are perceived to promote hate or misinformation against a specific community. When sponsors or venues withdraw support, it often reflects their own assessment of the content's alignment with values of inclusivity and truth, rather than the result of coercion.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "pen.org-Threats to Participants in Hindu Nationalism Conference Risk Silencing Academic Freedom__formatted_output.json",
+   "doc_title": "pen.org-Threats to Participants in Hindu Nationalism Conference Risk Silencing Academic Freedom",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "PEN America"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2021-09-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "pen.org-Threats to Participants in Hindu Nationalism Conference Risk Silencing Academic Freedom__formatted_output.json::2",
+   "sentence": "as the ruling BJP government advances discriminatory policies and expands the criminalization of dissent, targeting those who disagree with its espousal of Hindu nationalist views.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly links 'Hindu nationalist views' to state-level 'discriminatory policies' and 'criminalization of dissent', presenting a narrative of systemic oppression as a fact.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "pen.org-Threats to Participants in Hindu Nationalism Conference Risk Silencing Academic Freedom__formatted_output.json",
+   "doc_title": "pen.org-Threats to Participants in Hindu Nationalism Conference Risk Silencing Academic Freedom",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "PEN America"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2021-09-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00232",
+   "cluster_name": "BJP advances discriminatory Hindu nationalist policies",
+   "tags": [
+    "anti-muslim-minorities",
+    "modi"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "pen.org-Threats to Participants in Hindu Nationalism Conference Risk Silencing Academic Freedom__formatted_output.json::1",
+   "sentence": "Right-wing Hindu nationalist groups have deliberately maligned and mischaracterized the conference's goals of academic inquiry",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "6.2 Contempt for scholars and academicians, and assault on true scholarship.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses Hindu nationalist groups of deliberate malice ('deliberately maligned') without providing specific evidence, framing their opposition as inherently acting in bad faith.",
+   "rebuttal": "The critique is not against scholarship per se, but against a specific Eurocentric lens that equates history with material chronologies and dismisses Indic historical consciousness as 'myth.' Hindutva seeks to break the monopoly of these 'rules' set by Western academia, arguing that true scholarship must include indigenous perspectives and valid regional sources that have been systematically ignored.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "pen.org-Threats to Participants in Hindu Nationalism Conference Risk Silencing Academic Freedom__formatted_output.json",
+   "doc_title": "pen.org-Threats to Participants in Hindu Nationalism Conference Risk Silencing Academic Freedom",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "PEN America"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2021-09-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00286",
+   "cluster_name": "Hindu right-wingers attack academics",
+   "tags": [
+    "diaspora-abroad",
+    "media-trolls"
+   ],
+   "severity": "low"
+  }
+ ]
+}

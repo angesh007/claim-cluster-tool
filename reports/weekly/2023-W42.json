@@ -1,0 +1,582 @@
+{
+ "type": "weekly",
+ "period": "2023-W42",
+ "previous_period": "2023-W41",
+ "range": [
+  "2023-10-16",
+  "2023-10-22"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:18",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 10
+ },
+ "stats": {
+  "counts": {
+   "claims": 10,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 10,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.7,
+   "max": 7
+  },
+  "severity": {
+   "low": 6,
+   "medium": 1,
+   "high": 3,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 10
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 4
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "C21 Collective Guilt and Punishment",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 6,
+   "Blaming RSS for Societal Problems": 2,
+   "Negative Stereotyping of RSS": 2,
+   "Misrepresentation of RSS": 1,
+   "Dehumanization or Hate Speech": 1,
+   "Justification of Harm/Discrimination": 1
+  },
+  "themes": {
+   "unclustered": 10
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "The RSS Plan to Eradicate Caste Is Outdated and Skirts ...",
+    "url": "https://thewire.in/caste/the-rss-plan-to-eradicate-caste-is-outdated-and-skirts-the-real-issues-of-today?mid_related_new",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 9.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 10,
+    "prev": 17,
+    "diff": -7,
+    "pct": -41.2
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 10,
+    "prev": 15,
+    "diff": -5,
+    "pct": -33.3
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.7,
+   "prev": 4.94,
+   "diff": -0.24,
+   "pct": -4.9
+  },
+  "severity": {
+   "low": {
+    "cur": 6,
+    "prev": 7,
+    "diff": -1,
+    "pct": -14.3
+   },
+   "high": {
+    "cur": 3,
+    "prev": 3,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 6,
+    "diff": -5,
+    "pct": -83.3
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 10,
+    "prev": 17,
+    "diff": -7,
+    "pct": -41.2
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 6,
+    "prev": 4,
+    "diff": 2,
+    "pct": 50.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 10,
+    "diff": -8,
+    "pct": -80.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 4,
+    "diff": -3,
+    "pct": -75.0
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 10,
+    "prev": 15,
+    "diff": -5,
+    "pct": -33.3
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "institutions-capture": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json::7",
+   "sentence": "Now they think that the Muslims and Christians have been \"shown their place\" in the past 10 years and that Shudra, OBC, Dalit and Adivasi assertion has to be tackled with tact but without giving them any substantial space.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Attributes a severe and malicious supremacist intent to the RSS, claiming they aim to subjugate minorities and suppress other communities.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json",
+   "doc_title": "The RSS Plan to Eradicate Caste Is Outdated and Skirts ...",
+   "doc_url": "https://thewire.in/caste/the-rss-plan-to-eradicate-caste-is-outdated-and-skirts-the-real-issues-of-today?mid_related_new",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Kancha Ilaiah Shepherd - thewire.in"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2023-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json::2",
+   "sentence": "The RSS historically has been concerned about maintaining Dwija control of the nation's wealth, power and also the Hindu spiritual system.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Alleges a grand, unsubstantiated conspiracy of the RSS maintaining upper-caste control over all national systems.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json",
+   "doc_title": "The RSS Plan to Eradicate Caste Is Outdated and Skirts ...",
+   "doc_url": "https://thewire.in/caste/the-rss-plan-to-eradicate-caste-is-outdated-and-skirts-the-real-issues-of-today?mid_related_new",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Kancha Ilaiah Shepherd - thewire.in"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2023-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json::6",
+   "sentence": "The reason is that the RSS has expanded the base that sustains the Dwija control of all systems of India.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Asserts as fact a conspiracy theory that the RSS's purpose is to sustain upper-caste control over 'all systems of India'.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json",
+   "doc_title": "The RSS Plan to Eradicate Caste Is Outdated and Skirts ...",
+   "doc_url": "https://thewire.in/caste/the-rss-plan-to-eradicate-caste-is-outdated-and-skirts-the-real-issues-of-today?mid_related_new",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Kancha Ilaiah Shepherd - thewire.in"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2023-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json::8",
+   "sentence": "The RSS remains silent about providing the same medium and an equal standard school and college education to all - this will contribute to the eradication of caste. The RSS leadership knows this.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "10.6 RSS’s Vidya Bharati schools conflate Indian society with ‘Hindu Samaj’... maintaining Brahmanical hegemony.\"",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Accuses the RSS of deliberately ignoring a known solution to caste, implying a sinister motive to preserve the system.",
+   "rebuttal": "Vidya Bharati aims for 'national cohesion' by instilling values that bind society beyond caste divisions. The term 'Hindu Samaj' refers to the broad civilizational society, not a caste hierarchy. The schools actively promote 'Samrasta' (social harmony) and provide accessible education to marginalized groups, directly countering the narrative of hegemony.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json",
+   "doc_title": "The RSS Plan to Eradicate Caste Is Outdated and Skirts ...",
+   "doc_url": "https://thewire.in/caste/the-rss-plan-to-eradicate-caste-is-outdated-and-skirts-the-real-issues-of-today?mid_related_new",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Kancha Ilaiah Shepherd - thewire.in"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2023-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json::1",
+   "sentence": "These are stray statements that the RSS leaders give to satisfy Shudra/OBCs and Dalits, as their votes are crucial for the Bharatiya Janata Party (BJP).",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Dismisses RSS statements on caste as a cynical ploy for votes, automatically rejecting any possibility of genuine intent.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json",
+   "doc_title": "The RSS Plan to Eradicate Caste Is Outdated and Skirts ...",
+   "doc_url": "https://thewire.in/caste/the-rss-plan-to-eradicate-caste-is-outdated-and-skirts-the-real-issues-of-today?mid_related_new",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Kancha Ilaiah Shepherd - thewire.in"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2023-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json::3",
+   "sentence": "The RSS strategy of having an OBC PM to mobilise OBC voters seems to be in deep crisis.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames the selection of an OBC Prime Minister not as inclusive politics but as a cynical 'strategy' to 'mobilise voters'.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json",
+   "doc_title": "The RSS Plan to Eradicate Caste Is Outdated and Skirts ...",
+   "doc_url": "https://thewire.in/caste/the-rss-plan-to-eradicate-caste-is-outdated-and-skirts-the-real-issues-of-today?mid_related_new",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Kancha Ilaiah Shepherd - thewire.in"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2023-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json::4",
+   "sentence": "The mainstream media, which was also averse to a discourse on caste, carried this propaganda to every nook and corner of India.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "8.1 RSS magazines serve as RSS mouthpieces for RSS's cultural nationalism",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Labels the RSS's messaging as 'propaganda,' an accusation of malicious deception, without providing specific evidence.",
+   "rebuttal": "RSS publications articulate a worldview centered on 'cultural nationalism,' which is a decolonial project aimed at reclaiming self-respect and continuity after colonial fragmentation. Labeling internal communication as 'propaganda' dismisses the legitimate right of a civilizational movement to express its perspective and counter the 'colonial distortions' prevalent in mainstream narratives.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json",
+   "doc_title": "The RSS Plan to Eradicate Caste Is Outdated and Skirts ...",
+   "doc_url": "https://thewire.in/caste/the-rss-plan-to-eradicate-caste-is-outdated-and-skirts-the-real-issues-of-today?mid_related_new",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Kancha Ilaiah Shepherd - thewire.in"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2023-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json::9",
+   "sentence": "The RSS, in its 100 years of existence, never tried to take up a campaign against these indignities and anti-science belief systems that got entrenched into caste society's belief systems.",
+   "score": 4,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents a sweeping, entirely negative generalization of the RSS's 100-year history on a complex issue, ignoring any nuance or counter-evidence.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json",
+   "doc_title": "The RSS Plan to Eradicate Caste Is Outdated and Skirts ...",
+   "doc_url": "https://thewire.in/caste/the-rss-plan-to-eradicate-caste-is-outdated-and-skirts-the-real-issues-of-today?mid_related_new",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Kancha Ilaiah Shepherd - thewire.in"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2023-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json::10",
+   "sentence": "But there is no evidence that the organisation's top leadership, which mostly comprises people from the Brahmin caste, has the will for such a reform.",
+   "score": 4,
+   "method": "C21 Collective Guilt and Punishment",
+   "topic": "4.1 Upper castes support Sangh Parivar.",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "Uses the collective caste identity of the leadership to preemptively dismiss their capacity for genuine reform, assigning guilt by association.",
+   "rebuttal": "The RSS explicitly rejects the fragmentation of society along caste lines, viewing the nation as a 'living organism' where all parts are interdependent. The organization works to dismantle rigid caste identities hardened by colonial classifications, promoting a unified Hindu society where social differentiation does not equate to hierarchy or discrimination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json",
+   "doc_title": "The RSS Plan to Eradicate Caste Is Outdated and Skirts ...",
+   "doc_url": "https://thewire.in/caste/the-rss-plan-to-eradicate-caste-is-outdated-and-skirts-the-real-issues-of-today?mid_related_new",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Kancha Ilaiah Shepherd - thewire.in"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2023-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json::5",
+   "sentence": "The Shudra/OBCs see through this game plan of the RSS/BJP and the big media.",
+   "score": 3,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses loaded language ('game plan') to frame RSS/BJP actions as inherently deceptive and manipulative.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_Plan_to_Eradicate_Caste_Is_Outdated_and_Skirts__0001__formatted_output.json",
+   "doc_title": "The RSS Plan to Eradicate Caste Is Outdated and Skirts ...",
+   "doc_url": "https://thewire.in/caste/the-rss-plan-to-eradicate-caste-is-outdated-and-skirts-the-real-issues-of-today?mid_related_new",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Kancha Ilaiah Shepherd - thewire.in"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2023-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,906 @@
+{
+ "type": "weekly",
+ "period": "2023-W41",
+ "previous_period": "2023-W40",
+ "range": [
+  "2023-10-09",
+  "2023-10-15"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:17",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 17
+ },
+ "stats": {
+  "counts": {
+   "claims": 17,
+   "documents": 2,
+   "clusters": 1,
+   "unclustered_claims": 15,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.94,
+   "max": 8
+  },
+  "severity": {
+   "low": 7,
+   "medium": 6,
+   "high": 3,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 17
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 6
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 2
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "C6 Creation of a False Dichotomy",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 10,
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Dehumanization or Hate Speech": 4,
+   "Blaming RSS for Societal Problems": 2,
+   "Misrepresentation of RSS": 2
+  },
+  "themes": {
+   "unclustered": 15,
+   "anti-muslim-minorities": 2,
+   "institutions-capture": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00094",
+    "name": "RSS destroys education for minorities",
+    "n": 2,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "'RSS is destroying universities to deprive Dalits and ...",
+    "url": "https://www.thehindu.com/news/national/karnataka/rss-is-destroying-universities-to-deprive-dalits-and-backward-communities-of-higher-education/article67408345.ece",
+    "source_type": "Media",
+    "claims": 9,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Why the BJP and RSS Are Trying to Erase Jayaprakash ...",
+    "url": "https://m.thewire.in/article/history/bjp-rss-erase-jayaparakash-narayan-significance",
+    "source_type": "Media",
+    "claims": 8,
+    "doc_score": 6.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 17,
+    "prev": 23,
+    "diff": -6,
+    "pct": -26.1
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 3,
+    "diff": -1,
+    "pct": -33.3
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "unclustered_claims": {
+    "cur": 15,
+    "prev": 21,
+    "diff": -6,
+    "pct": -28.6
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.94,
+   "prev": 5.57,
+   "diff": -0.63,
+   "pct": -11.3
+  },
+  "severity": {
+   "low": {
+    "cur": 7,
+    "prev": 2,
+    "diff": 5,
+    "pct": 250.0
+   },
+   "medium": {
+    "cur": 6,
+    "prev": 11,
+    "diff": -5,
+    "pct": -45.5
+   },
+   "high": {
+    "cur": 3,
+    "prev": 8,
+    "diff": -5,
+    "pct": -62.5
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 17,
+    "prev": 12,
+    "diff": 5,
+    "pct": 41.7
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 11,
+    "diff": -11,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 10,
+    "prev": 10,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 4,
+    "prev": 2,
+    "diff": 2,
+    "pct": 100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 4,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 6,
+    "diff": -4,
+    "pct": -66.7
+   },
+   "Contextual Tone": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 15,
+    "prev": 21,
+    "diff": -6,
+    "pct": -28.6
+   },
+   "anti-muslim-minorities": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "institutions-capture": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "history-distortion": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "low-value": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "institutions-capture",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "history-distortion",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "low-value",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "RSS_is_destroying_universities_to_deprive_Dalits_and__0001__formatted_output.json::9",
+   "sentence": "We won't allow you to spread communal hate and turn this peaceful land into a conflict zone,",
+   "score": 8,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Accuses the subject of spreading 'communal hate' with the intent to create a 'conflict zone,' a severe and alarmist claim.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_is_destroying_universities_to_deprive_Dalits_and__0001__formatted_output.json",
+   "doc_title": "'RSS is destroying universities to deprive Dalits and ...",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/rss-is-destroying-universities-to-deprive-dalits-and-backward-communities-of-higher-education/article67408345.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "R.K Hudgi",
+    "Meenakshi Bali",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "RSS_is_destroying_universities_to_deprive_Dalits_and__0001__formatted_output.json::1",
+   "sentence": "the Rashtriya Swayamsevak Sangh (RSS) and its frontal organisations are making all-out efforts to destroy educational institutions, especially centres of higher education such as universities, to ensure that none from Dalit and backward communities and minorities get higher education.",
+   "score": 7,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Accuses the RSS of a grand conspiracy to destroy universities with the specific malicious intent of depriving marginalized communities of education.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_is_destroying_universities_to_deprive_Dalits_and__0001__formatted_output.json",
+   "doc_title": "'RSS is destroying universities to deprive Dalits and ...",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/rss-is-destroying-universities-to-deprive-dalits-and-backward-communities-of-higher-education/article67408345.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "R.K Hudgi",
+    "Meenakshi Bali",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00094",
+   "cluster_name": "RSS destroys education for minorities",
+   "tags": [
+    "anti-muslim-minorities",
+    "institutions-capture"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_is_destroying_universities_to_deprive_Dalits_and__0001__formatted_output.json::3",
+   "sentence": "For, it wants to deprive Dalits, backward communities and minorities of higher education.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly and unsubstantiatedly accuses the RSS of wanting to deprive specific communities of education, a claim of extreme malice and bigotry.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_is_destroying_universities_to_deprive_Dalits_and__0001__formatted_output.json",
+   "doc_title": "'RSS is destroying universities to deprive Dalits and ...",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/rss-is-destroying-universities-to-deprive-dalits-and-backward-communities-of-higher-education/article67408345.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "R.K Hudgi",
+    "Meenakshi Bali",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00094",
+   "cluster_name": "RSS destroys education for minorities",
+   "tags": [
+    "anti-muslim-minorities",
+    "institutions-capture"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_is_destroying_universities_to_deprive_Dalits_and__0001__formatted_output.json::4",
+   "sentence": "They are afraid of what will happen if all Dalits and backward communities get higher education and question the supremacy of a few elite and privileged classes over the vast majority of masses at the bottom of society,",
+   "score": 6,
+   "method": "C22 Pathologizing Members",
+   "topic": "4.1 Upper castes support Sangh Parivar.",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Pathologizes the RSS's motives, attributing their actions to fear and a desire to maintain an oppressive class supremacy.",
+   "rebuttal": "The RSS explicitly rejects the fragmentation of society along caste lines, viewing the nation as a 'living organism' where all parts are interdependent. The organization works to dismantle rigid caste identities hardened by colonial classifications, promoting a unified Hindu society where social differentiation does not equate to hierarchy or discrimination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_is_destroying_universities_to_deprive_Dalits_and__0001__formatted_output.json",
+   "doc_title": "'RSS is destroying universities to deprive Dalits and ...",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/rss-is-destroying-universities-to-deprive-dalits-and-backward-communities-of-higher-education/article67408345.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "R.K Hudgi",
+    "Meenakshi Bali",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_is_destroying_universities_to_deprive_Dalits_and__0001__formatted_output.json::2",
+   "sentence": "The RSS is suppressing scientific thought and inculcating superstitious and regressive ideology among students in all these institutions.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "10.4 RSS’ Sanskrit promotion tied to “ancient solutions for modern problems,\" using Vedas/Upanishads propagates Hindutva over secular education",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS of systematically suppressing science and promoting superstition, which is an unsubstantiated claim of malicious intent.",
+   "rebuttal": "Indic knowledge systems offer profound insights into ethics, ecology, and consciousness that are relevant today. Integrating this wisdom is not anti-secular but represents a move towards 'intellectual swaraj' (self-rule). It challenges 'epistemic dependency' by offering indigenous alternatives to Western paradigms, enriching the educational landscape with diverse perspectives.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_is_destroying_universities_to_deprive_Dalits_and__0001__formatted_output.json",
+   "doc_title": "'RSS is destroying universities to deprive Dalits and ...",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/rss-is-destroying-universities-to-deprive-dalits-and-backward-communities-of-higher-education/article67408345.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "R.K Hudgi",
+    "Meenakshi Bali",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_is_destroying_universities_to_deprive_Dalits_and__0001__formatted_output.json::6",
+   "sentence": "You may have Manusmriti in your support to divide the people and establish the supremacy of a few over the vast majority.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "4.1 Upper castes support Sangh Parivar.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Falsely assigns Manusmriti as the supporting text for an alleged goal of division and supremacy, misrepresenting the organization's ideology.",
+   "rebuttal": "The RSS explicitly rejects the fragmentation of society along caste lines, viewing the nation as a 'living organism' where all parts are interdependent. The organization works to dismantle rigid caste identities hardened by colonial classifications, promoting a unified Hindu society where social differentiation does not equate to hierarchy or discrimination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_is_destroying_universities_to_deprive_Dalits_and__0001__formatted_output.json",
+   "doc_title": "'RSS is destroying universities to deprive Dalits and ...",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/rss-is-destroying-universities-to-deprive-dalits-and-backward-communities-of-higher-education/article67408345.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "R.K Hudgi",
+    "Meenakshi Bali",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_the_BJP_and_RSS_Are_Trying_to_Erase_Jayaprakash__0001__formatted_output.json::3",
+   "sentence": "This is a direct affront to JP who had trashed the vicious, communal and polarising agenda of 'Hindutva' established by Savarkar on which Modi's politics and governance survive.",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses extreme, emotionally charged invective ('vicious, communal and polarising agenda') to characterize Hindutva.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_the_BJP_and_RSS_Are_Trying_to_Erase_Jayaprakash__0001__formatted_output.json",
+   "doc_title": "Why the BJP and RSS Are Trying to Erase Jayaprakash ...",
+   "doc_url": "https://m.thewire.in/article/history/bjp-rss-erase-jayaparakash-narayan-significance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M.G. Devasahayam - thewire.in"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2023-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_the_BJP_and_RSS_Are_Trying_to_Erase_Jayaprakash__0001__formatted_output.json::5",
+   "sentence": "The fact is that RSS bosses facing the stigma of Gandhi's assassination were keen to ensnare JP who was considered the champion of the freedom movement and the moral heir to the Mahatma.",
+   "score": 5,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The word 'ensnare' uses ominous innuendo to imply a sinister, deceptive plot by the RSS, while also invoking guilt by assassination.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_the_BJP_and_RSS_Are_Trying_to_Erase_Jayaprakash__0001__formatted_output.json",
+   "doc_title": "Why the BJP and RSS Are Trying to Erase Jayaprakash ...",
+   "doc_url": "https://m.thewire.in/article/history/bjp-rss-erase-jayaparakash-narayan-significance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M.G. Devasahayam - thewire.in"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2023-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_the_BJP_and_RSS_Are_Trying_to_Erase_Jayaprakash__0001__formatted_output.json::6",
+   "sentence": "It was the Sangh's deceitful strategies and promises - that it had accepted the aims of socialism and Sarvodaya - that undid JP.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the Sangh of using 'deceitful strategies' without evidence, presenting malicious intent as a fact.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_the_BJP_and_RSS_Are_Trying_to_Erase_Jayaprakash__0001__formatted_output.json",
+   "doc_title": "Why the BJP and RSS Are Trying to Erase Jayaprakash ...",
+   "doc_url": "https://m.thewire.in/article/history/bjp-rss-erase-jayaparakash-narayan-significance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M.G. Devasahayam - thewire.in"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2023-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_the_BJP_and_RSS_Are_Trying_to_Erase_Jayaprakash__0001__formatted_output.json::8",
+   "sentence": "This hatred was displayed on August 12, 2023 when the building that housed the Sarva Sewa Sangh co-founded by JP, in Modi's constituency of Varanasi, was brutally bulldozed by the BJP government.",
+   "score": 5,
+   "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+   "topic": "13.1 Conflations: RSS founders, present day leaders, RSS, sangh Parivar, Hindutva ideology – any flaws identified with one of these is automatically projected on all of them.",
+   "categories": [
+    "Misrepresentation of RSS",
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly conflates an action by the BJP government with the alleged 'hatred' of the RSS, holding the latter responsible for the former's actions.",
+   "rebuttal": "Western academic categories often impose 'alien molds' on Indian reality, distorting fluid social structures like 'varna' and 'jati' into rigid hierarchies. Challenging these narratives is an act of intellectual decolonization, aiming to present a truthful picture of India's organic social order.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_the_BJP_and_RSS_Are_Trying_to_Erase_Jayaprakash__0001__formatted_output.json",
+   "doc_title": "Why the BJP and RSS Are Trying to Erase Jayaprakash ...",
+   "doc_url": "https://m.thewire.in/article/history/bjp-rss-erase-jayaparakash-narayan-significance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M.G. Devasahayam - thewire.in"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2023-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_is_destroying_universities_to_deprive_Dalits_and__0001__formatted_output.json::7",
+   "sentence": "Scholar and activist Meenakshi Bali warned Prof. Satyanarayana against the spread of regressive and divisive communal ideology in Kalyana Karnataka which, she said, was known for peaceful coexistence of different communities with diverse cultural backgrounds.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Labels the ideology associated with the RSS as inherently 'regressive,' 'divisive,' and 'communal' without evidence.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_is_destroying_universities_to_deprive_Dalits_and__0001__formatted_output.json",
+   "doc_title": "'RSS is destroying universities to deprive Dalits and ...",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/rss-is-destroying-universities-to-deprive-dalits-and-backward-communities-of-higher-education/article67408345.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "R.K Hudgi",
+    "Meenakshi Bali",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_the_BJP_and_RSS_Are_Trying_to_Erase_Jayaprakash__0001__formatted_output.json::1",
+   "sentence": "Though true, it must be remembered that he was never a supporter of the organisation's communal agenda and politics.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Asserts the RSS has a 'communal agenda' as an established fact, which is an unsubstantiated accusation of bigotry in this context.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_the_BJP_and_RSS_Are_Trying_to_Erase_Jayaprakash__0001__formatted_output.json",
+   "doc_title": "Why the BJP and RSS Are Trying to Erase Jayaprakash ...",
+   "doc_url": "https://m.thewire.in/article/history/bjp-rss-erase-jayaparakash-narayan-significance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M.G. Devasahayam - thewire.in"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2023-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_the_BJP_and_RSS_Are_Trying_to_Erase_Jayaprakash__0001__formatted_output.json::2",
+   "sentence": "This is evident from the way JP's ideas and ideologies have been betrayed and belittled by the Sangh parivar who rode on his shoulders to capture power.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes the Sangh Parivar's association with JP solely to a cynical motive ('to capture power'), rejecting any possibility of good intent.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_the_BJP_and_RSS_Are_Trying_to_Erase_Jayaprakash__0001__formatted_output.json",
+   "doc_title": "Why the BJP and RSS Are Trying to Erase Jayaprakash ...",
+   "doc_url": "https://m.thewire.in/article/history/bjp-rss-erase-jayaparakash-narayan-significance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M.G. Devasahayam - thewire.in"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2023-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_the_BJP_and_RSS_Are_Trying_to_Erase_Jayaprakash__0001__formatted_output.json::4",
+   "sentence": "As for RSS, he wanted it to either disband itself or give up the concept of Hindu Rashtra and adopt in its place, Indian nationhood, which is a secular concept and embraces all communities living in India.",
+   "score": 4,
+   "method": "C6 Creation of a False Dichotomy",
+   "topic": "11.3 RSS wants a Hindu first state.",
+   "categories": [],
+   "reasoning": "Creates a false dichotomy by framing 'Hindu Rashtra' and 'Indian nationhood' as mutually exclusive, implying the former is inherently non-secular and exclusionary.",
+   "rebuttal": "The concept of 'Hindu Rashtra' is often misinterpreted as a theocratic or 'Hindu-first' political state. Savarkar and Upadhyaya clarified that it refers to a 'cultural-civilizational matrix'—a nation rooted in the ethos of this land—rather than a state governed by religious laws. It implies a polity where the civilizational identity is honored, but where citizenship and rights are not determined by religious affiliation, aiming for a 'cultural nation' rather than a theocracy.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_the_BJP_and_RSS_Are_Trying_to_Erase_Jayaprakash__0001__formatted_output.json",
+   "doc_title": "Why the BJP and RSS Are Trying to Erase Jayaprakash ...",
+   "doc_url": "https://m.thewire.in/article/history/bjp-rss-erase-jayaparakash-narayan-significance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M.G. Devasahayam - thewire.in"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2023-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_the_BJP_and_RSS_Are_Trying_to_Erase_Jayaprakash__0001__formatted_output.json::7",
+   "sentence": "RSS was aware of this and therefore nursed a visceral hatred towards JP.",
+   "score": 4,
+   "method": "C22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Attributes a collective, extreme emotional state ('visceral hatred') to the entire organization without evidence, thus pathologizing its political position.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_the_BJP_and_RSS_Are_Trying_to_Erase_Jayaprakash__0001__formatted_output.json",
+   "doc_title": "Why the BJP and RSS Are Trying to Erase Jayaprakash ...",
+   "doc_url": "https://m.thewire.in/article/history/bjp-rss-erase-jayaparakash-narayan-significance",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M.G. Devasahayam - thewire.in"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2023-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_is_destroying_universities_to_deprive_Dalits_and__0001__formatted_output.json::5",
+   "sentence": "You may have RSS chief Mohan Bhagawat, Prime Minister Narendra Modi and Home Minister Amit Shah in your support to saffronise the university.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "10.2 Textbook edits and “saffronisation” of education – marginalize Mughal history, Removal of RSS links to Gandhi assassination",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the politically charged, pejorative term 'saffronise' to frame actions as illegitimate ideological imposition.",
+   "rebuttal": "Removing links to Gandhi's assassination aligns with factual accuracy, as the Kapur Commission cleared the RSS of involvement. Regarding Mughal history, the focus is shifting to highlight indigenous governance and resistance, correcting a historical imbalance that glorified invaders while ignoring native empires. This is a decolonial project to assert the continuity of the Indian nation.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_is_destroying_universities_to_deprive_Dalits_and__0001__formatted_output.json",
+   "doc_title": "'RSS is destroying universities to deprive Dalits and ...",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/rss-is-destroying-universities-to-deprive-dalits-and-backward-communities-of-higher-education/article67408345.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "R.K Hudgi",
+    "Meenakshi Bali",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_is_destroying_universities_to_deprive_Dalits_and__0001__formatted_output.json::8",
+   "sentence": "Your divisive ideology won't work here.",
+   "score": 3,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly labels the associated ideology as 'divisive,' an unsubstantiated accusation of malice.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_is_destroying_universities_to_deprive_Dalits_and__0001__formatted_output.json",
+   "doc_title": "'RSS is destroying universities to deprive Dalits and ...",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/rss-is-destroying-universities-to-deprive-dalits-and-backward-communities-of-higher-education/article67408345.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "R.K Hudgi",
+    "Meenakshi Bali",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

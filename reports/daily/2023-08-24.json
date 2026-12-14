@@ -1,0 +1,1011 @@
+{
+ "type": "daily",
+ "period": "2023-08-24",
+ "previous_period": "2023-08-23",
+ "range": [
+  "2023-08-24",
+  "2023-08-24"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:38",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 19
+ },
+ "stats": {
+  "counts": {
+   "claims": 19,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 19,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.21,
+   "max": 8
+  },
+  "severity": {
+   "low": 5,
+   "medium": 8,
+   "high": 5,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 19
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 3
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "C23 Weaponizing Internal Dissent",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "C21 Collective Guilt and Punishment",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 8,
+   "Misrepresentation of RSS": 6,
+   "Dehumanization or Hate Speech": 5,
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Justification of Harm/Discrimination": 2,
+   "Guilt by Association": 1,
+   "Contextual Tone": 1
+  },
+  "themes": {
+   "unclustered": 19
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+    "url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+    "source_type": "Media",
+    "claims": 19,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 19,
+    "prev": 68,
+    "diff": -49,
+    "pct": -72.1
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 24,
+    "diff": -24,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 19,
+    "prev": 14,
+    "diff": 5,
+    "pct": 35.7
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 19,
+    "diff": -19,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 9,
+    "diff": -9,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 5.21,
+   "prev": 4.96,
+   "diff": 0.25,
+   "pct": 5.0
+  },
+  "severity": {
+   "medium": {
+    "cur": 8,
+    "prev": 25,
+    "diff": -17,
+    "pct": -68.0
+   },
+   "high": {
+    "cur": 5,
+    "prev": 18,
+    "diff": -13,
+    "pct": -72.2
+   },
+   "low": {
+    "cur": 5,
+    "prev": 23,
+    "diff": -18,
+    "pct": -78.3
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 19,
+    "prev": 37,
+    "diff": -18,
+    "pct": -48.6
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 31,
+    "diff": -31,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 8,
+    "prev": 16,
+    "diff": -8,
+    "pct": -50.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 6,
+    "prev": 21,
+    "diff": -15,
+    "pct": -71.4
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 5,
+    "prev": 24,
+    "diff": -19,
+    "pct": -79.2
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 21,
+    "diff": -17,
+    "pct": -81.0
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 19,
+    "prev": 14,
+    "diff": 5,
+    "pct": 35.7
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "caste-brahminism": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "communal-violence": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "extremist-label": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "flag-constitution": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "golwalkar-savarkar": {
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   },
+   "gurus-guruship": {
+    "cur": 0,
+    "prev": 36,
+    "diff": -36,
+    "pct": -100.0
+   },
+   "hindu-supremacy": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "media-trolls": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "modi": {
+    "cur": 0,
+    "prev": 12,
+    "diff": -12,
+    "pct": -100.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "victimhood-narrative": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "gurus-guruship",
+    "cur": 0,
+    "prev": 36,
+    "diff": -36,
+    "pct": -100.0
+   },
+   {
+    "theme": "modi",
+    "cur": 0,
+    "prev": 12,
+    "diff": -12,
+    "pct": -100.0
+   },
+   {
+    "theme": "victimhood-narrative",
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::17",
+   "sentence": "Their modus operandi has been to play the victim card by exaggerating claims of Hinduphobia as a cover for their own antipathy towards Muslims and Christians as well as to divert attention away from their staunch support for Modi's disastrous anti-minority policies.",
+   "score": 8,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Dismisses claims of Hinduphobia as a cynical 'victim card' and a 'cover' for malice, a severe form of invalidation.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::4",
+   "sentence": "He died in 2020, partially as a result of an injury from a physical attack on him in India by Hindu nationalists.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly links a person's death to a physical attack by a broad political group ('Hindu nationalists'), implying collective guilt for violence.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::9",
+   "sentence": "Unfortunately, the RSS family, which portray themselves as sole custodians of Vivekananda's legacy, selectively deploy his words from that speech, as well as from his large body of writings, to make him seem like a supporter of their call for the establishment of a majoritarian Hindu Rashtra, where Muslims and Christians would be relegated to second class citizenship.",
+   "score": 7,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Accuses the 'RSS family' of deliberately distorting texts to support an alleged goal of creating second-class citizenship for minorities.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::1",
+   "sentence": "Protesters had argued that a gathering like the Parliament, with the theme of defending \"freedom and human rights,\" should have no place on its stage for anyone from the RSS family , whose caustic anti-minority ideology has created an unprecedented human rights crisis in India.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the 'RSS family' of a 'caustic anti-minority ideology' that caused a 'human rights crisis,' presenting it as fact.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::7",
+   "sentence": "The fact of the matter is that some of the same people and organisations who pretend to be far removed from \" their ancestral homeland's woes\" are directly implicated in their uncritical support for the Modi government and its anti-minority policies",
+   "score": 6,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.8 RSS exports Hindutva to other nations through the diaspora",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames political support as a malicious pretense ('pretend') and direct complicity in alleged 'anti-minority policies'.",
+   "rebuttal": "The diaspora maintains its cultural roots through sanskriti (culture) and shared values, which is common for all global communities. Promoting awareness of Indian civilization and its pluralistic, non-exclusive ethos (Vasudhaiva Kutumbakam) contributes to global diversity. It is an assertion of identity and heritage, ensuring that the civilizational memory survives migration.",
+   "rebuttal_source": "https://www.rss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::13",
+   "sentence": "Whatever the historical truth, for an avowed spiritual organization to actively scorn the beliefs of another faith defines the very character of the Kendra and the RSS.",
+   "score": 6,
+   "method": "C21 Collective Guilt and Punishment",
+   "topic": "13.1 Conflations: RSS founders, present day leaders, RSS, sangh Parivar, Hindutva ideology – any flaws identified with one of these is automatically projected on all of them.",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "Asserts that an alleged action by one affiliate 'defines the very character' of the entire RSS, imposing collective guilt.",
+   "rebuttal": "Western academic categories often impose 'alien molds' on Indian reality, distorting fluid social structures like 'varna' and 'jati' into rigid hierarchies. Challenging these narratives is an act of intellectual decolonization, aiming to present a truthful picture of India's organic social order.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::3",
+   "sentence": "They seemed to have forgotten that at the last in-person Parliament in Toronto in 2018, Hindu nationalists had viciously campaigned to cancel the voice of Swami Agnivesh , the only prominent Hindu religious leader who had consistently and courageously opposed Hindu nationalism (Hindutva).",
+   "score": 5,
+   "method": "C23 Weaponizing Internal Dissent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Guilt by Association",
+    "Contextual Tone"
+   ],
+   "reasoning": "Elevates a single dissenting voice as the 'only' courageous one to create a 'good Hindu' vs 'bad nationalist' binary.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::6",
+   "sentence": "In his view, it was naive to suggest that the Parliament should uncritically give a platform to those dangerous ideologies.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Labels opposing views as 'dangerous ideologies' without evidence, presenting a subjective judgment as an objective fact.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::10",
+   "sentence": "And he made no secret of the primary motivation of the RSS in conceiving the memorial: The strong desire to push back on the dominance of Christians in the area.",
+   "score": 5,
+   "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Attributes the 'primary motivation' for a major project to the entire RSS based on an anecdote from one unnamed individual.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::12",
+   "sentence": "The Kendra has also made a fetish out of peddling the conspiracy theory that the legend of apostle St. Thomas coming to India was a fraud perpetrated by missionaries merely to advance conversions, and that the iconic St. Thomas Basilica in Mylapore was built on top of a destroyed Shiva temple.",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The phrase 'made a fetish out of peddling' is extreme, emotionally charged invective designed to pathologize and ridicule.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::14",
+   "sentence": "In my view, the Parliament's bold action in disinviting the Kendra was in effect a repudiation of such gross misappropriation of Vivekananda's legacy by Hindu nationalists and their claim to be speaking for all Hindus.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Labels the ideology of 'Hindu nationalists' as a 'gross misappropriation,' a strong accusation of deliberate distortion.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::15",
+   "sentence": "Since the advent of the Modi government, Hindu nationalists around the world have been attempting to conflate their caustic Hindutva ideology with Hinduism at large.",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the vituperative phrase 'caustic Hindutva ideology' to demonize the belief system.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::18",
+   "sentence": "Thankfully, most of the Hindu nationalist groups were kept off the stage and had to settle for attendee status, and no one seems to have missed their voices.",
+   "score": 5,
+   "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "Expresses gratitude ('Thankfully') for the social ostracism of a group from a public platform, endorsing their exclusion.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::19",
+   "sentence": "What we witnessed in Chicago in mid-August was a refreshing reminder of what Hinduism looks like without Hindutva - memories that are fading in much of India since the Modi government came to power.",
+   "score": 5,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Creates a simplistic and false binary between 'good' Hinduism and 'bad' Hindutva, framing the latter as a corrupting force.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::2",
+   "sentence": "Predictably, some Hindu nationalist organisations objected to the Parliament's decision, erroneously claiming that it was an attempt to \"target and cancel Hindu voices\".",
+   "score": 4,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Dismisses the stated concerns of a group as 'erroneously claiming,' thereby invalidating their perspective without engagement.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::5",
+   "sentence": "That may sound like a perfectly reasonable objection, but it's far from the truth.",
+   "score": 4,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Acknowledges an argument sounds 'perfectly reasonable' only to immediately dismiss it as false, invalidating the concern.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::8",
+   "sentence": "Many others are likely financially supporting Modi's party through the completely opaque Electoral Bonds scheme, which permits anonymous contributions from non-resident Indians as well as foreign businesses, as long as they have Indian subsidiaries.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "7.4 Lack of Transparency and Accountability: Operating as a non-registered society with opaque funding (allegedly from diaspora donations), the RSS evades scrutiny, with critics pointing to unverified foreign ties.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses 'likely' and 'completely opaque' to imply widespread, sinister financial activities without providing direct evidence.",
+   "rebuttal": "The RSS operates on the traditional principle of 'Guru Dakshina,' where funds are voluntarily contributed by members annually, ensuring the organization remains self-reliant and independent of state or corporate control. This decentralized funding model is internal and transparent to its members. Allegations of opaque foreign ties contradict the organization's core philosophy of Swadeshi (indigenous self-reliance).",
+   "rebuttal_source": "https://www.rss.org/Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::16",
+   "sentence": "They have insinuated themselves into inter-faith spaces, claiming to speak for all Hindus.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'insinuated themselves' suggests deceptive and sinister infiltration rather than legitimate participation.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json::11",
+   "sentence": "Parameswaran , who served as the Kendra's president in the 1990s, was known for his wild conspiracy theories targeting the West and Christians.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the pejorative phrase 'wild conspiracy theories' as an ad hominem attack to dismiss a leader's views without argument.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS-Linked_Nivedita_Bhide_Dropped_from_the_Speakers__List__0001__formatted_output.json",
+   "doc_title": "RSS-Linked Nivedita Bhide Dropped from the Speakers' List",
+   "doc_url": "https://m.thewire.in/article/religion/parliament-of-worlds-religions-rss-linked-nivedita-bhide-dropped-from-the-speakers-list",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Raju Rajagopal - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-08-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "type": "daily",
+ "period": "2016-02-22",
+ "previous_period": "2016-02-21",
+ "range": [
+  "2016-02-22",
+  "2016-02-22"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:46",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "body (published line)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 2.33,
+   "max": 3
+  },
+  "severity": {
+   "low": 3,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 3,
+   "Dehumanization or Hate Speech": 2,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Mohan Bhagwat defies restraint, hoists flag in Kerala school",
+    "url": "https://www.firstpost.com/india/mohan-bhagwat-defies-restraint-hoists-flag-in-kerala-school-why-rss-did-not-fly-tricolour-for-52-years-2633006.html",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 3.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 2.33,
+   "prev": 0,
+   "diff": 2.33,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Mohan_Bhagwat_defies_restraint__hoists_flag_in_Kerala_school__0001__formatted_output.json::3",
+   "sentence": "And the wise men resting in Nagpur's Smruti Bhawan are happy that Smriti Irani has achieved what Patel couldn't.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'wise men' is used as mock praise (sarcasm) to frame the RSS leadership as historically intransigent and an obstacle to the national flag, a form of pejorative.",
+   "rebuttal": "This statement misrepresents history. The decision by the RSS to hoist the National Flag at its premises was a direct result of the amendment to the Flag Code of India in 2002, which for the first time allowed private organisations to do so. It was not due to the efforts of any individual politician. The reference to Sardar Patel is particularly misplaced. Patel's conditions for lifting the ban on the RSS in 1949 centered on the organisation adopting a written constitution, professing loyalty to India's Constitution and flag, and remaining a cultural, not political, body. The RSS agreed to these conditions, and the ban was lifted. The issue was one of formalising its structure and allegiance, not a dispute over daily flag hoisting, which was legally restricted for all private bodies at the time. The narrative is a political fabrication that ignores legal history.",
+   "rebuttal_source": "https://www.archivesofrss.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mohan_Bhagwat_defies_restraint__hoists_flag_in_Kerala_school__0001__formatted_output.json",
+   "doc_title": "Mohan Bhagwat defies restraint, hoists flag in Kerala school",
+   "doc_url": "https://www.firstpost.com/india/mohan-bhagwat-defies-restraint-hoists-flag-in-kerala-school-why-rss-did-not-fly-tricolour-for-52-years-2633006.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 3.5,
+   "site": "",
+   "pub_date": "2016-02-22",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Mohan_Bhagwat_defies_restraint__hoists_flag_in_Kerala_school__0001__formatted_output.json::1",
+   "sentence": "It may come as a rude surprise to neo recruits like Sharma that the RSS â€\"Â not the Congis+Commies+Left- did not hoist the National Flag at its headquarters for 52 years.",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The phrase 'rude surprise to neo recruits' is used sarcastically to mock and belittle new supporters, substituting a mocking tone for a direct argument.",
+   "rebuttal": "This claim omits crucial legal context. The RSS, as a law-abiding entity, has always respected the National Flag. Before 2002, the Flag Code of India restricted the display of the Tricolour by private organisations. Public hoisting was generally limited to government buildings and institutions. The RSS adhered to this law, while its swayamsevaks consistently participated in public flag-hoisting ceremonies on Independence Day and Republic Day across the country. After the Flag Code was amended in 2002, following a legal petition by Naveen Jindal which permitted private citizens and organisations to fly the flag, the RSS began hoisting the Tricolour at its headquarters and offices. The decision to hoist the flag was thus a matter of legal compliance, not ideological reluctance. The allegation of disrespect is unfounded and ignores the prevailing legal framework of that period.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mohan_Bhagwat_defies_restraint__hoists_flag_in_Kerala_school__0001__formatted_output.json",
+   "doc_title": "Mohan Bhagwat defies restraint, hoists flag in Kerala school",
+   "doc_url": "https://www.firstpost.com/india/mohan-bhagwat-defies-restraint-hoists-flag-in-kerala-school-why-rss-did-not-fly-tricolour-for-52-years-2633006.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 3.5,
+   "site": "",
+   "pub_date": "2016-02-22",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Mohan_Bhagwat_defies_restraint__hoists_flag_in_Kerala_school__0001__formatted_output.json::2",
+   "sentence": "Let us hope the Sangh is equally gung-ho about the decision.",
+   "score": 2,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement uses sarcasm to suggest the RSS is not genuinely enthusiastic about the national flag, implying hypocrisy or disloyalty without making a direct claim.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Mohan_Bhagwat_defies_restraint__hoists_flag_in_Kerala_school__0001__formatted_output.json",
+   "doc_title": "Mohan Bhagwat defies restraint, hoists flag in Kerala school",
+   "doc_url": "https://www.firstpost.com/india/mohan-bhagwat-defies-restraint-hoists-flag-in-kerala-school-why-rss-did-not-fly-tricolour-for-52-years-2633006.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 3.5,
+   "site": "",
+   "pub_date": "2016-02-22",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

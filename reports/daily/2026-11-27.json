@@ -1,0 +1,262 @@
+{
+ "type": "daily",
+ "period": "2026-11-27",
+ "previous_period": "2026-11-26",
+ "range": [
+  "2026-11-27",
+  "2026-11-27"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:34:41",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 1,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 4
+  },
+  "severity": {
+   "low": 1,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "How Anti-Conversion Laws Are Being Used Against ...",
+    "url": "https://m.thewire.in/article/rights/when-the-victim-becomes-the-accused-anti-conversion-laws-and-the-price-of-being-a-christian-in-india",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 4.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 6,
+    "diff": -5,
+    "pct": -83.3
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 4.0,
+   "prev": 4.83,
+   "diff": -0.83,
+   "pct": -17.2
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "high": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 6,
+    "diff": -5,
+    "pct": -83.3
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "freedom-struggle-british": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "golwalkar-savarkar": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "How_Anti-Conversion_Laws_Are_Being_Used_Against__0001__formatted_output.json::1",
+   "sentence": "Mander notes the increasing danger of violence by militant Hindutva groups following recent laws in Maharashtra, Chhattisgarh and Rajasthan, which empower any unconnected individual to file a case.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Applies the pejorative label 'militant Hindutva groups' and directly accuses them of posing a danger of violence without immediate substantiating evidence.",
+   "rebuttal": "The claim advanced by Harsh Mander mischaracterises constitutional legislative processes as catalysts for violence and conflates statutory legal reporting with vigilantism. Legislation regarding animal welfare and cattle preservation—enacted in states like Maharashtra, Rajasthan, and Chhattisgarh—falls squarely under Article 48 of the Directive Principles of the Constitution of India. Empowering citizens to report statutory violations to law enforcement is a foundational principle of Indian criminal jurisprudence for cognisable offences, established precisely to channel grievances through institutional due process rather than private retaliation. Furthermore, the RSS leadership has repeatedly and unequivocally condemned vigilantism and extrajudicial violence. RSS Sarsanghchalak Mohan Bhagwat has explicitly affirmed that taking the law into one's own hands or committing violence in the name of cow protection is a crime that defames the cause, emphasising that all conservation efforts must strictly obey the law and the Constitution. Portraying statutory complaint mechanisms as sanctioning militant violence distorts legitimate legal remedies and ignores the organisation's firm stance upholding constitutional authority.",
+   "rebuttal_source": "https://swarajyamag.com",
+   "claim_attribution": [
+    "Harsh Mander"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "How_Anti-Conversion_Laws_Are_Being_Used_Against__0001__formatted_output.json",
+   "doc_title": "How Anti-Conversion Laws Are Being Used Against ...",
+   "doc_url": "https://m.thewire.in/article/rights/when-the-victim-becomes-the-accused-anti-conversion-laws-and-the-price-of-being-a-christian-in-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harsh Mander"
+   ],
+   "doc_score": 4.0,
+   "site": "thewire.in",
+   "pub_date": "2026-11-27",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

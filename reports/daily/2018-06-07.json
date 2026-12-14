@@ -1,0 +1,488 @@
+{
+ "type": "daily",
+ "period": "2018-06-07",
+ "previous_period": "2018-06-06",
+ "range": [
+  "2018-06-07",
+  "2018-06-07"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:13",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 2,
+  "gemini (medium)": 5
+ },
+ "stats": {
+  "counts": {
+   "claims": 7,
+   "documents": 2,
+   "clusters": 2,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.14,
+   "max": 5
+  },
+  "severity": {
+   "low": 5,
+   "medium": 2,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 7
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 2
+   },
+   {
+    "method": "A19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "C27 Refusal to Acknowledge Nuance, Evolution, or Internal Debate",
+    "n": 1
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   },
+   {
+    "method": "C23 Weaponizing Internal Dissent",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Dehumanization or Hate Speech": 1,
+   "Guilt by Association": 1,
+   "Contextual Tone": 1
+  },
+  "themes": {
+   "unclustered": 5,
+   "political-attack": 1,
+   "low-value": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00349",
+    "name": "Pranab Mukherjee at RSS HQ",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00395",
+    "name": "RSS has not moved from its core agenda",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "The Deep Roots of RSS's Anti-Intellectualism and its ...",
+    "url": "https://m.thewire.in/article/history/rss-dissent-pranab-mukherjee-mohan-bhagwat",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 6.0
+   },
+   {
+    "title": "Pranab Mukherjee's speech at RSS event",
+    "url": "https://www.thehindu.com/news/national/live-pranab-mukherjees-speech-at-rss-event/article24103318.ece",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.14,
+   "prev": 0,
+   "diff": 4.14,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "low-value": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "low-value",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Pranab_Mukherjee_s_speech_at_RSS_event__0001__formatted_output.json::2",
+   "sentence": "There is nothing to suggest that RSS has moved away from his core agenda as it seeks legitimacy.",
+   "score": 5,
+   "method": "C27 Refusal to Acknowledge Nuance, Evolution, or Internal Debate",
+   "topic": "2.5 RSS is a long-term, expansionist social project spanning decades, if not centuries to achieve their goal.",
+   "categories": [],
+   "reasoning": "The statement frames the RSS as a monolithic, unchanging entity with a permanently negative 'core agenda' and dismisses its outreach as a deceptive quest for legitimacy.",
+   "rebuttal": "This claim misrepresents the core agenda of the RSS, which has consistently been the cultural and national rejuvenation of India. The RSS mission is to \"organise the entire society and ensure protection of Hindu Dharma\" to carry the nation to the \"pinnacle of glory\". This is not a narrow political or electoral agenda but a broad civilizational one focused on man-making and character-building. The objective is national reconstruction through fostering patriotism, discipline, and devotion to the motherland. The concept of a 'Hindu Rashtra' is not a call for a theocratic state but for a nation that reflects the cultural and civilizational ethos of 'Hinduness' or Hindutva. As RSS chief Mohan Bhagwat has stated, the Sangh has no political ambition; its work is aimed at uniting and strengthening society from the grassroots to protect and nourish India’s cultural life-breath.",
+   "rebuttal_source": "https://www.rss.org//Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Pranab_Mukherjee_s_speech_at_RSS_event__0001__formatted_output.json",
+   "doc_title": "Pranab Mukherjee's speech at RSS event",
+   "doc_url": "https://www.thehindu.com/news/national/live-pranab-mukherjees-speech-at-rss-event/article24103318.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Hindu"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2018-06-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00395",
+   "cluster_name": "RSS has not moved from its core agenda",
+   "tags": [
+    "low-value"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Deep_Roots_of_RSS_s_Anti-Intellectualism_and_its__0001__formatted_output.json::1",
+   "sentence": "For the RSS, an enlightened mass of people are a severe threat to the established order.",
+   "score": 5,
+   "method": "A19 Rejection of Any Possibility of Good Intent",
+   "topic": "6.2 Contempt for scholars and academicians, and assault on true scholarship.",
+   "categories": [],
+   "reasoning": "This statement attributes a sinister ulterior motive to the RSS, claiming their opposition to dissent stems from a desire to prevent an 'enlightened mass' from threatening the 'established order'.",
+   "rebuttal": "This claim misinterprets the RSS's educational philosophy. The organization is not opposed to an 'enlightened mass' but advocates for an educational system rooted in Indian civilizational values, viewing the current system as a colonial relic. RSS Sarsanghchalak Mohan Bhagwat has stated the need to reorient education with Bharatiya knowledge traditions. This is not a rejection of enlightenment, but a project of 'decolonization' to foster national pride and social responsibility. Through affiliates like Vidya Bharati, which runs thousands of schools, and intellectual forums like Prajna Pravah, the RSS actively promotes its vision of an enlightened society. This vision emphasizes holistic development—physical, mental, and intellectual—to create citizens deeply connected to their cultural and national identity, a goal it sees as essential for societal progress.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2021/10/29/RSS-on-the-Evolution-of-Education-System.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Deep_Roots_of_RSS_s_Anti-Intellectualism_and_its__0001__formatted_output.json",
+   "doc_title": "The Deep Roots of RSS's Anti-Intellectualism and its ...",
+   "doc_url": "https://m.thewire.in/article/history/rss-dissent-pranab-mukherjee-mohan-bhagwat",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Vidyadhar Date - thewire.in"
+   ],
+   "doc_score": 6.0,
+   "site": "",
+   "pub_date": "2018-06-07",
+   "pub_date_source": "gemini (medium)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Pranab_Mukherjee_s_speech_at_RSS_event__0001__formatted_output.json::1",
+   "sentence": "The images of Pranab Da, veteran leader and ideologue at RSS Headquarters have anguished millions of Congress workers and all those who believed in pluralism, diversity and the foundational values of the Indian Republic,",
+   "score": 4,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "3.6 RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement creates a false dichotomy by implying that the RSS is inherently opposed to 'pluralism, diversity and the foundational values of the Indian Republic'.",
+   "rebuttal": "The presence of former President Pranab Mukherjee at an RSS event demonstrates the Sangh's commitment to dialogue and pluralism, not its antithesis. RSS chief Mohan Bhagwat welcomed the visit, stating that dialogue is a vital Indian tradition and that respecting diverse thoughts is a national strength. During the event, both Shri Mukherjee and Shri Bhagwat spoke of India's unity in diversity. The RSS views pluralism as inherent to India's civilizational ethos, a concept articulated in Deendayal Upadhyaya’s Integral Humanism, which posits a harmony of diverse communities rather than competition. By inviting a veteran statesman from a different political ideology, the RSS affirmed its belief in engaging with all sections of Indian society. This act reflects the Indic tradition of 'samvad' (dialogue) and is consistent with the RSS's view that all who consider India their motherland are part of its extended family, regardless of their political or religious views.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Pranab_Mukherjee_s_speech_at_RSS_event__0001__formatted_output.json",
+   "doc_title": "Pranab Mukherjee's speech at RSS event",
+   "doc_url": "https://www.thehindu.com/news/national/live-pranab-mukherjees-speech-at-rss-event/article24103318.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Hindu"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2018-06-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00349",
+   "cluster_name": "Pranab Mukherjee at RSS HQ",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "The_Deep_Roots_of_RSS_s_Anti-Intellectualism_and_its__0001__formatted_output.json::2",
+   "sentence": "This is perhaps why it fears dissent and harbours a hostility towards it.",
+   "score": 4,
+   "method": "C22 Pathologizing Members",
+   "topic": "6.2 Contempt for scholars and academicians, and assault on true scholarship.",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The sentence pathologizes the RSS's ideological stance by attributing it to a psychological defect ('fears') and an irrational emotion ('hostility') rather than a political position.",
+   "rebuttal": "The RSS distinguishes between ideological dissent and personal animosity, viewing debate as a healthy component of a democracy. General Secretary Dattatreya Hosabale clarified this position, stating, \"Ideological differences, dissent are ok, but there should not be 'personal hatred'.\" The organization’s foundational philosophy includes concepts like ‘anekāntavāda’ (many-sided truth), which is inherently pluralistic. The internal document highlights that Hindutva's framework promotes a harmony of diversity rather than suppression. The RSS and its affiliates regularly organize intellectual forums, seminars, and dialogues to engage with a variety of perspectives on national issues. This approach is not one of fearing dissent, but of engaging in civil discourse (*samvad*) to refine national thought, seeing ideological opposition as different from social enmity.",
+   "rebuttal_source": "https://www.indiatvnews.com/news/india/ideological-differences-dissent-are-ok-but-there-should-not-be-personal-hatred-rss-dattatreya-hosabale-2023-08-07-885233",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Deep_Roots_of_RSS_s_Anti-Intellectualism_and_its__0001__formatted_output.json",
+   "doc_title": "The Deep Roots of RSS's Anti-Intellectualism and its ...",
+   "doc_url": "https://m.thewire.in/article/history/rss-dissent-pranab-mukherjee-mohan-bhagwat",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Vidyadhar Date - thewire.in"
+   ],
+   "doc_score": 6.0,
+   "site": "",
+   "pub_date": "2018-06-07",
+   "pub_date_source": "gemini (medium)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_Deep_Roots_of_RSS_s_Anti-Intellectualism_and_its__0001__formatted_output.json::4",
+   "sentence": "The RSS stands in opposition to this fine tradition of progressive thinking and debate in Maharashtra.",
+   "score": 4,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement frames the RSS as the absolute antithesis to a 'fine tradition of progressive thinking,' creating a simplistic 'us vs. them' binary that erases all nuance.",
+   "rebuttal": "The claim that the RSS opposes Maharashtra's tradition of progressive thinking is historically unfounded. The RSS was founded in Nagpur, Maharashtra, and its philosophy is deeply influenced by the region’s long history of social and spiritual reform. The organization views itself as continuing this reformist legacy by working to eliminate social evils like caste discrimination, which it considers a distortion of dharma. RSS literature and leaders frequently express respect for Maharashtrian reformers, including Jyotiba Phule and Dr. B.R. Ambedkar, acknowledging their crucial contributions to social awakening. Rather than opposing this tradition, the RSS sees its work in promoting social harmony (*samajik samrasta*) as a contemporary expression of the same reformist spirit that has historically characterized Maharashtra, aiming to build a strong, unified society based on equality and mutual respect.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Deep_Roots_of_RSS_s_Anti-Intellectualism_and_its__0001__formatted_output.json",
+   "doc_title": "The Deep Roots of RSS's Anti-Intellectualism and its ...",
+   "doc_url": "https://m.thewire.in/article/history/rss-dissent-pranab-mukherjee-mohan-bhagwat",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Vidyadhar Date - thewire.in"
+   ],
+   "doc_score": 6.0,
+   "site": "",
+   "pub_date": "2018-06-07",
+   "pub_date_source": "gemini (medium)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_Deep_Roots_of_RSS_s_Anti-Intellectualism_and_its__0001__formatted_output.json::5",
+   "sentence": "Instead of talking about social ills, the RSS has closed all its windows.",
+   "score": 4,
+   "method": "A19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda.",
+   "categories": [],
+   "reasoning": "This statement rejects the possibility of good intent by claiming the RSS willfully ignores 'social ills' and is closed to any form of constructive engagement or debate.",
+   "rebuttal": "This accusation is contrary to the extensive social service and reform work conducted by the RSS and its affiliates. The organization is actively engaged in addressing social ills through a vast network of initiatives. A core principle is 'Samajik Samrasta' (social harmony), a dedicated effort to eradicate caste-based discrimination and promote unity. As RSS chief Mohan Bhagwat has stated, to end discrimination, caste must first be erased from the mind. Furthermore, its service wing, Seva Bharati, operates thousands of projects in underprivileged areas, focusing on education, health, and self-reliance for all communities. Initiatives in 'Gram Vikas' (rural development) aim to make villages self-sufficient. These extensive, grassroots activities demonstrate that the RSS has its windows wide open to societal problems and is proactively working to find and implement solutions.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2024/3/17/RSS-pledges-to-join-the-whole-society-to-move-forward-for-Samajik-Parivartan.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Deep_Roots_of_RSS_s_Anti-Intellectualism_and_its__0001__formatted_output.json",
+   "doc_title": "The Deep Roots of RSS's Anti-Intellectualism and its ...",
+   "doc_url": "https://m.thewire.in/article/history/rss-dissent-pranab-mukherjee-mohan-bhagwat",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Vidyadhar Date - thewire.in"
+   ],
+   "doc_score": 6.0,
+   "site": "",
+   "pub_date": "2018-06-07",
+   "pub_date_source": "gemini (medium)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_Deep_Roots_of_RSS_s_Anti-Intellectualism_and_its__0001__formatted_output.json::3",
+   "sentence": "Much of the thinking and teaching of cadres in its set-up is extremely uninspiring, monotonous, repetitive and boring as one of its former insiders, S.H. Deshpande, an ex-professor in the department of economics in Mumbai University has recorded in his writings of his days in the RSS.",
+   "score": 3,
+   "method": "C23 Weaponizing Internal Dissent",
+   "topic": "6.2 Contempt for scholars and academicians, and assault on true scholarship.",
+   "categories": [
+    "Guilt by Association",
+    "Contextual Tone"
+   ],
+   "reasoning": "The author elevates the voice of a single ex-member to represent the 'truth' about the intellectual life of the entire organization, a tactic explicitly defined as phobic.",
+   "rebuttal": "This characterization misrepresents the activities within the RSS's daily meetings, or 'shakhas'. A shakha is designed for holistic development, integrating physical exercise (sharirik), games, patriotic songs, and intellectual discourse (boudhik). The 'boudhik' sessions are not monotonous but cover a wide spectrum of topics including history, current affairs, social challenges, and national security, aiming to enhance the intellectual faculty of its members, or swayamsevaks. As the internal document notes, this educational model promotes cultural rootedness and civilizational continuity. The objective is to nurture well-rounded individuals who are physically, mentally, and intellectually prepared to contribute positively to society. This structured and multifaceted approach is designed to be engaging and inspiring, fostering discipline, patriotism, and a sense of duty, rather than being repetitive or boring.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2023/9/14/Importance-of-RSS-Shakha-in-developing-individuals-and-nation.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Deep_Roots_of_RSS_s_Anti-Intellectualism_and_its__0001__formatted_output.json",
+   "doc_title": "The Deep Roots of RSS's Anti-Intellectualism and its ...",
+   "doc_url": "https://m.thewire.in/article/history/rss-dissent-pranab-mukherjee-mohan-bhagwat",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Vidyadhar Date - thewire.in"
+   ],
+   "doc_score": 6.0,
+   "site": "",
+   "pub_date": "2018-06-07",
+   "pub_date_source": "gemini (medium)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

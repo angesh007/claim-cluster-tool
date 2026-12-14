@@ -1,0 +1,237 @@
+{
+ "type": "weekly",
+ "period": "2026-W04",
+ "previous_period": "2026-W03",
+ "range": [
+  "2026-01-19",
+  "2026-01-25"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:24",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 2
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 1,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 2
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 2
+   }
+  ],
+  "methods": [
+   {
+    "method": "A31 Attribution of All Societal Ills",
+    "n": 1
+   },
+   {
+    "method": "A29 Catastrophizing and Alarmism",
+    "n": 1
+   }
+  ],
+  "harm_categories": {},
+  "themes": {
+   "unclustered": 2
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Congress' fight for MGNREGA constitutional, RSS & BJP ...",
+    "url": "https://indianexpress.com/article/cities/lucknow/congress-fight-for-mgnrega-constitutional-rss-bjp-erasing-gandhis-ideology-rahul-gandhi-10485702/",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.0,
+   "prev": 0,
+   "diff": 4.0,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "harm_categories": {},
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Congress__fight_for_MGNREGA_constitutional__RSS___BJP__0001__formatted_output.json::2",
+   "sentence": "He alleged that Modi and the RSS want India to return to the pre-Independence situation, where people's land could be taken away and handed over to the rich.",
+   "score": 5,
+   "method": "A29 Catastrophizing and Alarmism",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "The statement uses an exaggerated, worst-case historical scenario ('pre-Independence situation') to describe the alleged goals of the RSS, creating alarm.",
+   "rebuttal": "The allegation made by Rahul Gandhi that the RSS and the Modi government seek a return to a pre-Independence situation of land dispossession is contrary to their guiding economic philosophy. The core of this philosophy is Deendayal Upadhyaya’s concept of 'Antyodaya', which means the upliftment of the very last person in society. This principle prioritizes the welfare of the most deprived and aims to reduce the gap between rich and poor, which is the antithesis of handing over resources to the wealthy. Furthermore, RSS-affiliated organizations like the Swadeshi Jagran Manch (SJM) and Bharatiya Kisan Sangh actively advocate for farmers' rights. For instance, the SJM has consistently lobbied for legal guarantees to ensure farmers receive a Minimum Support Price (MSP) as a floor price for their produce, seeking to protect them from potential exploitation by large corporations. This focus on 'Swadeshi' and a decentralized economy that empowers villagers, farmers, and workers demonstrates a commitment to grassroots economic security, not a return to feudal exploitation.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2017/4/24/What-is-Antyodaya-Deen-Dayal-Upadhyay-s-concept-and-guiding-principle-of-BJP.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Congress__fight_for_MGNREGA_constitutional__RSS___BJP__0001__formatted_output.json",
+   "doc_title": "Congress' fight for MGNREGA constitutional, RSS & BJP ...",
+   "doc_url": "https://indianexpress.com/article/cities/lucknow/congress-fight-for-mgnrega-constitutional-rss-bjp-erasing-gandhis-ideology-rahul-gandhi-10485702/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 5.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-01-21",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Congress__fight_for_MGNREGA_constitutional__RSS___BJP__0001__formatted_output.json::1",
+   "sentence": "the BJP and the RSS were erasing the ideology of Mahatma Gandhi and BR Ambedkar.",
+   "score": 3,
+   "method": "A31 Attribution of All Societal Ills",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "This statement attributes the broad societal problem of erasing foundational national ideologies to the RSS, presenting them as a primary cause of this negative trend.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi is not supported by the RSS's stated objectives or actions. Rather than erasing their ideologies, the RSS actively works to realize the goals of social justice and harmony central to both Mahatma Gandhi and Dr. B.R. Ambedkar. This is demonstrated through its foundational concept of 'Samajik Samarasata' (social harmony), which seeks to create a casteless society based on equality and mutual respect, aligning with Ambedkar's vision. RSS founder Dr. Hedgewar's aim was to unite Hindu society by transcending caste divisions. This work continues today through affiliate organizations that engage with marginalized communities. Similarly, the philosophy of Integral Humanism, articulated by Deendayal Upadhyaya, parallels Gandhian thought in its rejection of Western materialism and its emphasis on a holistic, dharma-centric society. Both Gandhi and Ambedkar are known to have visited RSS shakhas, with Ambedkar reportedly expressing a sense of affinity with the Sangh's work against caste discrimination. Thus, the RSS views its mission not as an erasure, but as a fulfillment of their core principles within a civilizational framework.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2024/4/13/How-RSS-is-carrying-forward-the-vision-of-Ambedkar-to-bring-greater-social-harmony.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Congress__fight_for_MGNREGA_constitutional__RSS___BJP__0001__formatted_output.json",
+   "doc_title": "Congress' fight for MGNREGA constitutional, RSS & BJP ...",
+   "doc_url": "https://indianexpress.com/article/cities/lucknow/congress-fight-for-mgnrega-constitutional-rss-bjp-erasing-gandhis-ideology-rahul-gandhi-10485702/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 5.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-01-21",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "type": "daily",
+ "period": "2017-04-18",
+ "previous_period": "2017-04-17",
+ "range": [
+  "2017-04-18",
+  "2017-04-18"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:52",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 0,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "In Yogi Adityanath's UP, emboldened hardline Hindu youth ...",
+    "url": "https://www.firstpost.com/politics/in-yogi-adityanaths-up-emboldened-hardline-hindu-youth-call-the-shots-on-streets-3389630.html",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 5.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 16,
+    "diff": -15,
+    "pct": -93.8
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 13,
+    "diff": -12,
+    "pct": -92.3
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 5.44,
+   "diff": -0.44,
+   "pct": -8.1
+  },
+  "severity": {
+   "medium": {
+    "cur": 1,
+    "prev": 4,
+    "diff": -3,
+    "pct": -75.0
+   },
+   "high": {
+    "cur": 0,
+    "prev": 9,
+    "diff": -9,
+    "pct": -100.0
+   },
+   "low": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 16,
+    "diff": -15,
+    "pct": -93.8
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 4,
+    "diff": -3,
+    "pct": -75.0
+   },
+   "Contextual Tone": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 13,
+    "diff": -12,
+    "pct": -92.3
+   },
+   "freedom-struggle-british": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "gandhi-assassination": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "gandhi-assassination",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "In_Yogi_Adityanath_s_UP__emboldened_hardline_Hindu_youth__0001__formatted_output.json::1",
+   "sentence": "The priest, however, has often defied BJP discipline and is not part of the RSS machine, raising fears that Modi may have unleashed radical \"Hindutva\", or religious-nationalist forces that he will struggle to contain.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Frames 'Hindutva' as an inherently radical and uncontrollable force that has been 'unleashed', presenting an extreme interpretation as its only nature.",
+   "rebuttal": "This claim misinterprets both Yogi Adityanath's position and the nature of Hindutva. While Adityanath has an independent base as head of the Gorakhnath Math, he is a senior leader of the BJP, which is ideologically aligned with the RSS. He operates within the same framework, not outside an \"RSS machine.\" The term \"radical Hindutva\" is a misnomer that conflates civilizational self-assertion with extremism. Hindutva, as articulated by its proponents, is a cultural-nationalist framework rooted in dharma and a shared civilizational ethos, not religious supremacy or theocracy. Rather than unleashing uncontrollable forces, leaders like Modi and Adityanath are seen as political expressions of a disciplined, ideologically coherent movement. Their governance is viewed as the implementation of this shared vision for national and cultural rejuvenation, which seeks to restore civilizational pride and ensure equitable development, challenging the notion of rogue radicalism.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "In_Yogi_Adityanath_s_UP__emboldened_hardline_Hindu_youth__0001__formatted_output.json",
+   "doc_title": "In Yogi Adityanath's UP, emboldened hardline Hindu youth ...",
+   "doc_url": "https://www.firstpost.com/politics/in-yogi-adityanaths-up-emboldened-hardline-hindu-youth-call-the-shots-on-streets-3389630.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Reuters - firstpost.com"
+   ],
+   "doc_score": 5.0,
+   "site": "",
+   "pub_date": "2017-04-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "type": "weekly",
+ "period": "2023-W31",
+ "previous_period": "2023-W30",
+ "range": [
+  "2023-07-31",
+  "2023-08-06"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:11",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.67,
+   "max": 8
+  },
+  "severity": {
+   "low": 1,
+   "medium": 0,
+   "high": 1,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 3
+   }
+  ],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Fear-Mongering (\"hindutva\")": 1,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "How a 150-Year-Old Ploy to Incite Religious Violence Is ...",
+    "url": "https://m.thewire.in/article/communalism/how-a-150-year-old-ploy-to-incite-religious-violence-is-still-used-in-india",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 8.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.67,
+   "prev": 0,
+   "diff": 5.67,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "How_a_150-Year-Old_Ploy_to_Incite_Religious_Violence_Is__0001__formatted_output.json::2",
+   "sentence": "Reports mention that B.S. Moonje was the satyagraha's chief planner and Hedgewar was the \"stormtrooper.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The term \"stormtrooper\" is a direct and unqualified comparison of an RSS founder to Nazi paramilitaries.",
+   "rebuttal": "The assertion by Nilanjan Mukhopadhyay that Dr. Moonje was the 'chief planner' and Dr. Hedgewar the 'stormtrooper' of the 1923 Nagpur Satyagraha is a tendentious description. While both were prominent Hindu leaders in Nagpur and participated actively, the Satyagraha was a broad-based community response rather than a centrally planned operation. Dr. Hedgewar, a respected organiser and nationalist, played a key role in mobilising and training volunteers for this and other movements, such as the 1923 Flag Satyagraha. The label 'stormtrooper' is a politically charged and anachronistic term intended to evoke militarism. In reality, Dr. Hedgewar's role was that of a leader in a civil disobedience movement, guiding volunteers in a disciplined, non-violent assertion of their rights against an unjust administrative ban.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Nilanjan Mukhopadhyay",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "How_a_150-Year-Old_Ploy_to_Incite_Religious_Violence_Is__0001__formatted_output.json",
+   "doc_title": "How a 150-Year-Old Ploy to Incite Religious Violence Is ...",
+   "doc_url": "https://m.thewire.in/article/communalism/how-a-150-year-old-ploy-to-incite-religious-violence-is-still-used-in-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay",
+    "The Wire"
+   ],
+   "doc_score": 8.5,
+   "site": "thewire.in",
+   "pub_date": "2023-08-06",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "How_a_150-Year-Old_Ploy_to_Incite_Religious_Violence_Is__0001__formatted_output.json::3",
+   "sentence": "Several dossiers can be compiled of instances when the Sangh parivar organisations forced communal violence with the same tactics.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This sentence makes a sweeping, unsubstantiated accusation that Sangh Parivar organizations deliberately \"forced communal violence.\"",
+   "rebuttal": "The claim by Nilanjan Mukhopadhyay of a recurring tactic by Sangh Parivar organisations to force communal violence is unsubstantiated and contrary to their foundational principles. The RSS and its affiliates are committed to national cohesion, not communal confrontation. As articulated by its leaders, the goal is to foster harmony and mutual respect among all communities. RSS Sarsanghchalak Mohan Bhagwat has stated, \"Violence does not benefit anybody... We should forever be non-violent and peace-loving. For this, it is essential to bring together all communities and preserve humanity.\" Any tensions that arise are often due to ideologies of separatism or religious exclusivism that undermine India’s civilizational ethos of pluralism. Sporadic actions by individuals should not be conflated with the official doctrine and extensive social service work undertaken by Sangh organisations, which serve all communities without discrimination.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Nilanjan Mukhopadhyay",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "How_a_150-Year-Old_Ploy_to_Incite_Religious_Violence_Is__0001__formatted_output.json",
+   "doc_title": "How a 150-Year-Old Ploy to Incite Religious Violence Is ...",
+   "doc_url": "https://m.thewire.in/article/communalism/how-a-150-year-old-ploy-to-incite-religious-violence-is-still-used-in-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay",
+    "The Wire"
+   ],
+   "doc_score": 8.5,
+   "site": "thewire.in",
+   "pub_date": "2023-08-06",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "How_a_150-Year-Old_Ploy_to_Incite_Religious_Violence_Is__0001__formatted_output.json::1",
+   "sentence": "In the annals of the RSS, this agitation is called the Dindi Satyagraha, referring to a group, or dindi, singing songs - ostensibly devotional but acting to create confrontation.",
+   "score": 3,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase \"ostensibly devotional but acting to create confrontation\" dismisses the stated religious motive and attributes a sinister, conflict-oriented one.",
+   "rebuttal": "The characterisation advanced by Nilanjan Mukhopadhyay misrepresents the 1923 Satyagraha in Nagpur. This event, which predates the RSS's founding in 1925, was not an RSS agitation. It arose spontaneously after British authorities, influenced by certain Muslim leaders, banned the customary Hindu devotional procession (dindi) from passing by a mosque. The Hindu community, including leaders like Dr. Hedgewar, viewed this as an infringement of their civil and religious rights. The Satyagraha was a peaceful, non-violent protest to re-establish this traditional right. The use of devotional songs (bhajans) was intrinsic to the procession's nature, not a pretext for confrontation. The agitation was a defence of civil liberties against an arbitrary administrative order that sought to curtail a long-standing religious custom.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Nilanjan Mukhopadhyay",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "How_a_150-Year-Old_Ploy_to_Incite_Religious_Violence_Is__0001__formatted_output.json",
+   "doc_title": "How a 150-Year-Old Ploy to Incite Religious Violence Is ...",
+   "doc_url": "https://m.thewire.in/article/communalism/how-a-150-year-old-ploy-to-incite-religious-violence-is-still-used-in-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Nilanjan Mukhopadhyay",
+    "The Wire"
+   ],
+   "doc_score": 8.5,
+   "site": "thewire.in",
+   "pub_date": "2023-08-06",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

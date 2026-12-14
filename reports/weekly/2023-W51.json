@@ -1,0 +1,273 @@
+{
+ "type": "weekly",
+ "period": "2023-W51",
+ "previous_period": "2023-W50",
+ "range": [
+  "2023-12-18",
+  "2023-12-24"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:21",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 2
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 1,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 2
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "caste-brahminism": 1,
+   "unclustered": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00175",
+    "name": "Oppose civil rights for caste-oppressed",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Caught in a row, RSS says it is not against a caste census",
+    "url": "https://www.thehindu.com/news/national/caught-in-a-row-rss-clarifies-that-it-is-not-against-a-caste-census/article67662588.ece",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.0,
+   "prev": 0,
+   "diff": 4.0,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "caste-brahminism": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "caste-brahminism",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Caught_in_a_row__RSS_says_it_is_not_against_a_caste_census__0001__formatted_output.json::1",
+   "sentence": "Dalits and backward classes should not get their rights at any cost.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of harboring malicious intent (denying rights to specific classes) and presents this as an established fact without evidence.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Caught_in_a_row__RSS_says_it_is_not_against_a_caste_census__0001__formatted_output.json",
+   "doc_title": "Caught in a row, RSS says it is not against a caste census",
+   "doc_url": "https://www.thehindu.com/news/national/caught-in-a-row-rss-clarifies-that-it-is-not-against-a-caste-census/article67662588.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Hindu"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2023-12-21",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00175",
+   "cluster_name": "Oppose civil rights for caste-oppressed",
+   "tags": [
+    "caste-brahminism"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Caught_in_a_row__RSS_says_it_is_not_against_a_caste_census__0001__formatted_output.json::2",
+   "sentence": "Because of this disgusting thinking, there has not been a single RSS president from Dalit or backward class in 100 years,\" the Congress post said.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "4.1 Upper castes support Sangh Parivar.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the pejorative 'disgusting thinking' as an ad hominem attack instead of a reasoned argument.",
+   "rebuttal": "The RSS explicitly rejects the fragmentation of society along caste lines, viewing the nation as a 'living organism' where all parts are interdependent. The organization works to dismantle rigid caste identities hardened by colonial classifications, promoting a unified Hindu society where social differentiation does not equate to hierarchy or discrimination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Caught_in_a_row__RSS_says_it_is_not_against_a_caste_census__0001__formatted_output.json",
+   "doc_title": "Caught in a row, RSS says it is not against a caste census",
+   "doc_url": "https://www.thehindu.com/news/national/caught-in-a-row-rss-clarifies-that-it-is-not-against-a-caste-census/article67662588.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Hindu"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2023-12-21",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -252,6 +252,19 @@ def load_report(kind: str, period: str = "") -> dict | None:
     return _read_json(report_path(kind, period))
 
 
+def prune_reports(kind: str, keep: set) -> int:
+    """Live mode: delete database reports of `kind` whose period is not in `keep`
+    (local files are pruned by the caller). Returns the number of rows deleted."""
+    if not is_live() or kind not in REPORT_KINDS:
+        return 0
+    with _lock:
+        conn = connect()
+        with conn, conn.cursor() as cur:
+            cur.execute(_q("DELETE FROM {s}.claim_cluster_reports WHERE kind = %s AND NOT (period = ANY(%s))"),
+                        (kind, sorted(keep)))
+            return cur.rowcount
+
+
 def save_report(kind: str, period: str, data: dict) -> None:
     _write_json(report_path(kind, period), data)
     if is_live():

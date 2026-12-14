@@ -1,0 +1,884 @@
+{
+ "type": "weekly",
+ "period": "2026-W48",
+ "previous_period": "2026-W47",
+ "range": [
+  "2026-11-23",
+  "2026-11-29"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:41",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 14
+ },
+ "stats": {
+  "counts": {
+   "claims": 14,
+   "documents": 8,
+   "clusters": 2,
+   "unclustered_claims": 12,
+   "red_flags": 6,
+   "slurs": 5
+  },
+  "score": {
+   "avg": 4.14,
+   "max": 6
+  },
+  "severity": {
+   "low": 9,
+   "medium": 4,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 14
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 8
+   },
+   {
+    "site": "news18.com",
+    "n": 5
+   },
+   {
+    "site": "indianexpress.com",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 5
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 10,
+   "Dehumanization or Hate Speech": 6,
+   "Blaming RSS for Societal Problems": 2,
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Misrepresentation of RSS": 2
+  },
+  "themes": {
+   "unclustered": 12,
+   "caste-brahminism": 1,
+   "political-attack": 1,
+   "freedom-struggle-british": 1,
+   "golwalkar-savarkar": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00171",
+    "name": "RSS leaders characterized as casteist and chauvinist",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00441",
+    "name": "RSS ideologues collaborated with British colonial authorities",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "संविधान दिवस पर पूर्व CM विजयन का RSS पर हमला, कहा- संघ ...",
+    "url": "https://www.google.com/goto?url=CAESlgEBxCJF18Mg32Tx8y6WgnfYwm1V0Rwte5pqSvfiathq_nVaHf147kCoS3yUuJC_i-o4rsCUO92f27J1lBW3UFJFWOIYzhpjXln75-0QPcAkK-yMtJQbDELwZW0jkn4o5ezSn1_EvhA2b8gFlLL1fukR0Ixt9bN8pdlZXtEG4He7BY-M5TBATg7RJ5_f6sfSDii-uH06zoE&gsessionid=jrPlwq1FiDtbHCkxNsCTBM721yWkQLWKE4RQe7XxlEdNRPnyy5BBPw",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 5.5
+   },
+   {
+    "title": "Sonia Gandhi's Memoirs Draw Right-Wing Outrage, but ...",
+    "url": "https://m.thewire.in/article/politics/sonia-gandhis-memoirs-draw-right-wing-outrage-but-her-critics-gloss-over-savarkars-real-legacy",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   },
+   {
+    "title": "Expelled for Writing on an ABVP Poster, Two Presidency ...",
+    "url": "https://www.google.com/goto?url=CAESsgEBxCJF13MS_eW_0XY1xm3RugM_HAsem2jKo9nppRPV9g0afOqARVz2FgU6-DEUsB8IZ_c77ItZ1qMNt5ZVG1SCmbQPfN47LaubhPqzY93ma4WFHXjfenxAIplY_T8Q41Sv8b6roZrWfKB3edjzzzjIIlZsVczeds5lv-OrCUOTnO92inkVcEuoIngPPI2lhCfytOjXjpKF3otyDYM3yRDXSry5WQJ6tRrDY2GmYB3NXaYU&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   },
+   {
+    "title": "Kalady Sanskrit University Students End Hunger Strike as ...",
+    "url": "https://m.thewire.in/article/rights/kalady-sanskrit-university-students-end-hunger-strike-as-kerala-hc-quashes-their-suspension",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 3.25
+   },
+   {
+    "title": "BJP slams TN government over unlit lamp | India News",
+    "url": "https://www.google.com/goto?url=CAESowEBxCJF1528tExB4O76mVD08fFxn9K6m5PwCjXynFnnQcvvDOgGvU9CsB6jmKCOIF55Kw6oSZDmXdi-VrU9jrYLvllnEleDocma38IjuuRMEepVxEqb1g1421ik1sw9w6Wp5rmCJ2gzwG-iRFUTpkaORbjcyl3EM5GYNDm08XmO-8Vy6cqsVNhoVfkDAGo6A74dw-Sbe_6pEPzYPpaLTM_e9uRo&gsessionid=fiHIZ-0XoF7eY9gDXtIroImwRLJogkcXkqfN_5FxNuNZVXuaeXOisw",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 2.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 14,
+    "prev": 36,
+    "diff": -22,
+    "pct": -61.1
+   },
+   "documents": {
+    "cur": 8,
+    "prev": 8,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 6,
+    "diff": -4,
+    "pct": -66.7
+   },
+   "unclustered_claims": {
+    "cur": 12,
+    "prev": 29,
+    "diff": -17,
+    "pct": -58.6
+   },
+   "red_flags": {
+    "cur": 6,
+    "prev": 21,
+    "diff": -15,
+    "pct": -71.4
+   },
+   "slurs": {
+    "cur": 5,
+    "prev": 6,
+    "diff": -1,
+    "pct": -16.7
+   }
+  },
+  "avg_score": {
+   "cur": 4.14,
+   "prev": 4.72,
+   "diff": -0.58,
+   "pct": -12.3
+  },
+  "severity": {
+   "low": {
+    "cur": 9,
+    "prev": 14,
+    "diff": -5,
+    "pct": -35.7
+   },
+   "medium": {
+    "cur": 4,
+    "prev": 16,
+    "diff": -12,
+    "pct": -75.0
+   },
+   "high": {
+    "cur": 1,
+    "prev": 6,
+    "diff": -5,
+    "pct": -83.3
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 14,
+    "prev": 36,
+    "diff": -22,
+    "pct": -61.1
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 10,
+    "prev": 15,
+    "diff": -5,
+    "pct": -33.3
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 6,
+    "prev": 10,
+    "diff": -4,
+    "pct": -40.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 3,
+    "diff": -1,
+    "pct": -33.3
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 9,
+    "diff": -7,
+    "pct": -77.8
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 9,
+    "diff": -7,
+    "pct": -77.8
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 12,
+    "prev": 29,
+    "diff": -17,
+    "pct": -58.6
+   },
+   "caste-brahminism": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "freedom-struggle-british": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "political-attack": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "extremist-label": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "institutions-capture": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "Sonia_Gandhi_s_Memoirs_Draw_Right-Wing_Outrage__but__0001__formatted_output.json::2",
+   "sentence": "While Congress freedom fighters were fighting assaults and imprisonment at the hands of British rulers, senior ideologues of RSS like Vinayak Damodar Savarkar were writing mercy petitions to their colonial masters and their members were colluding with British authorities as informers.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Employs false historical claims that RSS members colluded as British informers and incorrectly labels Savarkar an RSS leader.",
+   "rebuttal": "The claim advanced by Sonia Gandhi conflates distinct historical organisations and mischaracterises both Savarkar and the RSS. First, Vinayak Damodar Savarkar was never an ideologue or member of the Rashtriya Swayamsevak Sangh; he led the Hindu Mahasabha, while the RSS was founded independently in 1925 by Dr. K.B. Hedgewar, who was himself imprisoned twice during Congress-led agitations (the 1921 Non-Cooperation Movement and the 1930 Jungle Satyagraha). Second, Savarkar’s clemency petitions submitted from the Cellular Jail in the Andamans—where he endured brutal hard labour under two consecutive life sentences—represented standard legal recourse for political prisoners seeking release, a practice Mahatma Gandhi himself endorsed in May 1920 in Young India when advocating for the Savarkar brothers' release under the Royal Amnesty. Third, the allegation that RSS members acted as \"informers\" colluding with the British is entirely unsubstantiated by primary sources. British Home Political records reveal that the colonial government kept the RSS under continuous intelligence surveillance, viewing its drills and discipline with persistent suspicion rather than treating it as an ally.",
+   "rebuttal_source": "https://swarajyamag.com",
+   "claim_attribution": [
+    "Sonia Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_s_Memoirs_Draw_Right-Wing_Outrage__but__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi's Memoirs Draw Right-Wing Outrage, but ...",
+   "doc_url": "https://m.thewire.in/article/politics/sonia-gandhis-memoirs-draw-right-wing-outrage-but-her-critics-gloss-over-savarkars-real-legacy",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Indira Gandhi",
+    "Sonia Gandhi",
+    "Ram Puniyani",
+    "The Wire"
+   ],
+   "doc_score": 6.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00441",
+   "cluster_name": "RSS ideologues collaborated with British colonial authorities",
+   "tags": [
+    "freedom-struggle-british",
+    "golwalkar-savarkar"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "CM__________RSS_____________-__0001__formatted_output.json::2#1",
+   "sentence": "उन्होंने आरएसएस पर आरोप लगाया कि उसने अपनी सांप्रदायिक विचारधारा थोपने और लोकतांत्रिक संस्थाओं को कमजोर करने की कोशिशों से संविधान के लिए गंभीर खतरा पैदा कर रही हैं.",
+   "score": 5,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the pejorative term 'communalist' (सांप्रदायिक) while accusing the RSS of undermining democratic institutions and threatening the constitution.",
+   "rebuttal": "The claim raised by Pinarayi Vijayan that the RSS is weakening democratic institutions and imposing a communal ideology contradicts the organization's institutional character and civic philosophy. The RSS operates as an open, voluntary organization within civil society, conducting shakhas focused on character development, fitness, and community service rather than coercive political dominance or armed policing. Its conception of Hindutva is civilizational and cultural rather than communal or sectarian. It rejects theological exclusivism, recognizing multiple spiritual paths through the principle of sarva dharma sambhava and emphasizing mutual respect across all communities. Far from eroding democratic institutions, the RSS has historically stood to defend democratic norms against autocratic overreach, notably during the Emergency (1975–1977), when thousands of swayamsevaks endured imprisonment to restore constitutional freedoms and judicial independence. The organization consistently promotes democratic participation, civic vigilance, and the rule of law as essential elements for preserving the nation's integrity.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [
+    "Pinarayi Vijayan"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "CM__________RSS_____________-__0001__formatted_output.json",
+   "doc_title": "संविधान दिवस पर पूर्व CM विजयन का RSS पर हमला, कहा- संघ ...",
+   "doc_url": "https://www.google.com/goto?url=CAESlgEBxCJF18Mg32Tx8y6WgnfYwm1V0Rwte5pqSvfiathq_nVaHf147kCoS3yUuJC_i-o4rsCUO92f27J1lBW3UFJFWOIYzhpjXln75-0QPcAkK-yMtJQbDELwZW0jkn4o5ezSn1_EvhA2b8gFlLL1fukR0Ixt9bN8pdlZXtEG4He7BY-M5TBATg7RJ5_f6sfSDii-uH06zoE&gsessionid=jrPlwq1FiDtbHCkxNsCTBM721yWkQLWKE4RQe7XxlEdNRPnyy5BBPw",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pinarayi Vijayan"
+   ],
+   "doc_score": 5.5,
+   "site": "news18.com",
+   "pub_date": "2026-11-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Expelled_for_Writing_on_an_ABVP_Poster__Two_Presidency__0001__formatted_output.json::1",
+   "sentence": "On the ABVP banner, I wrote, \"Rapist, casteist,\" and beside that, I wrote, \"F*ck RSS.",
+   "score": 5,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Direct use of derogatory slurs ('casteist'), unsubstantiated criminal accusations ('Rapist'), and abusive profanity ('F*ck RSS') targeting the RSS and ABVP.",
+   "rebuttal": "The characterisation advanced by Olivia Banerjee, in which vulgar epithets and unsubstantiated allegations of being \"casteist\" and \"rapist\" were scrawled onto an ABVP banner, substitutes abusive hostility for factual engagement. Far from promoting caste discrimination, both the Rashtriya Swayamsevak Sangh (RSS) and the Akhil Bharatiya Vidyarthi Parishad (ABVP) have consistently campaigned for social harmony (Samajik Samrasta) and the eradication of caste hierarchy. Former RSS Sarsanghchalak Balasaheb Deoras famously articulated the movement's stance by declaring, \"If untouchability is not wrong, then nothing is wrong\". The ABVP actively advocates for the welfare, representation, and educational rights of Scheduled Caste and Scheduled Tribe students, coordinating campus welfare programs and social inclusion initiatives nationwide. Furthermore, labeling the student body with defamatory sexual allegations contradicts its demonstrated institutional work on women's empowerment and safety, including large-scale nationwide initiatives like \"Mission Sahasi\" which train thousands of young women in self-defense. Reducing established civic organizations to profane slurs reflects ideological prejudice rather than credible evidence.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Olivia Banerjee"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "Expelled_for_Writing_on_an_ABVP_Poster__Two_Presidency__0001__formatted_output.json",
+   "doc_title": "Expelled for Writing on an ABVP Poster, Two Presidency ...",
+   "doc_url": "https://www.google.com/goto?url=CAESsgEBxCJF13MS_eW_0XY1xm3RugM_HAsem2jKo9nppRPV9g0afOqARVz2FgU6-DEUsB8IZ_c77ItZ1qMNt5ZVG1SCmbQPfN47LaubhPqzY93ma4WFHXjfenxAIplY_T8Q41Sv8b6roZrWfKB3edjzzzjIIlZsVczeds5lv-OrCUOTnO92inkVcEuoIngPPI2lhCfytOjXjpKF3otyDYM3yRDXSry5WQJ6tRrDY2GmYB3NXaYU&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Olivia Banerjee"
+   ],
+   "doc_score": 5.25,
+   "site": "thewire.in",
+   "pub_date": "2026-11-24",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Sonia_Gandhi_s_Memoirs_Draw_Right-Wing_Outrage__but__0001__formatted_output.json::1",
+   "sentence": "They're going to destroy the country.",
+   "score": 5,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses apocalyptic language to accuse the RSS of destroying the country without factual basis.",
+   "rebuttal": "The characterisation advanced by Indira Gandhi claiming that the RSS was \"going to destroy the country\" is unsupported by the historical record and reflects political rhetoric deployed during intense partisan confrontations, culminating in the 1975 Emergency. Far from seeking national destruction, the RSS has consistently mobilised for India's territorial integrity, national defence, and social cohesion. During both the 1962 Sino-Indian War and the 1965 Indo-Pakistani War, RSS swayamsevaks assisted the civil administration, managed logistics, directed traffic, and donated blood, earning Prime Minister Jawaharlal Nehru's recognition and an official invitation to march in the 1963 Republic Day parade. During the 1971 Bangladesh Liberation War, the RSS extended active civilian support to Prime Minister Indira Gandhi's own administration. Philosophically, the RSS views India not as a modern political contrivance to be divided, but as an ancient civilizational organism (Rashtra) rooted in dharma and mutual harmony. Through nationwide disaster relief operations and community initiatives like Seva Bharati, the organisation functions as a civilian movement dedicated to nation-building rather than subversion.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Indira Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_s_Memoirs_Draw_Right-Wing_Outrage__but__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi's Memoirs Draw Right-Wing Outrage, but ...",
+   "doc_url": "https://m.thewire.in/article/politics/sonia-gandhis-memoirs-draw-right-wing-outrage-but-her-critics-gloss-over-savarkars-real-legacy",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Indira Gandhi",
+    "Sonia Gandhi",
+    "Ram Puniyani",
+    "The Wire"
+   ],
+   "doc_score": 6.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Sonia_Gandhi_s_Memoirs_Draw_Right-Wing_Outrage__but__0001__formatted_output.json::3",
+   "sentence": "But Gandhi is on the dot about the mercy petitions Savarkar wrote and about the RSS helping the British in its war efforts.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly asserts as established fact that the RSS assisted the British colonial power in its war efforts.",
+   "rebuttal": "The assertion by Ram Puniyani in The Wire that Sonia Gandhi is accurate regarding the RSS aiding British war efforts is historically unfounded. The RSS as an organisation did not participate in, endorse, or assist the British war effort during the Second World War. Instead, the RSS remained strictly dedicated to internal cadre development and social work, maintaining organisational autonomy and attracting continual surveillance from colonial intelligence. Puniyani conflates the RSS with the Hindu Mahasabha; it was Savarkar, leading the Mahasabha, who advocated that Indian youth enlist in the British armed forces to acquire modern military training, a strategic calculation shared by several anti-colonial leaders of the era. Furthermore, characterising Savarkar's petitions from the Cellular Jail as collaboration ignores the formal legal context of conditional release under colonial rule, as well as the support he received from diverse nationalist leaders, including Mahatma Gandhi. The colonial administration never treated the RSS as an ally in its war machinery, remaining deeply wary of its expanding patriotic network.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Ram Puniyani",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Sonia_Gandhi_s_Memoirs_Draw_Right-Wing_Outrage__but__0001__formatted_output.json",
+   "doc_title": "Sonia Gandhi's Memoirs Draw Right-Wing Outrage, but ...",
+   "doc_url": "https://m.thewire.in/article/politics/sonia-gandhis-memoirs-draw-right-wing-outrage-but-her-critics-gloss-over-savarkars-real-legacy",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Indira Gandhi",
+    "Sonia Gandhi",
+    "Ram Puniyani",
+    "The Wire"
+   ],
+   "doc_score": 6.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "CM__________RSS_____________-__0001__formatted_output.json::1#0",
+   "sentence": "उन्होंने आरोप लगाया कि संघ परिवार की विचारधारा संविधान के लिए खतरा है.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly claims the Sangh Parivar's ideology poses an existential threat to the Indian Constitution without substantiation.",
+   "rebuttal": "The allegation made by Pinarayi Vijayan that the Sangh Parivar's ideology poses a threat to the Constitution misrepresents both the philosophical framework and public positions of the Rashtriya Swayamsevak Sangh (RSS). In its official public discourses, the RSS has consistently affirmed the Constitution of India as the supreme law of the land. RSS Sarsanghchalak Mohan Bhagwat has explicitly reiterated complete allegiance to the Constitution, its Preamble, and the democratic vision of social equality and fraternity formulated by Dr. B. R. Ambedkar. Within Hindutva’s civilizational framework, as articulated in Deendayal Upadhyaya’s Integral Humanism, the idea of the nation is not a theocratic state or a majoritarian autocracy, but a cultural organism rooted in dharma, which inherently upholds justice, righteousness, and pluralistic coexistence. Far from seeking to supplant constitutional governance with religious authority or priestly decrees, the RSS emphasizes civic duty, constitutional compliance, and national cohesion, demonstrating that its core philosophy functions within and actively reinforces India's constitutional framework.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [
+    "Pinarayi Vijayan"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "CM__________RSS_____________-__0001__formatted_output.json",
+   "doc_title": "संविधान दिवस पर पूर्व CM विजयन का RSS पर हमला, कहा- संघ ...",
+   "doc_url": "https://www.google.com/goto?url=CAESlgEBxCJF18Mg32Tx8y6WgnfYwm1V0Rwte5pqSvfiathq_nVaHf147kCoS3yUuJC_i-o4rsCUO92f27J1lBW3UFJFWOIYzhpjXln75-0QPcAkK-yMtJQbDELwZW0jkn4o5ezSn1_EvhA2b8gFlLL1fukR0Ixt9bN8pdlZXtEG4He7BY-M5TBATg7RJ5_f6sfSDii-uH06zoE&gsessionid=jrPlwq1FiDtbHCkxNsCTBM721yWkQLWKE4RQe7XxlEdNRPnyy5BBPw",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pinarayi Vijayan"
+   ],
+   "doc_score": 5.5,
+   "site": "news18.com",
+   "pub_date": "2026-11-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "CM__________RSS_____________-__0001__formatted_output.json::3#2",
+   "sentence": "पूर्व सीएम विजयन ने आरोप लगाया कि कॉरपोरेट हितों के समर्थन से संघ परिवार संघवाद को कमजोर करने और लोकतांत्रिक संस्थाओं को कमजोर करने की कोशिश कर रहा है, जिससे देश की बहुलतावादी नींव को खतरा है.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the Sangh Parivar of systematically seeking to destroy federalism, democratic institutions, and pluralism without evidence.",
+   "rebuttal": "The assertion by Pinarayi Vijayan that the Sangh Parivar collaborates with corporate interests to undermine federalism and damage India's pluralist foundations is contradicted by the socio-economic philosophy of the Sangh. Key affiliated movements, including the Bharatiya Mazdoor Sangh and Swadeshi Jagaran Manch, explicitly oppose corporate monopolies and unfettered crony capitalism, instead advancing Deendayal Upadhyaya’s doctrine of Integral Humanism. This framework prioritizes decentralized, grassroots economic empowerment (Swadeshi) and protects the interests of workers, artisans, and farmers over corporate concentration. Politically, the Sangh views India’s federal structure and rich regional diversity as natural, organic expressions of a shared civilizational continuum rather than conflicting political units. In the dharmic paradigm, pluralism is foundational through concepts such as anekantavada (many-sided truth), which predates modern political doctrines. Far from weakening federalism or plurality, the RSS actively promotes regional languages, local community institutions, and harmonious cooperation among states within India’s constitutional republic.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Pinarayi Vijayan"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "CM__________RSS_____________-__0001__formatted_output.json",
+   "doc_title": "संविधान दिवस पर पूर्व CM विजयन का RSS पर हमला, कहा- संघ ...",
+   "doc_url": "https://www.google.com/goto?url=CAESlgEBxCJF18Mg32Tx8y6WgnfYwm1V0Rwte5pqSvfiathq_nVaHf147kCoS3yUuJC_i-o4rsCUO92f27J1lBW3UFJFWOIYzhpjXln75-0QPcAkK-yMtJQbDELwZW0jkn4o5ezSn1_EvhA2b8gFlLL1fukR0Ixt9bN8pdlZXtEG4He7BY-M5TBATg7RJ5_f6sfSDii-uH06zoE&gsessionid=jrPlwq1FiDtbHCkxNsCTBM721yWkQLWKE4RQe7XxlEdNRPnyy5BBPw",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pinarayi Vijayan"
+   ],
+   "doc_score": 5.5,
+   "site": "news18.com",
+   "pub_date": "2026-11-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Expelled_for_Writing_on_an_ABVP_Poster__Two_Presidency__0001__formatted_output.json::2",
+   "sentence": "Annie drew an arrow from the poster and I wrote, \"Throw garbage here\",\" Olivia says.",
+   "score": 4,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Dehumanizes the student wing of the organisation by labeling its poster and members as 'garbage'.",
+   "rebuttal": "The act recounted by Olivia Banerjee—defacing an organization's public poster and scrawling \"Throw garbage here\"—demonstrates a reliance on juvenile vandalism rather than reasoned debate or intellectual critique. In a university environment founded on freedom of expression, student movements like the Akhil Bharatiya Vidyarthi Parishad (ABVP) and the broader Rashtriya Swayamsevak Sangh (RSS) ecosystem function as recognized civic bodies engaged in student representation, academic reform, and public welfare. Beyond campus activism, these organizations are known for grassroots community initiatives, nationwide disaster relief drives during calamities, and social welfare programs run through wings such as Students for Seva (SFS) and Students for Development (SFD). Reducing an ideological opponent's civic presence to literal \"garbage\" directly degrades democratic campus culture and academic pluralism. Legitimate disagreement in a democratic society is expressed through constructive debate and substantive counter-arguments, whereas resorting to vulgar defacement highlights an inability to engage with the movement's actual work and civilizational philosophy.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Olivia Banerjee"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Expelled_for_Writing_on_an_ABVP_Poster__Two_Presidency__0001__formatted_output.json",
+   "doc_title": "Expelled for Writing on an ABVP Poster, Two Presidency ...",
+   "doc_url": "https://www.google.com/goto?url=CAESsgEBxCJF13MS_eW_0XY1xm3RugM_HAsem2jKo9nppRPV9g0afOqARVz2FgU6-DEUsB8IZ_c77ItZ1qMNt5ZVG1SCmbQPfN47LaubhPqzY93ma4WFHXjfenxAIplY_T8Q41Sv8b6roZrWfKB3edjzzzjIIlZsVczeds5lv-OrCUOTnO92inkVcEuoIngPPI2lhCfytOjXjpKF3otyDYM3yRDXSry5WQJ6tRrDY2GmYB3NXaYU&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Olivia Banerjee"
+   ],
+   "doc_score": 5.25,
+   "site": "thewire.in",
+   "pub_date": "2026-11-24",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "How_Anti-Conversion_Laws_Are_Being_Used_Against__0001__formatted_output.json::1",
+   "sentence": "Mander notes the increasing danger of violence by militant Hindutva groups following recent laws in Maharashtra, Chhattisgarh and Rajasthan, which empower any unconnected individual to file a case.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Applies the pejorative label 'militant Hindutva groups' and directly accuses them of posing a danger of violence without immediate substantiating evidence.",
+   "rebuttal": "The claim advanced by Harsh Mander mischaracterises constitutional legislative processes as catalysts for violence and conflates statutory legal reporting with vigilantism. Legislation regarding animal welfare and cattle preservation—enacted in states like Maharashtra, Rajasthan, and Chhattisgarh—falls squarely under Article 48 of the Directive Principles of the Constitution of India. Empowering citizens to report statutory violations to law enforcement is a foundational principle of Indian criminal jurisprudence for cognisable offences, established precisely to channel grievances through institutional due process rather than private retaliation. Furthermore, the RSS leadership has repeatedly and unequivocally condemned vigilantism and extrajudicial violence. RSS Sarsanghchalak Mohan Bhagwat has explicitly affirmed that taking the law into one's own hands or committing violence in the name of cow protection is a crime that defames the cause, emphasising that all conservation efforts must strictly obey the law and the Constitution. Portraying statutory complaint mechanisms as sanctioning militant violence distorts legitimate legal remedies and ignores the organisation's firm stance upholding constitutional authority.",
+   "rebuttal_source": "https://swarajyamag.com",
+   "claim_attribution": [
+    "Harsh Mander"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "How_Anti-Conversion_Laws_Are_Being_Used_Against__0001__formatted_output.json",
+   "doc_title": "How Anti-Conversion Laws Are Being Used Against ...",
+   "doc_url": "https://m.thewire.in/article/rights/when-the-victim-becomes-the-accused-anti-conversion-laws-and-the-price-of-being-a-christian-in-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harsh Mander"
+   ],
+   "doc_score": 4.0,
+   "site": "thewire.in",
+   "pub_date": "2026-11-27",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "JUSTNOW____RSS-__0001__formatted_output.json::1#0",
+   "sentence": "RSS-ன் திட்டத்திற்கு ஆதரவாக நிற்பவர்தான் எட்டப்பன்",
+   "score": 4,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly labels anyone supporting the RSS agenda as an 'Ettappan' (traitor), making an unsubstantiated accusation of treason.",
+   "rebuttal": "The characterisation advanced by Manickam Tagore, equating support for the Rashtriya Swayamsevak Sangh (RSS) with being an 'Ettappan'—a historical epithet for betrayal—is unfounded and misrepresents the philosophy of national integration. The historical figure of Ettappan aided foreign British colonial forces against native resistance. In stark contrast, the RSS is an indigenous, voluntary socio-cultural organisation founded to overcome colonial fragmentation and foster cohesive patriotism across India. As articulated in its philosophical foundations and Deendayal Upadhyaya's Integral Humanism, the RSS conceives of India not as competing regional entities, but as an organic civilizational organism (rashtra) bound by a shared cultural continuum. Far from undermining regional identities, the RSS actively celebrates and integrates regional heritages—recognising Tamil Nadu's profound spiritual, literary, and historical contributions as central pillars of Bharat's civilizational matrix. Framing alignment with national unity or democratic participation as 'treason' reduces constructive nation-building to partisan rhetoric, incorrectly projecting colonial-era collaboration onto an indigenous movement dedicated to national integrity.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Manickam Tagore"
+   ],
+   "red_flag": false,
+   "slur": true,
+   "source_file": "JUSTNOW____RSS-__0001__formatted_output.json",
+   "doc_title": "JUSTNOW | “RSS-ன் திட்டத்திற்கு ஆதரவாக ...",
+   "doc_url": "https://www.google.com/goto?url=CAESlwEBxCJF1-I7Q_BD7Izawq6oZLHV1QhpHdQyheFhmlarGlvmWnYtxDAF_2SqIUfmlN9tVNmhHQqNVrLaY7Ia3bXuPorI13Pr0uuzLYDUGcZmNAiOBljrIbOFb2tqBYYKGzrVoG_9qC8TWfRAbRWx6gWznNCxoX-P8WGmvVKsx90OQpw9J5YA3okrtfpiUBW4xbb4M6LMA5Vo&gsessionid=3Nh44cfYSe5UZTFQdy1fLNC8ng9gdnfYAMW1QXafJwimu294wbtWxA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Manickam Tagore"
+   ],
+   "doc_score": 4.0,
+   "site": "news18.com",
+   "pub_date": "2026-11-29",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Shiva-Parvati_Row__BJP-RSS_Jibe___Sonia-Rajiv_Remark__0001__formatted_output.json::1",
+   "sentence": "Congress leader and Leader of Opposition Rahul Gandhi has called the BJP and RSS \"uncouth, greedy, casteist male chauvinists\", accusing them of having no understanding of India's spiritual and religious traditions.",
+   "score": 4,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "5.1 RSS is patriarchal with misogynistic ideology, subordinates women to traditional roles, glorifies male dominance, and resists gender equality.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses direct derogatory slurs and pejorative labeling ('uncouth, greedy, casteist male chauvinists') against the RSS.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi describing the RSS and BJP as \"casteist male chauvinists\" devoid of spiritual understanding is contradicted by the movement's foundational tenets and operational record. Far from being casteist, the RSS promotes Samajik Samrasta (social harmony), deliberately rejecting caste hierarchies in daily shakhas where volunteers dine, train, and organize as equals—an egalitarian practice personally observed and commended by figures such as Dr. B.R. Ambedkar and Mahatma Gandhi. Accusations of chauvinism disregard the Rashtra Sevika Samiti, established in 1936 with the encouragement of RSS founder Dr. K.B. Hedgewar as India's largest autonomous women's volunteer organisation dedicated to female self-reliance and leadership. Spiritually, the RSS's ethos is derived from Swami Vivekananda's Vedantic service and Deendayal Upadhyaya's Integral Humanism, which emphasize selfless societal service (seva), the organic unity of society, and ethical responsibility rooted in dharma. This Indic worldview explicitly rejects both materialist greed and birth-based discrimination in favour of civilizational harmony and moral self-realisation.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "Shiva-Parvati_Row__BJP-RSS_Jibe___Sonia-Rajiv_Remark__0001__formatted_output.json",
+   "doc_title": "Shiva-Parvati Row, BJP-RSS Jibe & Sonia-Rajiv Remark",
+   "doc_url": "https://www.news18.com/videos/india/rahul-vs-himanta-shiva-parvati-row-bjp-rss-jibe-sonia-rajiv-remark-bjp-vs-congress-10436753.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 4.0,
+   "site": "news18.com",
+   "pub_date": "2026-11-23",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00171",
+   "cluster_name": "RSS leaders characterized as casteist and chauvinist",
+   "tags": [
+    "caste-brahminism",
+    "political-attack"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Kalady_Sanskrit_University_Students_End_Hunger_Strike_as__0001__formatted_output.json::1",
+   "sentence": "Even if we fail in life, we will not surrender to the RSS,\" said the protesting students after the order reversing their suspension, reports Maktoob Media .",
+   "score": 3,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "N/A N/A",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Catastrophizes a university disciplinary issue into an apocalyptic struggle of refusing to surrender to the RSS even at the cost of failing in life.",
+   "rebuttal": "The assertion framing campus student protests as a refusal to \"surrender to the RSS\" inappropriately conflates an internal university disciplinary dispute with a socio-cultural organisation. The Rashtriya Swayamsevak Sangh (RSS) is a voluntary civil society movement dedicated to character building, social reform, and civic service; it possesses no administrative, statutory, or disciplinary authority over higher education institutions. In the incident at the Sree Sankaracharya University of Sanskrit, the suspension of students and subsequent judicial interventions by the Kerala High Court pertained entirely to campus conduct rules, university statutes, and administrative inquiries. Invoking the RSS in standard campus disciplinary controversies is a well-worn rhetorical manoeuvre employed by partisan student groups to politicise institutional grievances and deflect from code-of-conduct proceedings. Neither the university administration nor the judicial process involved the RSS in any operational or structural capacity. Portraying institutional governance and court-regulated administrative processes as an ideological confrontation with the RSS misrepresents the movement's civic nature and distorts routine university governance.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Anonymous"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Kalady_Sanskrit_University_Students_End_Hunger_Strike_as__0001__formatted_output.json",
+   "doc_title": "Kalady Sanskrit University Students End Hunger Strike as ...",
+   "doc_url": "https://m.thewire.in/article/rights/kalady-sanskrit-university-students-end-hunger-strike-as-kerala-hc-quashes-their-suspension",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anonymous",
+    "M.V. Govindan"
+   ],
+   "doc_score": 3.25,
+   "site": "thewire.in",
+   "pub_date": "2026-11-23",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Kalady_Sanskrit_University_Students_End_Hunger_Strike_as__0001__formatted_output.json::2",
+   "sentence": "He said the word \"apologise\" was a reminder of the Sangh Parivar's past.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the demand for an apology as a mocking pejorative innuendo targeting the Sangh Parivar's past.",
+   "rebuttal": "The characterisation advanced by M.V. Govindan, claiming that demanding an apology is reminiscent of the \"Sangh Parivar's past,\" relies on a partisan historical caricature rather than factual history. This polemic typically misrepresents the legal petitions submitted by nationalist figures like Vinayak Damodar Savarkar during his brutal incarceration in the Andaman Cellular Jail. Submitting formal petitions under British colonial jurisprudence was an established legal mechanism utilised by numerous freedom fighters across ideological lines to secure release, maintain morale, and resume public resistance outside prison walls. Savarkar explicitly sought general amnesties for all political detainees rather than individual compromises. Furthermore, the organizational history of the RSS demonstrates consistent resistance to state repression. During the 1975–1977 Internal Emergency, tens of thousands of RSS swayamsevaks formed the backbone of the underground resistance, enduring prolonged imprisonment, severe torture, and unlawful bans without compromise until democratic freedoms were restored. Equating campus disciplinary accountability with slurs on the Sangh’s record represents political rhetoric rather than objective history.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "M.V. Govindan"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Kalady_Sanskrit_University_Students_End_Hunger_Strike_as__0001__formatted_output.json",
+   "doc_title": "Kalady Sanskrit University Students End Hunger Strike as ...",
+   "doc_url": "https://m.thewire.in/article/rights/kalady-sanskrit-university-students-end-hunger-strike-as-kerala-hc-quashes-their-suspension",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anonymous",
+    "M.V. Govindan"
+   ],
+   "doc_score": 3.25,
+   "site": "thewire.in",
+   "pub_date": "2026-11-23",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "BJP_slams_TN_government_over_unlit_lamp___India_News__0001__formatted_output.json::1",
+   "sentence": "For some other wrong reasons, the Sanghis and RSS people want to divert the Thiruparankundram Deepam issue into a political controversy.",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Employs the political slur 'Sanghis' to demean RSS supporters.",
+   "rebuttal": "The assertion advanced by Manickam Tagore that the RSS and allied organisations are diverting the Thiruparankundram Deepam issue into a political controversy mischaracterises a lawful, civilisational effort to uphold religious heritage and judicial directives. The dispute centers on lighting the ceremonial Karthigai Deepam at the ancient Deepathoon (stone lamp pillar) atop Thiruparankundram hill in Madurai. Rather than creating an artificial political dispute, devotees pursued legal redress to protect customary worship, resulting in rulings by the Madras High Court and the Supreme Court affirming that the Deepam could be lit at the Deepathoon while rejecting administrative pretexts regarding law and order. Furthermore, RSS Sarsanghchalak Mohan Bhagwat explicitly noted that the matter is sub-judice, counselled patience, and stated that lawful awakening among local devotees in Tamil Nadu was sufficient to resolve the issue without national political escalation. Advocating for the implementation of binding Supreme Court orders and the preservation of sacred geography represents constitutional adherence and religious freedom, not political diversion.",
+   "rebuttal_source": "https://swarajyamag.com",
+   "claim_attribution": [
+    "Manickam Tagore"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "BJP_slams_TN_government_over_unlit_lamp___India_News__0001__formatted_output.json",
+   "doc_title": "BJP slams TN government over unlit lamp | India News",
+   "doc_url": "https://www.google.com/goto?url=CAESowEBxCJF1528tExB4O76mVD08fFxn9K6m5PwCjXynFnnQcvvDOgGvU9CsB6jmKCOIF55Kw6oSZDmXdi-VrU9jrYLvllnEleDocma38IjuuRMEepVxEqb1g1421ik1sw9w6Wp5rmCJ2gzwG-iRFUTpkaORbjcyl3EM5GYNDm08XmO-8Vy6cqsVNhoVfkDAGo6A74dw-Sbe_6pEPzYPpaLTM_e9uRo&gsessionid=fiHIZ-0XoF7eY9gDXtIroImwRLJogkcXkqfN_5FxNuNZVXuaeXOisw",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Manickam Tagore"
+   ],
+   "doc_score": 2.0,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-25",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

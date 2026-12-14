@@ -1,0 +1,278 @@
+{
+ "type": "daily",
+ "period": "2024-07-15",
+ "previous_period": "2024-07-14",
+ "range": [
+  "2024-07-15",
+  "2024-07-15"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:33:12",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.33,
+   "max": 6
+  },
+  "severity": {
+   "low": 0,
+   "medium": 2,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Academia": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "A31 Attribution of All Societal Ills",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "An Appeal for Hindutva_Rashtriya Swayamsevak Sangh (RSS) Research Institute",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 3,
+    "doc_score": 6.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.33,
+   "prev": 0,
+   "diff": 5.33,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "An Appeal for Hindutva_Rashtriya Swayamsevak Sangh (RSS) Research Institute__formatted_output.json::1",
+   "sentence": "We need to be creative, imaginative, and innovative in our approach to dealing with Hindutva, cultural (religious) nationalism, and the ideologies of fascism and totalitarianism, which are hand in glove with crony capitalism.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The text makes a direct, unqualified equivalence of Hindutva with fascism and totalitarianism, using the phrase 'hand in glove'.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "An Appeal for Hindutva_Rashtriya Swayamsevak Sangh (RSS) Research Institute__formatted_output.json",
+   "doc_title": "An Appeal for Hindutva_Rashtriya Swayamsevak Sangh (RSS) Research Institute",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2024-07-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "An Appeal for Hindutva_Rashtriya Swayamsevak Sangh (RSS) Research Institute__formatted_output.json::2",
+   "sentence": "Our attempt is to investigate and study the root causes and development of these ideologies that perpetuate an environment of fear and discord and thereby bring about a societal decline.",
+   "score": 5,
+   "method": "A31 Attribution of All Societal Ills",
+   "topic": "31 Attribution of All Societal Ills",
+   "categories": [],
+   "reasoning": "This statement attributes major societal problems ('an environment of fear and discord', 'societal decline') directly to Hindutva (as one of 'these ideologies' from the preceding sentence).",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "An Appeal for Hindutva_Rashtriya Swayamsevak Sangh (RSS) Research Institute__formatted_output.json",
+   "doc_title": "An Appeal for Hindutva_Rashtriya Swayamsevak Sangh (RSS) Research Institute",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2024-07-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "An Appeal for Hindutva_Rashtriya Swayamsevak Sangh (RSS) Research Institute__formatted_output.json::3",
+   "sentence": "It is incumbent on us to conscientise Christians and practitioners of other faiths and religions, including Hindus, of the spread of harmful ideologies that destroy societal and religious harmony, in particular, the ideology of Hindutva",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The text explicitly labels Hindutva as a 'harmful ideology' that 'destroy[s] societal and religious harmony,' presenting this as an established fact without evidence.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "An Appeal for Hindutva_Rashtriya Swayamsevak Sangh (RSS) Research Institute__formatted_output.json",
+   "doc_title": "An Appeal for Hindutva_Rashtriya Swayamsevak Sangh (RSS) Research Institute",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2024-07-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "type": "weekly",
+ "period": "2022-W07",
+ "previous_period": "2022-W06",
+ "range": [
+  "2022-02-14",
+  "2022-02-20"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:27:10",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.67,
+   "max": 8
+  },
+  "severity": {
+   "low": 0,
+   "medium": 1,
+   "high": 1,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   },
+   {
+    "method": "B8 Misappropriation of Symbols and Practices",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 3,
+   "Negative Stereotyping of RSS": 2
+  },
+  "themes": {
+   "islamist-comparison": 2,
+   "unclustered": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00170",
+    "name": "RSS compared to ISIS",
+    "n": 2,
+    "avg_score": 7.5
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "PFI compares ISIS with RSS; calls both radical organisations",
+    "url": "https://www.indiatoday.in/india/story/popular-front-of-india-isis-rss-pfi-calls-both-radical-organisations-1914500-2022-02-17",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 8.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.67,
+   "prev": 0,
+   "diff": 6.67,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "islamist-comparison": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "islamist-comparison",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "PFI_compares_ISIS_with_RSS__calls_both_radical_organisations__0001__formatted_output.json::1",
+   "sentence": "Comparing the Rashtriya Swayamsevak Sangh (RSS) to the ISIS, the Popular Front of India (PFI) on Thursday claimed that both the organisations were radical in nature.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The text reports a direct, unqualified comparison of the RSS to the terrorist group ISIS, a classic example of a simplistic and ahistorical equivalency.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "PFI_compares_ISIS_with_RSS__calls_both_radical_organisations__0001__formatted_output.json",
+   "doc_title": "PFI compares ISIS with RSS; calls both radical organisations",
+   "doc_url": "https://www.indiatoday.in/india/story/popular-front-of-india-isis-rss-pfi-calls-both-radical-organisations-1914500-2022-02-17",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Namrata Agarwal - indiatoday.in"
+   ],
+   "doc_score": 8.5,
+   "site": "",
+   "pub_date": "2022-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00170",
+   "cluster_name": "RSS compared to ISIS",
+   "tags": [
+    "islamist-comparison"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "PFI_compares_ISIS_with_RSS__calls_both_radical_organisations__0001__formatted_output.json::2",
+   "sentence": "Both ISIS and RSS have radical ideologies,",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This quote explicitly equates the ideology of the RSS with that of the terrorist group ISIS, labeling both as 'radical' to create a false equivalence.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "PFI_compares_ISIS_with_RSS__calls_both_radical_organisations__0001__formatted_output.json",
+   "doc_title": "PFI compares ISIS with RSS; calls both radical organisations",
+   "doc_url": "https://www.indiatoday.in/india/story/popular-front-of-india-isis-rss-pfi-calls-both-radical-organisations-1914500-2022-02-17",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Namrata Agarwal - indiatoday.in"
+   ],
+   "doc_score": 8.5,
+   "site": "",
+   "pub_date": "2022-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00170",
+   "cluster_name": "RSS compared to ISIS",
+   "tags": [
+    "islamist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "PFI_compares_ISIS_with_RSS__calls_both_radical_organisations__0001__formatted_output.json::3",
+   "sentence": "(They) raise slogans of Jai Shree Ram and the slogans of Allah Ho Akbar are raised in reaction,",
+   "score": 5,
+   "method": "B8 Misappropriation of Symbols and Practices",
+   "topic": "3.5 \"Jai Shri Ram\" is a war cry, causing social disharmony.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This quote decontextualizes a Hindu religious slogan by framing it as an act of aggression that provokes a reactive slogan often associated with extremism.",
+   "rebuttal": "Rama is considered a civilizational icon representing the ideal adherence to Dharma (righteousness) and duty, not a warlord. The chanting of his name is an affirmation of cultural pride and spiritual values. While political actors may misuse it, the phrase itself is a greeting and an invocation of ethical conduct, central to the shared cultural consciousness of Bharat.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "PFI_compares_ISIS_with_RSS__calls_both_radical_organisations__0001__formatted_output.json",
+   "doc_title": "PFI compares ISIS with RSS; calls both radical organisations",
+   "doc_url": "https://www.indiatoday.in/india/story/popular-front-of-india-isis-rss-pfi-calls-both-radical-organisations-1914500-2022-02-17",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Namrata Agarwal - indiatoday.in"
+   ],
+   "doc_score": 8.5,
+   "site": "",
+   "pub_date": "2022-02-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

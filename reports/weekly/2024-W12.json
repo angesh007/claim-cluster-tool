@@ -1,0 +1,335 @@
+{
+ "type": "weekly",
+ "period": "2024-W12",
+ "previous_period": "2024-W11",
+ "range": [
+  "2024-03-18",
+  "2024-03-24"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:29",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 2,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 3.0,
+   "max": 3
+  },
+  "severity": {
+   "low": 3,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Negative Stereotyping of RSS": 1,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "What's the row over Bihar temple 'washed' after Congress ...",
+    "url": "https://www.firstpost.com/explainers/bihar-temple-wash-kanhaiya-kumar-visit-row-13875188.html",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 3.25
+   },
+   {
+    "title": "With increase in the number of shakhas, RSS bifurcates its ...",
+    "url": "https://www.thehindu.com/news/national/kerala/with-increase-in-the-number-of-shakhas-rss-bifurcates-its-kerala-unit/article67964833.ece",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 3.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 8,
+    "diff": -5,
+    "pct": -62.5
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 3,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 3.0,
+   "prev": 3.88,
+   "diff": -0.88,
+   "pct": -22.7
+  },
+  "severity": {
+   "low": {
+    "cur": 3,
+    "prev": 7,
+    "diff": -4,
+    "pct": -57.1
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 5,
+    "diff": -2,
+    "pct": -40.0
+   },
+   "Politicians": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 4,
+    "diff": -2,
+    "pct": -50.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 3,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "flag-constitution": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "institutions-capture": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "institutions-capture",
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "What_s_the_row_over_Bihar_temple__washed__after_Congress__0001__formatted_output.json::1",
+   "sentence": "We want to know if only RSS and BJP supporters are pious people and the rest are untouchable.",
+   "score": 3,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This rhetorical question creates a simplistic binary, framing RSS supporters as believing they are uniquely 'pious' while viewing all others as 'untouchable'.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "What_s_the_row_over_Bihar_temple__washed__after_Congress__0001__formatted_output.json",
+   "doc_title": "What's the row over Bihar temple 'washed' after Congress ...",
+   "doc_url": "https://www.firstpost.com/explainers/bihar-temple-wash-kanhaiya-kumar-visit-row-13875188.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 3.25,
+   "site": "",
+   "pub_date": "2024-03-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "What_s_the_row_over_Bihar_temple__washed__after_Congress__0001__formatted_output.json::2",
+   "sentence": "Have we entered a new phase of ultra-Sanskritisation in which non-BJP parties and supporters will be treated as untouchables?",
+   "score": 3,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement frames political disagreement in absolutist terms, suggesting that opposition to the BJP is met with social ostracism akin to being treated as 'untouchable'.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "What_s_the_row_over_Bihar_temple__washed__after_Congress__0001__formatted_output.json",
+   "doc_title": "What's the row over Bihar temple 'washed' after Congress ...",
+   "doc_url": "https://www.firstpost.com/explainers/bihar-temple-wash-kanhaiya-kumar-visit-row-13875188.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 3.25,
+   "site": "",
+   "pub_date": "2024-03-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "With_increase_in_the_number_of_shakhas__RSS_bifurcates_its__0001__formatted_output.json::1",
+   "sentence": "perceived as a self-styled Hindu paramilitary outfit",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The phrase 'self-styled Hindu paramilitary outfit' is a pejorative label that frames the RSS in a militaristic and illegitimate light, going beyond neutral description.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "With_increase_in_the_number_of_shakhas__RSS_bifurcates_its__0001__formatted_output.json",
+   "doc_title": "With increase in the number of shakhas, RSS bifurcates its ...",
+   "doc_url": "https://www.thehindu.com/news/national/kerala/with-increase-in-the-number-of-shakhas-rss-bifurcates-its-kerala-unit/article67964833.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Hindu"
+   ],
+   "doc_score": 3.0,
+   "site": "",
+   "pub_date": "2024-03-18",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

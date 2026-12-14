@@ -1,0 +1,258 @@
+{
+ "type": "daily",
+ "period": "2026-11-15",
+ "previous_period": "2026-11-14",
+ "range": [
+  "2026-11-15",
+  "2026-11-15"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:34:27",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 2
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 2,
+   "red_flags": 2,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 3.5,
+   "max": 4
+  },
+  "severity": {
+   "low": 2,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 2
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 2
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 2
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "How ABVP is training Bengal women in self-defence",
+    "url": "https://www.google.com/goto?url=CAESwwEBxCJF1ztAAZiWVuXOg3EifqxVat5bGYugwdby5uMvutsdVebdNccE3LDe2jqUp93oAYImBqcgmpg5yqyeTyM6t_q5cQ1I1Ot2UNsYimOoPDj5Ow_1iDd7LUov27yBJUeFWh_g4MP_NO_MJGHPpw0os9JwCbc7MBIoT6usFpkFcCB3iMOeR4EakjLwqpR_793pInU7PsbWEUFkHI_p-XI6ASqm_RABvFF1FiGkMpcb8uN0r8qd0bPXF8Wt65--0w4caMk&gsessionid=vqa7FHVKp4AyGhZXc8C7U60ezB23ZZGoimbN1MBp9qpaxXlQ1gqIdA",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 4.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 3.5,
+   "prev": 0,
+   "diff": 3.5,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "How_ABVP_is_training_Bengal_women_in_self-defence__0001__formatted_output.json::1",
+   "sentence": "BJP and RSS are continuously disturbing the campus fabric and trying to criminalise the campuses by ABVP, creating a situation which denounces the scope of girls attending campus life,\" Dey said.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses RSS and ABVP of attempting to criminalize campuses and harm women's access to education without providing verifiable evidence.",
+   "rebuttal": "The characterisation advanced by Debanjan Dey—alleging that the BJP, RSS, and ABVP criminalise campus environments and curtail the scope of female students—is contrary to the documented record of student activism in India. The Akhil Bharatiya Vidyarthi Parishad (ABVP) operates as an open, democratic student organisation focused on student welfare, democratic participation, and constructive national engagement. Far from marginalising female students, ABVP places women's safety, security, and academic participation at the core of its campus representation. Through flagship nationwide initiatives like 'Mission Sahasi', ABVP has provided self-defence and situational awareness training to hundreds of thousands of female students across Indian universities, actively fostering physical confidence and personal empowerment. Furthermore, female students frequently contest and win key executive positions on student union panels supported by ABVP, including central posts in Delhi University and other prominent institutions, while championing policies such as enhanced hostel availability, campus security, and gender-sensitised infrastructure. Labeling mainstream, democratic student organisation as campus criminalisation ignores tangible work done to create safe, supportive educational spaces for women.",
+   "rebuttal_source": "https://swarajyamag.com",
+   "claim_attribution": [
+    "Debanjan Dey"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "How_ABVP_is_training_Bengal_women_in_self-defence__0001__formatted_output.json",
+   "doc_title": "How ABVP is training Bengal women in self-defence",
+   "doc_url": "https://www.google.com/goto?url=CAESwwEBxCJF1ztAAZiWVuXOg3EifqxVat5bGYugwdby5uMvutsdVebdNccE3LDe2jqUp93oAYImBqcgmpg5yqyeTyM6t_q5cQ1I1Ot2UNsYimOoPDj5Ow_1iDd7LUov27yBJUeFWh_g4MP_NO_MJGHPpw0os9JwCbc7MBIoT6usFpkFcCB3iMOeR4EakjLwqpR_793pInU7PsbWEUFkHI_p-XI6ASqm_RABvFF1FiGkMpcb8uN0r8qd0bPXF8Wt65--0w4caMk&gsessionid=vqa7FHVKp4AyGhZXc8C7U60ezB23ZZGoimbN1MBp9qpaxXlQ1gqIdA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Debanjan Dey"
+   ],
+   "doc_score": 4.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-15",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "How_ABVP_is_training_Bengal_women_in_self-defence__0001__formatted_output.json::2",
+   "sentence": "If ABVP really wants to stand by the girl students, it must uphold these issues and prioritise them, other than imposing Manuvad.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "5.2 Roots are in Brahminical patriarchy, hence the exclusion of women from shakhas.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Deploys the pejorative slur 'Manuvad' to attack and dismiss the student organisation's initiative.",
+   "rebuttal": "The assertion made by Debanjan Dey that ABVP seeks to 'impose Manuvad' rather than support female students relies on ideological catchphrases that contradict both the organisation’s practical work and the philosophical foundation of the RSS. Hindutva and the RSS explicitly reject birth-based hierarchies, caste discrimination, and regressive social codes, drawing instead upon Deendayal Upadhyaya’s philosophy of Integral Humanism and an Indic ethos that views society as an organic, egalitarian family. In Indic civilizational thought, women are respected as vital participants in national reconstruction and social progress, rather than being confined to restrictive feudal orthodoxies. On college and university campuses, ABVP translates this ethos into concrete student-centric advocacy, prioritising female students' rights to affordable hostel accommodations, enhanced campus lighting, safety infrastructure, sanitised facilities, and accessible campus transport. By consistently championing practical student welfare issues and fostering women’s leadership across student bodies, the organisation works to expand female participation in higher education. Invoking the pejorative trope of 'Manuvad' merely caricatures positive student activism without engaging its actual programmatic priorities.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Debanjan Dey"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "How_ABVP_is_training_Bengal_women_in_self-defence__0001__formatted_output.json",
+   "doc_title": "How ABVP is training Bengal women in self-defence",
+   "doc_url": "https://www.google.com/goto?url=CAESwwEBxCJF1ztAAZiWVuXOg3EifqxVat5bGYugwdby5uMvutsdVebdNccE3LDe2jqUp93oAYImBqcgmpg5yqyeTyM6t_q5cQ1I1Ot2UNsYimOoPDj5Ow_1iDd7LUov27yBJUeFWh_g4MP_NO_MJGHPpw0os9JwCbc7MBIoT6usFpkFcCB3iMOeR4EakjLwqpR_793pInU7PsbWEUFkHI_p-XI6ASqm_RABvFF1FiGkMpcb8uN0r8qd0bPXF8Wt65--0w4caMk&gsessionid=vqa7FHVKp4AyGhZXc8C7U60ezB23ZZGoimbN1MBp9qpaxXlQ1gqIdA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Debanjan Dey"
+   ],
+   "doc_score": 4.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-15",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

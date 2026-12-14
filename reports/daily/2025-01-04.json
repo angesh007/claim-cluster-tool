@@ -1,0 +1,1248 @@
+{
+ "type": "daily",
+ "period": "2025-01-04",
+ "previous_period": "2025-01-03",
+ "range": [
+  "2025-01-04",
+  "2025-01-04"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:33:34",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 27
+ },
+ "stats": {
+  "counts": {
+   "claims": 27,
+   "documents": 1,
+   "clusters": 4,
+   "unclustered_claims": 20,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.63,
+   "max": 8
+  },
+  "severity": {
+   "low": 8,
+   "medium": 6,
+   "high": 10,
+   "severe": 3
+  },
+  "source_types": {
+   "Media": 27
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 9
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 9
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 3
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "D33 Dismissal of Democratic Legitimacy",
+    "n": 1
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 18,
+   "Negative Stereotyping of RSS": 15,
+   "Dehumanization or Hate Speech": 3,
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 20,
+   "golwalkar-savarkar": 3,
+   "nazi-fascist-comparison": 3,
+   "extremist-label": 2,
+   "history-distortion": 2,
+   "anti-muslim-minorities": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00011",
+    "name": "Hindutva ideologues inspired by European fascism",
+    "n": 2,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00421",
+    "name": "Hindutva built on lies",
+    "n": 2,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00032",
+    "name": "Hindutva distorts history",
+    "n": 2,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00006",
+    "name": "Golwalkar admired Hitler's treatment of minorities",
+    "n": 1,
+    "avg_score": 8.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+    "url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+    "source_type": "Media",
+    "claims": 27,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 27,
+    "prev": 0,
+    "diff": 27,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 20,
+    "prev": 0,
+    "diff": 20,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.63,
+   "prev": 0,
+   "diff": 5.63,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "low": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "medium": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "severe": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 27,
+    "prev": 0,
+    "diff": 27,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 18,
+    "prev": 0,
+    "diff": 18,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 20,
+    "prev": 0,
+    "diff": 20,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "history-distortion": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "history-distortion",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::2",
+   "sentence": "The proponents of Hindutva - from V.D. Savarkar, B.S. Moonje, K.B. Hedgewar, and M.S. Golwalkar - to their contemporary successors, have l ong admired the methods of Mussolini and Hitler .",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3 Just like Nazism / Zionism / Taliban / other extremist groups.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This sentence makes a direct and unqualified claim that Hindutva's founders and successors admired the methods of Mussolini and Hitler.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00011",
+   "cluster_name": "Hindutva ideologues inspired by European fascism",
+   "tags": [
+    "golwalkar-savarkar",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::12",
+   "sentence": "Hindutva ideologues, such as Savarkar and M.S. Golwalkar, were inspired by European nationalist movements, particularly fascism in Italy and Nazism in Germany .",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3 Just like Nazism / Zionism / Taliban / other extremist groups.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The sentence makes a direct, unqualified claim that Hindutva ideologues were inspired by European fascism and Nazism.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00011",
+   "cluster_name": "Hindutva ideologues inspired by European fascism",
+   "tags": [
+    "golwalkar-savarkar",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::13",
+   "sentence": "Golwalkar's writings admired Hitler's treatment of minorities and viewed it as a model for shaping a Hindu-majoritarian state.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This is a severe and direct accusation, equating an RSS leader's views with admiration for Hitler's genocidal policies.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00006",
+   "cluster_name": "Golwalkar admired Hitler's treatment of minorities",
+   "tags": [
+    "anti-muslim-minorities",
+    "golwalkar-savarkar",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::1",
+   "sentence": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3 Just like Nazism / Zionism / Taliban / other extremist groups.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The title directly equates the BJP and RSS with the lineage of Nazi propaganda minister Joseph Goebbels.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::4",
+   "sentence": "Perhaps the most telling similarity is their reliance on propaganda, particularly the distortion of truth and perpetuation of white lies - a technique famously associated with Hitler's propaganda minister, Joseph Goebbels.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3 Just like Nazism / Zionism / Taliban / other extremist groups.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This sentence directly compares the alleged methods of Hindutva proponents to those of Hitler's propaganda minister, Goebbels.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::5",
+   "sentence": "Following this playbook, the current generation of Hindutva ideologues can be seen as the 'grandchildren of Goebbels', carrying forward the legacy of falsehood.",
+   "score": 7,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The text uses the derogatory pejorative 'grandchildren of Goebbels' to label Hindutva ideologues.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::14",
+   "sentence": "The focus on a monolithic identity, the vilification of minorities (especially Muslims and Christians), and the glorification of a mythical, 'pure' past are hallmarks of Hindutva ideology, reflecting clear parallels with European fascism.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.3 This is an aggressive anti-Muslim, anti-Christian posture. And Sikhism must be assimilated as a “Hindu sect,” undermining its distinct identity.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The sentence accuses Hindutva of vilifying minorities and then explicitly states these are 'hallmarks' with 'clear parallels with European fascism'.",
+   "rebuttal": "Hindutva operates as a civilizational umbrella that respects the 'anekāntavāda' (many-sided truth) of Indic traditions, viewing Sikhism as an integral part of the Dharmic family rather than erasing its distinctness. Regarding Muslims and Christians, the stance is based on mutual respect and loyalty to the nation's integrity, opposing only separatist or supremacist ideologies that place foreign allegiance above the civilizational continuity of India.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::16",
+   "sentence": "Figures like Italian nationalist Giuseppe Mazzini and fascist leader Benito Mussolini, influenced Hindutva's organizational and ideological strategies.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3 Just like Nazism / Zionism / Taliban / other extremist groups.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The text makes a direct, unqualified link between Hindutva's strategies and a European fascist leader, Mussolini.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::27",
+   "sentence": "The lies factory of Goebbels's grandchildren has worked wonders for them so far, but history shows that such deceit cannot sustain indefinitely.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3 Just like Nazism / Zionism / Taliban / other extremist groups.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This sentence repeats the derogatory comparison to Nazi propagandist Goebbels, labeling the subjects as a 'lies factory' run by his 'grandchildren'.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::3",
+   "sentence": "Despite differences in time and circumstances, striking parallels can be drawn between them and their fascist predecessors in Europe.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3 Just like Nazism / Zionism / Taliban / other extremist groups.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The text explicitly draws 'striking parallels' between Hindutva proponents and 'fascist predecessors'.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::18",
+   "sentence": "When our freedom fighters were braving the British batons and bullets, the Hindutva proponents struck a compromise with the British and preached to the people that the British were not their enemy.",
+   "score": 6,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a direct accusation of treason, claiming Hindutva proponents collaborated with the British against freedom fighters.",
+   "rebuttal": "The RSS focused on consolidating Hindu society to ensure that once the British left, India would not be fragmented again. The strategy was to preserve organizational strength for the protection of society during the chaotic transition of power (Partition) rather than courting immediate arrest as an entity. This was a defensive cultural response to ensure survival and continuity against colonial forces.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::23",
+   "sentence": "He skillfully managed to cover up his venomous communalism with the secular slogan \" sabka saath, sabka vikas \".",
+   "score": 6,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "12 RSS is branded with slurs/memes",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The phrase 'venomous communalism' is extreme, emotionally charged invective used to describe a political figure.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::26",
+   "sentence": "Ambedkar's preamble that promised justice, liberty, equality, fraternity and dignity would be thrown to winds as he ran roughshod to assume autocratic power.",
+   "score": 6,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "7 Authoritarian.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The sentence uses exaggerated, apocalyptic language ('thrown to winds', 'assume autocratic power') to describe political actions.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::6",
+   "sentence": "The ideological foundation of the Hindutva movement is built upon a series of grand lies.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This sentence makes a sweeping, unsubstantiated claim that the entire ideology is founded on 'grand lies'.",
+   "rebuttal": "The RSS was founded to address the root cause of India's weakness—lack of national unity—which was seen as essential for sustaining freedom. RSS volunteers (Swayamsevaks) participated in various movements, including the 1930 Jungle Satyagraha. The organization focused on 'man-making' to create a disciplined society capable of achieving and maintaining Swaraj (self-rule), viewing independence as a civilizational restoration beyond just the transfer of political power.",
+   "rebuttal_source": "https://www.archivesofrss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00421",
+   "cluster_name": "Hindutva built on lies",
+   "tags": [
+    "extremist-label"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::8",
+   "sentence": "The claim that Hindus were the 'mother of civilisations' is another fabrication aimed at dispelling the inferiority complex of Hindutva adherents.",
+   "score": 5,
+   "method": "C22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This sentence pathologizes Hindutva adherents by attributing their beliefs to a psychological flaw, an 'inferiority complex'.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::19",
+   "sentence": "Instead, they targeted Muslims who were largely of the same stock as them and who had made India their home long ago.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The sentence accuses Hindutva proponents of maliciously targeting Muslims as their primary enemy instead of the British.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::20",
+   "sentence": "Thus, the entire superstructure of Hindutva is based on the foundation of lies and falsehoods.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This is a sweeping generalization that dismisses the entire ideology as being built on 'lies and falsehoods'.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00421",
+   "cluster_name": "Hindutva built on lies",
+   "tags": [
+    "extremist-label"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::21",
+   "sentence": "The Rashtriya Swayamsevak Sangh (RSS) and the Bharatiya Janata Party (BJP) have often used propaganda, misinformation and strategic distortion of facts to achieve political power.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "8 Propaganda.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The sentence makes a direct accusation of using 'propaganda, misinformation and strategic distortion of facts'.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::25",
+   "sentence": "His display of devotion to the Constitution and its maker, B.R. Ambedkar, was also untrue as he would go on to ignore not only constitutional morality but also defy its letters.",
+   "score": 5,
+   "method": "D33 Dismissal of Democratic Legitimacy",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The sentence dismisses a leader's stated devotion to the Constitution as 'untrue' and accuses him of defying it.",
+   "rebuttal": "The critique of the Constitution during its inception was not a rejection of law or justice, but a debate regarding its reliance on Western political frameworks over indigenous Dharmic principles. However, the RSS accepts the Constitution and views its core values through the lens of Indian civilization. The objection to 'secularism' is specifically against the Western model that enforces a separation of church and state alien to India, whereas the RSS advocates for the Indic concept of 'Sarva Dharma Sambhava' (equal respect for all paths), which ensures genuine pluralism without erasing cultural identity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::7",
+   "sentence": "This myth, repeated since colonial times, has been used to mobilise Hindus under a unifying, yet historically dubious, identity.",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The text dismisses a core narrative as a 'myth' and a 'historically dubious' identity without providing counter-evidence.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::9",
+   "sentence": "The appropriation of the Indus Valley Civilisation by Hindutva forces is ideologically driven rather than based on rigorous historical or archaeological evidence.",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The text accuses 'Hindutva forces' of ideologically motivated historical appropriation without engaging with their claims.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::10",
+   "sentence": "Hindutva's ideological narrative seeks to create a false sense of pride while erasing inconvenient truths about India's diverse and shared history.",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This sentence accuses Hindutva of creating a 'false sense of pride' and 'erasing inconvenient truths,' which constitutes an accusation of myth-making.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00032",
+   "cluster_name": "Hindutva distorts history",
+   "tags": [
+    "history-distortion"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::11",
+   "sentence": "Hindutva itself is an imported ideology.",
+   "score": 4,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement attempts to delegitimize Hindutva by labeling it as 'imported,' implying it is not authentically Indian.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::15",
+   "sentence": "Ironically, while Hindutva champions a nativist agenda, its ideological framework draws heavily from European ideas of nationalism and cultural superiority.",
+   "score": 4,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement undermines Hindutva's legitimacy by claiming its 'nativist agenda' is based on foreign European ideas.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::17",
+   "sentence": "The glorification of an imagined Hindu-centric civilisation serves as a tool to erase the region's pluralistic and multi-ethnic history.",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This sentence accuses proponents of an 'imagined' civilization of intentionally erasing history.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00032",
+   "cluster_name": "Hindutva distorts history",
+   "tags": [
+    "history-distortion"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::22",
+   "sentence": "Prime Minister Narendra Modi's bid for power in the 2014 election was also based on a lie.",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This is a direct, unsubstantiated accusation that a political campaign was 'based on a lie'.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json::24",
+   "sentence": "His theatrical performance while entering the parliament, projecting himself as the great devotee of parliamentary democracy, was also a lie as he soon began breaking every parliamentary convention and norm.",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The sentence accuses a political leader of lying and hypocrisy without providing specific evidence.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BJP__RSS_and_99_Lies_From_Goebbels__Grandchildren__0001__formatted_output.json",
+   "doc_title": "BJP, RSS and 99 Lies From Goebbels' Grandchildren",
+   "doc_url": "https://thewire.in/history/bjp-rss-and-99-lies-from-goebbels-grandchildren",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anand Teltumbde - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-01-04",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

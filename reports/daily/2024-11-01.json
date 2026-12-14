@@ -1,0 +1,892 @@
+{
+ "type": "daily",
+ "period": "2024-11-01",
+ "previous_period": "2024-10-31",
+ "range": [
+  "2024-11-01",
+  "2024-11-01"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:33:26",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 9
+ },
+ "stats": {
+  "counts": {
+   "claims": 9,
+   "documents": 1,
+   "clusters": 2,
+   "unclustered_claims": 7,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.67,
+   "max": 8
+  },
+  "severity": {
+   "low": 0,
+   "medium": 1,
+   "high": 6,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 9
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 1
+   },
+   {
+    "method": "E43 Demonization of Hindu Nationalist Diaspora and Targeting Narratives",
+    "n": 1
+   },
+   {
+    "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+    "n": 1
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 4,
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Misrepresentation of RSS": 3,
+   "Blaming RSS for Societal Problems": 2,
+   "Dehumanization or Hate Speech": 1,
+   "Justification of Harm/Discrimination": 1
+  },
+  "themes": {
+   "unclustered": 7,
+   "extremist-label": 1,
+   "nazi-fascist-comparison": 1,
+   "vigilantes-militias": 1,
+   "anti-muslim-minorities": 1,
+   "hindu-rashtra": 1,
+   "majoritarianism-ethnic-democracy": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00010",
+    "name": "RSS is an extremist paramilitary organisation",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00019",
+    "name": "RSS wants India to be a Hindu nation",
+    "n": 1,
+    "avg_score": 8.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "South Asian Communities in Canada Write To Trudeau",
+    "url": "https://m.thewire.in/article/world/list-rss-affiliates-as-hate-groups-south-asian-communities-in-canada-write-to-trudeau",
+    "source_type": "Media",
+    "claims": 9,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 9,
+    "prev": 9,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 4,
+    "diff": -2,
+    "pct": -50.0
+   },
+   "unclustered_claims": {
+    "cur": 7,
+    "prev": 5,
+    "diff": 2,
+    "pct": 40.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.67,
+   "prev": 5.22,
+   "diff": 1.45,
+   "pct": 27.8
+  },
+  "severity": {
+   "high": {
+    "cur": 6,
+    "prev": 2,
+    "diff": 4,
+    "pct": 200.0
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "low": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 9,
+    "prev": 9,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 2,
+    "diff": 2,
+    "pct": 100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 5,
+    "diff": -2,
+    "pct": -40.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 7,
+    "prev": 5,
+    "diff": 2,
+    "pct": 40.0
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "hindu-rashtra": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "majoritarianism-ethnic-democracy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "vigilantes-militias": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "political-attack": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "victimhood-narrative": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "vigilantes-militias",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "majoritarianism-ethnic-democracy",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "institutions-capture",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "political-attack",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "victimhood-narrative",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "South_Asian_Communities_in_Canada_Write_To_Trudeau__0001__formatted_output.json::4",
+   "sentence": "the government takes India toward their goal of making the country a Hindu ethno-nationalist state in which the 200 million Muslim population and other minority populations such as Sikh, Dalit, Adivasi (indigenous peoples), and Christians are made second class citizens,\" adds the statement.",
+   "score": 8,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses exaggerated, apocalyptic language to claim a deliberate plan to disenfranchise hundreds of millions of citizens.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "South_Asian_Communities_in_Canada_Write_To_Trudeau__0001__formatted_output.json",
+   "doc_title": "South Asian Communities in Canada Write To Trudeau",
+   "doc_url": "https://m.thewire.in/article/world/list-rss-affiliates-as-hate-groups-south-asian-communities-in-canada-write-to-trudeau",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Academics for Palestine – Concordia",
+    "Association des Femmes Musulmanes de Québec",
+    "Canadian Council of Indian Muslims (CCIM)",
+    "Canadian Council of Muslim Women, Montreal",
+    "Canadian Forum for Human Rights and Democracy in India",
+    "Canadians Against Oppression and Persecution (CAOP)",
+    "Canadians for Indian Democracy (CID)",
+    "Canadians for Peace and Justice in Kashmir (CPJK)",
+    "Centre sur l’asie du sud (CERAS)",
+    "Critical Diasporic South Asian Feminisms",
+    "External Affairs – Students’ Society of McGill University",
+    "Femmes de diverses origines/Women of Diverse Origins",
+    "Hindus for Human Rights",
+    "International Council of Indian Muslims (ICIM)",
+    "Just Peace Advocates/Mouvement Pour Une Paix Juste",
+    "Justice For All Canada",
+    "Palestinian and Jewish Unity (PAJU)",
+    "Quebec Public Interest Research Group – Concordia (QPIRG)",
+    "Rang Collective: Arts for Solidarity",
+    "Solidarity Across Borders",
+    "South Asian Dalit Adivasi Network-Canada (SADAN)",
+    "South Asian Diaspora Action Collective (SADAC)",
+    "South Asian Women’s Community Centre (SAWCC)",
+    "Tadamon!",
+    "Teesri Duniya Theatre",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00019",
+   "cluster_name": "RSS wants India to be a Hindu nation",
+   "tags": [
+    "anti-muslim-minorities",
+    "hindu-rashtra",
+    "majoritarianism-ethnic-democracy"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "South_Asian_Communities_in_Canada_Write_To_Trudeau__0001__formatted_output.json::7",
+   "sentence": "The extensive network of Hindu nationalists and their affiliates in Canada and worldwide is well documented, and now we know this network in Canada is involved in a disturbing pattern of coercion, organized crime and deadly violence,\" adds the statement.",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the entire 'network of Hindu nationalists' of organized crime and deadly violence without specific evidence.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "South_Asian_Communities_in_Canada_Write_To_Trudeau__0001__formatted_output.json",
+   "doc_title": "South Asian Communities in Canada Write To Trudeau",
+   "doc_url": "https://m.thewire.in/article/world/list-rss-affiliates-as-hate-groups-south-asian-communities-in-canada-write-to-trudeau",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Academics for Palestine – Concordia",
+    "Association des Femmes Musulmanes de Québec",
+    "Canadian Council of Indian Muslims (CCIM)",
+    "Canadian Council of Muslim Women, Montreal",
+    "Canadian Forum for Human Rights and Democracy in India",
+    "Canadians Against Oppression and Persecution (CAOP)",
+    "Canadians for Indian Democracy (CID)",
+    "Canadians for Peace and Justice in Kashmir (CPJK)",
+    "Centre sur l’asie du sud (CERAS)",
+    "Critical Diasporic South Asian Feminisms",
+    "External Affairs – Students’ Society of McGill University",
+    "Femmes de diverses origines/Women of Diverse Origins",
+    "Hindus for Human Rights",
+    "International Council of Indian Muslims (ICIM)",
+    "Just Peace Advocates/Mouvement Pour Une Paix Juste",
+    "Justice For All Canada",
+    "Palestinian and Jewish Unity (PAJU)",
+    "Quebec Public Interest Research Group – Concordia (QPIRG)",
+    "Rang Collective: Arts for Solidarity",
+    "Solidarity Across Borders",
+    "South Asian Dalit Adivasi Network-Canada (SADAN)",
+    "South Asian Diaspora Action Collective (SADAC)",
+    "South Asian Women’s Community Centre (SAWCC)",
+    "Tadamon!",
+    "Teesri Duniya Theatre",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "South_Asian_Communities_in_Canada_Write_To_Trudeau__0001__formatted_output.json::2",
+   "sentence": "The statement adds that the BJP is the political arm of RSS - which is a paramilitary organisation which promotes \"Hindutva\" or Hindu nationalism, inspired by European Fascism.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct, unqualified comparison of Hindutva to European Fascism.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "South_Asian_Communities_in_Canada_Write_To_Trudeau__0001__formatted_output.json",
+   "doc_title": "South Asian Communities in Canada Write To Trudeau",
+   "doc_url": "https://m.thewire.in/article/world/list-rss-affiliates-as-hate-groups-south-asian-communities-in-canada-write-to-trudeau",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Academics for Palestine – Concordia",
+    "Association des Femmes Musulmanes de Québec",
+    "Canadian Council of Indian Muslims (CCIM)",
+    "Canadian Council of Muslim Women, Montreal",
+    "Canadian Forum for Human Rights and Democracy in India",
+    "Canadians Against Oppression and Persecution (CAOP)",
+    "Canadians for Indian Democracy (CID)",
+    "Canadians for Peace and Justice in Kashmir (CPJK)",
+    "Centre sur l’asie du sud (CERAS)",
+    "Critical Diasporic South Asian Feminisms",
+    "External Affairs – Students’ Society of McGill University",
+    "Femmes de diverses origines/Women of Diverse Origins",
+    "Hindus for Human Rights",
+    "International Council of Indian Muslims (ICIM)",
+    "Just Peace Advocates/Mouvement Pour Une Paix Juste",
+    "Justice For All Canada",
+    "Palestinian and Jewish Unity (PAJU)",
+    "Quebec Public Interest Research Group – Concordia (QPIRG)",
+    "Rang Collective: Arts for Solidarity",
+    "Solidarity Across Borders",
+    "South Asian Dalit Adivasi Network-Canada (SADAN)",
+    "South Asian Diaspora Action Collective (SADAC)",
+    "South Asian Women’s Community Centre (SAWCC)",
+    "Tadamon!",
+    "Teesri Duniya Theatre",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00010",
+   "cluster_name": "RSS is an extremist paramilitary organisation",
+   "tags": [
+    "extremist-label",
+    "nazi-fascist-comparison",
+    "vigilantes-militias"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "South_Asian_Communities_in_Canada_Write_To_Trudeau__0001__formatted_output.json::3",
+   "sentence": "Founders of RSS explicitly espoused Fascist ideology",
+   "score": 7,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents a contested historical claim as an established fact to build a negative narrative.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "South_Asian_Communities_in_Canada_Write_To_Trudeau__0001__formatted_output.json",
+   "doc_title": "South Asian Communities in Canada Write To Trudeau",
+   "doc_url": "https://m.thewire.in/article/world/list-rss-affiliates-as-hate-groups-south-asian-communities-in-canada-write-to-trudeau",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Academics for Palestine – Concordia",
+    "Association des Femmes Musulmanes de Québec",
+    "Canadian Council of Indian Muslims (CCIM)",
+    "Canadian Council of Muslim Women, Montreal",
+    "Canadian Forum for Human Rights and Democracy in India",
+    "Canadians Against Oppression and Persecution (CAOP)",
+    "Canadians for Indian Democracy (CID)",
+    "Canadians for Peace and Justice in Kashmir (CPJK)",
+    "Centre sur l’asie du sud (CERAS)",
+    "Critical Diasporic South Asian Feminisms",
+    "External Affairs – Students’ Society of McGill University",
+    "Femmes de diverses origines/Women of Diverse Origins",
+    "Hindus for Human Rights",
+    "International Council of Indian Muslims (ICIM)",
+    "Just Peace Advocates/Mouvement Pour Une Paix Juste",
+    "Justice For All Canada",
+    "Palestinian and Jewish Unity (PAJU)",
+    "Quebec Public Interest Research Group – Concordia (QPIRG)",
+    "Rang Collective: Arts for Solidarity",
+    "Solidarity Across Borders",
+    "South Asian Dalit Adivasi Network-Canada (SADAN)",
+    "South Asian Diaspora Action Collective (SADAC)",
+    "South Asian Women’s Community Centre (SAWCC)",
+    "Tadamon!",
+    "Teesri Duniya Theatre",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "South_Asian_Communities_in_Canada_Write_To_Trudeau__0001__formatted_output.json::8",
+   "sentence": "list the RSS and its affiliates in Canada as hate groups/far right extremist groups.",
+   "score": 7,
+   "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "This is a direct call for the state to apply a discriminatory label and take action against the organization.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "South_Asian_Communities_in_Canada_Write_To_Trudeau__0001__formatted_output.json",
+   "doc_title": "South Asian Communities in Canada Write To Trudeau",
+   "doc_url": "https://m.thewire.in/article/world/list-rss-affiliates-as-hate-groups-south-asian-communities-in-canada-write-to-trudeau",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Academics for Palestine – Concordia",
+    "Association des Femmes Musulmanes de Québec",
+    "Canadian Council of Indian Muslims (CCIM)",
+    "Canadian Council of Muslim Women, Montreal",
+    "Canadian Forum for Human Rights and Democracy in India",
+    "Canadians Against Oppression and Persecution (CAOP)",
+    "Canadians for Indian Democracy (CID)",
+    "Canadians for Peace and Justice in Kashmir (CPJK)",
+    "Centre sur l’asie du sud (CERAS)",
+    "Critical Diasporic South Asian Feminisms",
+    "External Affairs – Students’ Society of McGill University",
+    "Femmes de diverses origines/Women of Diverse Origins",
+    "Hindus for Human Rights",
+    "International Council of Indian Muslims (ICIM)",
+    "Just Peace Advocates/Mouvement Pour Une Paix Juste",
+    "Justice For All Canada",
+    "Palestinian and Jewish Unity (PAJU)",
+    "Quebec Public Interest Research Group – Concordia (QPIRG)",
+    "Rang Collective: Arts for Solidarity",
+    "Solidarity Across Borders",
+    "South Asian Dalit Adivasi Network-Canada (SADAN)",
+    "South Asian Diaspora Action Collective (SADAC)",
+    "South Asian Women’s Community Centre (SAWCC)",
+    "Tadamon!",
+    "Teesri Duniya Theatre",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "South_Asian_Communities_in_Canada_Write_To_Trudeau__0001__formatted_output.json::5",
+   "sentence": "Under this Hindu nationalist government, atrocities against minorities in India have been carried out with impunity and often with complicity.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a sweeping, unsubstantiated accusation of state complicity in atrocities against minorities.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "South_Asian_Communities_in_Canada_Write_To_Trudeau__0001__formatted_output.json",
+   "doc_title": "South Asian Communities in Canada Write To Trudeau",
+   "doc_url": "https://m.thewire.in/article/world/list-rss-affiliates-as-hate-groups-south-asian-communities-in-canada-write-to-trudeau",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Academics for Palestine – Concordia",
+    "Association des Femmes Musulmanes de Québec",
+    "Canadian Council of Indian Muslims (CCIM)",
+    "Canadian Council of Muslim Women, Montreal",
+    "Canadian Forum for Human Rights and Democracy in India",
+    "Canadians Against Oppression and Persecution (CAOP)",
+    "Canadians for Indian Democracy (CID)",
+    "Canadians for Peace and Justice in Kashmir (CPJK)",
+    "Centre sur l’asie du sud (CERAS)",
+    "Critical Diasporic South Asian Feminisms",
+    "External Affairs – Students’ Society of McGill University",
+    "Femmes de diverses origines/Women of Diverse Origins",
+    "Hindus for Human Rights",
+    "International Council of Indian Muslims (ICIM)",
+    "Just Peace Advocates/Mouvement Pour Une Paix Juste",
+    "Justice For All Canada",
+    "Palestinian and Jewish Unity (PAJU)",
+    "Quebec Public Interest Research Group – Concordia (QPIRG)",
+    "Rang Collective: Arts for Solidarity",
+    "Solidarity Across Borders",
+    "South Asian Dalit Adivasi Network-Canada (SADAN)",
+    "South Asian Diaspora Action Collective (SADAC)",
+    "South Asian Women’s Community Centre (SAWCC)",
+    "Tadamon!",
+    "Teesri Duniya Theatre",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "South_Asian_Communities_in_Canada_Write_To_Trudeau__0001__formatted_output.json::6",
+   "sentence": "The evidence in recent reports confirm a network of these extremist groups are targeting Sikhs and other diasporic Indian minority communities and activists in Canada and the US.",
+   "score": 6,
+   "method": "E43 Demonization of Hindu Nationalist Diaspora and Targeting Narratives",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Portrays diaspora groups as a network of 'extremist groups' whose primary function is targeting minorities.",
+   "rebuttal": "The RSS ideology is rooted in 'Integral Humanism' and 'cultural nationalism,' which emphasize social harmony and 'mutual respect.' Charges of intolerance are projections of Western exclusionary histories onto a Dharmic framework that accepts pluralism ('Sarva Dharma Sambhava'). Furthermore, the organization actively promotes the role of women through parallel structures like the Rashtra Sevika Samiti.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "South_Asian_Communities_in_Canada_Write_To_Trudeau__0001__formatted_output.json",
+   "doc_title": "South Asian Communities in Canada Write To Trudeau",
+   "doc_url": "https://m.thewire.in/article/world/list-rss-affiliates-as-hate-groups-south-asian-communities-in-canada-write-to-trudeau",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Academics for Palestine – Concordia",
+    "Association des Femmes Musulmanes de Québec",
+    "Canadian Council of Indian Muslims (CCIM)",
+    "Canadian Council of Muslim Women, Montreal",
+    "Canadian Forum for Human Rights and Democracy in India",
+    "Canadians Against Oppression and Persecution (CAOP)",
+    "Canadians for Indian Democracy (CID)",
+    "Canadians for Peace and Justice in Kashmir (CPJK)",
+    "Centre sur l’asie du sud (CERAS)",
+    "Critical Diasporic South Asian Feminisms",
+    "External Affairs – Students’ Society of McGill University",
+    "Femmes de diverses origines/Women of Diverse Origins",
+    "Hindus for Human Rights",
+    "International Council of Indian Muslims (ICIM)",
+    "Just Peace Advocates/Mouvement Pour Une Paix Juste",
+    "Justice For All Canada",
+    "Palestinian and Jewish Unity (PAJU)",
+    "Quebec Public Interest Research Group – Concordia (QPIRG)",
+    "Rang Collective: Arts for Solidarity",
+    "Solidarity Across Borders",
+    "South Asian Dalit Adivasi Network-Canada (SADAN)",
+    "South Asian Diaspora Action Collective (SADAC)",
+    "South Asian Women’s Community Centre (SAWCC)",
+    "Tadamon!",
+    "Teesri Duniya Theatre",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "South_Asian_Communities_in_Canada_Write_To_Trudeau__0001__formatted_output.json::9",
+   "sentence": "These groups often deflect criticism by invoking \"hinduphobia\", which has been profusely debunked,\" says the statement.",
+   "score": 6,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Actively dismisses concerns of prejudice by labeling them a debunked deflection tactic, invalidating the experience.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "South_Asian_Communities_in_Canada_Write_To_Trudeau__0001__formatted_output.json",
+   "doc_title": "South Asian Communities in Canada Write To Trudeau",
+   "doc_url": "https://m.thewire.in/article/world/list-rss-affiliates-as-hate-groups-south-asian-communities-in-canada-write-to-trudeau",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Academics for Palestine – Concordia",
+    "Association des Femmes Musulmanes de Québec",
+    "Canadian Council of Indian Muslims (CCIM)",
+    "Canadian Council of Muslim Women, Montreal",
+    "Canadian Forum for Human Rights and Democracy in India",
+    "Canadians Against Oppression and Persecution (CAOP)",
+    "Canadians for Indian Democracy (CID)",
+    "Canadians for Peace and Justice in Kashmir (CPJK)",
+    "Centre sur l’asie du sud (CERAS)",
+    "Critical Diasporic South Asian Feminisms",
+    "External Affairs – Students’ Society of McGill University",
+    "Femmes de diverses origines/Women of Diverse Origins",
+    "Hindus for Human Rights",
+    "International Council of Indian Muslims (ICIM)",
+    "Just Peace Advocates/Mouvement Pour Une Paix Juste",
+    "Justice For All Canada",
+    "Palestinian and Jewish Unity (PAJU)",
+    "Quebec Public Interest Research Group – Concordia (QPIRG)",
+    "Rang Collective: Arts for Solidarity",
+    "Solidarity Across Borders",
+    "South Asian Dalit Adivasi Network-Canada (SADAN)",
+    "South Asian Diaspora Action Collective (SADAC)",
+    "South Asian Women’s Community Centre (SAWCC)",
+    "Tadamon!",
+    "Teesri Duniya Theatre",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "South_Asian_Communities_in_Canada_Write_To_Trudeau__0001__formatted_output.json::1",
+   "sentence": "The presence of Sangh Parivar and RSS-related groups sadly but predictably overlaps with various incidents of Hindu supremacist rhetoric and actions in Canada,\" states the 2023 report.",
+   "score": 5,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses suggestive language ('predictably overlaps') to imply a causal link between RSS presence and supremacist actions without evidence.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "South_Asian_Communities_in_Canada_Write_To_Trudeau__0001__formatted_output.json",
+   "doc_title": "South Asian Communities in Canada Write To Trudeau",
+   "doc_url": "https://m.thewire.in/article/world/list-rss-affiliates-as-hate-groups-south-asian-communities-in-canada-write-to-trudeau",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Academics for Palestine – Concordia",
+    "Association des Femmes Musulmanes de Québec",
+    "Canadian Council of Indian Muslims (CCIM)",
+    "Canadian Council of Muslim Women, Montreal",
+    "Canadian Forum for Human Rights and Democracy in India",
+    "Canadians Against Oppression and Persecution (CAOP)",
+    "Canadians for Indian Democracy (CID)",
+    "Canadians for Peace and Justice in Kashmir (CPJK)",
+    "Centre sur l’asie du sud (CERAS)",
+    "Critical Diasporic South Asian Feminisms",
+    "External Affairs – Students’ Society of McGill University",
+    "Femmes de diverses origines/Women of Diverse Origins",
+    "Hindus for Human Rights",
+    "International Council of Indian Muslims (ICIM)",
+    "Just Peace Advocates/Mouvement Pour Une Paix Juste",
+    "Justice For All Canada",
+    "Palestinian and Jewish Unity (PAJU)",
+    "Quebec Public Interest Research Group – Concordia (QPIRG)",
+    "Rang Collective: Arts for Solidarity",
+    "Solidarity Across Borders",
+    "South Asian Dalit Adivasi Network-Canada (SADAN)",
+    "South Asian Diaspora Action Collective (SADAC)",
+    "South Asian Women’s Community Centre (SAWCC)",
+    "Tadamon!",
+    "Teesri Duniya Theatre",
+    "thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

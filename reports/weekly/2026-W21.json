@@ -1,0 +1,241 @@
+{
+ "type": "weekly",
+ "period": "2026-W21",
+ "previous_period": "2026-W20",
+ "range": [
+  "2026-05-18",
+  "2026-05-24"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:36",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 1,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.0,
+   "max": 6
+  },
+  "severity": {
+   "low": 0,
+   "medium": 0,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Dehumanization or Hate Speech": 1,
+   "Justification of Harm/Discrimination": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "RSS Leader's Call for Dialogue With Pakistan",
+    "url": "https://m.thewire.in/article/politics/under-us-pressure-rss-leaders-call-for-dialogue-with-pakistan",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 6.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 7,
+    "diff": -6,
+    "pct": -85.7
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 6.0,
+   "prev": 3.71,
+   "diff": 2.29,
+   "pct": 61.7
+  },
+  "severity": {
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 7,
+    "diff": -6,
+    "pct": -85.7
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "political-attack": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "RSS_Leader_s_Call_for_Dialogue_With_Pakistan__0001__formatted_output.json::1",
+   "sentence": "In its 2026 Annual Report, the US Commission on International Religious Freedom (USCIRF) recommended that the US should impose sanctions on the RS S and designate India as a \"Country of Particular Concern.",
+   "score": 6,
+   "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "The sentence reports a recommendation for official sanctions against the RSS, which is a form of institutional ostracism.",
+   "rebuttal": "The characterisation advanced by USCIRF is based on a fundamental misinterpretation of India's social fabric and the foundational principles of the RSS. The Government of India has consistently rejected USCIRF's reports as “motivated and biased,” stating they rely on “questionable sources and ideological narratives rather than objective facts.” The recommendation to sanction the RSS, a socio-cultural organisation, ignores its extensive social service work. Affiliated organisations like Sevabharati run thousands of projects in education, health, and disaster relief, serving all communities without discrimination of caste or creed. The RSS framework is rooted in a civilisational concept of *Rashtra* (polity) that is culturally inclusive and predates Western notions of the nation-state. Applying Western metrics of religious freedom while ignoring India's inherent pluralism and dharmic traditions of mutual respect leads to distorted conclusions that do not reflect the ground reality of India's diverse and coexistent society.",
+   "rebuttal_source": "https://www.hindustantimes.com/india-news/india-dismisses-uscirf-report-describes-it-as-motivated-and-biased-101710688941038.html",
+   "claim_attribution": [
+    "US Commission on International Religious Freedom",
+    "USCIRF"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "RSS_Leader_s_Call_for_Dialogue_With_Pakistan__0001__formatted_output.json",
+   "doc_title": "RSS Leader's Call for Dialogue With Pakistan",
+   "doc_url": "https://m.thewire.in/article/politics/under-us-pressure-rss-leaders-call-for-dialogue-with-pakistan",
+   "doc_category": "Media",
+   "doc_authors": [
+    "US Commission on International Religious Freedom",
+    "USCIRF"
+   ],
+   "doc_score": 6.0,
+   "site": "thewire.in",
+   "pub_date": "2026-05-18",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  }
+ ]
+}

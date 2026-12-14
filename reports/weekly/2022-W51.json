@@ -1,0 +1,223 @@
+{
+ "type": "weekly",
+ "period": "2022-W51",
+ "previous_period": "2022-W50",
+ "range": [
+  "2022-12-19",
+  "2022-12-25"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:27:57",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 4
+  },
+  "severity": {
+   "low": 1,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "A Day With the Bharat Jodo Yatra in Haryana",
+    "url": "https://livewire.thewire.in/livewire/a-day-with-the-bharat-jodo-yatra-in-haryana/",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 4.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.0,
+   "prev": 4.6,
+   "diff": -0.6,
+   "pct": -13.0
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "high": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "A_Day_With_the_Bharat_Jodo_Yatra_in_Haryana__0001__formatted_output.json::1",
+   "sentence": "Yes, that's what the RSS in pre-independent India also felt, that India would never become independent, but Mahatma Gandhi led us to freedom, didn't he?",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents a negative and unsubstantiated historical claim about the RSS's stance on independence to discredit its nationalist credentials.",
+   "rebuttal": "This characterisation misrepresents the historical record of the RSS and its founder, Dr. K.B. Hedgewar. Far from being pessimistic, Dr. Hedgewar was an active participant in the freedom struggle, having been a part of revolutionary groups like the Anushilan Samiti before joining the Indian National Congress. He was imprisoned for a year for his role in the 1921 Non-Cooperation Movement. In 1930, he again participated in the Civil Disobedience Movement, leading the 'Jungle Satyagraha' near Pusad, for which he was sentenced to nine months in prison. His vision in founding the RSS was that political freedom required a strong, unified, and self-reliant society to be sustainable. The Sangh's focus on character-building and social organisation was thus seen as the essential groundwork for achieving and preserving 'Purna Swaraj' (complete independence), complementing the political struggle with a cultural and social one.",
+   "rebuttal_source": "https://vskbharat.com/dr-hedgewar-a-symbol-of-patriotism-and-selfless-service/?lang=en",
+   "claim_attribution": [
+    "Anonymous"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "A_Day_With_the_Bharat_Jodo_Yatra_in_Haryana__0001__formatted_output.json",
+   "doc_title": "A Day With the Bharat Jodo Yatra in Haryana",
+   "doc_url": "https://livewire.thewire.in/livewire/a-day-with-the-bharat-jodo-yatra-in-haryana/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Anonymous"
+   ],
+   "doc_score": 4.0,
+   "site": "thewire.in",
+   "pub_date": "2022-12-24",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

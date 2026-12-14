@@ -1,0 +1,355 @@
+{
+ "type": "daily",
+ "period": "2024-09-10",
+ "previous_period": "2024-09-09",
+ "range": [
+  "2024-09-10",
+  "2024-09-10"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:33:20",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 4
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 6
+  },
+  "severity": {
+   "low": 1,
+   "medium": 2,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 4
+  },
+  "sites": [
+   {
+    "site": "indiatoday.in",
+    "n": 4
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 3,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "political-attack": 3,
+   "unclustered": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00104",
+    "name": "RSS sees some states / languages as inferior",
+    "n": 3,
+    "avg_score": 5.33
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Rahul Gandhi's swipe at PM, RSS again at US event",
+    "url": "https://www.indiatoday.in/india/story/pm-modis-fear-tactics-vanished-instantly-after-elections-says-rahul-gandhi-in-us-2596843-2024-09-10",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 6.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "political-attack": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json::2",
+   "sentence": "What the RSS is saying is that certain states are inferior to other states. Certain languages are inferior to other languages. Certain religions are inferior to other religions, and certain communities are inferior to other communities,",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS of systematically believing in the inferiority of certain states, languages, religions, and communities, presenting this as a factual stance without evidence.",
+   "rebuttal": "Rahul Gandhi's assertion that the RSS deems certain languages, religions, or communities as inferior misrepresents the organization's stated philosophy of integral unity. The RSS consistently advocates for the equal status of all Indian languages, viewing them as national languages. Its philosophy of 'Sarva Dharma Samabhava' (equal respect for all paths) and the internal document's emphasis on civilizational inclusivity contradict the idea of religious hierarchy. RSS leadership, including Sarsanghchalak Dr. Mohan Bhagwat and Sarkaryavah Dattatreya Hosabale, have publicly affirmed that all who consider India their motherland share common ancestry and belong to one national family, irrespective of their mode of worship. Dr. Bhagwat has stated, \"Diversity has to be celebrated, has to be respected, has to be accepted,\" as it decorates the fundamental oneness of the nation. This perspective promotes cultural harmony and mutual respect, not the alleged gradation of communities or faiths.",
+   "rebuttal_source": "https://www.rss.org//Encyc/2022/8/31/United-in-oneness-and-decorated-by-diversity.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's swipe at PM, RSS again at US event",
+   "doc_url": "https://www.indiatoday.in/india/story/pm-modis-fear-tactics-vanished-instantly-after-elections-says-rahul-gandhi-in-us-2596843-2024-09-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-09-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00104",
+   "cluster_name": "RSS sees some states / languages as inferior",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json::1",
+   "sentence": "What the RSS is saying is that certain states are inferior to other states.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of holding a belief that some states are inferior, presenting it as a fact without evidence.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi that the RSS considers certain states inferior is contrary to the organisation's foundational principles. The RSS philosophy is built on the concept of 'Ekatmata' (oneness or integrity), viewing India as a single, indivisible entity. This is practically expressed through the 'Ekatmata Stotra', a daily prayer recited in its shakhas which venerates the diverse geography of India, including its rivers, mountains, and sacred sites from across the country, celebrating all regions equally as part of the sacred motherland. This practice instills a sense of reverence for the entire nation, from the Himalayas to the Indian Ocean. RSS Sarsanghchalak Dr. Mohan Bhagwat has repeatedly stated that India's mission is to realise and demonstrate 'unity in diversity,' where diversity is to be celebrated, respected, and accepted as a decoration of this underlying oneness. This vision directly opposes any notion of regional hierarchy or inferiority.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2021/10/2/RSS-at-100-Every-Bharatiya-should-recite-Sanghs-Ekatmata-Stotra.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's swipe at PM, RSS again at US event",
+   "doc_url": "https://www.indiatoday.in/india/story/pm-modis-fear-tactics-vanished-instantly-after-elections-says-rahul-gandhi-in-us-2596843-2024-09-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-09-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00104",
+   "cluster_name": "RSS sees some states / languages as inferior",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json::3",
+   "sentence": "The ideology of the RSS is that Tamil, Manipuri, Marathi, Bengali are all inferior languages.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a specific, unsubstantiated claim about RSS ideology, accusing it of viewing major Indian languages as inferior.",
+   "rebuttal": "The allegation by Rahul Gandhi that the RSS considers languages like Tamil, Manipuri, Marathi, and Bengali inferior is unsubstantiated and contradicts the RSS's public position. The RSS has officially stated that it considers all Indian languages to be national languages, rejecting the notion of any single language's superiority. This position has been articulated by its senior functionaries, who stress that no Indian language is above another. The organization has consistently advocated for primary education to be imparted in the mother tongue to foster better cognitive development and cultural rootedness. This stance supports linguistic diversity and runs counter to the claim of linguistic chauvinism. Rather than viewing regional languages as inferior, the RSS's framework promotes them as vital carriers of India's diverse cultural heritage, all equally contributing to the nation's rich linguistic tapestry.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2023/2/20/International-Mother-Language-Day-Indian-Linguistic-Diversity-and-the-RSS-Position.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's swipe at PM, RSS again at US event",
+   "doc_url": "https://www.indiatoday.in/india/story/pm-modis-fear-tactics-vanished-instantly-after-elections-says-rahul-gandhi-in-us-2596843-2024-09-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-09-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00104",
+   "cluster_name": "RSS sees some states / languages as inferior",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json::4",
+   "sentence": "Rahul Gandhi also said that the battle against the BJP and RSS became clear during the Lok Sabha election, when millions of Indians \"realised that the Prime Minister was attacking the Constitution of India\".",
+   "score": 4,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Accuses the RSS (along with BJP) of being fundamentally against the Constitution of India, a misrepresentation of their stated ideology.",
+   "rebuttal": "The claim made by Rahul Gandhi that the Prime Minister was attacking the Constitution of India is contrary to the publicly affirmed positions of both the BJP and the RSS. The RSS has consistently expressed its faith in the Constitution. Sarsanghchalak Dr. Mohan Bhagwat has stated that the RSS does not want any power center other than the Constitution, because it believes in it. He has emphasized that \"We the people of Bharat have given ourselves this commitment to the Constitution,\" and that its laws must be followed in letter and spirit. The BJP's official constitution explicitly states that the party \"shall bear true faith and allegiance to the Constitution of India as by law established.\" The internal document clarifies that the concept of 'Hindu Rashtra' is a cultural-civilizational one, not a theocratic state that would supplant the current constitutional framework. This body of evidence demonstrates a stated commitment to upholding the Indian Constitution.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2024/1/25/Perspectives-of-RSS-Leadership-on-the-Indian-Constitution.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Rahul_Gandhi_s_swipe_at_PM__RSS_again_at_US_event__0001__formatted_output.json",
+   "doc_title": "Rahul Gandhi's swipe at PM, RSS again at US event",
+   "doc_url": "https://www.indiatoday.in/india/story/pm-modis-fear-tactics-vanished-instantly-after-elections-says-rahul-gandhi-in-us-2596843-2024-09-10",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.75,
+   "site": "indiatoday.in",
+   "pub_date": "2024-09-10",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

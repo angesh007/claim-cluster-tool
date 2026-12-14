@@ -1,0 +1,1437 @@
+{
+ "type": "daily",
+ "period": "2023-01-30",
+ "previous_period": "2023-01-29",
+ "range": [
+  "2023-01-30",
+  "2023-01-30"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:21",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 21,
+  "meta.published_date": 11
+ },
+ "stats": {
+  "counts": {
+   "claims": 32,
+   "documents": 2,
+   "clusters": 2,
+   "unclustered_claims": 27,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.72,
+   "max": 7
+  },
+  "severity": {
+   "low": 14,
+   "medium": 11,
+   "high": 7,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 32
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 11
+   }
+  ],
+  "methods": [
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 4
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 4
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 3
+   },
+   {
+    "method": "B8 Misappropriation of Symbols and Practices",
+    "n": 3
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   },
+   {
+    "method": "C21 Collective Guilt and Punishment",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 2
+   },
+   {
+    "method": "D32 Inducing Perpetrator Stigma via Decontextualized History",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 12,
+   "Misrepresentation of RSS": 10,
+   "Fear-Mongering (\"hindutva\")": 9,
+   "Dehumanization or Hate Speech": 7,
+   "Blaming RSS for Societal Problems": 4,
+   "Justification of Harm/Discrimination": 2
+  },
+  "themes": {
+   "unclustered": 27,
+   "political-attack": 5,
+   "flag-constitution": 3,
+   "communal-violence": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00103",
+    "name": "Lal Chowk flag hoisting as 'RSS agenda'",
+    "n": 3,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00172",
+    "name": "Rahul Gandhi: RSS instigates violence",
+    "n": 2,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+    "url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+    "source_type": "Media",
+    "claims": 21,
+    "doc_score": 10.0
+   },
+   {
+    "title": "Bharat Jodo Yatra Highlights: Was warned I might be ...",
+    "url": "https://indianexpress.com/article/political-pulse/bharat-jodo-yatra-rahul-gandhi-kashmir-live-updates-8410436/",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 8.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 32,
+    "prev": 0,
+    "diff": 32,
+    "pct": null
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 27,
+    "prev": 0,
+    "diff": 27,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.72,
+   "prev": 0,
+   "diff": 4.72,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   },
+   "medium": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "high": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 32,
+    "prev": 0,
+    "diff": 32,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 27,
+    "prev": 0,
+    "diff": 27,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::20",
+   "sentence": "A few days later, he again warned that they remained a fascist body:",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author's framing presents and endorses the direct and unqualified equivalence of the RSS with a 'fascist body'.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::2",
+   "sentence": "If Partition could largely be ascribed to Muslim communalism, aided by colonialism, then Hindu communalism bears the responsibility for the assassination of the \"greatest living Hindu\".",
+   "score": 6,
+   "method": "C21 Collective Guilt and Punishment",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "Assigns collective responsibility for a specific criminal act (assassination) to a broad ideological group ('Hindu communalism').",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::4",
+   "sentence": "In any case, as the political guru of Godse and Apte, whose acquittal was only on technical legal grounds, he stood indicted in the eyes of the public as politically and individually responsible and morally culpable for the act.",
+   "score": 6,
+   "method": "D32 Inducing Perpetrator Stigma via Decontextualized History",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Dismisses a legal exoneration as a mere 'technical legal ground' to impose perpetual moral and political guilt, ignoring the verdict.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::12",
+   "sentence": "After independence, Hindu communal groups moved from trying to influence the Congress to direct provocation of \"organised\" communal \"violence\" .",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses 'Hindu communal groups' of orchestrating organized communal violence, presenting it as a factual statement.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::15",
+   "sentence": "Gandhi's assassination left Nehru in no doubt that the votaries of a Hindu rashtra were planning a seizure of power, no less:",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The author endorses and presents as fact the conspiracy theory that supporters of Hindu Rashtra were planning a coup d'etat.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::18",
+   "sentence": "Nehru was also fully aware of the RSS method of penetrating the government services, and he knew that this was very dangerous.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames the presence of RSS members in government as a sinister conspiracy of 'penetrating' services, rather than citizens participating in public life.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json::7",
+   "sentence": "I did not do the Yatra for myself or Congress, the aim is to stand against an ideology that wants to destroy the foundation of the country.",
+   "score": 6,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses an ideology, identified in context as that of the RSS/BJP, of wanting to \"destroy the foundation of the country,\" which is a form of an accusation of treason.",
+   "rebuttal": "The assertion by Rahul Gandhi that the RSS ideology seeks to destroy the nation's foundation misinterprets its core objective. The RSS defines its mission as 'man-making and nation-building,' aimed at strengthening India's civilisational foundations. According to its philosophy, the Indian 'Rashtra' is a cultural and spiritual entity that predates modern political structures. Its ideology, Hindutva, is presented as a decolonial project to reclaim this civilisational identity after centuries of foreign rule and intellectual colonisation. The focus on dharma, social harmony (samajik samarasata), and selfless service is intended to unify and rejuvenate society from the grassroots up. Far from being destructive, the RSS views its work as preserving the very cultural and ethical fabric that constitutes the nation's authentic foundation.",
+   "rebuttal_source": "https://www.rss.org/eng/story/man-making-is-the-mission-of-the-rss-dr-mohan-bhagwat/299613.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json",
+   "doc_title": "Bharat Jodo Yatra Highlights: Was warned I might be ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/bharat-jodo-yatra-rahul-gandhi-kashmir-live-updates-8410436/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi",
+    "Mehbooba Mufti",
+    "Congress"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::1",
+   "sentence": "The RSS did its best to distance itself from Nathuram Godse, but their words were false and unconvincing.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author presents their own judgment that the RSS's statements are 'false and unconvincing' as a factual statement, reinforcing a narrative of guilt.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::3",
+   "sentence": "There is consensus that it was an extreme wing of the Hindu Mahasabha led by Savarkar that was behind Gandhi's murder .",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents a historically contested viewpoint as an established 'consensus' to definitively link Savarkar to the murder plot.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::5",
+   "sentence": "The RSS, however, in its usual duplicitous manner, has insisted that he was not associated with them.",
+   "score": 5,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Characterizes the RSS with the ad hominem 'usual duplicitous manner,' presenting dishonesty as an inherent trait.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::6",
+   "sentence": "It is well known that the separate existence of the two organisations meant only a division of labour towards the same end.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "13.1 Conflations: RSS founders, present day leaders, RSS, sangh Parivar, Hindutva ideology – any flaws identified with one of these is automatically projected on all of them.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Asserts a conspiratorial 'division of labour' between the RSS and Hindu Mahasabha as a 'well known' fact without evidence.",
+   "rebuttal": "Western academic categories often impose 'alien molds' on Indian reality, distorting fluid social structures like 'varna' and 'jati' into rigid hierarchies. Challenging these narratives is an act of intellectual decolonization, aiming to present a truthful picture of India's organic social order.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::9",
+   "sentence": "But then this is not surprising given his earlier history of apologies, undertakings and assurances of good behaviour .",
+   "score": 5,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Selectively uses Savarkar's mercy petitions out of context to frame his entire character as inherently flawed and untrustworthy.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::11",
+   "sentence": "While the actual conspiracy may have been hatched by a small group directly under Savarkar's control, in the ultimate analysis it was the atmosphere of hatred and bitterness in the strife-torn days of 1947 that made such a heinous crime possible.",
+   "score": 5,
+   "method": "C21 Collective Guilt and Punishment",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "Begins by asserting Savarkar's control as a fact, then expands blame for the crime to a vaguely defined 'atmosphere of hatred' attributed to the Hindu Right.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::19",
+   "sentence": "this did not mean that he believed that that the tiger has changed its spots.",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The author uses a dehumanizing animal metaphor ('the tiger has changed its spots') to imply the RSS is inherently savage and unchangeable.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::21",
+   "sentence": "The tide of communalism that was threatening to submerge the nation was thus pushed back with a Herculean effort on the part of India's national leadership.",
+   "score": 5,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses apocalyptic language ('threatening to submerge the nation') to describe the influence of 'communalism,' which the article equates with the Hindu Right.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json::1",
+   "sentence": "The Wayanad MP accused Prime Minister Narendra Modi, Union Home Minister Amit Shah, National Security Advisor (NSA) Ajit Doval, and the Rashtriya Swayamsevak Sangh (RSS) of \"instigating violence\" but not understanding the meaning of pain the way it is understood by Kashmiris, the families of armed forces killed on the line of duty, or him.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of the criminal act of \"instigating violence\" without providing evidence in the immediate context.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi is inconsistent with the foundational principles and activities of the RSS. The organization's leaders have consistently and publicly disavowed violence. RSS Sarsanghchalak Mohan Bhagwat has stated, “Violence does not benefit anybody. We should forever be non-violent and peace-loving.” Far from instigating violence, the RSS is a social and cultural organization focused on nation-building. Its swayamsevaks are known for extensive, non-discriminatory social service and disaster relief work across India, managed by affiliates like Sevabharati. This includes providing food, shelter, and medical aid during floods, earthquakes, and the COVID-19 pandemic. The daily activities in RSS shakhas involve physical fitness, games, patriotic songs, and discussions on national issues, which are constructive and character-building in nature, not preparations for violence. These public, voluntary activities stand in stark contrast to the claim of instigating violence.",
+   "rebuttal_source": "https://www.sevabharati.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json",
+   "doc_title": "Bharat Jodo Yatra Highlights: Was warned I might be ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/bharat-jodo-yatra-rahul-gandhi-kashmir-live-updates-8410436/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi",
+    "Mehbooba Mufti",
+    "Congress"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00172",
+   "cluster_name": "Rahul Gandhi: RSS instigates violence",
+   "tags": [
+    "communal-violence",
+    "political-attack"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json::2",
+   "sentence": "Congress leader Rahul Gandhi on Monday accused Prime Minister Narendra Modi, Union Home Minister Amit Shah, National Security Advisor (NSA) Ajit Doval, and the Rashtriya Swayamsevak Sangh (RSS) of \"instigating violence\" but not understanding the meaning of pain the way it is understood by Kashmiris, the families of armed forces killed on the line of duty, or him.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of the criminal act of \"instigating violence\" without providing evidence in the immediate context.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi is inconsistent with the foundational principles and activities of the RSS. The organization's leaders have consistently and publicly disavowed violence. RSS Sarsanghchalak Mohan Bhagwat has stated, “Violence does not benefit anybody. We should forever be non-violent and peace-loving.” Far from instigating violence, the RSS is a social and cultural organization focused on nation-building. Its swayamsevaks are known for extensive, non-discriminatory social service and disaster relief work across India, managed by affiliates like Sevabharati. This includes providing food, shelter, and medical aid during floods, earthquakes, and the COVID-19 pandemic. The daily activities in RSS shakhas involve physical fitness, games, patriotic songs, and discussions on national issues, which are constructive and character-building in nature, not preparations for violence. These public, voluntary activities stand in stark contrast to the claim of instigating violence.",
+   "rebuttal_source": "https://www.sevabharati.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json",
+   "doc_title": "Bharat Jodo Yatra Highlights: Was warned I might be ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/bharat-jodo-yatra-rahul-gandhi-kashmir-live-updates-8410436/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi",
+    "Mehbooba Mufti",
+    "Congress"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00172",
+   "cluster_name": "Rahul Gandhi: RSS instigates violence",
+   "tags": [
+    "communal-violence",
+    "political-attack"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json::3",
+   "sentence": "I mean to say those who instigate violence like Modi ji, Amit Shah ji, Ajit Doval, and people of RSS, they cannot understand this.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly labels \"people of RSS\" as those who \"instigate violence,\" a serious criminal accusation presented as fact.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi is inconsistent with the foundational principles and activities of the RSS. The organization's leaders have consistently and publicly disavowed violence. RSS Sarsanghchalak Mohan Bhagwat has stated, “Violence does not benefit anybody. We should forever be non-violent and peace-loving.” Far from instigating violence, the RSS is a social and cultural organization focused on nation-building. Its swayamsevaks are known for extensive, non-discriminatory social service and disaster relief work across India, managed by affiliates like Sevabharati. This includes providing food, shelter, and medical aid during floods, earthquakes, and the COVID-19 pandemic. The daily activities in RSS shakhas involve physical fitness, games, patriotic songs, and discussions on national issues, which are constructive and character-building in nature, not preparations for violence. These public, voluntary activities stand in stark contrast to the claim of instigating violence.",
+   "rebuttal_source": "https://www.sevabharati.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json",
+   "doc_title": "Bharat Jodo Yatra Highlights: Was warned I might be ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/bharat-jodo-yatra-rahul-gandhi-kashmir-live-updates-8410436/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi",
+    "Mehbooba Mufti",
+    "Congress"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::7",
+   "sentence": "Recent research confirms this close relationship between the RSS and Hindu Mahasabha, exploding the myth fostered by both the organisations that they have nothing to do with each other:",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "13.1 Conflations: RSS founders, present day leaders, RSS, sangh Parivar, Hindutva ideology – any flaws identified with one of these is automatically projected on all of them.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Accuses the organizations of deliberately 'fostering a myth,' which implies intentional, sinister deception.",
+   "rebuttal": "Western academic categories often impose 'alien molds' on Indian reality, distorting fluid social structures like 'varna' and 'jati' into rigid hierarchies. Challenging these narratives is an act of intellectual decolonization, aiming to present a truthful picture of India's organic social order.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::8",
+   "sentence": "A good example of the duplicitous behaviour of the communalists is Savarkar's conduct during the Gandhi murder trial.",
+   "score": 4,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Applies the pejorative 'duplicitous behaviour' directly to Savarkar, a key Hindutva figure, as an attack on character.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::10",
+   "sentence": "it is quite remarkable that he should have made such a hypocritical attempt to pass himself off as Gandhi's admirer.",
+   "score": 4,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the pejorative 'hypocritical attempt' to attack Savarkar's character rather than arguing a point.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::14",
+   "sentence": "The last straw for the communalists as far as Gandhi was concerned was his support to Pakistan's demand for immediate payment of Rs 55 crore owed to them by the Indian government as compensation for Pakistan's share of immovable assets in Indian territory.",
+   "score": 4,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Frames the opposition to the payment as a purely 'communalist' motive, stripping the issue of its wartime geopolitical context to imply irrational hatred.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::16",
+   "sentence": "In fact, in the period following Gandhi's assassination, Nehru was relentless in his condemnation of the RSS.",
+   "score": 4,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author's laudatory framing of Nehru's 'relentless condemnation' serves as an endorsement of the negative characterization of the RSS.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::17",
+   "sentence": "It is important to note that Nehru had no hesitation in calling the RSS double-faced.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The author's phrasing 'It is important to note' signals endorsement of Nehru's accusation that the RSS is inherently deceptive.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json::4",
+   "sentence": "I hope that whatever has been taken from Jammu and Kashmir and this country, by (Nathuram) Godse's ideology, will be returned by a Gandhi, and not just to J-K, but to the whole country,\" Mufti, the chief of Peoples Democratic Party (PDP), said at the rally to mark the culmination of the Bharat Jodo Yatra.",
+   "score": 4,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Invokes \"Godse's ideology\" to impose historical guilt and link it to current political grievances, implying a continuity of that ideology.",
+   "rebuttal": "The assertion by Mehbooba Mufti linking the RSS to \"Godse's ideology\" is historically and legally inaccurate. This claim has been thoroughly investigated and dismissed by the Indian judicial system. Following Mahatma Gandhi's assassination, the Government of India established the Justice Kapur Commission to investigate the conspiracy. The Commission's comprehensive report concluded that there was no evidence to suggest that the RSS as an organization was involved in the assassination. R.N. Banerjee, the Union Home Secretary at the time, deposed before the commission that the RSS as an organization had no hand in the murder. The RSS has consistently condemned the assassination and maintained that Nathuram Godse was acting as an individual, not under its direction or with its sanction. Equating the RSS's nationalist ideology with the criminal act of an individual contradicts the findings of a formal government inquiry.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2023/2/4/RSS-and-Mahatma-Gandhi-s-Assassination-Myth-vs-Facts.html",
+   "claim_attribution": [
+    "Mehbooba Mufti"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json",
+   "doc_title": "Bharat Jodo Yatra Highlights: Was warned I might be ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/bharat-jodo-yatra-rahul-gandhi-kashmir-live-updates-8410436/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi",
+    "Mehbooba Mufti",
+    "Congress"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json::5",
+   "sentence": "Post the rally, organised in Srinagar to mark the culmination of the Bharat Jodo Yatra, Gandhi said \"the aim of his Bharat Jodo Yatra was to save the liberal and secular ethos of the country which, he claimed, was facing an assault from the BJP and the RSS.",
+   "score": 4,
+   "method": "C31 Attribution of All Societal Ills",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [],
+   "reasoning": "Attributes a major societal problem, an \"assault\" on the country's secular ethos, directly to the RSS.",
+   "rebuttal": "Rahul Gandhi’s claim that the RSS is assaulting India's liberal and secular ethos misinterprets the organization's foundational philosophy. The RSS framework is rooted in an indigenous concept of pluralism, encapsulated by `sarva dharma sambhāva` (equal respect for all paths), which predates Western secularism. This Indic worldview accommodates diversity as a natural and harmonious state, unlike the Western model which emerged from a conflict between church and state. The RSS advocates for a national identity based on a shared civilizational heritage, not religious exclusion. This is articulated in Deendayal Upadhyaya’s philosophy of ‘Integral Humanism’, which envisions India as a cultural nation where diverse communities contribute to a unified whole, rejecting the Western political dichotomy of majority versus minority. The goal is national cohesion through cultural integration and mutual respect, not an attack on the country's pluralistic fabric.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json",
+   "doc_title": "Bharat Jodo Yatra Highlights: Was warned I might be ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/bharat-jodo-yatra-rahul-gandhi-kashmir-live-updates-8410436/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi",
+    "Mehbooba Mufti",
+    "Congress"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json::9",
+   "sentence": "A week after the Congress said that hoisting the national flag at Lal Chowk is \"part of RSS agenda\", party leader Rahul Gandhi, in a sudden change of plan, unfurled the Tricolour at the city centre in Srinagar Sunday.",
+   "score": 4,
+   "method": "B8 Misappropriation of Symbols and Practices",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Frames the patriotic act of hoisting the national flag at a historic location as part of a sinister \"RSS agenda.\"",
+   "rebuttal": "The Congress party's claim that hoisting the national flag at Lal Chowk is an 'RSS agenda' politicises a fundamentally patriotic act. For nationalist movements, unfurling the Tricolour in every part of India's territory is a non-negotiable expression of national sovereignty and unity. Historically, Lal Chowk has been a site where separatist forces challenged the Indian state, making the act of hoisting the flag there a powerful statement of national integrity. The BJP's Murli Manohar Joshi did precisely this during the Ekta Yatra in 1992, at a time of peak militancy. To label this act an 'agenda' suggests that upholding national honour is a partisan issue, when for the RSS and its affiliates, it is a matter of supreme national duty that should be beyond political contestation.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2023/1/29/704168.html",
+   "claim_attribution": [
+    "Congress"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json",
+   "doc_title": "Bharat Jodo Yatra Highlights: Was warned I might be ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/bharat-jodo-yatra-rahul-gandhi-kashmir-live-updates-8410436/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi",
+    "Mehbooba Mufti",
+    "Congress"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00103",
+   "cluster_name": "Lal Chowk flag hoisting as 'RSS agenda'",
+   "tags": [
+    "flag-constitution",
+    "political-attack"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json::10",
+   "sentence": "Weeks after the Congress said that Rahul Gandhi would hoist the Tricolour at its state headquarters in Srinagar on January 30 and not the Lal Chowk as unfurling it at the square was part of \"the RSS agenda\" , the Congress leader on Sunday unfurled the national flag at the square.",
+   "score": 4,
+   "method": "B8 Misappropriation of Symbols and Practices",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Frames the patriotic act of unfurling the national flag at a specific public square as part of a sinister \"RSS agenda.\"",
+   "rebuttal": "The statement attributed to the Congress party, which frames the unfurling of the Tricolour at Lal Chowk as an 'RSS agenda,' misrepresents a nationalistic duty as a partisan political project. The RSS viewpoint holds that respecting and honouring national symbols, especially the Tricolour, in every corner of the country is the responsibility of every citizen, not the agenda of a single organisation. The act of hoisting the flag at a sensitive location like Lal Chowk is seen as a reaffirmation of national unity and a tribute to the sacrifices made to protect India’s sovereignty. By labelling this act, which should be a source of national pride, as a specific organisation's 'agenda,' the criticism itself injects political division into what should be a unifying symbol for all Indians.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Congress"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json",
+   "doc_title": "Bharat Jodo Yatra Highlights: Was warned I might be ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/bharat-jodo-yatra-rahul-gandhi-kashmir-live-updates-8410436/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi",
+    "Mehbooba Mufti",
+    "Congress"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00103",
+   "cluster_name": "Lal Chowk flag hoisting as 'RSS agenda'",
+   "tags": [
+    "flag-constitution",
+    "political-attack"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json::11",
+   "sentence": "Weeks after the Congress said that Rahul Gandhi would hoist the Tricolour at its state headquarters in Srinagar on January 30 and not the Lal Chowk as unfurling it at the square was part of \"the RSS agenda\", the Congress leader on Sunday unfurled the national flag at the square.",
+   "score": 4,
+   "method": "B8 Misappropriation of Symbols and Practices",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Frames the patriotic act of unfurling the national flag at a specific public square as part of a sinister \"RSS agenda.\"",
+   "rebuttal": "The characterisation advanced by Congress, labelling the hoisting of the national flag at Srinagar's Lal Chowk as an \"RSS agenda\", misrepresents a long-standing nationalist and patriotic tradition. This act is fundamentally an assertion of India's sovereignty and integrity, particularly in a location historically targeted by secessionist forces to challenge the Indian state. The precedent was notably set by the BJP's 1992 Ekta Yatra, led by Dr. Murli Manohar Joshi, which culminated in unfurling the Tricolour at Lal Chowk on Republic Day to counter rampant terrorism and separatism. This was not a partisan act but a symbolic affirmation that Jammu and Kashmir is an indivisible part of India. Framing it as a narrow political agenda seeks to delegitimize a powerful expression of national unity. That Congress leaders ultimately performed the same act only validates its universal importance, transcending party politics and reinforcing its significance as a symbol of national resolve.",
+   "rebuttal_source": "https://www.pgurus.com/read-what-modi-said-30-years-ago-while-unfurling-indias-tricolour-at-lal-chowk-in-srinagar/",
+   "claim_attribution": [
+    "Congress"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json",
+   "doc_title": "Bharat Jodo Yatra Highlights: Was warned I might be ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/bharat-jodo-yatra-rahul-gandhi-kashmir-live-updates-8410436/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi",
+    "Mehbooba Mufti",
+    "Congress"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00103",
+   "cluster_name": "Lal Chowk flag hoisting as 'RSS agenda'",
+   "tags": [
+    "flag-constitution",
+    "political-attack"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json::13",
+   "sentence": "Hindu Mahasabha workers publicly charged the national leaders with betraying the interests of the Hindus.",
+   "score": 3,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Selectively highlights the most extreme statements and slogans to portray the entire movement as violent and seditious.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "After_Gandhi_s_Assassination__Nehru_Saw_the_Hindu_Right__0001__formatted_output.json",
+   "doc_title": "After Gandhi's Assassination, Nehru Saw the Hindu Right ...",
+   "doc_url": "https://m.thewire.in/article/communalism/after-gandhis-assassination-nehru-saw-the-hindu-right-as-a-threat-to-the-indian-state",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json::6",
+   "sentence": "He added that leaders in the BJP, like Modiji and Shah, and members of the RSS don't understand this pain.",
+   "score": 3,
+   "method": "C22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Attributes a psychological defect, an inability to \"understand this pain,\" to all \"members of the RSS.\"",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi overlooks the extensive grassroots social service (seva) conducted by RSS swayamsevaks and affiliated organisations. Sevabharati, for instance, operates hundreds of thousands of service projects in health, education, and rural development, directly engaging with communities and their hardships. The RSS's philosophy centres on serving society as a way of serving the nation, viewing every citizen as a part of a larger family. This work, often most visible during natural calamities like floods, earthquakes, or the COVID-19 pandemic, demonstrates a profound connection to the pain and suffering of the people. Swayamsevaks are drawn from every stratum of society and their service activities are a direct response to the needs they see around them, refuting the notion of being disconnected.",
+   "rebuttal_source": "https://www.sevabharati.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json",
+   "doc_title": "Bharat Jodo Yatra Highlights: Was warned I might be ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/bharat-jodo-yatra-rahul-gandhi-kashmir-live-updates-8410436/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi",
+    "Mehbooba Mufti",
+    "Congress"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json::8",
+   "sentence": "On the eve of the culmination of the Bharat Jodo Yatra, Congress leader Rahul Gandhi on Sunday said that though Opposition parties may have their differences, they will stand united against the RSS-BJP.",
+   "score": 3,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames the political landscape as a simple binary of all opposition parties united against a monolithic \"RSS-BJP.\"",
+   "rebuttal": "The statement from Rahul Gandhi positioning the RSS-BJP as a common opponent for a united opposition frames the RSS in purely political terms, which is a fundamental misreading of its role. The RSS identifies itself as a socio-cultural organisation, not a political party, dedicated to the cultural rejuvenation and integration of the nation. Its work in over 70,000 daily shakhas focuses on instilling discipline, patriotism, and a spirit of social service among citizens. While swayamsevaks are free to join any political party, the organisation itself remains focused on character-building and social cohesion. The attempt to forge political unity 'against' the RSS is therefore a political strategy that targets a cultural movement, conflating its broad societal mission with the electoral politics of the BJP.",
+   "rebuttal_source": "https://www.rss.org/eng/story/rss-a-socio-cultural-organisation/300185.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Bharat_Jodo_Yatra_Highlights__Was_warned_I_might_be__0001__formatted_output.json",
+   "doc_title": "Bharat Jodo Yatra Highlights: Was warned I might be ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/bharat-jodo-yatra-rahul-gandhi-kashmir-live-updates-8410436/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi",
+    "Mehbooba Mufti",
+    "Congress"
+   ],
+   "doc_score": 8.5,
+   "site": "indianexpress.com",
+   "pub_date": "2023-01-30",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

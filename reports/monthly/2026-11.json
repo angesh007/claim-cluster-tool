@@ -3,10 +3,11 @@
  "period": "2026-11",
  "previous_period": "2026-10",
  "date_basis": "publication date",
- "generated_at": "2026-12-15T00:05:26",
+ "generated_at": "2026-12-15T00:25:34",
  "coverage": {
   "claims_total": 3707,
   "claims_with_month": 2310,
+  "claims_day_precise": 1992,
   "claims_year_only": 504,
   "claims_undated": 893,
   "documents_total": 1155,
@@ -515,8 +516,22 @@
   }
  ],
  "narrative": {
-  "headline": "Media coverage in November 2026 introduced 104 critical claims centered on historical legitimacy and fascist comparisons.",
+  "model": "gemini-2.5-pro",
+  "usage": {
+   "calls": 1,
+   "output_tokens": 923,
+   "prompt_tokens": 3540,
+   "thinking_tokens": 0
+  },
   "summary": "According to the analyzed dataset for November 2026, critical discourse regarding the Rashtriya Swayamsevak Sangh (RSS) comprised 104 claims distributed across 32 documents, representing an increase from zero documented claims in October 2026. Because 2,310 of 3,707 claims in the wider corpus possess recorded publication months, these figures serve as a lower bound. The entirety of the recorded claims (104) originated from Media sources, predominantly hosted on outlets such as thewire.in (57 claims), indianexpress.com (30 claims), news18.com (12 claims), and indiatoday.in (5 claims). Although the majority of claims remained unclustered (86 claims), identified thematic areas were led by historical criticisms regarding the freedom struggle against the British (5 claims) and direct political attacks (4 claims), alongside critiques involving Hindu Rashtra (3 claims), Hindu supremacy (3 claims), and figures like Golwalkar and Savarkar (3 claims). Severity levels remained skewed toward medium (46 claims) and low impact (45 claims), while high-severity claims totaled 13, resulting in an average severity score of 4.6. Negative stereotyping of the RSS emerged as the foremost category of harm (55 claims), accompanied by fear-mongering rhetoric (26 claims) and misrepresentation (21 claims). Primary rhetorical methods included unsubstantiated accusations of malice, bigotry, or criminality (29 instances) alongside the use of derogatory slurs (11 instances).",
+  "headline": "Media coverage in November 2026 introduced 104 critical claims centered on historical legitimacy and fascist comparisons.",
+  "input_hash": "a74e579dc4491f81",
+  "watch_next": [
+   "Resolution and topical distribution of the 86 currently unclustered claims into specific narrative themes.",
+   "Potential escalation of high-severity allegations linking historical ideologues to European fascist models.",
+   "Shifts in platform distribution beyond thewire.in and indianexpress.com, which presently host 87 of the 104 recorded claims."
+  ],
+  "generated_at": "2026-12-15T00:05:26",
   "key_movements": [
    {
     "label": "Document and Claim Influx",
@@ -535,20 +550,6 @@
     "detail": "The freedom struggle against the British emerged as the largest specific cluster theme with 5 claims, followed closely by political attacks with 4 claims."
    }
   ],
-  "rhetorical_patterns": "Analysis of the rhetorical structure indicates reliance on historical delegitimization and ideological categorization. Figures such as Sonia Gandhi in media statements construct arguments by juxtaposing the Indian independence movement against accusations of colonial collaboration, citing figures like Vinayak Damodar Savarkar. A parallel framing strategy involves analogical escalation to mid-twentieth-century European authoritarianism; commentators such as Ram Puniyani, writing for The Wire, and academic Ashish Nandy employ labels such as fascism and Nazism to categorize the movement and its figures ideologically. Harm attribution frequently operates through existential framing, wherein commentators depict the RSS as a systemic threat to constitutional democracy and minority rights. Fear amplification is reinforced through claims of institutional infiltration and complicity in communal unrest, as seen in reporting by Ghazala Wahab. Concurrently, political rhetoric reported from figures like M Nageswara Rao introduces stark dichotomies through pejoratives like Hindu drohis, while grassroots protest language documented by Olivia Banerjee deploys explicit vulgarities and slurs, exemplifying polarized and pathologizing discourse across both elite analytical and activist registers.",
-  "watch_next": [
-   "Resolution and topical distribution of the 86 currently unclustered claims into specific narrative themes.",
-   "Potential escalation of high-severity allegations linking historical ideologues to European fascist models.",
-   "Shifts in platform distribution beyond thewire.in and indianexpress.com, which presently host 87 of the 104 recorded claims."
-  ],
-  "input_hash": "a74e579dc4491f81",
-  "model": "gemini-2.5-pro",
-  "generated_at": "2026-12-15T00:05:26",
-  "usage": {
-   "calls": 1,
-   "prompt_tokens": 3540,
-   "output_tokens": 923,
-   "thinking_tokens": 0
-  }
+  "rhetorical_patterns": "Analysis of the rhetorical structure indicates reliance on historical delegitimization and ideological categorization. Figures such as Sonia Gandhi in media statements construct arguments by juxtaposing the Indian independence movement against accusations of colonial collaboration, citing figures like Vinayak Damodar Savarkar. A parallel framing strategy involves analogical escalation to mid-twentieth-century European authoritarianism; commentators such as Ram Puniyani, writing for The Wire, and academic Ashish Nandy employ labels such as fascism and Nazism to categorize the movement and its figures ideologically. Harm attribution frequently operates through existential framing, wherein commentators depict the RSS as a systemic threat to constitutional democracy and minority rights. Fear amplification is reinforced through claims of institutional infiltration and complicity in communal unrest, as seen in reporting by Ghazala Wahab. Concurrently, political rhetoric reported from figures like M Nageswara Rao introduces stark dichotomies through pejoratives like Hindu drohis, while grassroots protest language documented by Olivia Banerjee deploys explicit vulgarities and slurs, exemplifying polarized and pathologizing discourse across both elite analytical and activist registers."
  }
 }

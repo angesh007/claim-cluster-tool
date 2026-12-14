@@ -3,10 +3,11 @@
  "period": "2026-02",
  "previous_period": "2026-01",
  "date_basis": "publication date",
- "generated_at": "2026-12-15T00:05:08",
+ "generated_at": "2026-12-15T00:25:25",
  "coverage": {
   "claims_total": 3707,
   "claims_with_month": 2310,
+  "claims_day_precise": 1992,
   "claims_year_only": 504,
   "claims_undated": 893,
   "documents_total": 1155,
@@ -302,6 +303,7 @@
  ],
  "narrative": {
   "model": "gemini-2.5-pro",
+  "stale": true,
   "usage": {
    "calls": 1,
    "output_tokens": 817,
@@ -336,7 +338,6 @@
     "detail": "Dehumanizing or vituperative language became the top rhetorical method, appearing in 5 claims, including direct comparisons of the RSS to 'the devil'."
    }
   ],
-  "rhetorical_patterns": "The month's rhetoric was constructed around a strategy of extreme negative labeling and demonization. The primary framing, articulated by Priyank Kharge, moved beyond political opposition to metaphysical condemnation by repeatedly labeling the RSS as 'the devil'. This functions as a form of dehumanization, justifying confrontation by framing the target as an absolute evil that must be 'fought'. This pattern is supported by the top method, 'Use of Dehumanizing or Vituperative Language' (5 instances). The narrative escalated by pairing this demonization with 'Unsubstantiated Accusations of Malice, Bigotry, or Criminality' (3 instances), specifically the allegations of 'money laundering'. The tone was consistently vituperative and accusatory, aiming to delegitimize the organization on moral and legal grounds simultaneously. This construction bypasses nuanced critique in favor of stark, morally absolute condemnation designed for high impact.",
-  "stale": true
+  "rhetorical_patterns": "The month's rhetoric was constructed around a strategy of extreme negative labeling and demonization. The primary framing, articulated by Priyank Kharge, moved beyond political opposition to metaphysical condemnation by repeatedly labeling the RSS as 'the devil'. This functions as a form of dehumanization, justifying confrontation by framing the target as an absolute evil that must be 'fought'. This pattern is supported by the top method, 'Use of Dehumanizing or Vituperative Language' (5 instances). The narrative escalated by pairing this demonization with 'Unsubstantiated Accusations of Malice, Bigotry, or Criminality' (3 instances), specifically the allegations of 'money laundering'. The tone was consistently vituperative and accusatory, aiming to delegitimize the organization on moral and legal grounds simultaneously. This construction bypasses nuanced critique in favor of stark, morally absolute condemnation designed for high impact."
  }
 }

@@ -1,0 +1,418 @@
+{
+ "type": "daily",
+ "period": "2025-03-24",
+ "previous_period": "2025-03-23",
+ "range": [
+  "2025-03-24",
+  "2025-03-24"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:33:39",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 5
+ },
+ "stats": {
+  "counts": {
+   "claims": 5,
+   "documents": 1,
+   "clusters": 2,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.0,
+   "max": 7
+  },
+  "severity": {
+   "low": 0,
+   "medium": 2,
+   "high": 3,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 5
+  },
+  "sites": [
+   {
+    "site": "thehindu.com",
+    "n": 5
+   }
+  ],
+  "methods": [
+   {
+    "method": "C29 Catastrophizing and Alarmism",
+    "n": 2
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Blaming RSS for Societal Problems": 2,
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "unclustered": 3,
+   "institutions-capture": 2,
+   "anti-muslim-minorities": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00094",
+    "name": "RSS destroys education for minorities",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00084",
+    "name": "Most Vice Chancellors are from the RSS",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS wants to destroy India's education system, Rahul tells ...",
+    "url": "https://www.thehindu.com/news/national/rss-wants-to-destroy-indias-education-system-rahul-tells-student-leaders/article69370270.ece",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 8.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.0,
+   "prev": 0,
+   "diff": 6.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "institutions-capture",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json::2",
+   "sentence": "If the education system goes into their hands, which is actually happening slowly, this country will be destroyed.",
+   "score": 7,
+   "method": "C29 Catastrophizing and Alarmism",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "Uses exaggerated, apocalyptic language ('this country will be destroyed') to describe the outcome of RSS's influence on education.",
+   "rebuttal": "This assertion by Rahul Gandhi overlooks the core philosophy of the RSS's educational initiatives, which aim to strengthen the nation by reconnecting education with its civilisational roots. According to the internal document, the modern system has decoupled learning from cultural identity, and the RSS seeks to remedy this. The goal is the holistic development of an individual's personality, not merely securing employment. Far from destroying the country, the intention is to create a “knowledge-driven society” that plays a key role in national development. This is achieved by promoting an India-centric system that imparts values of patriotism and social responsibility. The RSS's long-standing involvement in education, through affiliates like Vidya Bharati, is presented as a grassroots effort to build national character and restore a sense of cultural selfhood, which it views as essential for national progress.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2023/10/29/RSS-worldview-on-education-goes-much-beyond-rewriting-history-books.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json",
+   "doc_title": "RSS wants to destroy India's education system, Rahul tells ...",
+   "doc_url": "https://www.thehindu.com/news/national/rss-wants-to-destroy-indias-education-system-rahul-tells-student-leaders/article69370270.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.0,
+   "site": "thehindu.com",
+   "pub_date": "2025-03-24",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json::3",
+   "sentence": "No one will get jobs and the country will be finished,",
+   "score": 7,
+   "method": "C29 Catastrophizing and Alarmism",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "Uses exaggerated, apocalyptic language ('the country will be finished') and attributes a major societal ill (unemployment) to the RSS.",
+   "rebuttal": "The claim made by Rahul Gandhi that RSS influence on education would lead to unemployment is contrary to the organisation's stated emphasis on skill-based and employment-oriented learning. The RSS has consistently advocated for an education system that is not only value-based but also practical. In a 2022 resolution, the RSS’s highest decision-making body flagged rising unemployment and stressed the need to promote work opportunities to make India self-reliant. The resolution advocated for a “human centric, labor intensive, eco-friendly” economic model focusing on village economies and small-scale industries. Furthermore, RSS affiliates are actively involved in skill development programs across the country, aiming to bridge the gap between education and employability by providing vocational training in areas like technology, agriculture, and handicrafts. This focus on self-reliance and practical skills is intended to increase, not decrease, job opportunities for the youth.",
+   "rebuttal_source": "https://zeenews.india.com/india/with-rising-unemployment-rss-feels-need-to-harness-work-opportunities-2444634.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json",
+   "doc_title": "RSS wants to destroy India's education system, Rahul tells ...",
+   "doc_url": "https://www.thehindu.com/news/national/rss-wants-to-destroy-indias-education-system-rahul-tells-student-leaders/article69370270.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.0,
+   "site": "thehindu.com",
+   "pub_date": "2025-03-24",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json::1",
+   "sentence": "The Rashtriya Swayamsevak Sangh (RSS) wants to destroy the future and the education system of the country",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of harboring malicious intent to destroy the country's education system and future without providing evidence.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi is not supported by the Rashtriya Swayamsevak Sangh's stated objectives for education. The RSS vision is not to destroy the existing system but to decolonise and revitalise it by grounding it in India's civilisational ethos. RSS Sarsanghchalak Mohan Bhagwat has stated that the colonial education model is not ideal for the country and that India requires a system based on its own ideals. This perspective argues that post-independence education continued a colonial framework, alienating students from their cultural roots. The aim is to create a model that is “value-based, nationalistic, employment-oriented, and skill-based,” fostering patriotism and social responsibility. This approach, implemented through networks like Vidya Bharati, seeks to supplement the standard curriculum with Indian cultural and ethical values, a project of national reconstruction rather than destruction.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2023/10/29/RSS-worldview-on-education-goes-much-beyond-rewriting-history-books.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json",
+   "doc_title": "RSS wants to destroy India's education system, Rahul tells ...",
+   "doc_url": "https://www.thehindu.com/news/national/rss-wants-to-destroy-indias-education-system-rahul-tells-student-leaders/article69370270.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.0,
+   "site": "thehindu.com",
+   "pub_date": "2025-03-24",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00094",
+   "cluster_name": "RSS destroys education for minorities",
+   "tags": [
+    "anti-muslim-minorities",
+    "institutions-capture"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json::4",
+   "sentence": "the vice-chancellors of Indian universities are dominated by the RSS.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Presents an unproven claim of a secret plot by the RSS to control universities by dominating key positions.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi of RSS dominating university vice-chancellor appointments misrepresents the Sangh's perspective on educational leadership. The RSS advocates for appointing academicians and leaders who are committed to a vision of decolonising the Indian education system and reconnecting it with indigenous knowledge traditions. This is not about partisan control but about finding qualified individuals who share a philosophical orientation towards creating a culturally-grounded and self-reliant academic environment. The goal is to move away from what it terms the “Macaulay Knowledge System” and appoint leaders capable of fostering an ecosystem that produces students with national pride and social responsibility. From this viewpoint, the selection criteria should prioritise academic merit and administrative capability alongside a commitment to reforming higher education to better serve national interests, rather than mere ideological affiliation.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json",
+   "doc_title": "RSS wants to destroy India's education system, Rahul tells ...",
+   "doc_url": "https://www.thehindu.com/news/national/rss-wants-to-destroy-indias-education-system-rahul-tells-student-leaders/article69370270.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.0,
+   "site": "thehindu.com",
+   "pub_date": "2025-03-24",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00084",
+   "cluster_name": "Most Vice Chancellors are from the RSS",
+   "tags": [
+    "institutions-capture"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json::5",
+   "sentence": "In the coming time, state universities' VCs will be appointed on the recommendation of the RSS.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Promotes a conspiracy theory about future RSS control over university appointments without providing evidence.",
+   "rebuttal": "This prediction by Rahul Gandhi presents a scenario of political patronage, whereas the RSS and its affiliated organisations argue for a merit-based selection process for university leadership, guided by a specific educational philosophy. The stated aim is to find capable individuals who can steer universities toward becoming centres of excellence that are also rooted in Indian culture and values. The emphasis is on decolonising academic structures and curricula, a goal which requires leaders with a clear vision for institutional reform. The RSS position is that appointments should be based on competence and an alignment with the long-term project of creating an education system that fosters holistic development and national pride. The critique is directed at the existing system, which is seen as perpetuating colonial-era frameworks, not at installing loyalists regardless of qualification. The focus remains on transforming educational institutions, which necessitates leadership aligned with that transformative vision.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_wants_to_destroy_India_s_education_system__Rahul_tells__0001__formatted_output.json",
+   "doc_title": "RSS wants to destroy India's education system, Rahul tells ...",
+   "doc_url": "https://www.thehindu.com/news/national/rss-wants-to-destroy-indias-education-system-rahul-tells-student-leaders/article69370270.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 8.0,
+   "site": "thehindu.com",
+   "pub_date": "2025-03-24",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

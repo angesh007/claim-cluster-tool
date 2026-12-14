@@ -1,0 +1,278 @@
+{
+ "type": "daily",
+ "period": "2018-10-26",
+ "previous_period": "2018-10-25",
+ "range": [
+  "2018-10-26",
+  "2018-10-26"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:31",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "body (published line)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.33,
+   "max": 6
+  },
+  "severity": {
+   "low": 0,
+   "medium": 2,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Academia": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "B8 Misappropriation of Symbols and Practices",
+    "n": 1
+   },
+   {
+    "method": "C24 Denial of Agency and Self-Interpretation",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 3
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 3,
+    "doc_score": 6.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.33,
+   "prev": 0,
+   "diff": 5.33,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism__formatted_output.json::1",
+   "sentence": "This violence came in the wake of a ﬁre on a train carrying Hindu nationalist workers that was alleged to have been started by Muslims, though several investigations have concluded that the ﬁre was accidental.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The statement presents a contested and legally contradicted view of the Godhra train fire as a settled fact, which constitutes historical falsification to build a negative narrative.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism__formatted_output.json",
+   "doc_title": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "PRIYA CHACKO"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2018-10-26",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism__formatted_output.json::2",
+   "sentence": "The Raksha Bandhan has also been used by Hindu nationalist organizations in campaigns against Muslims.",
+   "score": 5,
+   "method": "B8 Misappropriation of Symbols and Practices",
+   "topic": "3.5 \"Jai Shri Ram\" is a war cry, causing social disharmony.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The statement makes a broad generalization, presenting the use of a Hindu festival by certain organizations as being inherently part of 'campaigns against Muslims'.",
+   "rebuttal": "Rama is considered a civilizational icon representing the ideal adherence to Dharma (righteousness) and duty, not a warlord. The chanting of his name is an affirmation of cultural pride and spiritual values. While political actors may misuse it, the phrase itself is a greeting and an invocation of ethical conduct, central to the shared cultural consciousness of Bharat.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism__formatted_output.json",
+   "doc_title": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "PRIYA CHACKO"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2018-10-26",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism__formatted_output.json::3",
+   "sentence": "The RSS has been vocal in promoting the 'anti-national' agenda, using nationalism as a euphemism for Hindutva.",
+   "score": 5,
+   "method": "C24 Denial of Agency and Self-Interpretation",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The statement dismisses the RSS's own terminology ('nationalism') and imposes a different, more sinister meaning ('Hindutva'), thereby denying the organization's capacity for self-interpretation.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism__formatted_output.json",
+   "doc_title": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "PRIYA CHACKO"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2018-10-26",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

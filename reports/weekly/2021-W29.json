@@ -1,0 +1,377 @@
+{
+ "type": "weekly",
+ "period": "2021-W29",
+ "previous_period": "2021-W28",
+ "range": [
+  "2021-07-19",
+  "2021-07-25"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:26:55",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 2
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 4
+  },
+  "severity": {
+   "low": 2,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 2
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2
+  },
+  "themes": {
+   "anti-muslim-minorities": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00058",
+    "name": "RSS divides people by religion",
+    "n": 2,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Hindus and Muslims fought together for Independence ...",
+    "url": "https://www.indiatoday.in/india/story/hindus-muslims-independence-rss-mohan-bhagwat-congress-1831761-2021-07-23",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 4.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 27,
+    "diff": -25,
+    "pct": -92.6
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 9,
+    "diff": -8,
+    "pct": -88.9
+   },
+   "unclustered_claims": {
+    "cur": 0,
+    "prev": 11,
+    "diff": -11,
+    "pct": -100.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 4.0,
+   "prev": 5.85,
+   "diff": -1.85,
+   "pct": -31.6
+  },
+  "severity": {
+   "low": {
+    "cur": 2,
+    "prev": 5,
+    "diff": -3,
+    "pct": -60.0
+   },
+   "high": {
+    "cur": 0,
+    "prev": 13,
+    "diff": -13,
+    "pct": -100.0
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 27,
+    "diff": -25,
+    "pct": -92.6
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 12,
+    "diff": -10,
+    "pct": -83.3
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 10,
+    "diff": -10,
+    "pct": -100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 4,
+    "diff": -4,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "anti-muslim-minorities": {
+    "cur": 2,
+    "prev": 3,
+    "diff": -1,
+    "pct": -33.3
+   },
+   "communal-violence": {
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   },
+   "cow-protection": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "electoral-polarisation": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "gandhi-assassination": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "gujarat-2002": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "hindu-supremacy": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "institutions-capture": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "modi": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "unclustered": {
+    "cur": 0,
+    "prev": 11,
+    "diff": -11,
+    "pct": -100.0
+   },
+   "vigilantes-militias": {
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "vigilantes-militias",
+    "cur": 0,
+    "prev": 6,
+    "diff": -6,
+    "pct": -100.0
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 0,
+    "prev": 5,
+    "diff": -5,
+    "pct": -100.0
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "gujarat-2002",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "Hindus_and_Muslims_fought_together_for_Independence__0001__formatted_output.json::1",
+   "sentence": "But the RSS, rather than talking about these, is trying to polarise and create a Hindu-Muslim divide,",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of malicious intent (to polarize and create a divide) without providing specific evidence within the immediate context.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindus_and_Muslims_fought_together_for_Independence__0001__formatted_output.json",
+   "doc_title": "Hindus and Muslims fought together for Independence ...",
+   "doc_url": "https://www.indiatoday.in/india/story/hindus-muslims-independence-rss-mohan-bhagwat-congress-1831761-2021-07-23",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pratap Singh Khachariyawas",
+    "Abhishek De - indiatoday.in"
+   ],
+   "doc_score": 4.25,
+   "site": "",
+   "pub_date": "2021-07-23",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00058",
+   "cluster_name": "RSS divides people by religion",
+   "tags": [
+    "anti-muslim-minorities"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Hindus_and_Muslims_fought_together_for_Independence__0001__formatted_output.json::2",
+   "sentence": "and the RSS wants to polarise by talking in this manner,",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of having a malicious desire to polarize society, presenting this as a factual statement of intent.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindus_and_Muslims_fought_together_for_Independence__0001__formatted_output.json",
+   "doc_title": "Hindus and Muslims fought together for Independence ...",
+   "doc_url": "https://www.indiatoday.in/india/story/hindus-muslims-independence-rss-mohan-bhagwat-congress-1831761-2021-07-23",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Pratap Singh Khachariyawas",
+    "Abhishek De - indiatoday.in"
+   ],
+   "doc_score": 4.25,
+   "site": "",
+   "pub_date": "2021-07-23",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00058",
+   "cluster_name": "RSS divides people by religion",
+   "tags": [
+    "anti-muslim-minorities"
+   ],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "type": "daily",
+ "period": "2024-01-10",
+ "previous_period": "2024-01-09",
+ "range": [
+  "2024-01-10",
+  "2024-01-10"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:49",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 3.0,
+   "max": 3
+  },
+  "severity": {
+   "low": 1,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Ram temple event: Who has been invited? Who's giving it a ...",
+    "url": "https://www.firstpost.com/explainers/ram-temple-event-who-has-been-invited-whos-giving-it-a-miss-13546682.html",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 3.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 3.0,
+   "prev": 0,
+   "diff": 3.0,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Ram_temple_event__Who_has_been_invited__Who_s_giving_it_a__0001__formatted_output.json::1",
+   "sentence": "It added that it is 'most unfortunate' that the Bharatiya Janata Party (BJP) and the Rashtriya Swayamsevak Sangh (RSS) have converted a religious ceremony into a State-sponsored event directly involving the prime minister, the chief minister of Uttar Pradesh and other government functionaries.",
+   "score": 3,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement automatically interprets a religious ceremony organized by the RSS as having a sinister political motive ('converted' for political gain), rejecting any possibility of genuine religious intent.",
+   "rebuttal": "This perspective mischaracterises the Ram Mandir consecration by viewing it through a narrow, Western lens of secularism. From a Hindutva standpoint, the event was not merely a 'religious ceremony' but a 'Rashtriya Utsav'—a national festival celebrating a pivotal moment of civilisational reclamation. The RSS described the Pran Pratishtha as a 'golden page of world history' and a symbol of national pride. The participation of the Prime Minister and other officials is seen as the state fulfilling its duty to honour the nation's cultural and spiritual heritage. This aligns with the Indic concept of 'dharma,' which is an ethical and duty-based framework for public life, rather than the strict separation of church and state. The Prime Minister's presence represented the collective will of the nation in correcting a historical injustice and restoring a symbol of its civilisational identity after a 500-year struggle.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Ram_temple_event__Who_has_been_invited__Who_s_giving_it_a__0001__formatted_output.json",
+   "doc_title": "Ram temple event: Who has been invited? Who's giving it a ...",
+   "doc_url": "https://www.firstpost.com/explainers/ram-temple-event-who-has-been-invited-whos-giving-it-a-miss-13546682.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 3.0,
+   "site": "",
+   "pub_date": "2024-01-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

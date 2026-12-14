@@ -1,0 +1,318 @@
+{
+ "type": "daily",
+ "period": "2021-07-05",
+ "previous_period": "2021-07-04",
+ "range": [
+  "2021-07-05",
+  "2021-07-05"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:31:29",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 2,
+   "clusters": 1,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 0,
+   "medium": 3,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 2,
+   "Academia": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 2,
+   "diaspora-abroad": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00112",
+    "name": "Sangh plan to influence US leaders",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS chief Mohan Bhagwat outreach to Muslims evokes ...",
+    "url": "https://www.thehindu.com/news/national/other-states/rss-chief-mohan-bhagwat-outreach-to-muslims-evokes-mixed-response/article35152575.ece",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   },
+   {
+    "title": "Sangh Parivar_s U.S. funds trail.PDF",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 1,
+    "doc_score": 5.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Academia": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "diaspora-abroad": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "diaspora-abroad",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS_chief_Mohan_Bhagwat_outreach_to_Muslims_evokes__0001__formatted_output.json::1",
+   "sentence": "Reminding that RSS leaders often spoke with a forked tongue, Prof. Sajjad underlined that Mr Bhagwat's remarks will remain mere rhetoric unless the impact is seen on the ground.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement accuses RSS leaders of habitual dishonesty ('spoke with a forked tongue'), automatically framing their outreach as insincere rhetoric with a hidden motive.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_chief_Mohan_Bhagwat_outreach_to_Muslims_evokes__0001__formatted_output.json",
+   "doc_title": "RSS chief Mohan Bhagwat outreach to Muslims evokes ...",
+   "doc_url": "https://www.thehindu.com/news/national/other-states/rss-chief-mohan-bhagwat-outreach-to-muslims-evokes-mixed-response/article35152575.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "thehindu.com"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2021-07-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_chief_Mohan_Bhagwat_outreach_to_Muslims_evokes__0001__formatted_output.json::2",
+   "sentence": "It is their way to call everybody a Hindu.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement dismisses the face value of the RSS's 'same DNA' comment, reinterpreting it as a sinister, covert attempt at religious assimilation rather than a message of unity.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_chief_Mohan_Bhagwat_outreach_to_Muslims_evokes__0001__formatted_output.json",
+   "doc_title": "RSS chief Mohan Bhagwat outreach to Muslims evokes ...",
+   "doc_url": "https://www.thehindu.com/news/national/other-states/rss-chief-mohan-bhagwat-outreach-to-muslims-evokes-mixed-response/article35152575.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "thehindu.com"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2021-07-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Sangh Parivar_s U.S. funds trail.PDF__formatted_output.json::1",
+   "sentence": "the sophisticated, well-financed plan of the Sangh Parivar to influence the next generation of American leaders.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.8 RSS exports Hindutva to other nations through the diaspora",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This phrase frames standard diaspora fundraising and outreach as a 'sophisticated, well-financed plan,' implying a covert, large-scale plot to exert control over foreign leaders, which is characteristic of a conspiracy theory.",
+   "rebuttal": "The diaspora maintains its cultural roots through sanskriti (culture) and shared values, which is common for all global communities. Promoting awareness of Indian civilization and its pluralistic, non-exclusive ethos (Vasudhaiva Kutumbakam) contributes to global diversity. It is an assertion of identity and heritage, ensuring that the civilizational memory survives migration.",
+   "rebuttal_source": "https://www.rss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Sangh Parivar_s U.S. funds trail.PDF__formatted_output.json",
+   "doc_title": "Sangh Parivar_s U.S. funds trail.PDF",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [],
+   "doc_score": 5.0,
+   "site": "",
+   "pub_date": "2021-07-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00112",
+   "cluster_name": "Sangh plan to influence US leaders",
+   "tags": [
+    "diaspora-abroad"
+   ],
+   "severity": "medium"
+  }
+ ]
+}

@@ -1,0 +1,829 @@
+{
+ "type": "weekly",
+ "period": "2022-W32",
+ "previous_period": "2022-W31",
+ "range": [
+  "2022-08-08",
+  "2022-08-14"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:27:36",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 7,
+  "body (published line)": 8
+ },
+ "stats": {
+  "counts": {
+   "claims": 15,
+   "documents": 2,
+   "clusters": 3,
+   "unclustered_claims": 12,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.13,
+   "max": 6
+  },
+  "severity": {
+   "low": 5,
+   "medium": 2,
+   "high": 8,
+   "severe": 0
+  },
+  "source_types": {
+   "Academia": 8,
+   "Media": 7
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 4
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "A7 Appeal to Inappropriate Authority or Consensus",
+    "n": 1
+   },
+   {
+    "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 10,
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Misrepresentation of RSS": 3,
+   "Dehumanization or Hate Speech": 1,
+   "Contextual Tone": 1
+  },
+  "themes": {
+   "unclustered": 12,
+   "flag-constitution": 2,
+   "freedom-struggle-british": 1,
+   "electoral-polarisation": 1,
+   "victimhood-narrative": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00021",
+    "name": "RSS didn't hoist Tricolour for 52 years",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00007",
+    "name": "RSS rejected national flag and Constitution",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00024",
+    "name": "RSS exploits Hindu sentiments for politics",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Hindu_Nationalism_Online_Twit",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 8,
+    "doc_score": 7.75
+   },
+   {
+    "title": "HashtagPolitics: RSS social media display picture now ...",
+    "url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+    "source_type": "Media",
+    "claims": 7,
+    "doc_score": 7.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 15,
+    "prev": 4,
+    "diff": 11,
+    "pct": 275.0
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "clusters": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 12,
+    "prev": 4,
+    "diff": 8,
+    "pct": 200.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.13,
+   "prev": 5.25,
+   "diff": -0.12,
+   "pct": -2.3
+  },
+  "severity": {
+   "high": {
+    "cur": 8,
+    "prev": 1,
+    "diff": 7,
+    "pct": 700.0
+   },
+   "low": {
+    "cur": 5,
+    "prev": 1,
+    "diff": 4,
+    "pct": 400.0
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "Media": {
+    "cur": 7,
+    "prev": 4,
+    "diff": 3,
+    "pct": 75.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 10,
+    "prev": 1,
+    "diff": 9,
+    "pct": 900.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 1,
+    "diff": 3,
+    "pct": 300.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 12,
+    "prev": 4,
+    "diff": 8,
+    "pct": 200.0
+   },
+   "flag-constitution": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "freedom-struggle-british": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "victimhood-narrative": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "flag-constitution",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "victimhood-narrative",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::4",
+   "sentence": "But one organisation always refused to adopt the Tricolour... it did not hoist the Tricolour at its headquarters for 52 years... insulted the Tricolour and today those who emerged from that organisation are talking about the history of Tricolour, organising a 'har ghar tiranga' campaign.",
+   "score": 6,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The statement escalates from a historical claim to a direct accusation of having 'insulted the Tricolour,' which frames the organization as inherently anti-national.",
+   "rebuttal": "This accusation omits crucial legal history. The RSS hoisted the Tricolour on August 15, 1947, and January 26, 1950. For the subsequent five decades, the display of the national flag by private entities was restricted under the original Flag Code of India. Compliance with this code meant not hoisting the flag, a legal restriction that applied to all non-governmental bodies, not just the RSS. After the Flag Code was amended in 2002, enabling private citizens and organizations to fly the flag, the RSS has consistently hoisted the Tricolour at its headquarters on national days. Therefore, the 52-year period reflects adherence to the prevailing law rather than disrespect for the flag. The 'Har Ghar Tiranga' campaign is fully supported by the organization, which sees no contradiction in this.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2024/8/13/462153.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::5",
+   "sentence": "RSS had rejected independent India and the flag.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The claim that the RSS 'rejected independent India' is a significant historical oversimplification presented as fact to build a negative narrative of treason.",
+   "rebuttal": "This is a distortion of the historical record. While it is true that some early RSS publications, like the 'Organiser', expressed a preference for the Bhagwa Dhwaj as the national flag due to its deep civilisational roots, this was part of a national debate before the Tricolour was formally adopted. Once the Constituent Assembly adopted the Tricolour, the RSS accepted it as the national symbol. The RSS hoisted the flag on Independence Day in 1947 and Republic Day in 1950. Sarsanghchalak Dr. Mohan Bhagwat has affirmed that the Sangh has been closely associated with the honour of the Tricolour since its birth and that swayamsevaks are dedicated to protecting its dignity. The organisation’s preference for the Bhagwa Dhwaj as a cultural symbol has never translated into a rejection of the sovereign authority represented by the Tricolour.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2022/8/5/309395.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00007",
+   "cluster_name": "RSS rejected national flag and Constitution",
+   "tags": [
+    "flag-constitution",
+    "freedom-struggle-british"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu_Nationalism_Online_Twit__formatted_output.json::1",
+   "sentence": "The majoritarian forces in India often use systems of corporeal punishments, such as incarceration, mob violence against minorities, and laws and policies to oppress and marginalize the religious Other.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement directly accuses 'majoritarian forces' (contextually linked to Hindutva) of using 'mob violence' and 'corporeal punishments' as a matter of common practice, which is a serious criminal allegation presented as fact without immediate evidence.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu_Nationalism_Online_Twit__formatted_output.json",
+   "doc_title": "Hindu_Nationalism_Online_Twit",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Kiran Vinod Bhatia"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2022-08-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu_Nationalism_Online_Twit__formatted_output.json::3",
+   "sentence": "Proponents of Hindu nationalism employ discursive strategies of threat to create insecurities among the Hindu masses, thus legitimizing the continued oppression of Muslims.",
+   "score": 6,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement attributes a malicious intent—'legitimizing the continued oppression of Muslims'—as the explicit purpose of the discursive strategies used by proponents of Hindu nationalism.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu_Nationalism_Online_Twit__formatted_output.json",
+   "doc_title": "Hindu_Nationalism_Online_Twit",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Kiran Vinod Bhatia"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2022-08-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00024",
+   "cluster_name": "RSS exploits Hindu sentiments for politics",
+   "tags": [
+    "electoral-polarisation",
+    "victimhood-narrative"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu_Nationalism_Online_Twit__formatted_output.json::4",
+   "sentence": "The discursive strategy to produce insecurities through online engagement reveals how Hindu nationalism on Twitter legitimizes and reinforces the use of violence against minorities, pushing them further to the margins to protect the Hindu-nation-in-making.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The author claims as a factual finding that Hindu nationalism on Twitter 'legitimizes and reinforces the use of violence against minorities,' a direct accusation of enabling criminal behavior.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu_Nationalism_Online_Twit__formatted_output.json",
+   "doc_title": "Hindu_Nationalism_Online_Twit",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Kiran Vinod Bhatia"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2022-08-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu_Nationalism_Online_Twit__formatted_output.json::5",
+   "sentence": "A critical observation from the sampled tweets revealed that none of the tweets attempted to analyze how violence, oppression, and discrimination are embedded in Hinduism-evident in its caste system, gender-based discrimination, and other forms of rituals and practices.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Asserts that violence, oppression, and discrimination are 'embedded in Hinduism', a broad, unsubstantiated accusation of inherent malice against the religion.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu_Nationalism_Online_Twit__formatted_output.json",
+   "doc_title": "Hindu_Nationalism_Online_Twit",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Kiran Vinod Bhatia"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2022-08-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu_Nationalism_Online_Twit__formatted_output.json::6",
+   "sentence": "The misogyny inherent in Hindu nationalism discursively plays out on women's bodies as female users were verbally assaulted, given rape threats, and shamed on Twitter.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "5.1 RSS is patriarchal with misogynistic ideology, subordinates women to traditional roles, glorifies male dominance, and resists gender equality.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Claims misogyny is 'inherent in Hindu nationalism', presenting a malicious trait as a fundamental and defining feature of the ideology.",
+   "rebuttal": "The RSS worldview is rooted in Indian philosophy which venerates the feminine principle as 'Shakti' (power/energy). The organization supports the Rashtra Sevika Samiti, an autonomous women's organization, which empowers women to be leaders and nation-builders. The focus is on the complementarity of roles within the family and society to ensure stability, rather than Western concepts of gender struggle.",
+   "rebuttal_source": "https://www.rss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu_Nationalism_Online_Twit__formatted_output.json",
+   "doc_title": "Hindu_Nationalism_Online_Twit",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Kiran Vinod Bhatia"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2022-08-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu_Nationalism_Online_Twit__formatted_output.json::8",
+   "sentence": "Under his governance, anti-minority policies and laws have been implemented or used indiscriminately.",
+   "score": 6,
+   "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Misrepresentation of RSS",
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly conflates the actions of the Indian state ('anti-minority policies') with the ideology of an RSS member, holding the organization responsible for government actions.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu_Nationalism_Online_Twit__formatted_output.json",
+   "doc_title": "Hindu_Nationalism_Online_Twit",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Kiran Vinod Bhatia"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2022-08-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::3",
+   "sentence": "RSS never hoisted the Tricolor on their HQ for over 50 years.",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This historical claim is presented without context to imply a fundamental and ongoing disloyalty to the nation, framing the organization as anti-national.",
+   "rebuttal": "The claim that the RSS did not hoist the Tricolour for 52 years is misleading and ignores legal context. The RSS hoisted the national flag on August 15, 1947, and January 26, 1950. Subsequently, the hoisting of the flag was governed by the Flag Code of India, which, until its amendment in 2002, restricted the display of the national flag by private organizations and citizens. Hoisting the flag was generally not permitted except on specific national days. The RSS, as a private organization, complied with this legal framework. Following the amendment to the Flag Code under the Vajpayee government, which permitted broader use of the flag, the RSS has regularly hoisted the Tricolour at its headquarters on both Independence Day and Republic Day since 2002.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2024/8/13/462153.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00021",
+   "cluster_name": "RSS didn't hoist Tricolour for 52 years",
+   "tags": [
+    "flag-constitution"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Hindu_Nationalism_Online_Twit__formatted_output.json::2",
+   "sentence": "Both these strategies and the ensuing discourses embed the fantasy of expanding the imagined Hindu Rashtra through expulsing Muslims and other dissenting voices from the country.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The author attributes a single, sinister ulterior motive ('expulsing Muslims') to the entire discursive project, rejecting any other possible intent.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu_Nationalism_Online_Twit__formatted_output.json",
+   "doc_title": "Hindu_Nationalism_Online_Twit",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Kiran Vinod Bhatia"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2022-08-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::1",
+   "sentence": "The RSS has long been accused of not honouring the national flag, and preferring to unfurl its own Bhagwa Dhwaj or 'saffron flag'.",
+   "score": 4,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This sentence frames the entire narrative by selectively focusing on a single, long-standing negative accusation to define the organization's relationship with nationalism.",
+   "rebuttal": "The RSS reveres the Bhagwa Dhwaj as a symbol of India’s ancient and unbroken civilisational heritage, representing sacrifice and purity. In RSS tradition, the Bhagwa Dhwaj is considered the 'Guru' to avoid any personality cults and to root the organization in timeless principles rather than individuals. This reverence does not imply disrespect for the Tiranga. Sarsanghchalak Dr. Mohan Bhagwat has clarified that while the Bhagwa Dhwaj is their Guru, the Tricolour is the national flag for which the RSS holds the utmost respect. He has stated that swayamsevaks are dedicated to protecting the honour of all symbols of independence. The hoisting of the Bhagwa Dhwaj at shakhas is a matter of organisational tradition, while the Tricolour is honoured on national occasions as the symbol of the sovereign state.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2022/8/5/309395.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::6",
+   "sentence": "What do you expect from people who have never hoisted the Indian flag?",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This rhetorical question uses innuendo to suggest that the RSS is inherently untrustworthy and anti-national without making a direct, falsifiable claim.",
+   "rebuttal": "This claim is a widespread misconception that ignores legal history. For decades after independence, the Flag Code of India was highly restrictive, prohibiting private organizations and citizens from hoisting the national flag except on a few specified days. The RSS, in compliance with this law, did not hoist the flag at its premises. The Flag Code was amended in 2002 under the government of Atal Bihari Vajpayee, which made it a right for all citizens and private bodies to hoist the Tiranga with due respect. Since this legal change, the RSS has consistently hoisted the national flag at all its offices on Independence Day and Republic Day. Furthermore, RSS leaders and workers have overwhelmingly participated in national campaigns like ‘Har Ghar Tiranga’, actively encouraging citizens to display the flag.",
+   "rebuttal_source": "https://www.pgurus.com/did-congress-communists-unfurl-national-flag-defying-national-code-before-2002/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::7",
+   "sentence": "I have heard there is a headquarters where the Indian flag has been missing for decades.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'I have heard' is used to introduce a claim suggestively, creating an atmosphere of suspicion and implying sinister anti-national behavior.",
+   "rebuttal": "This accusation is factually incorrect and based on outdated information. The RSS hoists the Indian national flag at its headquarters in Nagpur and other offices across the country every Independence Day and Republic Day. The reason it was not hoisted for many years was due to the original Flag Code of India, which legally restricted its use by private organizations. After the code was amended in 2002, enabling all citizens and institutions to fly the flag, the RSS began hoisting it regularly. For instance, RSS chief Dr. Mohan Bhagwat consistently leads the flag-hoisting ceremony at the Nagpur headquarters. The RSS also lent its full support to the ‘Har Ghar Tiranga’ campaign, with its social media profiles displaying the Tiranga and its members actively participating in the nationwide initiative.",
+   "rebuttal_source": "https://www.organiser.org/india/rss-changes-display-picture-of-social-media-handles-to-tricolour-extends-support-to-har-ghar-tiranga-campaign-10657.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Hindu_Nationalism_Online_Twit__formatted_output.json::7",
+   "sentence": "Studies indicate that many people in India use WhatsApp to create discourses and narratives promoting a Hindu-first understanding of nationalism among online peer and family networks and circulating fake news discriminating against Muslims and other minorities.",
+   "score": 4,
+   "method": "A7 Appeal to Inappropriate Authority or Consensus",
+   "topic": "8.4 RSS is close to BJP’s IT cell which produces and shares disinformation.",
+   "categories": [
+    "Contextual Tone"
+   ],
+   "reasoning": "Appeals to vague, uncited 'Studies' to present a damaging claim about circulating discriminatory fake news as an established fact.",
+   "rebuttal": "The RSS focuses on 'vyakti nirman' (man-making) and long-term social transformation, distinct from the electoral tactics of political parties. While there is ideological alignment on civilizational issues, attributing the specific operational strategies of a political party's IT cell to the RSS conflates a cultural organization with a political machine.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu_Nationalism_Online_Twit__formatted_output.json",
+   "doc_title": "Hindu_Nationalism_Online_Twit",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Kiran Vinod Bhatia"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2022-08-12",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::2",
+   "sentence": "After tremendous pressure for a week, a sheepish @RSSorg finally changes profile pictures to #Tiranga'.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The use of the word 'sheepish' is a form of mockery intended to belittle the RSS's action rather than engage in reasoned argument.",
+   "rebuttal": "This claim misinterprets the RSS's approach to the 'Har Ghar Tiranga' campaign. The organization had publicly announced its support for the campaign and Azadi Ka Amrit Mahotsav in July 2022, encouraging its members to participate fully. RSS Akhil Bhartiya Prachar Pramukh Sunil Ambekar stated that such national celebrations should not be politicised. The decision to change the social media profile picture was an internal matter of timing. The RSS officially changed the display pictures on its social media accounts to the Tricolour on August 12, 2022, well within the campaign period (August 2-15) suggested by the Prime Minister. The delay was not due to pressure but followed their own schedule of participation, demonstrating their support for the national campaign.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2022/8/13/310321.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

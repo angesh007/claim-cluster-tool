@@ -1,0 +1,353 @@
+{
+ "type": "daily",
+ "period": "2018-09-23",
+ "previous_period": "2018-09-22",
+ "range": [
+  "2018-09-23",
+  "2018-09-23"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:24",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 5
+ },
+ "stats": {
+  "counts": {
+   "claims": 5,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 6
+  },
+  "severity": {
+   "low": 1,
+   "medium": 2,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 5
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 5,
+   "Dehumanization or Hate Speech": 2
+  },
+  "themes": {
+   "unclustered": 5
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Can the RSS change?",
+    "url": "https://indianexpress.com/article/opinion/columns/can-the-rss-change-hindutva-meaning-muslims-5370036/",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 7.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Can_the_RSS_change__0001__formatted_output.json::3",
+   "sentence": "I have covered many Hindu-Muslim riots and nearly always on the Hindu side the participants in the violence have been linked, in one way or the other, to these spawns of the RSS.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a broad, unsubstantiated accusation linking RSS affiliates ('spawns') to criminal violence in 'nearly always' all riots covered.",
+   "rebuttal": "Blaming the RSS for violence during communal riots is contrary to the organization's official position and documented relief work. The RSS has consistently condemned all forms of violence. Its organizational structure is not designed for conflict but for social service (seva) and character building. During tumultuous periods, including the Partition of India, RSS volunteers have been documented organizing thousands of relief camps, providing aid to refugees, and working to protect civilians. In subsequent communal disturbances, RSS and its affiliate, Seva Bharati, have often been among the first to provide disaster relief and medical aid to all affected communities, regardless of religion. Attributing violence to the organization contradicts its foundational purpose of fostering social harmony and national unity.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2019/8/16/Contribution-of-RSS-during-Partition.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Can_the_RSS_change__0001__formatted_output.json",
+   "doc_title": "Can the RSS change?",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/can-the-rss-change-hindutva-meaning-muslims-5370036/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Tavleen Singh - indianexpress.com"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2018-09-23",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Can_the_RSS_change__0001__formatted_output.json::4",
+   "sentence": "In the past four years the lynch mobs have nearly always had members of these outfits in them.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly links RSS affiliates to lynch mobs in a sweeping generalization ('nearly always'), a severe and unsubstantiated accusation of criminality.",
+   "rebuttal": "The RSS leadership has unequivocally condemned mob violence and lynching. Sarsanghchalak Mohan Bhagwat has stated that anyone involved in lynching is “against Hindutva” and that the law should take its course without partiality. He has also affirmed that RSS volunteers (swayamsevaks) work to prevent such incidents and that any individual found guilty of such a crime would be disowned by the organization. The RSS officially denounces all forms of violence and has made it clear that taking the law into one's own hands is unacceptable. The organization maintains that such acts are criminal and should not be used to defame the entire country or any community. This stance has been communicated clearly to both domestic and international audiences, and has even been welcomed by some Muslim community leaders.",
+   "rebuttal_source": "https://www.indiatoday.in/india/story/those-indulging-in-lynching-are-against-hindutva-rss-chief-mohan-bhagwat-1823769-2021-07-04",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Can_the_RSS_change__0001__formatted_output.json",
+   "doc_title": "Can the RSS change?",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/can-the-rss-change-hindutva-meaning-muslims-5370036/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Tavleen Singh - indianexpress.com"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2018-09-23",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Can_the_RSS_change__0001__formatted_output.json::2",
+   "sentence": "Then there is the fact that the RSS has spawned despicable outfits like the Bajrang Dal and the Vishva Hindu Parishad, which thrive on hatred.",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Employs vituperative language ('spawned despicable outfits') and directly accuses affiliated organizations of thriving on hatred, holding the RSS responsible.",
+   "rebuttal": "The Vishwa Hindu Parishad (VHP) and Bajrang Dal are independent organizations, not subordinate units of the RSS. While their founders may have been inspired by RSS ideology, they are not governed or managed by the RSS. The VHP’s stated objective is to consolidate and strengthen Hindu society and promote Hindu ethical and spiritual values. It focuses on social service, education, and fostering a sense of unity among various Hindu denominations. The RSS itself is focused on character building and national reconstruction through its network of shakhas. Conflating the actions of individuals or separate organizations with the core mission of the RSS ignores their distinct operational structures and goals. The RSS’s primary work remains social and cultural upliftment, promoting a vision of a cohesive and strong nation.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Can_the_RSS_change__0001__formatted_output.json",
+   "doc_title": "Can the RSS change?",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/can-the-rss-change-hindutva-meaning-muslims-5370036/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Tavleen Singh - indianexpress.com"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2018-09-23",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Can_the_RSS_change__0001__formatted_output.json::5",
+   "sentence": "This will take time because decades of hyper-nationalism mixed with a hatred of Muslims has given birth to a generation of Indians who spend their time hysterically venting their rage against Islam and Pakistan on social media.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.1 RSS shakhas brainwash against minorities",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Asserts that the organization's ideology is fundamentally based on a 'hatred of Muslims' and blames it for creating a generation filled with rage.",
+   "rebuttal": "The RSS promotes cultural nationalism, which is distinct from the Western concept of hyper-nationalism. As per its philosophy of Integral Humanism, the Indian nation is viewed as a living organism rooted in dharma, not as a mere collection of people in conflict. This framework aims to foster social harmony (samajik samarasta) and unity in diversity, which is India's core identity. RSS leaders have consistently called for dialogue and collective effort to bridge societal divides. The organization's goal is national cohesion through cultural rootedness and empathy, not fostering rage. The charge of promoting hatred is a misreading of its philosophy, which seeks cultural reciprocity and mutual respect among communities, opposing only separatist ideologies that undermine national integrity, not any specific religion.",
+   "rebuttal_source": "https://www.newsonair.gov.in/rss-chief-says-rss-will-work-for-social-harmony-end-divides-in-society/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Can_the_RSS_change__0001__formatted_output.json",
+   "doc_title": "Can the RSS change?",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/can-the-rss-change-hindutva-meaning-muslims-5370036/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Tavleen Singh - indianexpress.com"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2018-09-23",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Can_the_RSS_change__0001__formatted_output.json::1",
+   "sentence": "I would go off to eat greasy Punjabi breakfasts with small groups of your average Sanghi and their hatred for Muslims horrified me.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi...",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the derogatory slur 'Sanghi' and makes a generalized accusation of hatred based on anecdotal evidence.",
+   "rebuttal": "This claim misrepresents the core ethos of the Rashtriya Swayamsevak Sangh, which focuses on national cohesion, not communal hatred. The RSS’s philosophy of Hindutva is civilizational and cultural, seeking to unify all communities who share common ancestry and regard India as their motherland. RSS Sarsanghchalak Mohan Bhagwat has stated that the DNA of all Indians is the same and urged Muslims not to get “trapped in the cycle of fear.” The organization's aim, as articulated by its leaders, is cultural reciprocity and national integration, not animosity. It respects all forms of worship but opposes separatist or supremacist ideologies that place foreign allegiance above Indian unity. This distinction is based on national-civilizational alignment and mutual respect, not on religious intolerance.",
+   "rebuttal_source": "https://www.indiantoday.in/india/story/those-indulging-in-lynching-are-against-hindutva-rss-chief-mohan-bhagwat-1823769-2021-07-04",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Can_the_RSS_change__0001__formatted_output.json",
+   "doc_title": "Can the RSS change?",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/can-the-rss-change-hindutva-meaning-muslims-5370036/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Tavleen Singh - indianexpress.com"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2018-09-23",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

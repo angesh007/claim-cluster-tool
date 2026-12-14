@@ -1,0 +1,601 @@
+{
+ "type": "daily",
+ "period": "2021-07-11",
+ "previous_period": "2021-07-10",
+ "range": [
+  "2021-07-11",
+  "2021-07-11"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:31:31",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 11
+ },
+ "stats": {
+  "counts": {
+   "claims": 11,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 10,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.82,
+   "max": 7
+  },
+  "severity": {
+   "low": 3,
+   "medium": 4,
+   "high": 4,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 11
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 4
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "C31 Attribution of All Societal Ills",
+    "n": 1
+   },
+   {
+    "method": "C21 Collective Guilt and Punishment",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 7,
+   "Dehumanization or Hate Speech": 3,
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Justification of Harm/Discrimination": 1
+  },
+  "themes": {
+   "unclustered": 10,
+   "anti-muslim-minorities": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00012",
+    "name": "RSS is anti-Muslim / anti-minority",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "The Hypocrisy and Opportunism of the RSS's 'Outreach' to ...",
+    "url": "https://m.thewire.in/article/communalism/mohan-bhagwats-rss-outreach-muslims-hypocrisy-or-deviation-from-communal-ideology",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 9.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.82,
+   "prev": 0,
+   "diff": 4.82,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "medium": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json::6",
+   "sentence": "People belonging to this organisation have not only been making anti-minority statements but many also openly advocate violence against them.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses 'many' members of the organization of openly advocating violence, a serious criminal allegation, without providing evidence.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json",
+   "doc_title": "The Hypocrisy and Opportunism of the RSS's 'Outreach' to ...",
+   "doc_url": "https://m.thewire.in/article/communalism/mohan-bhagwats-rss-outreach-muslims-hypocrisy-or-deviation-from-communal-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjiv Krishan Sood - thewire.in"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2021-07-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json::5",
+   "sentence": "The RSS is trenchantly an anti-minority organisation.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a sweeping, absolute, and unsubstantiated claim that the organization is fundamentally 'anti-minority'.",
+   "rebuttal": "The RSS ideology is rooted in 'Integral Humanism' and 'cultural nationalism,' which emphasize social harmony and 'mutual respect.' Charges of intolerance are projections of Western exclusionary histories onto a Dharmic framework that accepts pluralism ('Sarva Dharma Sambhava'). Furthermore, the organization actively promotes the role of women through parallel structures like the Rashtra Sevika Samiti.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json",
+   "doc_title": "The Hypocrisy and Opportunism of the RSS's 'Outreach' to ...",
+   "doc_url": "https://m.thewire.in/article/communalism/mohan-bhagwats-rss-outreach-muslims-hypocrisy-or-deviation-from-communal-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjiv Krishan Sood - thewire.in"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2021-07-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00012",
+   "cluster_name": "RSS is anti-Muslim / anti-minority",
+   "tags": [
+    "anti-muslim-minorities"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json::8",
+   "sentence": "The sudden change of heart in my view is directly related to the changed political scenario and perhaps an internal assessment by the RSS pointing toward an impending loss of political power in Uttar Pradesh - the largest state and also the crucible of the Hindutva ideology of hatred towards minorities.",
+   "score": 6,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Dismisses a positive statement as a politically motivated act and simultaneously defines Hindutva as an 'ideology of hatred towards minorities'.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json",
+   "doc_title": "The Hypocrisy and Opportunism of the RSS's 'Outreach' to ...",
+   "doc_url": "https://m.thewire.in/article/communalism/mohan-bhagwats-rss-outreach-muslims-hypocrisy-or-deviation-from-communal-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjiv Krishan Sood - thewire.in"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2021-07-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json::10",
+   "sentence": "The outreach by Mohan Bhagwat even though welcome is unlikely to have any effect on ground as the foot soldiers of the BJP and the RSS are too full of hatred towards Muslims.",
+   "score": 6,
+   "method": "C21 Collective Guilt and Punishment",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "Applies a collective trait of being 'too full of hatred towards Muslims' to the entire group of 'foot soldiers of the BJP and the RSS'.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json",
+   "doc_title": "The Hypocrisy and Opportunism of the RSS's 'Outreach' to ...",
+   "doc_url": "https://m.thewire.in/article/communalism/mohan-bhagwats-rss-outreach-muslims-hypocrisy-or-deviation-from-communal-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjiv Krishan Sood - thewire.in"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2021-07-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json::1",
+   "sentence": "The Sangh parivar is known for its trenchant support to the idea of 'Hindu Rashtra' and for relentlessly demonising Muslims.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the Sangh Parivar of 'relentlessly demonising Muslims' as a known fact without providing immediate evidence.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json",
+   "doc_title": "The Hypocrisy and Opportunism of the RSS's 'Outreach' to ...",
+   "doc_url": "https://m.thewire.in/article/communalism/mohan-bhagwats-rss-outreach-muslims-hypocrisy-or-deviation-from-communal-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjiv Krishan Sood - thewire.in"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2021-07-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json::4",
+   "sentence": "They regularly demonise minorities, especially Muslims, on various counts including their eating habits and, lately, with the made-up theory of \"love jihad\".",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses RSS members of regularly demonizing minorities and dismisses a controversial topic as a 'made-up theory'.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json",
+   "doc_title": "The Hypocrisy and Opportunism of the RSS's 'Outreach' to ...",
+   "doc_url": "https://m.thewire.in/article/communalism/mohan-bhagwats-rss-outreach-muslims-hypocrisy-or-deviation-from-communal-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjiv Krishan Sood - thewire.in"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2021-07-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json::7",
+   "sentence": "The amount of hatred towards Muslims in the seven-year rule of the BJP led by a sangh pracharak is palpable.",
+   "score": 5,
+   "method": "C31 Attribution of All Societal Ills",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "Attributes a broad societal problem ('hatred towards Muslims') directly to the rule of a government led by an RSS member ('sangh pracharak').",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json",
+   "doc_title": "The Hypocrisy and Opportunism of the RSS's 'Outreach' to ...",
+   "doc_url": "https://m.thewire.in/article/communalism/mohan-bhagwats-rss-outreach-muslims-hypocrisy-or-deviation-from-communal-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjiv Krishan Sood - thewire.in"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2021-07-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json::11",
+   "sentence": "His statement is aimed only at addressing political concerns and does not reflect change of heart or deviation from communal ideology.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Explicitly denies any genuine 'change of heart' and attributes a positive statement solely to political motives while labeling the core ideology 'communal'.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json",
+   "doc_title": "The Hypocrisy and Opportunism of the RSS's 'Outreach' to ...",
+   "doc_url": "https://m.thewire.in/article/communalism/mohan-bhagwats-rss-outreach-muslims-hypocrisy-or-deviation-from-communal-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjiv Krishan Sood - thewire.in"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2021-07-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json::2",
+   "sentence": "Amu is known for his communal bigotry and rabble rousing statements like the death threats to actor Deepika Padukone for her part in the movie, Padmavati which was later renamed as Padmaavat , and such statements can be expected from him especially when he has de facto state protection.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the pejorative 'communal bigotry' to characterize an individual affiliated with the BJP.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json",
+   "doc_title": "The Hypocrisy and Opportunism of the RSS's 'Outreach' to ...",
+   "doc_url": "https://m.thewire.in/article/communalism/mohan-bhagwats-rss-outreach-muslims-hypocrisy-or-deviation-from-communal-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjiv Krishan Sood - thewire.in"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2021-07-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json::9",
+   "sentence": "The loss of West Bengal despite the BJP's communal electioneering has shown that the discerning citizen understands that while religion is important in their lives, it is survival and the availability of the basic needs which is more important.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the politically charged pejorative 'communal electioneering' to describe the BJP's campaign strategy.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json",
+   "doc_title": "The Hypocrisy and Opportunism of the RSS's 'Outreach' to ...",
+   "doc_url": "https://m.thewire.in/article/communalism/mohan-bhagwats-rss-outreach-muslims-hypocrisy-or-deviation-from-communal-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjiv Krishan Sood - thewire.in"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2021-07-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json::3",
+   "sentence": "The Rashtriya Swayamsevak Sangh, or RSS, the parent organisation of the Bharatiya Janata Party, is not exactly known for advancing the cause of communal harmony.",
+   "score": 2,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses suggestive understatement (litotes) to imply the RSS actively works against communal harmony.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Hypocrisy_and_Opportunism_of_the_RSS_s__Outreach__to__0001__formatted_output.json",
+   "doc_title": "The Hypocrisy and Opportunism of the RSS's 'Outreach' to ...",
+   "doc_url": "https://m.thewire.in/article/communalism/mohan-bhagwats-rss-outreach-muslims-hypocrisy-or-deviation-from-communal-ideology",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjiv Krishan Sood - thewire.in"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2021-07-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

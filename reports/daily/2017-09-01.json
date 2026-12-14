@@ -1,0 +1,352 @@
+{
+ "type": "daily",
+ "period": "2017-09-01",
+ "previous_period": "2017-08-31",
+ "range": [
+  "2017-09-01",
+  "2017-09-01"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:01",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 4
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 4,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 3.75,
+   "max": 5
+  },
+  "severity": {
+   "low": 3,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 4
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 2
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "C28 Guilt by Association",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Negative Stereotyping of RSS": 2,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 4
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Anna Hazare is an RSS agent: NCP",
+    "url": "https://www.thehindu.com/news/cities/mumbai/anna-hazare-is-an-rss-agent-ncp/article19604280.ece",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 5.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 9,
+    "diff": -5,
+    "pct": -55.6
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 4,
+    "prev": 7,
+    "diff": -3,
+    "pct": -42.9
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 3.75,
+   "prev": 4.22,
+   "diff": -0.47,
+   "pct": -11.1
+  },
+  "severity": {
+   "low": {
+    "cur": 3,
+    "prev": 5,
+    "diff": -2,
+    "pct": -40.0
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "high": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 4,
+    "prev": 9,
+    "diff": -5,
+    "pct": -55.6
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 3,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 4,
+    "diff": -2,
+    "pct": -50.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 4,
+    "prev": 7,
+    "diff": -3,
+    "pct": -42.9
+   },
+   "freedom-struggle-british": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "Anna_Hazare_is_an_RSS_agent__NCP__0001__formatted_output.json::1",
+   "sentence": "Alleging that veteran social activist Anna Hazare is acting on instructions from Rashtriya Swayamsevak Sangh (RSS), the Nationalist Congress Party (NCP) has said that his demand for Lokpal after three-and-a-half years of 'deep slumber' is nothing but a scripted drama.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "13.2 Condemnation, blacklisting and cancelling of any public figure, academic, or politician simply for attending an RSS event, giving them an interview, or engaging in dialogue, regardless of the content that was uttered.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement promotes a conspiracy theory by alleging that a prominent social activist is secretly controlled by and acting on instructions from the RSS.",
+   "rebuttal": "The allegation that Anna Hazare acts on RSS instructions is unfounded. Mr. Hazare has repeatedly and publicly denied any affiliation with the RSS or any political party. He has consistently stated, “In my entire life I have never had any relations with the RSS, BJP, Congress, Shiv Sena or any other political party.” His focus has always been on the non-partisan issue of corruption. The RSS itself has clarified that while its workers, as ordinary citizens, supported the anti-corruption movement, the organization has no formal or official ties to Mr. Hazare. RSS spokesperson Ram Madhav stated that blaming the RSS was a diversion tactic by those in power. Senior leader Manmohan Vaidya also affirmed that the RSS supports any individual or organization fighting corruption, which is a principled stand, not evidence of a scripted drama or direct instruction.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2011/10/9/Positive-signals-from-Anna-movement.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Anna_Hazare_is_an_RSS_agent__NCP__0001__formatted_output.json",
+   "doc_title": "Anna Hazare is an RSS agent: NCP",
+   "doc_url": "https://www.thehindu.com/news/cities/mumbai/anna-hazare-is-an-rss-agent-ncp/article19604280.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "thehindu.com"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2017-09-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Anna_Hazare_is_an_RSS_agent__NCP__0001__formatted_output.json::3",
+   "sentence": "Even now, the same drama will be repeated,\" said NCP spokesperson Nawab Malik.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The use of the word 'drama' is suggestive language implying a sinister, secret, and inauthentic activity without making a direct, falsifiable claim.",
+   "rebuttal": "This assertion is speculative and ignores the stated positions of both Anna Hazare and the RSS. Mr. Hazare has consistently denied any links to the RSS, stating he has fought against governments of all political stripes, including the BJP in Maharashtra. The RSS has likewise clarified its role as one of ideological support for an anti-corruption cause, not as a controller of the movement. Then-RSS spokesperson Ram Madhav explained that swayamsevaks supported the cause “just as other ordinary people of the country” did, out of frustration with corruption. To suggest a “drama” will be repeated is to dismiss the genuine, widespread public sentiment against corruption that fueled the movement, which the RSS, along with millions of other Indians, supported. The organisation has always maintained its support is for the issue, not for a specific political outcome orchestrated from behind the scenes.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Anna_Hazare_is_an_RSS_agent__NCP__0001__formatted_output.json",
+   "doc_title": "Anna Hazare is an RSS agent: NCP",
+   "doc_url": "https://www.thehindu.com/news/cities/mumbai/anna-hazare-is-an-rss-agent-ncp/article19604280.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "thehindu.com"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2017-09-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Anna_Hazare_is_an_RSS_agent__NCP__0001__formatted_output.json::2",
+   "sentence": "Last time, with active support from RSS, he (Anna Hazare) launched his agitation.",
+   "score": 3,
+   "method": "C28 Guilt by Association",
+   "topic": "13.2 Condemnation, blacklisting and cancelling of any public figure, academic, or politician simply for attending an RSS event, giving them an interview, or engaging in dialogue, regardless of the content that was uttered.",
+   "categories": [],
+   "reasoning": "This statement frames an agitation as suspect by associating it with 'active support from RSS', implying guilt by association.",
+   "rebuttal": "The claim of RSS orchestrating Anna Hazare's agitation is a mischaracterization of the Sangh's position. The RSS publicly stated its support for the anti-corruption cause, a national issue transcending party lines. In 2011, then-Sarsanghchalak Mohan Bhagwat clarified that RSS volunteers were active in movements against corruption but did not seek credit. An Organiser article noted that the RSS, in a March 2011 resolution, had called upon all Indians to participate in anti-corruption campaigns, and accordingly, swayamsevaks supported the movement led by Hazare. This support was ideological and voluntary, aligning with the RSS's long-standing policy to fight corruption. It was not a case of organizational control or 'active support' in a logistical or strategic sense. The movement's leadership remained with Mr. Hazare, a fact the RSS acknowledged by crediting him entirely for its success.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2011/10/9/Positive-signals-from-Anna-movement.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Anna_Hazare_is_an_RSS_agent__NCP__0001__formatted_output.json",
+   "doc_title": "Anna Hazare is an RSS agent: NCP",
+   "doc_url": "https://www.thehindu.com/news/cities/mumbai/anna-hazare-is-an-rss-agent-ncp/article19604280.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "thehindu.com"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2017-09-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Anna_Hazare_is_an_RSS_agent__NCP__0001__formatted_output.json::4",
+   "sentence": "This written drama will soon be obvious to all of us,\" said Mr. Malik.",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'written drama' is used to imply a pre-planned, sinister conspiracy orchestrated by the RSS, creating suspicion without evidence.",
+   "rebuttal": "This claim of a 'written drama' is a political allegation lacking evidence. Both Anna Hazare and the RSS have clarified their respective stances. Hazare has unequivocally denied any affiliation or coordination, emphasizing his independent, non-partisan stance. The RSS has been open about its support for the anti-corruption cause as a matter of principle. In an official statement, then-Akhil Bharatiya Prachar Pramukh Dr. Manmohan Vaidya condemned the government's attempts to suppress the agitation and extended support to the cause. This was a public declaration of solidarity with a national movement, not a secret script. The attempt to frame this as a conspiracy is a familiar tactic used to delegitimize popular movements by attributing them to hidden forces, rather than acknowledging the genuine public anger against corruption that was the movement's actual foundation.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2012/10/23/Statement-by-A.-B.-PRACHAR-PRAMUKH-MANMOHAN-VAIDYA-.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Anna_Hazare_is_an_RSS_agent__NCP__0001__formatted_output.json",
+   "doc_title": "Anna Hazare is an RSS agent: NCP",
+   "doc_url": "https://www.thehindu.com/news/cities/mumbai/anna-hazare-is-an-rss-agent-ncp/article19604280.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "thehindu.com"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2017-09-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,475 @@
+{
+ "type": "weekly",
+ "period": "2021-W50",
+ "previous_period": "2021-W49",
+ "range": [
+  "2021-12-13",
+  "2021-12-19"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:27:07",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 6
+ },
+ "stats": {
+  "counts": {
+   "claims": 6,
+   "documents": 1,
+   "clusters": 2,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.5,
+   "max": 6
+  },
+  "severity": {
+   "low": 3,
+   "medium": 2,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 6
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 3,
+   "Negative Stereotyping of RSS": 3,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 3,
+   "communal-violence": 2,
+   "conversion": 2,
+   "love-jihad": 1,
+   "vigilantes-militias": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00152",
+    "name": "Violence over 'forced conversion' claims",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00297",
+    "name": "Love jihad laws give credence to conspiracy",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS Chief Asks Hindus to Pledge to Ensure 'Ghar Wapsi' ...",
+    "url": "https://m.thewire.in/article/communalism/rss-chief-asks-hindus-to-pledge-to-ensure-ghar-wapsi-of-those-who-have-converted",
+    "source_type": "Media",
+    "claims": 6,
+    "doc_score": 7.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.5,
+   "prev": 0,
+   "diff": 4.5,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "conversion": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "love-jihad": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "vigilantes-militias": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "conversion",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "vigilantes-militias",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "love-jihad",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS_Chief_Asks_Hindus_to_Pledge_to_Ensure__Ghar_Wapsi__0001__formatted_output.json::2",
+   "sentence": "Bhagwat's plea, at Chitrakoot in Madhya Pradesh, comes amidst rising clamour and violence by Hindutva groups citing \"forced conversion\" by Muslims and Christians - claims which in many cases have been reported to be ruses for escalation of tension.",
+   "score": 6,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This sentence links the RSS chief's plea to violence and explicitly dismisses the motivations of Hindutva groups as 'ruses,' a form of selective framing that attributes malicious intent.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief_Asks_Hindus_to_Pledge_to_Ensure__Ghar_Wapsi__0001__formatted_output.json",
+   "doc_title": "RSS Chief Asks Hindus to Pledge to Ensure 'Ghar Wapsi' ...",
+   "doc_url": "https://m.thewire.in/article/communalism/rss-chief-asks-hindus-to-pledge-to-ensure-ghar-wapsi-of-those-who-have-converted",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 7.25,
+   "site": "",
+   "pub_date": "2021-12-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00152",
+   "cluster_name": "Violence over 'forced conversion' claims",
+   "tags": [
+    "communal-violence",
+    "conversion"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_Chief_Asks_Hindus_to_Pledge_to_Ensure__Ghar_Wapsi__0001__formatted_output.json::1",
+   "sentence": "Mohan Bhagwat's plea comes amidst rising violence by Hindutva groups citing 'forced conversion' by Muslims and Christians, with little evidence.",
+   "score": 5,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The sentence frames the RSS chief's statement within an exclusively negative context of 'rising violence' and dismisses the stated cause as having 'little evidence,' creating a biased narrative.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief_Asks_Hindus_to_Pledge_to_Ensure__Ghar_Wapsi__0001__formatted_output.json",
+   "doc_title": "RSS Chief Asks Hindus to Pledge to Ensure 'Ghar Wapsi' ...",
+   "doc_url": "https://m.thewire.in/article/communalism/rss-chief-asks-hindus-to-pledge-to-ensure-ghar-wapsi-of-those-who-have-converted",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 7.25,
+   "site": "",
+   "pub_date": "2021-12-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00152",
+   "cluster_name": "Violence over 'forced conversion' claims",
+   "tags": [
+    "communal-violence",
+    "conversion"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_Chief_Asks_Hindus_to_Pledge_to_Ensure__Ghar_Wapsi__0001__formatted_output.json::3",
+   "sentence": "Several BJP-ruled states have brought \"love jihad\" laws in the recent past, giving legal credence to the Sangh Parivar's bogey of a conspiracy to convert Hindu women into Islam through marriage.",
+   "score": 5,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The sentence dismisses the concept of 'love jihad' as a 'bogey' and a 'conspiracy' created by the Sangh Parivar, thereby invalidating the concerns of its supporters.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief_Asks_Hindus_to_Pledge_to_Ensure__Ghar_Wapsi__0001__formatted_output.json",
+   "doc_title": "RSS Chief Asks Hindus to Pledge to Ensure 'Ghar Wapsi' ...",
+   "doc_url": "https://m.thewire.in/article/communalism/rss-chief-asks-hindus-to-pledge-to-ensure-ghar-wapsi-of-those-who-have-converted",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 7.25,
+   "site": "",
+   "pub_date": "2021-12-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00297",
+   "cluster_name": "Love jihad laws give credence to conspiracy",
+   "tags": [
+    "love-jihad",
+    "vigilantes-militias"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_Chief_Asks_Hindus_to_Pledge_to_Ensure__Ghar_Wapsi__0001__formatted_output.json::4",
+   "sentence": "From across India, and especially in Karnataka and Uttarakhand in recent times, incidents of violence have been reported in which prayers by minority communities have been disrupted over unfounded and unproven allegations of \"forced conversion.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The sentence presents allegations of 'forced conversion' as definitively 'unfounded and unproven' and links them to violence, making a blanket accusation without providing evidence for the dismissal.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief_Asks_Hindus_to_Pledge_to_Ensure__Ghar_Wapsi__0001__formatted_output.json",
+   "doc_title": "RSS Chief Asks Hindus to Pledge to Ensure 'Ghar Wapsi' ...",
+   "doc_url": "https://m.thewire.in/article/communalism/rss-chief-asks-hindus-to-pledge-to-ensure-ghar-wapsi-of-those-who-have-converted",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 7.25,
+   "site": "",
+   "pub_date": "2021-12-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_Chief_Asks_Hindus_to_Pledge_to_Ensure__Ghar_Wapsi__0001__formatted_output.json::5",
+   "sentence": "Other speakers, according to the report, all spoke on communal lines, noting without evidence that \"Hindu girls are being lured in the name of love jihad",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The author asserts that speakers' claims were made 'without evidence' and labels their speech as being on 'communal lines,' which is a pejorative framing presented as fact.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief_Asks_Hindus_to_Pledge_to_Ensure__Ghar_Wapsi__0001__formatted_output.json",
+   "doc_title": "RSS Chief Asks Hindus to Pledge to Ensure 'Ghar Wapsi' ...",
+   "doc_url": "https://m.thewire.in/article/communalism/rss-chief-asks-hindus-to-pledge-to-ensure-ghar-wapsi-of-those-who-have-converted",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 7.25,
+   "site": "",
+   "pub_date": "2021-12-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_Chief_Asks_Hindus_to_Pledge_to_Ensure__Ghar_Wapsi__0001__formatted_output.json::6",
+   "sentence": "the Hindutva brigade has been pushing for the demolition of mosques at Varanasi and Mathura now.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'Hindutva brigade' is a pejorative, militaristic label used to negatively characterize a political movement.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_Chief_Asks_Hindus_to_Pledge_to_Ensure__Ghar_Wapsi__0001__formatted_output.json",
+   "doc_title": "RSS Chief Asks Hindus to Pledge to Ensure 'Ghar Wapsi' ...",
+   "doc_url": "https://m.thewire.in/article/communalism/rss-chief-asks-hindus-to-pledge-to-ensure-ghar-wapsi-of-those-who-have-converted",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 7.25,
+   "site": "",
+   "pub_date": "2021-12-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

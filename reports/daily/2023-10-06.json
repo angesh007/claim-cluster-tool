@@ -1,0 +1,474 @@
+{
+ "type": "daily",
+ "period": "2023-10-06",
+ "previous_period": "2023-10-05",
+ "range": [
+  "2023-10-06",
+  "2023-10-06"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:42",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 7
+ },
+ "stats": {
+  "counts": {
+   "claims": 7,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 6,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.14,
+   "max": 8
+  },
+  "severity": {
+   "low": 0,
+   "medium": 3,
+   "high": 2,
+   "severe": 2
+  },
+  "source_types": {
+   "Academia": 7
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A29 Catastrophizing and Alarmism",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "A7 Appeal to Inappropriate Authority or Consensus",
+    "n": 1
+   },
+   {
+    "method": "B8 Misappropriation of Symbols and Practices",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 3,
+   "Misrepresentation of RSS": 2,
+   "Contextual Tone": 1
+  },
+  "themes": {
+   "unclustered": 6,
+   "anti-muslim-minorities": 1,
+   "history-distortion": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00111",
+    "name": "BJP distorts history to demonize Muslims",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 7,
+    "doc_score": 9.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 7,
+    "prev": 4,
+    "diff": 3,
+    "pct": 75.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 6,
+    "prev": 4,
+    "diff": 2,
+    "pct": 50.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.14,
+   "prev": 5.0,
+   "diff": 1.14,
+   "pct": 22.8
+  },
+  "severity": {
+   "medium": {
+    "cur": 3,
+    "prev": 4,
+    "diff": -1,
+    "pct": -25.0
+   },
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 7,
+    "prev": 4,
+    "diff": 3,
+    "pct": 75.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 6,
+    "prev": 4,
+    "diff": 2,
+    "pct": 50.0
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "history-distortion": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "history-distortion",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims__formatted_output.json::1",
+   "sentence": "The political party was formed in 1980 as an offshoot of the Rashtriya Swayamsevak Sangh (RSS), an all-male paramilitary organization founded in 1925 and modeled on Italian fascist groups such as Mussolini's Blackshirts.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The text makes a direct, unqualified comparison of the RSS to Italian fascist groups, a classic example of a simplistic and ahistorical equivalency.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims__formatted_output.json",
+   "doc_title": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Truschke, Audrey"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2023-10-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims__formatted_output.json::2",
+   "sentence": "Such genocidal calls remain current today.",
+   "score": 8,
+   "method": "A29 Catastrophizing and Alarmism",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "This statement uses extreme, apocalyptic language ('genocidal calls') to describe the present situation without providing current evidence, creating an atmosphere of imminent catastrophe.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims__formatted_output.json",
+   "doc_title": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Truschke, Audrey"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2023-10-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims__formatted_output.json::3",
+   "sentence": "Watchdog groups, including Genocide Watch and Early Warning (a project of the United States Holocaust Memorial Museum), caution that signs of genocide are already manifest in India.",
+   "score": 6,
+   "method": "A7 Appeal to Inappropriate Authority or Consensus",
+   "topic": "N/A N/A",
+   "categories": [
+    "Contextual Tone"
+   ],
+   "reasoning": "The text uses the prestige of international organizations to validate an extreme claim ('signs of genocide') as a substitute for presenting direct evidence within the article.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims__formatted_output.json",
+   "doc_title": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Truschke, Audrey"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2023-10-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims__formatted_output.json::6",
+   "sentence": "When completed, Ayodhya's Ram Temple will embody the heady mix of anti-Muslim iconoclasm and Hindu triumphalism that is core to the BJP's vision.",
+   "score": 6,
+   "method": "B8 Misappropriation of Symbols and Practices",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The text deliberately presents a religious temple's symbolism in a singular, inherently hateful context ('anti-Muslim iconoclasm'), denying any legitimate religious or cultural meaning.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims__formatted_output.json",
+   "doc_title": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Truschke, Audrey"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2023-10-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims__formatted_output.json::4",
+   "sentence": "A key piece of the BJP's agenda involves twisting history to demonize Muslims",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This sentence directly accuses the BJP of harboring malicious intent ('to demonize Muslims') as a core part of its agenda, presenting it as established fact.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims__formatted_output.json",
+   "doc_title": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Truschke, Audrey"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2023-10-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00111",
+   "cluster_name": "BJP distorts history to demonize Muslims",
+   "tags": [
+    "anti-muslim-minorities",
+    "history-distortion"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims__formatted_output.json::5",
+   "sentence": "Other times they falsely malign the Mughals as colonialists, which depicts them--and by extension all Muslims today--as a foreign threat to India.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The author makes an unsubstantiated leap, claiming that historical criticism of the Mughals is intended to depict 'all Muslims today' as a foreign threat, thus attributing collective malice.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims__formatted_output.json",
+   "doc_title": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Truschke, Audrey"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2023-10-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims__formatted_output.json::7",
+   "sentence": "As the BJP's agenda continues and Indian democracy erodes, we will likely see more attacks on religious minorities, especially Muslims, in both India's past and present.",
+   "score": 5,
+   "method": "A29 Catastrophizing and Alarmism",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "The statement uses exaggerated, apocalyptic language ('democracy erodes', 'more attacks') to portray an inevitable future of escalating violence, which is a form of alarmism.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims__formatted_output.json",
+   "doc_title": "truschke -How India’s Hindu Nationalists Are Weaponizing History Against Muslims",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Truschke, Audrey"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2023-10-06",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

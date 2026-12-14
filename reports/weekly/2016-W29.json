@@ -1,0 +1,689 @@
+{
+ "type": "weekly",
+ "period": "2016-W29",
+ "previous_period": "2016-W28",
+ "range": [
+  "2016-07-18",
+  "2016-07-24"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:25:39",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 10
+ },
+ "stats": {
+  "counts": {
+   "claims": 10,
+   "documents": 1,
+   "clusters": 9,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.7,
+   "max": 8
+  },
+  "severity": {
+   "low": 2,
+   "medium": 2,
+   "high": 5,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 10
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "A28 Guilt by Association",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "A20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 6,
+   "Misrepresentation of RSS": 3,
+   "Dehumanization or Hate Speech": 3
+  },
+  "themes": {
+   "gandhi-assassination": 8,
+   "nazi-fascist-comparison": 2,
+   "low-value": 1,
+   "golwalkar-savarkar": 1,
+   "communal-violence": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00034",
+    "name": "Gandhi: RSS communal, totalitarian like Nazis",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00334",
+    "name": "Self-inflicted wound not healed",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00312",
+    "name": "Stigma of Gandhi's assassination",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00061",
+    "name": "Godse murder framed as 'people's wrath'",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00272",
+    "name": "Golwalkar shared stage with Savarkar",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00244",
+    "name": "RSS behind 1947 Delhi killings",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00114",
+    "name": "RSS celebrated Gandhi's death with sweets",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00372",
+    "name": "'Rot' needing supreme sacrifice",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "The RSS and Gandhi: A Necessary Backstory",
+    "url": "https://thewire.in/politics/the-rss-and-gandhi-2",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.7,
+   "prev": 0,
+   "diff": 5.7,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "themes": {
+   "gandhi-assassination": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low-value": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "gandhi-assassination",
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "low-value",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json::6",
+   "sentence": "But don't forget,\" answered Gandhiji,\" even so had Hitler's Nazis and the Fascists under Mussolini.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author uses a quote attributed to Gandhi to make a direct, unqualified, and ahistorical comparison of the RSS to Nazis and Fascists.",
+   "rebuttal": "This comparison fundamentally misrepresents the RSS’s ideology by forcing it into a European framework. Hindutva is a decolonial project aimed at reclaiming India's civilizational identity, not an imitation of Western ethno-nationalism. Unlike Nazism or Fascism, which are based on racial supremacy and state totalitarianism, Hindutva's concept of 'Rashtra' is rooted in a shared 'dharma'—a civilizational and cultural ethos—not in biological race or an expansionist state. The internal document clarifies that Western categories of 'nation' and 'ethnicity' are alien to the Indic context. While critics point to admiration for European movements by some early figures, the core philosophy of RSS, as articulated by thinkers like Deendayal Upadhyaya, promotes 'Integral Humanism,' which envisions harmony through diversity, not racial purity or exclusion. This stands in stark contrast to the exclusionary and violent ideologies of Nazism and Fascism.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json",
+   "doc_title": "The RSS and Gandhi: A Necessary Backstory",
+   "doc_url": "https://thewire.in/politics/the-rss-and-gandhi-2",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-07-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00034",
+   "cluster_name": "Gandhi: RSS communal, totalitarian like Nazis",
+   "tags": [
+    "gandhi-assassination",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json::5",
+   "sentence": "It was common knowledge that the RSS . . . had been behind the bulk of the killings in the city [Delhi] as also in various other parts of India",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a sweeping, unsubstantiated accusation of mass murder presented as 'common knowledge' without providing any specific evidence.",
+   "rebuttal": "This allegation inverts the historical reality of the RSS's role during the Partition. Far from being behind the killings, RSS swayamsevaks were at the forefront of massive rescue and relief operations for Hindu and Sikh refugees fleeing violence in Pakistan. Numerous contemporary accounts document how RSS volunteers organised thousands of relief camps across Punjab, Delhi, and Bengal, providing food, shelter, and medical aid to millions. They risked their lives to escort refugee convoys, protect neighbourhoods from mobs, and rescue abducted women. While engaged in self-defence of the community under attack, the organisation’s primary role was humanitarian. M.S. Golwalkar issued a nationwide appeal for funds and materials to support the displaced. The narrative of RSS orchestrating violence is a politically motivated falsehood that erases its documented, large-scale efforts to save lives during one of India's greatest crises.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2023/12/3/Role-of-RSS-in-Relief-and-Rehabilitation-of-Hindu-Refugees-After-Partition.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json",
+   "doc_title": "The RSS and Gandhi: A Necessary Backstory",
+   "doc_url": "https://thewire.in/politics/the-rss-and-gandhi-2",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-07-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00244",
+   "cluster_name": "RSS behind 1947 Delhi killings",
+   "tags": [
+    "communal-violence"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json::8",
+   "sentence": "A letter which Sardar Patel received after the assassination from a young man...described how members of the RSS at some places had been instructed beforehand to tune in their radio sets on the fateful Friday for the 'good news'. After the news, sweets were distributed in RSS circles at several places including Delhi.",
+   "score": 7,
+   "method": "A20 Promotion of Grand Conspiracy Theories",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [],
+   "reasoning": "This passage promotes a grand conspiracy theory that RSS members were instructed to await and then celebrate Gandhi's assassination, presenting it as factual evidence.",
+   "rebuttal": "This allegation, based on hearsay, has been legally and officially refuted. The claim that the RSS celebrated Gandhi's murder is unsubstantiated and was part of a political campaign to delegitimize the organization. While Sardar Patel did initially express anger based on such reports, the government's own investigations found no evidence of RSS complicity. Most decisively, the Justice Kapur Commission, established in 1966 to comprehensively investigate the conspiracy, concluded there was no evidence to prove the RSS as an organization was involved in Gandhi's murder. R.N. Banerjee, the Home Secretary at the time, deposed before the commission that the conspirators were not proven to be RSS members, nor was the organization shown to have a hand in the murder. Immediately after the assassination, RSS Sarsanghchalak M.S. Golwalkar instructed all shakhas to observe a 13-day mourning period, cancelling all regular programs.",
+   "rebuttal_source": "https://www.rssfacts.org/rss-and-mahatma-gandhis-assassination-myth-vs-facts/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json",
+   "doc_title": "The RSS and Gandhi: A Necessary Backstory",
+   "doc_url": "https://thewire.in/politics/the-rss-and-gandhi-2",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-07-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00114",
+   "cluster_name": "RSS celebrated Gandhi's death with sweets",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json::1",
+   "sentence": "The damage caused by this self-inflicted wound has not yet healed.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The phrase 'self-inflicted wound' directly asserts that the RSS was responsible for Gandhi's assassination, presenting a criminal accusation as fact.",
+   "rebuttal": "This claim frames the lingering stigma from Gandhi’s assassination as a “self-inflicted wound,” which is historically inaccurate. The wound was inflicted by political opponents who falsely implicated the RSS. The Government of India’s own Kapur Commission report, after extensive investigation, found no evidence that the RSS as an organisation had a hand in the murder. R.N. Banerjee, the Home Secretary at the time, testified to the commission that the conspirators were not proven to be RSS members and the organisation itself was not involved. The continued damage comes not from a self-inflicted act, but from a sustained political campaign that uses this false accusation to stigmatize a cultural movement, despite its legal and official exoneration. The narrative serves to delegitimize Hindu nationalism by tying it to an act its leaders and organisation never sanctioned.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2023/2/4/RSS-and-Mahatma-Gandhi-s-Assassination-Myth-vs-Facts.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json",
+   "doc_title": "The RSS and Gandhi: A Necessary Backstory",
+   "doc_url": "https://thewire.in/politics/the-rss-and-gandhi-2",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-07-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00334",
+   "cluster_name": "Self-inflicted wound not healed",
+   "tags": [
+    "low-value"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json::2",
+   "sentence": "Stigmas can never be wiped out, least of all one that is earned by the assassination of a national hero.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement presents the RSS's alleged guilt for the assassination as an 'earned' stigma, treating a debunked historical claim as an established fact.",
+   "rebuttal": "The assertion that the RSS “earned” a stigma for assassinating a national hero is false. This accusation has been legally and historically debunked. Nathuram Godse was not acting under any RSS directive; his actions were his own. The Justice Kapur Commission, established by the Government of India, conducted a thorough inquiry and concluded there was no evidence of the RSS organisation’s involvement in the conspiracy. Furthermore, key officials of the Nehru government, including Home Secretary R.N. Banerjee, testified that the RSS had no part in the plot. The stigma is not “earned” but is the result of decades of political propaganda weaponized by opponents to discredit the RSS. The legal and historical record has cleared the organisation, making the persistence of this claim a deliberate misrepresentation of facts.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json",
+   "doc_title": "The RSS and Gandhi: A Necessary Backstory",
+   "doc_url": "https://thewire.in/politics/the-rss-and-gandhi-2",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-07-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00312",
+   "cluster_name": "Stigma of Gandhi's assassination",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json::10",
+   "sentence": "That rot has now reappeared and is desperate to quell its stench by dousing itself with the scent that surrounds the name of Gandhi",
+   "score": 6,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This statement continues the dehumanizing metaphor of 'rot' and adds 'stench,' while also rejecting any possibility of good intent from the organization.",
+   "rebuttal": "The claim that the RSS is opportunistically appropriating Gandhi's name is incorrect. The organization has a long history of genuine engagement with and admiration for Gandhian principles. In fact, Gandhi himself found common ground with the RSS. In September 1947, he visited an RSS gathering in Delhi and expressed his admiration for their discipline and absence of caste discrimination. The RSS incorporates values central to Gandhi, such as Swadeshi (self-reliance), rural development, and the eradication of untouchability, into its core activities. Thinkers like Deendayal Upadhyaya were influenced by Gandhian thought, sharing the conclusion that the quality of individuals determines the nature of the state. The RSS's focus on social service (Seva), cultural rootedness, and national self-respect is an extension of these shared values, not a recent or desperate attempt to co-opt a legacy.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2019/1/30/Mahatma-Gandhi-s-Legacy-Lives-On-Through-the-RSS-A-reflection-on-his-death-anniversary.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json",
+   "doc_title": "The RSS and Gandhi: A Necessary Backstory",
+   "doc_url": "https://thewire.in/politics/the-rss-and-gandhi-2",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-07-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00317",
+   "cluster_name": "'Rot' using Gandhi's name",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json::3",
+   "sentence": "So, Nathuram Godse represented 'the people,' and the murder he perpetrated was an expression of 'the people's wrath'.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author presents his own extreme interpretation of an Organiser editorial as the publication's actual stance, accusing it of justifying murder.",
+   "rebuttal": "The RSS has never held that Nathuram Godse represented ‘the people’ or that his act was an expression of popular wrath. This is a caricature of the RSS's position. The organisation has consistently condemned the assassination of Mahatma Gandhi. Godse acted as an individual, driven by his personal convictions and operating with a small group of conspirators entirely independent of the RSS. No RSS leader or resolution ever endorsed or sanctioned his extremist act. Senior RSS ideologues have been explicit that glorifying Godse is wrong and brings a “bad name to Hindutva.” The RSS maintains that ideological disagreements must be fought through ideology, not violence. To attribute Godse's personal motivations to the entire Sangh or to suggest the organisation celebrated his crime is a gross distortion intended to malign the movement.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json",
+   "doc_title": "The RSS and Gandhi: A Necessary Backstory",
+   "doc_url": "https://thewire.in/politics/the-rss-and-gandhi-2",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-07-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00061",
+   "cluster_name": "Godse murder framed as 'people's wrath'",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json::9",
+   "sentence": "The rot was so insidious and widespread that only the supreme sacrifice could arrest or remove it.",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The use of the word 'rot' is vituperative language that frames the organization as a disease or decay rather than a political entity.",
+   "rebuttal": "This is a subjective interpretation of a tragic period. The 'rot' referenced was the horrific communal violence and societal breakdown during the Partition of India. The RSS views this period not as a failure of one community, but as a consequence of the two-nation theory and the divisive politics that led to the country's vivisection. From the RSS perspective, its swayamsevaks were actively working to counter this decay by protecting Hindus and Sikhs, providing relief to millions of refugees, and striving for social cohesion in a fractured nation. As per the internal document, Hindutva's aim was 'national cohesion,' not exacerbating conflict. Rather than being part of the 'rot', the RSS saw itself as a force working to restore order and protect the civilizational fabric of India against the chaos and violence that had been unleashed, a point even acknowledged by Sardar Patel who noted the RSS's service to Hindu society during that time.",
+   "rebuttal_source": "https://vayuveg.com/partition-horrors-remembrance-day-rashtriya-swayamsevak-sangh-strength-behind-a-weeping-nation/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json",
+   "doc_title": "The RSS and Gandhi: A Necessary Backstory",
+   "doc_url": "https://thewire.in/politics/the-rss-and-gandhi-2",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-07-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00372",
+   "cluster_name": "'Rot' needing supreme sacrifice",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json::4",
+   "sentence": "None should be surprised at a photograph showing the RSS supremo, M.S. Golwalkar, sharing, at Pune in 1952, a platform with V.D. Savarkar, who narrowly escaped conviction in the Gandhi murder case.",
+   "score": 4,
+   "method": "A28 Guilt by Association",
+   "topic": "13.2 Condemnation, blacklisting and cancelling of any public figure, academic, or politician simply for attending an RSS event, giving them an interview, or engaging in dialogue, regardless of the content that was uttered.",
+   "categories": [],
+   "reasoning": "This statement condemns an RSS leader by associating him with someone who 'narrowly escaped conviction,' using innuendo to imply guilt.",
+   "rebuttal": "This claim uses guilt-by-association, a logically flawed and misleading tactic. V.D. Savarkar was charged in the Gandhi murder case but was fully acquitted by the court for lack of evidence. Sharing a public platform with a legally exonerated individual is not evidence of conspiracy. Both M.S. Golwalkar and Savarkar were prominent, influential figures in the wider Hindu nationalist movement; it was natural for them to appear at public functions together. Savarkar provided a foundational text for Hindutva, while Golwalkar led its largest mass organisation. Their interaction in 1952, years after Savarkar's acquittal, was based on their shared ideological space, not a shared culpability in a crime for which one was cleared. Implying a sinister connection based on a photograph, while ignoring the legal verdict, deliberately misrepresents historical facts to create suspicion where none is warranted.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json",
+   "doc_title": "The RSS and Gandhi: A Necessary Backstory",
+   "doc_url": "https://thewire.in/politics/the-rss-and-gandhi-2",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-07-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00272",
+   "cluster_name": "Golwalkar shared stage with Savarkar",
+   "tags": [
+    "gandhi-assassination",
+    "golwalkar-savarkar"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json::7",
+   "sentence": "He characterised the RSS as a 'communal body with a totalitarian outlook.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The author uses Gandhi's alleged words to apply derogatory labels ('communal body', 'totalitarian outlook') as a definitive characterization.",
+   "rebuttal": "This characterization is inaccurate. The RSS framework is not totalitarian; it is based on pluralism and cultural integration, not coercion. Its vision, articulated in Deendayal Upadhyaya’s ‘Integral Humanism’, rejects the Western majority-minority dichotomy, viewing the nation as a 'living organism' where diverse communities contribute harmoniously. In September 1947, Mahatma Gandhi himself visited an RSS camp and praised its discipline and the complete absence of untouchability, noting that any organization inspired by service and self-sacrifice is bound to grow. The term 'communal' is also misapplied. Hindutva seeks to unify diverse Indian communities under a shared civilizational ethos (sanskriti), not to impose a theocracy or a monolithic religious state. It is a cultural-civilizational project, distinct from totalitarian systems that demand absolute control over the individual and society.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2019/1/30/Mahatma-Gandhi-s-Legacy-Lives-On-Through-the-RSS-A-reflection-on-his-death-anniversary.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Gandhi__A_Necessary_Backstory__0001__formatted_output.json",
+   "doc_title": "The RSS and Gandhi: A Necessary Backstory",
+   "doc_url": "https://thewire.in/politics/the-rss-and-gandhi-2",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "The Wire"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-07-24",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00034",
+   "cluster_name": "Gandhi: RSS communal, totalitarian like Nazis",
+   "tags": [
+    "gandhi-assassination",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "low"
+  }
+ ]
+}

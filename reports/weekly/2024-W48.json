@@ -1,0 +1,833 @@
+{
+ "type": "weekly",
+ "period": "2024-W48",
+ "previous_period": "2024-W47",
+ "range": [
+  "2024-11-25",
+  "2024-12-01"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:54",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 15
+ },
+ "stats": {
+  "counts": {
+   "claims": 15,
+   "documents": 1,
+   "clusters": 4,
+   "unclustered_claims": 11,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.0,
+   "max": 8
+  },
+  "severity": {
+   "low": 0,
+   "medium": 4,
+   "high": 10,
+   "severe": 1
+  },
+  "source_types": {
+   "Academia": 15
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 5
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 4
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 9,
+   "Misrepresentation of RSS": 7,
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 11,
+   "diaspora-abroad": 2,
+   "anti-muslim-minorities": 1,
+   "golwalkar-savarkar": 1,
+   "nazi-fascist-comparison": 1,
+   "hindu-supremacy": 1,
+   "victimhood-narrative": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00014",
+    "name": "Golwalkar admired Nazi policies on Jews",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00004",
+    "name": "Hindutva = Hindu supremacy",
+    "n": 1,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00229",
+    "name": "HAF funded by Hindu supremacists",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00080",
+    "name": "'Hinduphobia' as false victimhood",
+    "n": 1,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Hindu Supremacy and the Multiracial U.S. Far Right",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 15,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.0,
+   "prev": 0,
+   "diff": 6.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "medium": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "diaspora-abroad": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "victimhood-narrative": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "diaspora-abroad",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "victimhood-narrative",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json::6",
+   "sentence": "Hindutva, or Hindu supremacy, is an ethnonationalist political movement that aspires to the absolute political hegemony of Hindus in India and the violent subordination of all minorities in the country.18",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Defines Hindutva as inherently seeking the 'violent subordination of all minorities,' a severe and unsubstantiated accusation of criminal intent.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json",
+   "doc_title": "Hindu Supremacy and the Multiracial U.S. Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Anonymous"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00004",
+   "cluster_name": "Hindutva = Hindu supremacy",
+   "tags": [
+    "hindu-supremacy"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json::8",
+   "sentence": "the RSS's chilling fascination with European fascism was not just ideological but organizational in its desire to build totalizing organizations that would touch, mold, and eventually replace every layer of society.24",
+   "score": 7,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Promotes a grand conspiracy theory that the RSS desires to 'replace every layer of society'.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json",
+   "doc_title": "Hindu Supremacy and the Multiracial U.S. Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Anonymous"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json::13",
+   "sentence": "Just as the U.S. Far Right mobilized against \"Critical Race Theory\" by deeming it \"anti-White,\"60 U.S. Hindu supremacists have used the notion of \"Critical Caste Theory\"61 to manufacture a sense of victimhood by falsely claiming that the movement to ban caste discrimination is itself discriminatory against Hindu Americans.62",
+   "score": 7,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "17 Strategic Mislabeling to Silence and Invert Victimhood",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Explicitly pathologizes the group's concerns by claiming they 'manufacture a sense of victimhood' and make 'false' claims.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json",
+   "doc_title": "Hindu Supremacy and the Multiracial U.S. Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Anonymous"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00080",
+   "cluster_name": "'Hinduphobia' as false victimhood",
+   "tags": [
+    "diaspora-abroad",
+    "victimhood-narrative"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json::1",
+   "sentence": "M.S. Golwalkar, the long-serving Sarsanghchalak20 (supreme leader) of the RSS, expressed his open admiration for Nazi Germany as a model worthy of emulation.21",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct, unqualified claim linking a foundational RSS leader to open admiration for Nazi Germany.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json",
+   "doc_title": "Hindu Supremacy and the Multiracial U.S. Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Anonymous"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00014",
+   "cluster_name": "Golwalkar admired Nazi policies on Jews",
+   "tags": [
+    "anti-muslim-minorities",
+    "golwalkar-savarkar",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json::2",
+   "sentence": "Another ideologue, B.S. Moonje, traveled to Italy in the early 1930s to study Mussolini's Fascist movement-and its influence remains visible in the RSS's paramilitary training, uniforms, and focus on youth indoctrination.23",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly links RSS practices like paramilitary training and uniforms to Mussolini's Fascist movement.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json",
+   "doc_title": "Hindu Supremacy and the Multiracial U.S. Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Anonymous"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json::4",
+   "sentence": "Following the 2002 Gujarat pogroms, which saw over 2,000 Muslims killed under the watch of Gujarat's then-Chief Minister Narendra Modi, the American Sangh mobilized to protect Modi and attack critics of Hindu supremacy.39",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Uses the highly contested term 'pogroms' as established fact to assign historical guilt.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json",
+   "doc_title": "Hindu Supremacy and the Multiracial U.S. Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Anonymous"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json::5",
+   "sentence": "the Rashatriya Swayamsevak Sangh (RSS), the all-male paramilitary group that serves as the Hindu supremacist movement's fountainhead,2",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Labels the RSS as a 'paramilitary group' and the source of a 'Hindu supremacist movement'.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json",
+   "doc_title": "Hindu Supremacy and the Multiracial U.S. Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Anonymous"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json::7",
+   "sentence": "For over a century, Hindu supremacists have drawn inspiration from American and European fascism.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.0 Just like Nazism / Zionism / Taliban / other extremist groups.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct, unqualified comparison between 'Hindu supremacists' and European fascism.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json",
+   "doc_title": "Hindu Supremacy and the Multiracial U.S. Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Anonymous"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json::11",
+   "sentence": "Indeed, HAF continued to work with and receive funding from other American Sangh groups, aggressively defended the Modi regime on Capitol Hill, and advanced the movement's casteism and anti-Muslim bigotry within the U.S.50",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly and factually asserts that HAF 'advanced the movement's casteism and anti-Muslim bigotry'.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json",
+   "doc_title": "Hindu Supremacy and the Multiracial U.S. Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Anonymous"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00229",
+   "cluster_name": "HAF funded by Hindu supremacists",
+   "tags": [
+    "diaspora-abroad"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json::14",
+   "sentence": "The support of one of the country's most well-known White supremacists inspired a range of Hindu supremacists to build power with the Far Right.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "13.2 Condemnation, blacklisting and cancelling of any public figure, academic, or politician simply for attending an RSS event, giving them an interview, or engaging in dialogue, regardless of the content that was uttered.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Creates guilt by association with 'White supremacists' and labels the actors 'Hindu supremacists'.",
+   "rebuttal": "This advocacy reflects the philosophy of 'Integral Humanism,' which seeks to harmonize material progress with spiritual well-being. It rejects the notion that modernization requires Westernization, arguing instead that India can advance technologically while remaining anchored in its own ethical and cultural roots.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json",
+   "doc_title": "Hindu Supremacy and the Multiracial U.S. Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Anonymous"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json::15",
+   "sentence": "In this regard, the American Sangh looks poised to follow their far-right partners in an anti-democratic pursuit of minority rule.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the American Sangh of pursuing an 'anti-democratic' goal without providing specific evidence for this intent.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json",
+   "doc_title": "Hindu Supremacy and the Multiracial U.S. Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Anonymous"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json::3",
+   "sentence": "On Golwalkar's suggestion, Mahesh Mehta, an RSS pracharak (full-time worker), founded the VHP of America (VHP-A), the apex Hindu supremacist organization in the U.S., in 1970.28",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "13.3 Condemnation, blacklisting and cancelling of anyone associating with or cites work by Sangh parivar organizations (e.g., VHP, Seva Bharati, Vidya Bharati, Samskrit Bharati, Vanvasi Kalyan Ashram).Example – If you learn Sanskrit through Samskrita Bharati you are considered a Sanghi, since Samasrita Bharati is a Sangh Parivar organization. (Need a comprehensive list of Sangh Parivar organizations.)",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Labels the VHP-A as the 'apex Hindu supremacist organization' without evidence or qualification.",
+   "rebuttal": "Organizations like Samskrita Bharati or Seva Bharati are dedicated to constructive social goals like promoting Sanskrit and serving marginalized communities ('Seva'). Stigmatizing these cultural and educational efforts solely based on their ideological affiliation is a disservice to the tangible benefits they provide to society and cultural preservation.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json",
+   "doc_title": "Hindu Supremacy and the Multiracial U.S. Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Anonymous"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json::9",
+   "sentence": "They argued that the movement's overt supremacism caused PR embarrassments,46 and that the movement's failure to ground itself in U.S. politics prevented them from forging a \"Hindu American\"-rather than a Hindu or Hindu supremacist-political identity.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "15.1 Propaganda Mandate Framing:",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames the creation of a 'Hindu American' identity as a cynical PR move to hide 'overt supremacism,' rejecting any possibility of good intent.",
+   "rebuttal": "Applying the label of Western 'conservatism' is a category error. Hindutva is a 'decolonial project' of self-assertion and continuity, not a political ideology fitting into the Western Left-Right spectrum. It seeks to recover the indigenous self, which includes unique economic and social views distinct from global conservatism.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json",
+   "doc_title": "Hindu Supremacy and the Multiracial U.S. Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Anonymous"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json::10",
+   "sentence": "HAF's strategic moderation allowed the organization to emphasize a minority identity in the U.S. while downplaying its far-right ideology.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "54 Micro-Minority Masquerading",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Presents moderation as a cynical 'strategic' tool to hide a 'far-right ideology,' denying any genuine intent.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json",
+   "doc_title": "Hindu Supremacy and the Multiracial U.S. Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Anonymous"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json::12",
+   "sentence": "HAF repeatedly proved unwilling to apply the same principles to India and the BJP, attacking such efforts as \"anti-Hindu\" and thus conflating political critiques of Hindu supremacy with a violation of Hindu American rights.52",
+   "score": 5,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "6.9 Making false equivalence claims - Accusing critics of being “orientalist”, “anti-Hindu”, or pedalling false narratives by weaponizing academic vocabulary as rhetorical shield.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Dismisses the group's claim of facing 'anti-Hindu' attacks as a cynical conflation, thereby invalidating their stated experience.",
+   "rebuttal": "The charge of Orientalism is historically valid; British Orientalists reduced Indian identity to rigid categories like 'caste' and 'race' to facilitate rule. Using these terms is not a rhetorical shield but a precise identification of how colonial frameworks continue to dominate modern analysis of India. It challenges the continued 'epistemic dependency' on Western theories.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindu Supremacy and the Multiracial U.S. Far Right__formatted_output.json",
+   "doc_title": "Hindu Supremacy and the Multiracial U.S. Far Right",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Anonymous"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2024-11-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

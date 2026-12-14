@@ -1,0 +1,688 @@
+{
+ "type": "daily",
+ "period": "2022-08-15",
+ "previous_period": "2022-08-14",
+ "range": [
+  "2022-08-15",
+  "2022-08-15"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:02",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 11
+ },
+ "stats": {
+  "counts": {
+   "claims": 11,
+   "documents": 1,
+   "clusters": 3,
+   "unclustered_claims": 7,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.0,
+   "max": 8
+  },
+  "severity": {
+   "low": 1,
+   "medium": 3,
+   "high": 5,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 11
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "C6 Creation of a False Dichotomy",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 4,
+   "Negative Stereotyping of RSS": 4,
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Blaming RSS for Societal Problems": 2,
+   "Dehumanization or Hate Speech": 2
+  },
+  "themes": {
+   "unclustered": 7,
+   "anti-muslim-minorities": 3,
+   "freedom-struggle-british": 2,
+   "hindu-rashtra": 1,
+   "electoral-polarisation": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00440",
+    "name": "RSS found 'enemy within' during freedom struggle",
+    "n": 2,
+    "avg_score": 7.5
+   },
+   {
+    "id": "C00092",
+    "name": "Hindu Rashtra with unequal Indians",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00081",
+    "name": "RSS unites Hindus by spreading hatred",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "D. Raja writes: The RSS didn't contribute to Independence. ...",
+    "url": "https://indianexpress.com/article/opinion/columns/rss-contribute-independence-threatens-freedom-struggles-legacy-d-raja-8091558/",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.0,
+   "prev": 0,
+   "diff": 6.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "freedom-struggle-british": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "hindu-rashtra",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json::8",
+   "sentence": "This has led the RSS to declare open war on the country's past as they continue their attempts at demonising Muslims.",
+   "score": 8,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The phrases 'declare open war' and 'demonising Muslims' constitute extreme, emotionally charged invective intended to portray the RSS as a malevolent force.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json",
+   "doc_title": "D. Raja writes: The RSS didn't contribute to Independence. ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-contribute-independence-threatens-freedom-struggles-legacy-d-raja-8091558/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "D. Raja - indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json::9",
+   "sentence": "For the nation, the enemy was British colonialism; for the RSS, it was Muslims.",
+   "score": 8,
+   "method": "C6 Creation of a False Dichotomy",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "This creates a simplistic and absolute 'us vs. them' dichotomy, explicitly labeling the RSS as anti-Muslim and, by extension, anti-national during the freedom struggle.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json",
+   "doc_title": "D. Raja writes: The RSS didn't contribute to Independence. ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-contribute-independence-threatens-freedom-struggles-legacy-d-raja-8091558/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "D. Raja - indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00440",
+   "cluster_name": "RSS found 'enemy within' during freedom struggle",
+   "tags": [
+    "anti-muslim-minorities",
+    "freedom-struggle-british"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json::3",
+   "sentence": "The RSS's admiration for the European fascists and their emphasis on the leader principle made it incompatible with the very functioning of a democratic society.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement uses a historical association with 'European fascists' to make the sweeping claim that the RSS is inherently 'incompatible' with democracy, a form of guilt by association.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json",
+   "doc_title": "D. Raja writes: The RSS didn't contribute to Independence. ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-contribute-independence-threatens-freedom-struggles-legacy-d-raja-8091558/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "D. Raja - indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json::6",
+   "sentence": "When the nation was uniting to drive away the British, the RSS was busy finding the \"enemy within\".",
+   "score": 7,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This directly accuses the RSS of acting against the national interest during the freedom struggle, framing them as traitors who ignored the real enemy.",
+   "rebuttal": "The RSS focused on consolidating Hindu society to ensure that once the British left, India would not be fragmented again. The strategy was to preserve organizational strength for the protection of society during the chaotic transition of power (Partition) rather than courting immediate arrest as an entity. This was a defensive cultural response to ensure survival and continuity against colonial forces.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json",
+   "doc_title": "D. Raja writes: The RSS didn't contribute to Independence. ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-contribute-independence-threatens-freedom-struggles-legacy-d-raja-8091558/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "D. Raja - indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00440",
+   "cluster_name": "RSS found 'enemy within' during freedom struggle",
+   "tags": [
+    "anti-muslim-minorities",
+    "freedom-struggle-british"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json::2",
+   "sentence": "This idea of collective responsibility is under strain today due to the encroachments made by the executive on other branches of the state under the influence of RSS.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement alleges a covert, sinister influence by the RSS over the executive, leading to the capture of the state, which is a hallmark of a grand conspiracy theory.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json",
+   "doc_title": "D. Raja writes: The RSS didn't contribute to Independence. ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-contribute-independence-threatens-freedom-struggles-legacy-d-raja-8091558/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "D. Raja - indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json::4",
+   "sentence": "When we say that democracy itself is under threat from the RSS-BJP, the seeds of that can be found in the very foundation and functioning of the RSS.",
+   "score": 6,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'democracy itself is under threat' is classic alarmist language, portraying the RSS's existence as an existential danger to the nation's political system.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json",
+   "doc_title": "D. Raja writes: The RSS didn't contribute to Independence. ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-contribute-independence-threatens-freedom-struggles-legacy-d-raja-8091558/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "D. Raja - indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json::5",
+   "sentence": "their objective is to establish a hierarchical, exclusionary and discriminatory Hindu Rashtra.",
+   "score": 6,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "11.3 RSS wants a Hindu first state.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement presents the most negative and extreme interpretation of 'Hindu Rashtra' as the organization's sole and factual objective, ignoring all other definitions.",
+   "rebuttal": "The concept of 'Hindu Rashtra' is often misinterpreted as a theocratic or 'Hindu-first' political state. Savarkar and Upadhyaya clarified that it refers to a 'cultural-civilizational matrix'—a nation rooted in the ethos of this land—rather than a state governed by religious laws. It implies a polity where the civilizational identity is honored, but where citizenship and rights are not determined by religious affiliation, aiming for a 'cultural nation' rather than a theocracy.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json",
+   "doc_title": "D. Raja writes: The RSS didn't contribute to Independence. ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-contribute-independence-threatens-freedom-struggles-legacy-d-raja-8091558/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "D. Raja - indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00092",
+   "cluster_name": "Hindu Rashtra with unequal Indians",
+   "tags": [
+    "hindu-rashtra"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json::1",
+   "sentence": "These values are under threat from an organisation that played no role in our long fight for independence, the RSS.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The absolute claim that the RSS played 'no role' is a form of historical falsification used to delegitimize the organization's nationalistic credentials.",
+   "rebuttal": "The RSS was founded to address the root cause of India's weakness—lack of national unity—which was seen as essential for sustaining freedom. RSS volunteers (Swayamsevaks) participated in various movements, including the 1930 Jungle Satyagraha. The organization focused on 'man-making' to create a disciplined society capable of achieving and maintaining Swaraj (self-rule), viewing independence as a civilizational restoration beyond just the transfer of political power.",
+   "rebuttal_source": "https://www.archivesofrss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json",
+   "doc_title": "D. Raja writes: The RSS didn't contribute to Independence. ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-contribute-independence-threatens-freedom-struggles-legacy-d-raja-8091558/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "D. Raja - indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json::7",
+   "sentence": "They soon found the Muslim bogey to unite the Hindus under their divisive hold.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "9.1 RSS shakhas brainwash against minorities",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement attributes a sinister motive ('divisive hold') and uses loaded, pejorative language ('Muslim bogey') to deny any legitimate basis for the RSS's ideology.",
+   "rebuttal": "Shakhas focus on 'Vṛddha Vyavasthā'—traditional protocols of discipline, patriotism, and character building. The goal is 'national cohesion,' not hatred. Calling the transmission of indigenous cultural values 'brainwashing' reveals a bias where only Western-approved education is seen as neutral, while Dharmic education is stigmatized as indoctrination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json",
+   "doc_title": "D. Raja writes: The RSS didn't contribute to Independence. ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-contribute-independence-threatens-freedom-struggles-legacy-d-raja-8091558/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "D. Raja - indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00081",
+   "cluster_name": "RSS unites Hindus by spreading hatred",
+   "tags": [
+    "anti-muslim-minorities",
+    "electoral-polarisation"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json::10",
+   "sentence": "However, for the RSS, Manusmriti has remained a source of authority and law in society.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "4.1 Upper castes support Sangh Parivar.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This presents a contested and outdated view of the RSS's stance on Manusmriti as a current and absolute fact, a myth used to portray the organization as socially regressive.",
+   "rebuttal": "The RSS explicitly rejects the fragmentation of society along caste lines, viewing the nation as a 'living organism' where all parts are interdependent. The organization works to dismantle rigid caste identities hardened by colonial classifications, promoting a unified Hindu society where social differentiation does not equate to hierarchy or discrimination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json",
+   "doc_title": "D. Raja writes: The RSS didn't contribute to Independence. ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-contribute-independence-threatens-freedom-struggles-legacy-d-raja-8091558/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "D. Raja - indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json::11",
+   "sentence": "Ironically, those who stayed away from the freedom struggle are now trying to redefine what freedom meant and distributing certificates of patriotism.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The phrase 'distributing certificates of patriotism' is sarcastic and mocking, used to dismiss the RSS's legitimacy without engaging in reasoned argument.",
+   "rebuttal": "The RSS was founded to address the root cause of India's weakness—lack of national unity—which was seen as essential for sustaining freedom. RSS volunteers (Swayamsevaks) participated in various movements, including the 1930 Jungle Satyagraha. The organization focused on 'man-making' to create a disciplined society capable of achieving and maintaining Swaraj (self-rule), viewing independence as a civilizational restoration beyond just the transfer of political power.",
+   "rebuttal_source": "https://www.archivesofrss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "D__Raja_writes__The_RSS_didn_t_contribute_to_Independence__0001__formatted_output.json",
+   "doc_title": "D. Raja writes: The RSS didn't contribute to Independence. ...",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-contribute-independence-threatens-freedom-struggles-legacy-d-raja-8091558/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "D. Raja - indianexpress.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-08-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

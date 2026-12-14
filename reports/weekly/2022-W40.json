@@ -1,0 +1,360 @@
+{
+ "type": "weekly",
+ "period": "2022-W40",
+ "previous_period": "2022-W39",
+ "range": [
+  "2022-10-03",
+  "2022-10-09"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:27:41",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 4
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 2,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 0,
+   "medium": 4,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 4
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 4
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 4
+  },
+  "themes": {
+   "freedom-struggle-british": 4,
+   "golwalkar-savarkar": 2
+  },
+  "top_clusters": [
+   {
+    "id": "C00020",
+    "name": "RSS sided with the British",
+    "n": 2,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00201",
+    "name": "Savarkar took British stipend",
+    "n": 2,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS helped the British while Congress fought for freedom",
+    "url": "https://www.thehindu.com/news/national/karnataka/rss-helped-the-british-while-congress-fought-for-freedom-rahul-gandhi/article65984513.ece",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 5.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 2,
+    "diff": 2,
+    "pct": 100.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 5.0,
+   "diff": 0.0,
+   "pct": 0.0
+  },
+  "severity": {
+   "medium": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "low": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 4,
+    "prev": 2,
+    "diff": 2,
+    "pct": 100.0
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "freedom-struggle-british": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS_helped_the_British_while_Congress_fought_for_freedom__0001__formatted_output.json::1",
+   "sentence": "the Rashtriya Swayamsevak Sangha (RSS) was with the British during the freedom struggle",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement presents a historically contested claim as a fact to build a negative narrative of collaborationism.",
+   "rebuttal": "The RSS focused on consolidating Hindu society to ensure that once the British left, India would not be fragmented again. The strategy was to preserve organizational strength for the protection of society during the chaotic transition of power (Partition) rather than courting immediate arrest as an entity. This was a defensive cultural response to ensure survival and continuity against colonial forces.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_helped_the_British_while_Congress_fought_for_freedom__0001__formatted_output.json",
+   "doc_title": "RSS helped the British while Congress fought for freedom",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/rss-helped-the-british-while-congress-fought-for-freedom-rahul-gandhi/article65984513.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Hindu"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2022-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00020",
+   "cluster_name": "RSS sided with the British",
+   "tags": [
+    "freedom-struggle-british"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_helped_the_British_while_Congress_fought_for_freedom__0001__formatted_output.json::2",
+   "sentence": "Hindutva ideologue V.D. Savarkar took stipend from the British.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "9.5 RSS reveres polarizing historical figures like Savarkar",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement uses a contested historical claim about a key Hindutva figure to imply treason and delegitimize the ideology.",
+   "rebuttal": "Savarkar is honored for defining Hindutva as a 'nationality' and for his sacrifices in the freedom struggle. His work provided the intellectual framework for decolonization, asserting that India is a 'common nation' with a shared history. Reverence for him is an acknowledgment of his role in reclaiming Indian selfhood, distinct from modern political controversies.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_helped_the_British_while_Congress_fought_for_freedom__0001__formatted_output.json",
+   "doc_title": "RSS helped the British while Congress fought for freedom",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/rss-helped-the-british-while-congress-fought-for-freedom-rahul-gandhi/article65984513.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Hindu"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2022-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00201",
+   "cluster_name": "Savarkar took British stipend",
+   "tags": [
+    "freedom-struggle-british",
+    "golwalkar-savarkar"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_helped_the_British_while_Congress_fought_for_freedom__0001__formatted_output.json::3",
+   "sentence": "the RSS was helping the British.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This is a direct quote repeating a contested historical claim to portray the organization as collaborationist.",
+   "rebuttal": "The RSS focused on consolidating Hindu society to ensure that once the British left, India would not be fragmented again. The strategy was to preserve organizational strength for the protection of society during the chaotic transition of power (Partition) rather than courting immediate arrest as an entity. This was a defensive cultural response to ensure survival and continuity against colonial forces.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_helped_the_British_while_Congress_fought_for_freedom__0001__formatted_output.json",
+   "doc_title": "RSS helped the British while Congress fought for freedom",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/rss-helped-the-british-while-congress-fought-for-freedom-rahul-gandhi/article65984513.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Hindu"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2022-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00020",
+   "cluster_name": "RSS sided with the British",
+   "tags": [
+    "freedom-struggle-british"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_helped_the_British_while_Congress_fought_for_freedom__0001__formatted_output.json::4",
+   "sentence": "Savarkar was getting stipend from the British.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "9.5 RSS reveres polarizing historical figures like Savarkar",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This is a direct quote repeating a contested claim about a key figure to imply he was a traitor, presented as a 'historical fact'.",
+   "rebuttal": "Savarkar is honored for defining Hindutva as a 'nationality' and for his sacrifices in the freedom struggle. His work provided the intellectual framework for decolonization, asserting that India is a 'common nation' with a shared history. Reverence for him is an acknowledgment of his role in reclaiming Indian selfhood, distinct from modern political controversies.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_helped_the_British_while_Congress_fought_for_freedom__0001__formatted_output.json",
+   "doc_title": "RSS helped the British while Congress fought for freedom",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/rss-helped-the-british-while-congress-fought-for-freedom-rahul-gandhi/article65984513.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Hindu"
+   ],
+   "doc_score": 5.75,
+   "site": "",
+   "pub_date": "2022-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00201",
+   "cluster_name": "Savarkar took British stipend",
+   "tags": [
+    "freedom-struggle-british",
+    "golwalkar-savarkar"
+   ],
+   "severity": "medium"
+  }
+ ]
+}

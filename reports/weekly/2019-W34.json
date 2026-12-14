@@ -1,0 +1,309 @@
+{
+ "type": "weekly",
+ "period": "2019-W34",
+ "previous_period": "2019-W33",
+ "range": [
+  "2019-08-19",
+  "2019-08-25"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:26:23",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 2,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 3.33,
+   "max": 5
+  },
+  "severity": {
+   "low": 2,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [
+   {
+    "site": "thehindu.com",
+    "n": 3
+   }
+  ],
+  "methods": [
+   {
+    "method": "A19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Blaming RSS for Societal Problems": 1,
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "RSS' agenda on Kashmir in action - Frontline - The Hindu",
+    "url": "https://frontline.thehindu.com/cover-story/article29059214.ece",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 5.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 3.33,
+   "prev": 0,
+   "diff": 3.33,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS__agenda_on_Kashmir_in_action_-_Frontline_-_The_Hindu__0001__formatted_output.json::1",
+   "sentence": "The queasy feeling that the second Narendra Modi government would vigorously usher the country into the claustrophobic framework of a Hindu Rashtra, as envisaged by the Rashtriya Swayamsewak Sangh (RSS), came true on August 5 when the government pushed ahead with the annulment of the special status of Jammu and Kashmir and robbed it of Statehood.",
+   "score": 5,
+   "method": "A19 Rejection of Any Possibility of Good Intent",
+   "topic": "11.3 RSS wants a Hindu first state.",
+   "categories": [],
+   "reasoning": "The phrase \"claustrophobic framework of a Hindu Rashtra\" uses emotionally charged language to frame the RSS's ideological goal as inherently oppressive and suffocating, rejecting any possibility of a benign interpretation.",
+   "rebuttal": "The characterisation advanced by Frontline and The Hindu, equating the annulment of Jammu and Kashmir's special status with the establishment of a 'Hindu Rashtra', misinterprets the RSS's concept. RSS leaders consistently differentiate between the state (governed by the Constitution) and the Rashtra (a cultural and civilisational entity). Sarkaryavah Dattatreya Hosabale clarifies that 'Hindu Rashtra' is not a theocratic state but a cultural concept based on dharma. Sarsanghchalak Mohan Bhagwat affirms the RSS's commitment to the Indian Constitution, viewing it as an expression of India's civilisational values. The concept of Hindu Rashtra, in their view, is inclusive and cultural, referring to a shared ancestry and civilisational identity for all Indians. Therefore, a constitutional act like the abrogation of Article 370 is presented not as a step toward a theocracy, but as a measure to fully integrate a region into the Indian state, aligning with the principle of a unified nation under one constitution.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2024/5/19/Hindu-Rashtra-and-Religious-Minorities-Decoding-the-RSS-Perspective.html",
+   "claim_attribution": [
+    "Frontline",
+    "The Hindu"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "RSS__agenda_on_Kashmir_in_action_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS' agenda on Kashmir in action - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/cover-story/article29059214.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline",
+    "The Hindu"
+   ],
+   "doc_score": 5.5,
+   "site": "thehindu.com",
+   "pub_date": "2019-08-19",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS__agenda_on_Kashmir_in_action_-_Frontline_-_The_Hindu__0001__formatted_output.json::2",
+   "sentence": "But what should now worry everyone is whether the RSS' core agenda of a Hindu Rashtra is what the Modi government is striving at.",
+   "score": 3,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "11.3 RSS wants a Hindu first state.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase \"what should now worry everyone\" is a form of alarmism, framing the RSS's agenda as something that should universally cause fear and anxiety.",
+   "rebuttal": "The concern raised by Frontline and The Hindu, that the government is striving for the RSS's core agenda of a Hindu Rashtra, conflates a cultural vision with a plan for a theocratic state. RSS leadership distinguishes between 'Rashtra' as a civilisational nation and 'Rajya' as the political state. As General Secretary Dattatreya Hosabale states, India is already a 'Hindu Rashtra' in a cultural sense and will remain so, which is a separate concept from the state system established by the Constitution. RSS chief Mohan Bhagwat has clarified that the term Hindu applies to all people of India who share a common ancestry and cultural heritage, irrespective of their faith. The vision is for national rejuvenation based on a shared civilisational ethos, not the establishment of a state where non-Hindus are secondary. The RSS officially sees no contradiction between constitutional democracy and India's indigenous cultural foundations.",
+   "rebuttal_source": "https://swarajyamag.com/news-brief/bharat-already-a-hindu-rashtra-nation-and-state-two-different-things-rss-general-secretary-dattatreya-hosabale-during-key-rss-meet-in-haryana",
+   "claim_attribution": [
+    "Frontline",
+    "The Hindu"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "RSS__agenda_on_Kashmir_in_action_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS' agenda on Kashmir in action - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/cover-story/article29059214.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline",
+    "The Hindu"
+   ],
+   "doc_score": 5.5,
+   "site": "thehindu.com",
+   "pub_date": "2019-08-19",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS__agenda_on_Kashmir_in_action_-_Frontline_-_The_Hindu__0001__formatted_output.json::3",
+   "sentence": "The ruthlessness with which the Modi-Shah duo has gone about demolishing the Nehru-Gandhi legacy raises questions on what they have in store.",
+   "score": 2,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase \"raises questions on what they have in store\" is a form of ominous innuendo, implying a sinister, hidden agenda without making a specific claim.",
+   "rebuttal": "The assertion by Frontline and The Hindu that the Modi-Shah duo are 'demolishing' the Nehru-Gandhi legacy is a political interpretation that overlooks the stated objective of correcting historical distortions. From an RSS perspective, the post-independence era under Nehruvian ideology continued a colonial-era disconnect from India's civilisational roots, promoting Western political frameworks over indigenous ones. Policies perceived as 'demolition' are framed by their supporters as a decolonising project aimed at restoring suppressed histories and aligning national policies with a more authentic sense of cultural selfhood (svabhava). This involves re-evaluating historical narratives that, for decades, allegedly downplayed Hindu resistance to invasions and erased civilisational contributions. The objective, therefore, is not destruction for its own sake, but a course correction to establish a policy framework and national identity more deeply rooted in what is considered India's foundational ethos, as opposed to a legacy seen as an alien imposition.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Frontline",
+    "The Hindu"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS__agenda_on_Kashmir_in_action_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "RSS' agenda on Kashmir in action - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/cover-story/article29059214.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline",
+    "The Hindu"
+   ],
+   "doc_score": 5.5,
+   "site": "thehindu.com",
+   "pub_date": "2019-08-19",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

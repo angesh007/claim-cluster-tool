@@ -7,9 +7,11 @@ differ only in the period, the date field used and what is listed:
 
   MONTHLY  reports/monthly/YYYY-MM.json   grouped by PUBLICATION date
            statistics + month-on-month movement + Gemini narrative
-  WEEKLY   reports/weekly/YYYY-Www.json   grouped by DETECTION date
-  DAILY    reports/daily/YYYY-MM-DD.json  grouped by DETECTION date
-           statistics + every detection (instance-level), no LLM
+  WEEKLY   reports/weekly/YYYY-Www.json   grouped by PUBLICATION date (day-precise only)
+  DAILY    reports/daily/YYYY-MM-DD.json  grouped by PUBLICATION date (day-precise only)
+           statistics + every claim (instance-level), no LLM
+           Claims whose publication date is known only to the month or year cannot be
+           placed in a day or week; they appear in the monthly (or no) report.
 
 reports/index.json lists every report for the UI.
 
@@ -145,6 +147,11 @@ def iso_week(d: str) -> str:
     return f"{y}-W{w:02d}"
 
 
+def pub_day(r: dict) -> str | None:
+    """Publication date as YYYY-MM-DD when known to the day (daily / weekly basis), else None."""
+    return r["pub_date"] if r.get("pub_precision") == "day" and r.get("pub_date") else None
+
+
 def in_month(r: dict, m: str) -> bool:
     return r["pub_precision"] in ("month", "day") and r["pub_date"][:7] == m
 
@@ -257,6 +264,20 @@ def load_report(out_dir: str, kind: str, period: str) -> dict | None:
     return read_json(os.path.join(out_dir, kind, f"{period}.json"))
 
 
+def prune_reports(out_dir: str, kind: str, keep: set) -> int:
+    """Delete `kind` reports whose period is not in `keep`; returns how many local files went."""
+    folder = os.path.join(out_dir, kind)
+    gone = 0
+    for fn in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
+        if fn.endswith(".json") and fn[:-5] not in keep:
+            os.remove(os.path.join(folder, fn))
+            gone += 1
+    if _main_dir(out_dir):
+        import storage
+        storage.prune_reports(kind, keep)
+    return gone
+
+
 def write_json(path: str, obj: dict) -> None:
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path + ".tmp", "w", encoding="utf-8") as fh:
@@ -317,7 +338,7 @@ def monthly_report(month, rows, coverage, out_dir, llm, force) -> dict:
     return report
 
 
-def instance_report(kind, period, rows, out_dir) -> dict:
+def instance_report(kind, period, rows, coverage, out_dir) -> dict:
     if kind == "daily":
         start = end = date.fromisoformat(period)
         prev = (start - timedelta(days=1)).isoformat()
@@ -325,15 +346,16 @@ def instance_report(kind, period, rows, out_dir) -> dict:
         start, end = week_range(period)
         prev = iso_week((start - timedelta(days=7)).isoformat())
     lo, hi = start.isoformat(), end.isoformat()
-    cur_rows = [r for r in rows if lo <= r["detected_at"] <= hi]
+    cur_rows = [r for r in rows if pub_day(r) and lo <= pub_day(r) <= hi]
     plo, phi = ((start - timedelta(days=1)).isoformat(),) * 2 if kind == "daily" else \
         tuple(d.isoformat() for d in week_range(prev))
-    prev_rows = [r for r in rows if plo <= r["detected_at"] <= phi]
+    prev_rows = [r for r in rows if pub_day(r) and plo <= pub_day(r) <= phi]
     stats = aggregate(cur_rows)
     report = {
         "type": kind, "period": period, "previous_period": prev, "range": [lo, hi],
-        "date_basis": "detection date", "generated_at": time.strftime("%Y-%m-%dT%H:%M:%S"),
-        "detected_source": dict(Counter(r["detected_source"] for r in cur_rows)),
+        "date_basis": "publication date", "generated_at": time.strftime("%Y-%m-%dT%H:%M:%S"),
+        "coverage": coverage,
+        "pub_date_source": dict(Counter(r["pub_date_source"] for r in cur_rows)),
         "stats": stats, "movement": compare(stats, aggregate(prev_rows)),
         "detections": [detection(r) for r in sorted(cur_rows, key=lambda r: (-(r.get("score") or 0), r["source_file"]))],
     }
@@ -384,6 +406,7 @@ def main() -> int:
     rows = data["claims"]
     c = data["counts"]
     coverage = {"claims_total": c["claims"], "claims_with_month": c["claims_pub_month"],
+                "claims_day_precise": sum(1 for r in rows if pub_day(r)),
                 "claims_year_only": c["claims_pub_year_only"],
                 "claims_undated": c["claims"] - c["claims_pub_month"] - c["claims_pub_year_only"],
                 "documents_total": c["files"], "documents_dated": c["files_with_pub_date"],
@@ -392,8 +415,8 @@ def main() -> int:
     months, weeks, days = list(args.monthly), list(args.weekly), list(args.daily)
     if args.all:
         months += sorted({r["pub_date"][:7] for r in rows if r["pub_precision"] in ("month", "day")})
-        days += sorted({r["detected_at"] for r in rows})
-        weeks += sorted({iso_week(r["detected_at"]) for r in rows})
+        days += sorted({pub_day(r) for r in rows if pub_day(r)})
+        weeks += sorted({iso_week(pub_day(r)) for r in rows if pub_day(r)})
 
     llm = None
     if months and not args.no_llm:
@@ -407,11 +430,18 @@ def main() -> int:
         tag = "narrative" if n.get("summary") else n.get("skipped") or n.get("error") or "no narrative"
         print(f"  monthly {m}: {rep['stats']['counts']['claims']} claims ({tag})")
     for w in dict.fromkeys(weeks):
-        rep = instance_report("weekly", w, rows, args.out)
-        print(f"  weekly  {w}: {len(rep['detections'])} detections")
+        rep = instance_report("weekly", w, rows, coverage, args.out)
+        print(f"  weekly  {w}: {len(rep['detections'])} claims")
     for d in dict.fromkeys(days):
-        rep = instance_report("daily", d, rows, args.out)
-        print(f"  daily   {d}: {len(rep['detections'])} detections")
+        rep = instance_report("daily", d, rows, coverage, args.out)
+        print(f"  daily   {d}: {len(rep['detections'])} claims")
+    if args.all:
+        # drop weekly / daily reports for periods that no longer have claims (e.g. ones
+        # left over from the old detection-date basis), locally and in the database
+        for kind, keep in (("weekly", set(weeks)), ("daily", set(days))):
+            gone = prune_reports(args.out, kind, keep)
+            if gone:
+                print(f"  removed {gone} stale {kind} report(s)")
 
     idx = write_index(args.out, coverage)
     print(f"index: {len(idx['monthly'])} monthly, {len(idx['weekly'])} weekly, {len(idx['daily'])} daily")

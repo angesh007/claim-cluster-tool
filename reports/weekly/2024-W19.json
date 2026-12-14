@@ -1,0 +1,412 @@
+{
+ "type": "weekly",
+ "period": "2024-W19",
+ "previous_period": "2024-W18",
+ "range": [
+  "2024-05-06",
+  "2024-05-12"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:36",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 6
+ },
+ "stats": {
+  "counts": {
+   "claims": 6,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 6,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.83,
+   "max": 6
+  },
+  "severity": {
+   "low": 2,
+   "medium": 2,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 6
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 4,
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 6
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Why the RSS's past and present can't be whitewashed",
+    "url": "https://indianexpress.com/article/opinion/columns/why-the-rsss-past-and-present-cant-be-whitewashed-10300062/",
+    "source_type": "Media",
+    "claims": 6,
+    "doc_score": 7.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 6,
+    "prev": 5,
+    "diff": 1,
+    "pct": 20.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 6,
+    "prev": 5,
+    "diff": 1,
+    "pct": 20.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.83,
+   "prev": 4.6,
+   "diff": 0.23,
+   "pct": 5.0
+  },
+  "severity": {
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 3,
+    "diff": -1,
+    "pct": -33.3
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 6,
+    "prev": 5,
+    "diff": 1,
+    "pct": 20.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 3,
+    "diff": -1,
+    "pct": -33.3
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 6,
+    "prev": 5,
+    "diff": 1,
+    "pct": 20.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Why_the_RSS_s_past_and_present_can_t_be_whitewashed__0001__formatted_output.json::2",
+   "sentence": "the RSS's propaganda and ideology of hatred were among the sparks that ignited the communal inferno of 1947",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the organization's 'ideology of hatred' of causing the mass violence of Partition, presenting it as fact.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_the_RSS_s_past_and_present_can_t_be_whitewashed__0001__formatted_output.json",
+   "doc_title": "Why the RSS's past and present can't be whitewashed",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/why-the-rsss-past-and-present-cant-be-whitewashed-10300062/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "general secretary, Communist Party of India - indianexpress.com"
+   ],
+   "doc_score": 7.25,
+   "site": "",
+   "pub_date": "2024-05-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Why_the_RSS_s_past_and_present_can_t_be_whitewashed__0001__formatted_output.json::5",
+   "sentence": "an ideology that has always thrived on division and deceit.",
+   "score": 6,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses extreme, emotionally charged invective ('division and deceit') to characterize the organization's entire ideology.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_the_RSS_s_past_and_present_can_t_be_whitewashed__0001__formatted_output.json",
+   "doc_title": "Why the RSS's past and present can't be whitewashed",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/why-the-rsss-past-and-present-cant-be-whitewashed-10300062/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "general secretary, Communist Party of India - indianexpress.com"
+   ],
+   "doc_score": 7.25,
+   "site": "",
+   "pub_date": "2024-05-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Why_the_RSS_s_past_and_present_can_t_be_whitewashed__0001__formatted_output.json::1",
+   "sentence": "pledging loyalty to the colonial administration.",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS of being loyal to the colonial administration over the nation without providing specific evidence.",
+   "rebuttal": "The RSS focused on consolidating Hindu society to ensure that once the British left, India would not be fragmented again. The strategy was to preserve organizational strength for the protection of society during the chaotic transition of power (Partition) rather than courting immediate arrest as an entity. This was a defensive cultural response to ensure survival and continuity against colonial forces.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_the_RSS_s_past_and_present_can_t_be_whitewashed__0001__formatted_output.json",
+   "doc_title": "Why the RSS's past and present can't be whitewashed",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/why-the-rsss-past-and-present-cant-be-whitewashed-10300062/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "general secretary, Communist Party of India - indianexpress.com"
+   ],
+   "doc_score": 7.25,
+   "site": "",
+   "pub_date": "2024-05-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_the_RSS_s_past_and_present_can_t_be_whitewashed__0001__formatted_output.json::3",
+   "sentence": "For the RSS, \"unity\" means everyone accepting the supremacy of the upper-caste Hindu male.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.1 Upper castes support Sangh Parivar.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Attributes a supremacist and bigoted motive to the organization's core concept of unity without evidence.",
+   "rebuttal": "The RSS explicitly rejects the fragmentation of society along caste lines, viewing the nation as a 'living organism' where all parts are interdependent. The organization works to dismantle rigid caste identities hardened by colonial classifications, promoting a unified Hindu society where social differentiation does not equate to hierarchy or discrimination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_the_RSS_s_past_and_present_can_t_be_whitewashed__0001__formatted_output.json",
+   "doc_title": "Why the RSS's past and present can't be whitewashed",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/why-the-rsss-past-and-present-cant-be-whitewashed-10300062/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "general secretary, Communist Party of India - indianexpress.com"
+   ],
+   "doc_score": 7.25,
+   "site": "",
+   "pub_date": "2024-05-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_the_RSS_s_past_and_present_can_t_be_whitewashed__0001__formatted_output.json::4",
+   "sentence": "it continues to find \"enemies within\" to rally its base.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Interprets the organization's political messaging as being driven by a sinister motive of creating internal enemies for political gain.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_the_RSS_s_past_and_present_can_t_be_whitewashed__0001__formatted_output.json",
+   "doc_title": "Why the RSS's past and present can't be whitewashed",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/why-the-rsss-past-and-present-cant-be-whitewashed-10300062/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "general secretary, Communist Party of India - indianexpress.com"
+   ],
+   "doc_score": 7.25,
+   "site": "",
+   "pub_date": "2024-05-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_the_RSS_s_past_and_present_can_t_be_whitewashed__0001__formatted_output.json::6",
+   "sentence": "not those who divided it, but those who keep it united in the name of justice.",
+   "score": 3,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames the political landscape in a simplistic 'us vs. them' binary, portraying the RSS as the sole dividers of the nation.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_the_RSS_s_past_and_present_can_t_be_whitewashed__0001__formatted_output.json",
+   "doc_title": "Why the RSS's past and present can't be whitewashed",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/why-the-rsss-past-and-present-cant-be-whitewashed-10300062/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "general secretary, Communist Party of India - indianexpress.com"
+   ],
+   "doc_score": 7.25,
+   "site": "",
+   "pub_date": "2024-05-07",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

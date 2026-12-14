@@ -1,0 +1,212 @@
+{
+ "type": "daily",
+ "period": "2018-08-27",
+ "previous_period": "2018-08-26",
+ "range": [
+  "2018-08-27",
+  "2018-08-27"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:20",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 8.0,
+   "max": 8
+  },
+  "severity": {
+   "low": 0,
+   "medium": 0,
+   "high": 0,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Congress organisation Seva Dal praises RSS in press ...",
+    "url": "https://www.firstpost.com/politics/congress-organisation-seva-dal-praises-rss-in-press-statement-issued-by-mp-unit-later-calls-it-printing-error-5053121.html",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 8.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 8.0,
+   "prev": 0,
+   "diff": 8.0,
+   "pct": null
+  },
+  "severity": {
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Congress_organisation_Seva_Dal_praises_RSS_in_press__0001__formatted_output.json::1",
+   "sentence": "This incident comes days after Congress chief Rahul Gandhi compared RSS with terrorist outfit, Islamic State and linked it to the \"Muslim Brotherhood\", during his trip to UK and Germany.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The text reports a direct and unqualified comparison of the RSS to a terrorist organization (Islamic State) and an extremist group (Muslim Brotherhood).",
+   "rebuttal": "Comparing the RSS to the Muslim Brotherhood fundamentally misrepresents the core philosophy and goals of the RSS. The RSS is a nationalist organization focused on the cultural rejuvenation of India, rooted in the indigenous, pluralistic ethos of dharma. Its vision is geographically and civilizationally contained within India. In contrast, the Muslim Brotherhood is a transnational, pan-Islamic movement with the stated goal of establishing a global caliphate under Sharia law, an exclusivist and theocratic political project. The RSS's framework is built on civilizational belonging, viewing all those with ancestry in India as part of the national family, irrespective of their current faith. The Muslim Brotherhood's ideology is inherently exclusivist, seeking to impose a single religious law. While the RSS works openly as a cultural organization, the Muslim Brotherhood is designated a terrorist organization by several countries, including Egypt and Saudi Arabia.",
+   "rebuttal_source": "https://www.pgurus.com/rahul-gandhis-speech-writer-goofed-up-in-comparing-rss-with-muslim-brotherhood-an-islamic-terrorist-outfit/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Congress_organisation_Seva_Dal_praises_RSS_in_press__0001__formatted_output.json",
+   "doc_title": "Congress organisation Seva Dal praises RSS in press ...",
+   "doc_url": "https://www.firstpost.com/politics/congress-organisation-seva-dal-praises-rss-in-press-statement-issued-by-mp-unit-later-calls-it-printing-error-5053121.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2018-08-27",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  }
+ ]
+}

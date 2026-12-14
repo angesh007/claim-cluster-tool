@@ -1,0 +1,528 @@
+{
+ "type": "daily",
+ "period": "2022-08-13",
+ "previous_period": "2022-08-12",
+ "range": [
+  "2022-08-13",
+  "2022-08-13"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:00",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 7
+ },
+ "stats": {
+  "counts": {
+   "claims": 7,
+   "documents": 1,
+   "clusters": 2,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.57,
+   "max": 6
+  },
+  "severity": {
+   "low": 4,
+   "medium": 1,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 7
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 2
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 5,
+   "Misrepresentation of RSS": 2,
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 5,
+   "flag-constitution": 2,
+   "freedom-struggle-british": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00021",
+    "name": "RSS didn't hoist Tricolour for 52 years",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00007",
+    "name": "RSS rejected national flag and Constitution",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "HashtagPolitics: RSS social media display picture now ...",
+    "url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+    "source_type": "Media",
+    "claims": 7,
+    "doc_score": 7.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 7,
+    "prev": 8,
+    "diff": -1,
+    "pct": -12.5
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 7,
+    "diff": -2,
+    "pct": -28.6
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.57,
+   "prev": 5.62,
+   "diff": -1.05,
+   "pct": -18.7
+  },
+  "severity": {
+   "low": {
+    "cur": 4,
+    "prev": 1,
+    "diff": 3,
+    "pct": 300.0
+   },
+   "high": {
+    "cur": 2,
+    "prev": 6,
+    "diff": -4,
+    "pct": -66.7
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 5,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 7,
+    "diff": -2,
+    "pct": -28.6
+   },
+   "flag-constitution": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "freedom-struggle-british": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "victimhood-narrative": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "flag-constitution",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "electoral-polarisation",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "victimhood-narrative",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::4",
+   "sentence": "But one organisation always refused to adopt the Tricolour... it did not hoist the Tricolour at its headquarters for 52 years... insulted the Tricolour and today those who emerged from that organisation are talking about the history of Tricolour, organising a 'har ghar tiranga' campaign.",
+   "score": 6,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The statement escalates from a historical claim to a direct accusation of having 'insulted the Tricolour,' which frames the organization as inherently anti-national.",
+   "rebuttal": "This accusation omits crucial legal history. The RSS hoisted the Tricolour on August 15, 1947, and January 26, 1950. For the subsequent five decades, the display of the national flag by private entities was restricted under the original Flag Code of India. Compliance with this code meant not hoisting the flag, a legal restriction that applied to all non-governmental bodies, not just the RSS. After the Flag Code was amended in 2002, enabling private citizens and organizations to fly the flag, the RSS has consistently hoisted the Tricolour at its headquarters on national days. Therefore, the 52-year period reflects adherence to the prevailing law rather than disrespect for the flag. The 'Har Ghar Tiranga' campaign is fully supported by the organization, which sees no contradiction in this.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2024/8/13/462153.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::5",
+   "sentence": "RSS had rejected independent India and the flag.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The claim that the RSS 'rejected independent India' is a significant historical oversimplification presented as fact to build a negative narrative of treason.",
+   "rebuttal": "This is a distortion of the historical record. While it is true that some early RSS publications, like the 'Organiser', expressed a preference for the Bhagwa Dhwaj as the national flag due to its deep civilisational roots, this was part of a national debate before the Tricolour was formally adopted. Once the Constituent Assembly adopted the Tricolour, the RSS accepted it as the national symbol. The RSS hoisted the flag on Independence Day in 1947 and Republic Day in 1950. Sarsanghchalak Dr. Mohan Bhagwat has affirmed that the Sangh has been closely associated with the honour of the Tricolour since its birth and that swayamsevaks are dedicated to protecting its dignity. The organisation’s preference for the Bhagwa Dhwaj as a cultural symbol has never translated into a rejection of the sovereign authority represented by the Tricolour.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2022/8/5/309395.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00007",
+   "cluster_name": "RSS rejected national flag and Constitution",
+   "tags": [
+    "flag-constitution",
+    "freedom-struggle-british"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::3",
+   "sentence": "RSS never hoisted the Tricolor on their HQ for over 50 years.",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This historical claim is presented without context to imply a fundamental and ongoing disloyalty to the nation, framing the organization as anti-national.",
+   "rebuttal": "The claim that the RSS did not hoist the Tricolour for 52 years is misleading and ignores legal context. The RSS hoisted the national flag on August 15, 1947, and January 26, 1950. Subsequently, the hoisting of the flag was governed by the Flag Code of India, which, until its amendment in 2002, restricted the display of the national flag by private organizations and citizens. Hoisting the flag was generally not permitted except on specific national days. The RSS, as a private organization, complied with this legal framework. Following the amendment to the Flag Code under the Vajpayee government, which permitted broader use of the flag, the RSS has regularly hoisted the Tricolour at its headquarters on both Independence Day and Republic Day since 2002.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2024/8/13/462153.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00021",
+   "cluster_name": "RSS didn't hoist Tricolour for 52 years",
+   "tags": [
+    "flag-constitution"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::1",
+   "sentence": "The RSS has long been accused of not honouring the national flag, and preferring to unfurl its own Bhagwa Dhwaj or 'saffron flag'.",
+   "score": 4,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This sentence frames the entire narrative by selectively focusing on a single, long-standing negative accusation to define the organization's relationship with nationalism.",
+   "rebuttal": "The RSS reveres the Bhagwa Dhwaj as a symbol of India’s ancient and unbroken civilisational heritage, representing sacrifice and purity. In RSS tradition, the Bhagwa Dhwaj is considered the 'Guru' to avoid any personality cults and to root the organization in timeless principles rather than individuals. This reverence does not imply disrespect for the Tiranga. Sarsanghchalak Dr. Mohan Bhagwat has clarified that while the Bhagwa Dhwaj is their Guru, the Tricolour is the national flag for which the RSS holds the utmost respect. He has stated that swayamsevaks are dedicated to protecting the honour of all symbols of independence. The hoisting of the Bhagwa Dhwaj at shakhas is a matter of organisational tradition, while the Tricolour is honoured on national occasions as the symbol of the sovereign state.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2022/8/5/309395.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::6",
+   "sentence": "What do you expect from people who have never hoisted the Indian flag?",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This rhetorical question uses innuendo to suggest that the RSS is inherently untrustworthy and anti-national without making a direct, falsifiable claim.",
+   "rebuttal": "This claim is a widespread misconception that ignores legal history. For decades after independence, the Flag Code of India was highly restrictive, prohibiting private organizations and citizens from hoisting the national flag except on a few specified days. The RSS, in compliance with this law, did not hoist the flag at its premises. The Flag Code was amended in 2002 under the government of Atal Bihari Vajpayee, which made it a right for all citizens and private bodies to hoist the Tiranga with due respect. Since this legal change, the RSS has consistently hoisted the national flag at all its offices on Independence Day and Republic Day. Furthermore, RSS leaders and workers have overwhelmingly participated in national campaigns like ‘Har Ghar Tiranga’, actively encouraging citizens to display the flag.",
+   "rebuttal_source": "https://www.pgurus.com/did-congress-communists-unfurl-national-flag-defying-national-code-before-2002/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::7",
+   "sentence": "I have heard there is a headquarters where the Indian flag has been missing for decades.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'I have heard' is used to introduce a claim suggestively, creating an atmosphere of suspicion and implying sinister anti-national behavior.",
+   "rebuttal": "This accusation is factually incorrect and based on outdated information. The RSS hoists the Indian national flag at its headquarters in Nagpur and other offices across the country every Independence Day and Republic Day. The reason it was not hoisted for many years was due to the original Flag Code of India, which legally restricted its use by private organizations. After the code was amended in 2002, enabling all citizens and institutions to fly the flag, the RSS began hoisting it regularly. For instance, RSS chief Dr. Mohan Bhagwat consistently leads the flag-hoisting ceremony at the Nagpur headquarters. The RSS also lent its full support to the ‘Har Ghar Tiranga’ campaign, with its social media profiles displaying the Tiranga and its members actively participating in the nationwide initiative.",
+   "rebuttal_source": "https://www.organiser.org/india/rss-changes-display-picture-of-social-media-handles-to-tricolour-extends-support-to-har-ghar-tiranga-campaign-10657.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json::2",
+   "sentence": "After tremendous pressure for a week, a sheepish @RSSorg finally changes profile pictures to #Tiranga'.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The use of the word 'sheepish' is a form of mockery intended to belittle the RSS's action rather than engage in reasoned argument.",
+   "rebuttal": "This claim misinterprets the RSS's approach to the 'Har Ghar Tiranga' campaign. The organization had publicly announced its support for the campaign and Azadi Ka Amrit Mahotsav in July 2022, encouraging its members to participate fully. RSS Akhil Bhartiya Prachar Pramukh Sunil Ambekar stated that such national celebrations should not be politicised. The decision to change the social media profile picture was an internal matter of timing. The RSS officially changed the display pictures on its social media accounts to the Tricolour on August 12, 2022, well within the campaign period (August 2-15) suggested by the Prime Minister. The delay was not due to pressure but followed their own schedule of participation, demonstrating their support for the national campaign.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2022/8/13/310321.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "HashtagPolitics__RSS_social_media_display_picture_now__0001__formatted_output.json",
+   "doc_title": "HashtagPolitics: RSS social media display picture now ...",
+   "doc_url": "https://indianexpress.com/article/political-pulse/hashtagpolitics-rss-social-media-display-picture-national-flag-congress-8088472/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indianexpress.com"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2022-08-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

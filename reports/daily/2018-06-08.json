@@ -1,0 +1,257 @@
+{
+ "type": "daily",
+ "period": "2018-06-08",
+ "previous_period": "2018-06-07",
+ "range": [
+  "2018-06-08",
+  "2018-06-08"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:14",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 2.0,
+   "max": 2
+  },
+  "severity": {
+   "low": 1,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Pictures From RSS Tritiya Varsh Training Programme in ...",
+    "url": "https://www.news18.com/photogallery/india/pictures-from-rss-tritiya-varsh-training-programme-in-nagpur-1772293.html",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 2.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 7,
+    "diff": -6,
+    "pct": -85.7
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 2.0,
+   "prev": 4.14,
+   "diff": -2.14,
+   "pct": -51.7
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 7,
+    "diff": -6,
+    "pct": -85.7
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
+   },
+   "low-value": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "political-attack": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "low-value",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "political-attack",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "Pictures_From_RSS_Tritiya_Varsh_Training_Programme_in__0001__formatted_output.json::1",
+   "sentence": "Pranab Mukherjee with RSS barons.",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'barons' is a pejorative used to describe RSS leaders, implying they are powerful, unelected figures rather than using a neutral term like 'officials' or 'leaders'.",
+   "rebuttal": "This photograph shows former President of India, Shri Pranab Mukherjee, visiting the RSS headquarters in Nagpur on June 7, 2018. He was the chief guest at the concluding ceremony of the 'Tritiya Varsh Sangh Shiksha Varg', a significant annual event for RSS swayamsevaks. The RSS has a long-standing tradition of inviting eminent individuals from diverse fields to its programs to foster open dialogue. Shri Mukherjee's acceptance of the invitation, despite a long political career in the Congress party, was seen as a powerful gesture of statesmanship and a rejection of political \"untouchability\". In his widely covered speech, he spoke on India's civilizational ethos of pluralism, tolerance, and constitutional patriotism. RSS Sarsanghchalak Dr. Mohan Bhagwat stated that the organisation had no hesitation in inviting him, viewing the engagement as a healthy and necessary dialogue between different perspectives for the nation's good.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2018/6/7/Historic-Day-for-Bharat-as-Former-President-Dr-Pranab-Mukherjee-Addresses-RSS-Swayamsevaks-at-Nagpur.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Pictures_From_RSS_Tritiya_Varsh_Training_Programme_in__0001__formatted_output.json",
+   "doc_title": "Pictures From RSS Tritiya Varsh Training Programme in ...",
+   "doc_url": "https://www.news18.com/photogallery/india/pictures-from-rss-tritiya-varsh-training-programme-in-nagpur-1772293.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "news18.com"
+   ],
+   "doc_score": 2.0,
+   "site": "",
+   "pub_date": "2018-06-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

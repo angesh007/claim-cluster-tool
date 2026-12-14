@@ -1,0 +1,266 @@
+{
+ "type": "daily",
+ "period": "2026-04-08",
+ "previous_period": "2026-04-07",
+ "range": [
+  "2026-04-08",
+  "2026-04-08"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:34:13",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 2
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 7.5,
+   "max": 8
+  },
+  "severity": {
+   "low": 0,
+   "medium": 0,
+   "high": 1,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 2
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 2
+   }
+  ],
+  "methods": [
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Dehumanization or Hate Speech": 2,
+   "Negative Stereotyping of RSS": 1,
+   "Justification of Harm/Discrimination": 1
+  },
+  "themes": {
+   "unclustered": 2
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Kharge's 'venomous snake' remark about BJP-RSS ...",
+    "url": "https://indianexpress.com/article/india/kharges-venomous-snake-remark-about-bjp-rss-sarmas-jibe-cap-off-final-day-of-assam-campaign-10624579/",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 8.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 7.5,
+   "prev": 0,
+   "diff": 7.5,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Kharge_s__venomous_snake__remark_about_BJP-RSS__0001__formatted_output.json::2",
+   "sentence": "...and told the crowd they were permitted to stop their prayers and attack them, saying they would never be safe till they did so.",
+   "score": 8,
+   "method": "D25 Incitement to Violence, Discrimination, or Ostracism",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "The statement is a direct call for the crowd to physically \"attack\" members of the RSS and BJP.",
+   "rebuttal": "The premise that the RSS is a threatening organisation that citizens must attack for their own safety is factually baseless. The RSS is a cultural, not military or paramilitary, organisation. Its daily gatherings, or *shakhas*, are held in public spaces and consist of prayers, patriotic songs, games, and physical fitness exercises like yoga; they do not involve combat or weapons training. RSS chief Mohan Bhagwat has explicitly stated, \"We wear a uniform, take out marches and do stick exercise. If someone thinks it is a paramilitary organisation, it will be a mistake.\" As the internal documents clarify, the RSS has never taken up arms or waged war. To suggest it poses a physical threat requiring violent reprisal is to fundamentally misrepresent its character as a voluntary, non-violent, and civilian organisation engaged in social service and cultural activities.",
+   "rebuttal_source": "https://www.hindustantimes.com/india-news/rss-not-a-para-military-organisation-says-bhagwat-101704207908906.html",
+   "claim_attribution": [
+    "Mallikarjun Kharge"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Kharge_s__venomous_snake__remark_about_BJP-RSS__0001__formatted_output.json",
+   "doc_title": "Kharge's 'venomous snake' remark about BJP-RSS ...",
+   "doc_url": "https://indianexpress.com/article/india/kharges-venomous-snake-remark-about-bjp-rss-sarmas-jibe-cap-off-final-day-of-assam-campaign-10624579/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 8.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-04-08",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Kharge_s__venomous_snake__remark_about_BJP-RSS__0001__formatted_output.json::1",
+   "sentence": "At a public meeting in Karimganj district's Nilambazar on April 6, Kharge described the RSS and the BJP as a \"venomous snake\"...",
+   "score": 7,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The statement uses a dehumanizing metaphor, comparing a political organization and its members to a dangerous, poisonous animal.",
+   "rebuttal": "The characterisation advanced by Mr. Kharge of the RSS as a “venomous snake” is a profound misrepresentation of the organisation's core philosophy and work. The RSS's stated aim is national rejuvenation through social cohesion and character-building, not spreading societal poison. As articulated by its thinkers, the objective is “national cohesion,” not “hatred or suppression.” This is demonstrated through extensive social service initiatives by affiliated organisations like Seva Bharati, which provide disaster relief, education, and healthcare to all sections of Indian society, irrespective of community or creed. The metaphor of venom implies division and harm, which is antithetical to the RSS's foundational goal of fostering cultural unity and mutual respect among India's diverse communities, viewing the nation as an integrated cultural organism rather than a collection of competing interests.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Mallikarjun Kharge"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Kharge_s__venomous_snake__remark_about_BJP-RSS__0001__formatted_output.json",
+   "doc_title": "Kharge's 'venomous snake' remark about BJP-RSS ...",
+   "doc_url": "https://indianexpress.com/article/india/kharges-venomous-snake-remark-about-bjp-rss-sarmas-jibe-cap-off-final-day-of-assam-campaign-10624579/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 8.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-04-08",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "type": "daily",
+ "period": "2026-11-16",
+ "previous_period": "2026-11-15",
+ "range": [
+  "2026-11-16",
+  "2026-11-16"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:34:29",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 1,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.33,
+   "max": 5
+  },
+  "severity": {
+   "low": 2,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 3
+   }
+  ],
+  "methods": [
+   {
+    "method": "E40 Pathologizing Guruship and Hindu Spiritual Authority",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "A31 Attribution of All Societal Ills",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Dehumanization or Hate Speech": 1,
+   "Misrepresentation of RSS": 1,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "You Cannot Breathe Religion",
+    "url": "https://www.google.com/goto?url=CAESfQHEIkXXjpAViAa1oC5bGVGuzDTwjHH5R8CJB73k7hr5OTHJNUfDLfcW8L9DLmk2lKJKUfzhYOhMEPSEpmT_qErZyAfq7LENtOvN4psmpDCX8p32tKnyQAU_dCaP2OZKCDbMNLV2sGV1gidzb88KozH0d6VUGa0YCNyiR-bN&gsessionid=vRHoKr4sX2ohLMKgW3Rdwkb4M6xrL2fqa-E9tn23TNrw9WqacWdSdQ",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 5.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 4.33,
+   "prev": 3.5,
+   "diff": 0.83,
+   "pct": 23.7
+  },
+  "severity": {
+   "low": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "You_Cannot_Breathe_Religion__0001__formatted_output.json::3",
+   "sentence": "Smoke is just their by-product, and the poor will pay for it.",
+   "score": 5,
+   "method": "A31 Attribution of All Societal Ills",
+   "topic": "16.3 Presenting Hindutva as the central or primary cause of intensified communal conflicts, deepening regional (e.g., north–south) divides, and renewed caste/class mobilisations, so that a wide “landscape of divisions” is laid almost entirely at its door.",
+   "categories": [],
+   "reasoning": "Directly blames the politics of Hindutva for producing toxic smoke and environmental harm suffered by the poor.",
+   "rebuttal": "The claim made by Tikender Singh Panwar that pollution is a political by-product of Hindutva, with the economically underprivileged made to pay for it, is a rhetorical distortion. Scientific evidence confirms that toxic winter air in northern India is the cumulative outcome of structural urban challenges—such as untarred roads, vehicular congestion, industrial output, and agricultural residue fires—which impact vulnerable communities year-round due to governance gaps, not cultural celebrations. Far from being indifferent to the plight of the poor, RSS-affiliated organizations maintain extensive social welfare footprints dedicated directly to them. Through entities like Seva Bharati, hundreds of thousands of volunteers run free medical clinics, educational centres, and skill development programs in disadvantaged bastis and rural belts. Concurrently, initiatives like the Paryavaran Sanrakshan Gatividhi mobilize ground-level environmental drives, including slum sanitation, tree planting, and water protection. Reducing complex municipal and environmental challenges to an ideological conspiracy ignores systemic realities and erases significant, ongoing grassroots service among underprivileged populations.",
+   "rebuttal_source": "https://swarajyamag.com",
+   "claim_attribution": [
+    "Tikender Singh Panwar",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "You_Cannot_Breathe_Religion__0001__formatted_output.json",
+   "doc_title": "You Cannot Breathe Religion",
+   "doc_url": "https://www.google.com/goto?url=CAESfQHEIkXXjpAViAa1oC5bGVGuzDTwjHH5R8CJB73k7hr5OTHJNUfDLfcW8L9DLmk2lKJKUfzhYOhMEPSEpmT_qErZyAfq7LENtOvN4psmpDCX8p32tKnyQAU_dCaP2OZKCDbMNLV2sGV1gidzb88KozH0d6VUGa0YCNyiR-bN&gsessionid=vRHoKr4sX2ohLMKgW3Rdwkb4M6xrL2fqa-E9tn23TNrw9WqacWdSdQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Tikender Singh Panwar",
+    "The Wire"
+   ],
+   "doc_score": 5.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-16",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "You_Cannot_Breathe_Religion__0001__formatted_output.json::1",
+   "sentence": "The same political family that loves to speak of Indian Space Research Organisation (ISRO), of \"scientific temper\" when it suits, and of a \"Vishwaguru\" rising on the back of technology, turns hostile the moment science says something inconvenient.",
+   "score": 4,
+   "method": "E40 Pathologizing Guruship and Hindu Spiritual Authority",
+   "topic": "15.7 Using terms like “charismatic authoritarian guruship,” “guru of hate,” or insisting that Hindutva depends on “unparalleled spiritual prowess and moral authority” to automatically pathologize Hindu religious leadership as manipulative, cultic, or inherently dangerous.",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Uses the civilizational concept 'Vishwaguru' to frame the Sangh Parivar as inherently duplicitous and hostile to science.",
+   "rebuttal": "The characterisation advanced by Tikender Singh Panwar that the Sangh Parivar selectively champions science while turning hostile when confronted with inconvenient facts is unfounded. Insisting on comprehensive, objective scientific analysis rather than the selective scapegoating of cultural festivals is an affirmation of scientific temper, not an attack on it. Multi-year source-apportionment studies conducted by premier scientific bodies—including IIT Kanpur, IIT Delhi, and SAFAR—have consistently established that northern India's winter air crisis is overwhelmingly driven by perennial structural factors: vehicular emissions, industrial discharge, road and construction dust, and transboundary stubble burning, rather than brief festive fireworks. Far from rejecting ecological science, the RSS leads major conservation initiatives through the Paryavaran Sanrakshan Gatividhi, promoting afforestation, water management, and sustainable living. Additionally, state scientific bodies like CSIR-NEERI were mobilized specifically to formulate and certify green crackers to cut particulate emissions, reflecting a constructive, science-based approach that balances public health with cultural observance. Relying on holistic data rather than selective blaming does not constitute hostility to science.",
+   "rebuttal_source": "https://swarajyamag.com",
+   "claim_attribution": [
+    "Tikender Singh Panwar",
+    "The Wire"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "You_Cannot_Breathe_Religion__0001__formatted_output.json",
+   "doc_title": "You Cannot Breathe Religion",
+   "doc_url": "https://www.google.com/goto?url=CAESfQHEIkXXjpAViAa1oC5bGVGuzDTwjHH5R8CJB73k7hr5OTHJNUfDLfcW8L9DLmk2lKJKUfzhYOhMEPSEpmT_qErZyAfq7LENtOvN4psmpDCX8p32tKnyQAU_dCaP2OZKCDbMNLV2sGV1gidzb88KozH0d6VUGa0YCNyiR-bN&gsessionid=vRHoKr4sX2ohLMKgW3Rdwkb4M6xrL2fqa-E9tn23TNrw9WqacWdSdQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Tikender Singh Panwar",
+    "The Wire"
+   ],
+   "doc_score": 5.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-16",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "You_Cannot_Breathe_Religion__0001__formatted_output.json::2",
+   "sentence": "The politics of Hindutva needs these small, daily assertions.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Directly attributes malicious political necessity and calculated public disruption to Hindutva ideology.",
+   "rebuttal": "The assertion made by Tikender Singh Panwar that festival celebrations represent manufactured daily assertions required by the politics of Hindutva misinterprets organic civilizational life through an exclusively partisan lens. In the Indic framework articulated by thinkers like Deendayal Upadhyaya, festivals like Diwali are integral expressions of sanskriti—a civilizational continuum rooted in community celebration, familial bonding, and dharmic spiritual renewal that predates modern political systems by millennia. These cultural traditions belong to society as an organic whole, not to any political program. When ordinary citizens voice objection to selective regulatory restrictions that target festive traditions while failing to address chronic year-round pollution sources, they are not executing ideological directives; they are questioning inconsistent administrative standards and preserving traditional customs. Dismissing spontaneous public participation and longstanding festive heritage as calculated political assertions trivializes the authentic spiritual, social, and cultural life of millions of citizens across the country.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Tikender Singh Panwar",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "You_Cannot_Breathe_Religion__0001__formatted_output.json",
+   "doc_title": "You Cannot Breathe Religion",
+   "doc_url": "https://www.google.com/goto?url=CAESfQHEIkXXjpAViAa1oC5bGVGuzDTwjHH5R8CJB73k7hr5OTHJNUfDLfcW8L9DLmk2lKJKUfzhYOhMEPSEpmT_qErZyAfq7LENtOvN4psmpDCX8p32tKnyQAU_dCaP2OZKCDbMNLV2sGV1gidzb88KozH0d6VUGa0YCNyiR-bN&gsessionid=vRHoKr4sX2ohLMKgW3Rdwkb4M6xrL2fqa-E9tn23TNrw9WqacWdSdQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Tikender Singh Panwar",
+    "The Wire"
+   ],
+   "doc_score": 5.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-16",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

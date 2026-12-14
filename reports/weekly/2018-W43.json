@@ -1,0 +1,428 @@
+{
+ "type": "weekly",
+ "period": "2018-W43",
+ "previous_period": "2018-W42",
+ "range": [
+  "2018-10-22",
+  "2018-10-28"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:26:06",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "body (published line)": 3,
+  "gemini (high)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 6,
+   "documents": 2,
+   "clusters": 0,
+   "unclustered_claims": 6,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.83,
+   "max": 6
+  },
+  "severity": {
+   "low": 2,
+   "medium": 3,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Academia": 3,
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "B8 Misappropriation of Symbols and Practices",
+    "n": 1
+   },
+   {
+    "method": "C24 Denial of Agency and Self-Interpretation",
+    "n": 1
+   },
+   {
+    "method": "A6 Creation of a False Dichotomy",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 3,
+   "Negative Stereotyping of RSS": 2,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 6
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 3,
+    "doc_score": 6.5
+   },
+   {
+    "title": "Pinarayi Vijayan claims RSS using Sabarimala issue to ...",
+    "url": "https://www.firstpost.com/politics/pinarayi-vijayan-claims-rss-using-sabarimala-issue-to-gain-political-mileage-accuses-it-of-dividing-people-police-on-communal-lines-5429431.html",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 5.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 6,
+    "prev": 3,
+    "diff": 3,
+    "pct": 100.0
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.83,
+   "prev": 5.0,
+   "diff": -0.17,
+   "pct": -3.4
+  },
+  "severity": {
+   "medium": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "low": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "high": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Media": {
+    "cur": 3,
+    "prev": 3,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   "freedom-struggle-british": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism__formatted_output.json::1",
+   "sentence": "This violence came in the wake of a ﬁre on a train carrying Hindu nationalist workers that was alleged to have been started by Muslims, though several investigations have concluded that the ﬁre was accidental.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The statement presents a contested and legally contradicted view of the Godhra train fire as a settled fact, which constitutes historical falsification to build a negative narrative.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism__formatted_output.json",
+   "doc_title": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "PRIYA CHACKO"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2018-10-26",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism__formatted_output.json::2",
+   "sentence": "The Raksha Bandhan has also been used by Hindu nationalist organizations in campaigns against Muslims.",
+   "score": 5,
+   "method": "B8 Misappropriation of Symbols and Practices",
+   "topic": "3.5 \"Jai Shri Ram\" is a war cry, causing social disharmony.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The statement makes a broad generalization, presenting the use of a Hindu festival by certain organizations as being inherently part of 'campaigns against Muslims'.",
+   "rebuttal": "Rama is considered a civilizational icon representing the ideal adherence to Dharma (righteousness) and duty, not a warlord. The chanting of his name is an affirmation of cultural pride and spiritual values. While political actors may misuse it, the phrase itself is a greeting and an invocation of ethical conduct, central to the shared cultural consciousness of Bharat.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism__formatted_output.json",
+   "doc_title": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "PRIYA CHACKO"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2018-10-26",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism__formatted_output.json::3",
+   "sentence": "The RSS has been vocal in promoting the 'anti-national' agenda, using nationalism as a euphemism for Hindutva.",
+   "score": 5,
+   "method": "C24 Denial of Agency and Self-Interpretation",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The statement dismisses the RSS's own terminology ('nationalism') and imposes a different, more sinister meaning ('Hindutva'), thereby denying the organization's capacity for self-interpretation.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism__formatted_output.json",
+   "doc_title": "Marketizing Hindutva- The state, society, and markets in Hindu nationalism",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "PRIYA CHACKO"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2018-10-26",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Pinarayi_Vijayan_claims_RSS_using_Sabarimala_issue_to__0001__formatted_output.json::3",
+   "sentence": "Sangh Parivar is trying to destroy it.",
+   "score": 5,
+   "method": "A6 Creation of a False Dichotomy",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames the Sangh Parivar as an existential threat whose goal is to destroy the secular nature of the state, creating a stark 'us vs. them' dichotomy.",
+   "rebuttal": "The claim that the Sangh Parivar aims to destroy Kerala's social fabric is contrary to its documented activities and philosophy. The RSS and its affiliates are engaged in extensive, constructive nation-building work. In Kerala, organizations like Seva Bharati are deeply involved in social service, providing disaster relief, healthcare, and education to all sections of society, irrespective of community or creed. During the Wayanad landslides, RSS volunteers were actively involved in relief and service efforts. The Sangh’s stated aim is social transformation for the better, focusing on initiatives like social harmony, family awakening, and civic duty. This vision is about strengthening and revitalizing society based on a civilizational ethos of unity and mutual respect, as envisioned in the concept of Integral Humanism. These efforts demonstrate a clear commitment to preserving and enriching the social and cultural life of Kerala, not destroying it.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2024/8/30/RSS-Samanvay-Baithak-to-Begin-in-Kerala-Focusing-on-National-Issues-and-Social-Transformation.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Pinarayi_Vijayan_claims_RSS_using_Sabarimala_issue_to__0001__formatted_output.json",
+   "doc_title": "Pinarayi Vijayan claims RSS using Sabarimala issue to ...",
+   "doc_url": "https://www.firstpost.com/politics/pinarayi-vijayan-claims-rss-using-sabarimala-issue-to-gain-political-mileage-accuses-it-of-dividing-people-police-on-communal-lines-5429431.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Firstpost"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2018-10-23",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Pinarayi_Vijayan_claims_RSS_using_Sabarimala_issue_to__0001__formatted_output.json::1",
+   "sentence": "The chief minister alleged that Sangh Parivar was trying to divide the people of Kerala on communal lines",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the Sangh Parivar of the malicious intent of dividing people on communal lines without providing evidence.",
+   "rebuttal": "This allegation misrepresents the foundational goal of the Rashtriya Swayamsevak Sangh, which is to unite and organize the entire society, not divide it. The Sangh's core vision, rooted in the idea of cultural nationalism, is to foster social harmony (Samajik Samarasata) and national cohesion among all communities. In Kerala, as part of its upcoming centenary, the RSS plans to hold 'Social Sadbhavana' meetings specifically to promote unity, friendship, and harmony. This is consistent with its long-standing objective of creating a cohesive society based on a shared civilizational ethos, as articulated by thinkers like Deendayal Upadhyaya. The RSS framework seeks to unite diverse communities under the umbrella of a shared national culture, rejecting the politically motivated dichotomy of majority versus minority. Its focus on service and social reform aims to strengthen the social fabric, not tear it apart.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2024/8/30/RSS-Samanvay-Baithak-to-Begin-in-Kerala-Focusing-on-National-Issues-and-Social-Transformation.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Pinarayi_Vijayan_claims_RSS_using_Sabarimala_issue_to__0001__formatted_output.json",
+   "doc_title": "Pinarayi Vijayan claims RSS using Sabarimala issue to ...",
+   "doc_url": "https://www.firstpost.com/politics/pinarayi-vijayan-claims-rss-using-sabarimala-issue-to-gain-political-mileage-accuses-it-of-dividing-people-police-on-communal-lines-5429431.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Firstpost"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2018-10-23",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Pinarayi_Vijayan_claims_RSS_using_Sabarimala_issue_to__0001__formatted_output.json::2",
+   "sentence": "it even tried to communalise even the police",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes an unsubstantiated claim that the Sangh Parivar attempted to maliciously inject communalism into the police force.",
+   "rebuttal": "The accusation of communalising the police is unfounded and contradicts the nature and functioning of the RSS. The Sangh is a socio-cultural organization, not a state-enforced security apparatus. Its work is centered on character building, social service, and cultural awakening within civil society. As a non-governmental entity, the RSS has no authority or role in the command, training, or administration of law enforcement agencies. Its swayamsevaks are taught to be law-abiding citizens who respect the institutions of the state, including the police. Rather than seeking to influence the police, RSS functionaries have at times expressed concern over law and order and called for more effective, impartial policing to ensure the safety of all citizens. The allegation is a political charge without evidence, designed to delegitimize the organization by portraying it as subversive, when its actual focus is on constructive social work.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Pinarayi_Vijayan_claims_RSS_using_Sabarimala_issue_to__0001__formatted_output.json",
+   "doc_title": "Pinarayi Vijayan claims RSS using Sabarimala issue to ...",
+   "doc_url": "https://www.firstpost.com/politics/pinarayi-vijayan-claims-rss-using-sabarimala-issue-to-gain-political-mileage-accuses-it-of-dividing-people-police-on-communal-lines-5429431.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Firstpost"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2018-10-23",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

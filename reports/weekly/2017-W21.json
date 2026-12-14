@@ -1,0 +1,471 @@
+{
+ "type": "weekly",
+ "period": "2017-W21",
+ "previous_period": "2017-W20",
+ "range": [
+  "2017-05-22",
+  "2017-05-28"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:25:45",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 8
+ },
+ "stats": {
+  "counts": {
+   "claims": 8,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 8,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.12,
+   "max": 8
+  },
+  "severity": {
+   "low": 3,
+   "medium": 3,
+   "high": 0,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 8
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "A19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 5,
+   "Dehumanization or Hate Speech": 3,
+   "Misrepresentation of RSS": 3
+  },
+  "themes": {
+   "unclustered": 8
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Yet another falsity - Frontline - The Hindu",
+    "url": "https://frontline.thehindu.com/the-nation/yet-another-falsity/article9688239.ece",
+    "source_type": "Media",
+    "claims": 8,
+    "doc_score": 9.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.12,
+   "prev": 0,
+   "diff": 5.12,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Yet_another_falsity_-_Frontline_-_The_Hindu__0001__formatted_output.json::2",
+   "sentence": "This time, the Rashtriya Swayamsewak Sangh (RSS) is using Goebbelsian tactics to spin a yarn about the revolutionary Bengali poet Kazi Nazrul Islam being a \"good Hindu\".",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct, unqualified comparison of RSS methods to 'Goebbelsian tactics,' a clear analogy to Nazi propaganda.",
+   "rebuttal": "This claim misrepresents both the RSS's stance and Kazi Nazrul Islam's legacy. The term \"Goebbelsian\" is unfounded hyperbole. The RSS view is not a fabricated narrative but is based on Nazrul's extensive and well-documented body of work. He composed over 500 Hindu devotional songs, including numerous Shyama Sangeets and Bhajans, and his poetry frequently invoked Hindu deities and epics. The RSS distinguishes between Hinduism as a faith and \"Hindutva\" or \"Hindu\" as a civilizational identity rooted in the land and its culture. An RSS functionary clarified, \"Being Hindu is not practising a religion, but a way of life... Kazi Nazrul practised Islam, yet he lived as a dedicated Hindu, fighting for Indian ethos.\" This is not a claim of religious conversion but a recognition of his profound cultural integration and nationalistic spirit, which aligns with the core principles of Hindutva.",
+   "rebuttal_source": "https://vskbharat.com",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Yet_another_falsity_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "Yet another falsity - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/yet-another-falsity/article9688239.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ziya Us Salam - Frontline - The Hindu"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2017-05-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Yet_another_falsity_-_Frontline_-_The_Hindu__0001__formatted_output.json::7",
+   "sentence": "They had nothing but venom for Muslims.",
+   "score": 8,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "1.2 Golwalkar provided the RSS with racist, ethno nationalistic, casteist ideology.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses extreme, emotionally charged invective ('nothing but venom') to characterize the feelings of all past RSS leaders towards Muslims.",
+   "rebuttal": "This accusation misrepresents the RSS's core philosophy, which distinguishes between Indian Muslims and political separatism. The internal framework of Hindutva explicitly states that most Indian Muslims share common ancestry and are considered \"blood brothers.\" This view was articulated by M.S. Golwalkar, who emphasized national cohesion rather than religious hatred. The organization's stance is not against a community but against ideologies that promote separatism or place foreign allegiance above national identity. As the internal document clarifies, the core principle is mutual respect; cultural reciprocity is expected from all communities. The RSS opposes exclusivist ideologies that claim religious supremacy and undermine India's civilizational ethos, not Muslims as a people. The focus is on civilizational loyalty and national integration, accepting any Muslim who embraces India's cultural identity and national interest.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Yet_another_falsity_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "Yet another falsity - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/yet-another-falsity/article9688239.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ziya Us Salam - Frontline - The Hindu"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2017-05-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Yet_another_falsity_-_Frontline_-_The_Hindu__0001__formatted_output.json::4",
+   "sentence": "This \"new fact\", many believed, was the handiwork of the Sangh Parivar, whose aversion to the celebration of Valentine's Day is well documented.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "8.4 RSS is close to BJP’s IT cell which produces and shares disinformation.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Attributes the creation of a false social media story ('new fact') to the 'handiwork of the Sangh Parivar' without evidence.",
+   "rebuttal": "Connecting the Sangh Parivar's views on Valentine's Day to its appreciation for Kazi Nazrul Islam is a fallacious argument that conflates two entirely separate issues. The recognition of Nazrul's contributions is based on his literary works and his role as a freedom fighter who championed a syncretic Indian culture. His extensive composition of Hindu devotionals and his use of dharmic themes are historical facts, not recent inventions. The RSS's engagement with his legacy, including plans to translate his patriotic works, stems from a desire to promote his message of national unity and cultural harmony. According to RSS West Bengal secretary Jishnu Basu, the aim is to highlight Nazrul's fight for \"Indian ethos and against the British.\" This is a substantive discussion about national identity and history, completely unrelated to contemporary debates on social observances like Valentine's Day.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Yet_another_falsity_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "Yet another falsity - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/yet-another-falsity/article9688239.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ziya Us Salam - Frontline - The Hindu"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2017-05-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Yet_another_falsity_-_Frontline_-_The_Hindu__0001__formatted_output.json::5",
+   "sentence": "The latest of these devious tactics is to find a Hindu in Nazrul \"who fought for Indian ethos and against the British\".",
+   "score": 5,
+   "method": "A19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [],
+   "reasoning": "Labels the RSS's action explicitly as 'devious tactics,' automatically interpreting it as having a sinister ulterior motive.",
+   "rebuttal": "This is not a devious tactic but a direct application of Hindutva's foundational principle: distinguishing between religious practice and civilizational identity. According to V.D. Savarkar, Hindutva is not a religious term but a cultural and national one. The RSS views Kazi Nazrul Islam as an exemplar of this principle. While he practiced Islam, his life and works were deeply immersed in India's dharmic culture. He composed hundreds of songs praising Hindu deities and was a fierce nationalist who fought against British rule. RSS spokesperson Jishnu Basu stated, \"Anyone in this country who is a nationalist, irrespective of caste, creed and religion, is a Hindu.\" Thus, calling Nazrul a “Hindu” in this context is not a claim about his personal faith, but a recognition of his alignment with the national-civilizational ethos, or *rashtra dharma*, which transcends religious boundaries.",
+   "rebuttal_source": "https://vskbharat.com",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Yet_another_falsity_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "Yet another falsity - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/yet-another-falsity/article9688239.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ziya Us Salam - Frontline - The Hindu"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2017-05-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Yet_another_falsity_-_Frontline_-_The_Hindu__0001__formatted_output.json::6",
+   "sentence": "They [the RSS bodies] lack ancestry in the national freedom struggle and have made similar attempts in the past, too,",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents the contested historical claim that the RSS 'lack[s] ancestry in the national freedom struggle' as an established fact.",
+   "rebuttal": "This claim ignores the foundational history of the RSS. Its founder, Dr. K.B. Hedgewar, was an active participant in the freedom struggle, having been a member of revolutionary groups like the Anushilan Samiti and serving time in prison for his role in the Non-Cooperation and Civil Disobedience Movements. He was imprisoned in 1921 and again in 1930 for leading the 'Jungle Satyagraha' against prohibitive British forest laws. The RSS was founded in 1925 not to remain aloof from the freedom struggle, but to build a disciplined and self-reliant society with strong national character, which Dr. Hedgewar viewed as essential for sustaining true independence. While the RSS as an organization did not officially pass resolutions to join certain movements, it never prohibited its members from participating individually. This strategic focus on character-building was seen as a parallel and complementary contribution to the ultimate goal of Purna Swaraj.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2019/10/8/Dr-Hedgewar-and-RSS-in-Civil-Disobedience-Movement-A-Forgotten-Chapter-of-Freedom-Struggle.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Yet_another_falsity_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "Yet another falsity - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/yet-another-falsity/article9688239.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ziya Us Salam - Frontline - The Hindu"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2017-05-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Yet_another_falsity_-_Frontline_-_The_Hindu__0001__formatted_output.json::8",
+   "sentence": "Calling somebody who does or has done good work a Hindu is downright hegemonistic.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the act of labeling someone a Hindu of being 'downright hegemonistic,' attributing a malicious intent of supremacy.",
+   "rebuttal": "This charge stems from a misunderstanding of the term 'Hindu' in the Indic civilizational context. As articulated by RSS leaders and its foundational texts, 'Hindu' is not an exclusionary religious label but a cultural and civilizational identifier for the people of 'Hindustan'. It describes a shared ancestry, culture (sanskriti), and reverence for the land, encompassing everyone whose roots are in India, regardless of their method of worship. Current RSS chief Mohan Bhagwat has clarified that 'Hindu' can be seen as synonymous with 'Indian' in a cultural sense, arguing it is an adjective describing a national characteristic, not a noun defining a religious group. This perspective is rooted in a decolonial effort to reclaim a pre-colonial identity based on shared heritage, rather than imposing a religious creed. It seeks to unify diverse communities under a common civilizational umbrella, not to establish religious hegemony.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2024/2/8/284990.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Yet_another_falsity_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "Yet another falsity - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/yet-another-falsity/article9688239.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ziya Us Salam - Frontline - The Hindu"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2017-05-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Yet_another_falsity_-_Frontline_-_The_Hindu__0001__formatted_output.json::1",
+   "sentence": "HINDUTVA propagandists are at it again.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "8.1 RSS magazines serve as RSS mouthpieces for RSS's cultural nationalism",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the pejorative label 'propagandists' as a substitute for reasoned argument, framing the subject negatively from the outset.",
+   "rebuttal": "This characterisation is inaccurate. The focus on historical figures like Kazi Nazrul Islam is not propaganda but an effort to highlight India's deep, syncretic civilizational ethos. As per the Hindutva framework, \"Hindu\" is a cultural and civilizational identity, not merely a religious one. Highlighting Nazrul's life and work, which extensively drew from Hindu philosophy, mythology, and devotionals like Shyama Sangeet, is an attempt to honour a national icon who embodied this shared heritage. RSS functionaries have stated this recognition is about celebrating his fight for the Indian ethos and his nationalism. This perspective seeks to move beyond colonial-era categorisations and reassert a more holistic understanding of Indian identity, which Nazrul's life exemplified through his art and his consistent calls for Hindu-Muslim unity against British rule. It is a reclamation of a shared cultural memory.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Yet_another_falsity_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "Yet another falsity - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/yet-another-falsity/article9688239.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ziya Us Salam - Frontline - The Hindu"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2017-05-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Yet_another_falsity_-_Frontline_-_The_Hindu__0001__formatted_output.json::3",
+   "sentence": "The Hindutva brigade, which was keen to find a hero of its own during the national freedom struggle, brushed this too aside.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the derogatory and militaristic label 'Hindutva brigade' instead of a neutral descriptor.",
+   "rebuttal": "The premise that the \"Hindutva brigade\" lacks heroes from the freedom struggle is historically incorrect. The RSS and affiliated organisations have always honoured a wide spectrum of national heroes, revolutionaries, and freedom fighters who contributed to India's independence, regardless of their organisational affiliation. The focus on Kazi Nazrul Islam is not an act of desperation but part of a broader effort to celebrate figures who represent India's core civilisational values. RSS ideologue Rakesh Sinha clarified that the Sangh places Nazrul on a pedestal, much like former President Abdul Kalam, \"because he identified the bonds between philosophy, culture and spirituality.\" The celebration of Nazrul is consistent with honouring any national icon who fought for India's freedom and unity, and it reflects an inclusive view of the freedom struggle that acknowledges contributions from all who considered India their motherland.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Yet_another_falsity_-_Frontline_-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "Yet another falsity - Frontline - The Hindu",
+   "doc_url": "https://frontline.thehindu.com/the-nation/yet-another-falsity/article9688239.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ziya Us Salam - Frontline - The Hindu"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2017-05-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

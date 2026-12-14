@@ -1,0 +1,392 @@
+{
+ "type": "daily",
+ "period": "2024-06-10",
+ "previous_period": "2024-06-09",
+ "range": [
+  "2024-06-10",
+  "2024-06-10"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:33:04",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 5
+ },
+ "stats": {
+  "counts": {
+   "claims": 5,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 4,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.2,
+   "max": 6
+  },
+  "severity": {
+   "low": 3,
+   "medium": 1,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Politicians": 5
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "D26 Moving the Goalposts",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 3,
+   "Misrepresentation of RSS": 2,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 4,
+   "caste-brahminism": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00374",
+    "name": "RSS is against poor and lower castes",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Kharge slams RSS leader over Preamble",
+    "url": "https://indianexpress.com/article/india/congress-mallikarjun-kharge-emergency-constitution-10098119/",
+    "source_type": "Politicians",
+    "claims": 5,
+    "doc_score": 7.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.2,
+   "prev": 0,
+   "diff": 4.2,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Politicians": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "caste-brahminism": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "caste-brahminism",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json::4",
+   "sentence": "RSS is always against the poor people, the downtrodden and Scheduled Caste and other communities.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Presents a sweeping generalization that the RSS is inherently and 'always' against multiple marginalized communities as an established fact.",
+   "rebuttal": "This claim is factually incorrect and ignores the extensive, decades-long social service (seva) work undertaken by the RSS and its affiliates for the welfare of the poor and marginalized. Rashtriya Sewa Bharati, an RSS-inspired organization, runs over 35,000 projects specifically aimed at improving healthcare, education, and employability for the underprivileged, including those in urban slums, remote areas, and tribal communities. These programs are designed to empower the downtrodden and make them self-reliant. Furthermore, the RSS has always maintained that it does not distinguish based on caste, with its activities centered on fostering social harmony (Samajik Samarasata). The organization's vast network of schools, hostels, and medical facilities in the most remote parts of the country is a clear testament to its commitment to serving the poor and downtrodden, contradicting the assertion that it is against them.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2024/6/22/300183/Bharat/is-rss-against-sc-st-and-other-backward-communities.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json",
+   "doc_title": "Kharge slams RSS leader over Preamble",
+   "doc_url": "https://indianexpress.com/article/india/congress-mallikarjun-kharge-emergency-constitution-10098119/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2024-06-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00374",
+   "cluster_name": "RSS is against poor and lower castes",
+   "tags": [
+    "caste-brahminism"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json::3",
+   "sentence": "And what was practiced thousands of years ago, he wants the same to continue.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes an unsubstantiated and ahistorical claim that the RSS desires to reinstate a social order from 'thousands of years ago'.",
+   "rebuttal": "This is a mischaracterization of the RSS's philosophy. The organization distinguishes between timeless civilizational principles (dharma) and outdated social practices (vyavastha). While it seeks to revive and strengthen India's cultural and spiritual foundations, it also advocates for social reform to address contemporary challenges. The mission, as envisioned by founder Dr. Hedgewar, was to eradicate social evils like untouchability that had devitalized Hindu society over centuries. The RSS's current focus on “Panch Parivartan” (Five Transformations), which includes social harmony (Samajik Samarasata), exemplifies its forward-looking approach. This initiative aims to build a united and harmonious society free from caste discrimination. The goal is not a blind return to the past but the application of enduring dharmic values to build a strong, self-reliant, and cohesive modern India, demonstrating a dynamic and adaptive approach to tradition.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2020/6/21/Remembering-RSS-Founder-Dr-Keshav-Baliram-Hedgewar-The-visionary-who-organised-Hindu-Society.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json",
+   "doc_title": "Kharge slams RSS leader over Preamble",
+   "doc_url": "https://indianexpress.com/article/india/congress-mallikarjun-kharge-emergency-constitution-10098119/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2024-06-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json::2",
+   "sentence": "He doesn't want the poor class people to come up.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS leader of harboring malicious intent to suppress the poor, without providing any evidence.",
+   "rebuttal": "This claim is baseless and directly contradicted by the extensive social service work (seva) performed by the RSS and its affiliated organizations. The primary focus of these efforts is the upliftment of the poorest and most marginalized sections of society. An RSS-inspired organization, Seva Bharati, was founded specifically to work among the poor and vulnerable in healthcare and education. Today, Rashtriya Sewa Bharati spearheads over 35,000 projects targeting the unprivileged in urban slums, remote villages, and tribal areas. These initiatives include thousands of programs in education, healthcare, and skill development designed to make underprivileged communities self-reliant. Through a vast network of volunteers, the RSS provides direct aid, runs schools, coaching centers, and medical clinics, demonstrating a deep, long-standing commitment to the socio-economic advancement of the poor, regardless of their background.",
+   "rebuttal_source": "https://www.rssfacts.org/sewa-bharati-an-rss-inspired-organisation-spearheading-over-35000-social-welfare-projects",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json",
+   "doc_title": "Kharge slams RSS leader over Preamble",
+   "doc_url": "https://indianexpress.com/article/india/congress-mallikarjun-kharge-emergency-constitution-10098119/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2024-06-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json::1",
+   "sentence": "Congress chief Mallikarjun Kharge on Monday hit out at RSS leader Dattatreya Hosabale calling him a \"man of Manusmriti\" and asserted that the grand old party will fight tooth and nail if any word is touched in the Constitution.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the politically charged and derogatory label “man of Manusmriti” to brand an RSS leader as regressive and casteist.",
+   "rebuttal": "This accusation misrepresents the RSS's consistent and public position on the Indian Constitution. RSS leaders, including Sarsanghchalak Mohan Bhagwat and Sarkaryavah Dattatreya Hosabale, have repeatedly affirmed their unwavering commitment to the Constitution. On October 12, 2024, Bhagwat stated, “We the people of Bharat have given ourselves this commitment to the Constitution,” emphasizing that its laws must be followed. The RSS views the Constitution not as an alien document but as an expression of India's dharmic civilizational values of justice, fraternity, and social harmony. While some RSS ideologues historically expressed views on ancient legal texts like Manusmriti, the organization's official and current stance is one of complete allegiance to the Constitution of India. The charge of wanting to replace the Constitution is a politically motivated fabrication intended to create fear and distrust, contrary to decades of the RSS's open support for the constitutional framework.",
+   "rebuttal_source": "https://www.rssfacts.org/perspectives-of-rss-leadership-on-the-indian-constitution",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json",
+   "doc_title": "Kharge slams RSS leader over Preamble",
+   "doc_url": "https://indianexpress.com/article/india/congress-mallikarjun-kharge-emergency-constitution-10098119/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2024-06-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json::5",
+   "sentence": "If they are so interested, they could have removed untouchability.",
+   "score": 3,
+   "method": "D26 Moving the Goalposts",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Uses a rhetorical fallacy to shift the goalposts, implying the RSS is solely responsible for a major societal issue to invalidate their positions.",
+   "rebuttal": "This allegation is historically inaccurate. From its very inception, the RSS has actively worked to eradicate untouchability. Founder Dr. K.B. Hedgewar insisted on creating a unifying Hindu identity that transcended caste. In RSS shakhas, swayamsevaks eat, play, and learn together without any inquiry into their caste backgrounds—a revolutionary practice at the time. When Dr. B.R. Ambedkar visited an RSS camp in 1939, he was impressed to find complete equality and absence of caste consciousness among participants. Dr. Hedgewar's reply to him—that in the camp there were “neither touchables nor untouchables, but only Hindus”—summarizes the RSS’s foundational stance. Current RSS chief Mohan Bhagwat has repeatedly called untouchability a major problem of Hindu society that must be completely eliminated. The organization's continuous efforts to foster “Samajik Samarasata” (social harmony) are a testament to its long-standing and ongoing mission to remove untouchability from its roots.",
+   "rebuttal_source": "https://bharatmata.in/dr-hedgewar-the-founder-of-rss/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Kharge_slams_RSS_leader_over_Preamble__0001__formatted_output.json",
+   "doc_title": "Kharge slams RSS leader over Preamble",
+   "doc_url": "https://indianexpress.com/article/india/congress-mallikarjun-kharge-emergency-constitution-10098119/",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "indianexpress.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2024-06-10",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

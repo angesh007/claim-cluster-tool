@@ -1,0 +1,410 @@
+{
+ "type": "daily",
+ "period": "2025-09-30",
+ "previous_period": "2025-09-29",
+ "range": [
+  "2025-09-30",
+  "2025-09-30"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:33:49",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 5
+ },
+ "stats": {
+  "counts": {
+   "claims": 5,
+   "documents": 1,
+   "clusters": 2,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.4,
+   "max": 7
+  },
+  "severity": {
+   "low": 1,
+   "medium": 2,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 5
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 3,
+   "Misrepresentation of RSS": 2,
+   "Fear-Mongering (\"hindutva\")": 2
+  },
+  "themes": {
+   "unclustered": 3,
+   "nazi-fascist-comparison": 1,
+   "gandhi-assassination": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00191",
+    "name": "RSS inspired by fascism",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00001",
+    "name": "Godse was an RSS member",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Rashtriya Swayamsevak Sangh: A look at its origins, ideology and ...",
+    "url": "https://www.thehindu.com/news/national/rashtriya-swayamsevak-sangh-a-look-at-its-origins-ideology-and-rise-1925-1966/article69813925.ece",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 8.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.4,
+   "prev": 0,
+   "diff": 5.4,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Rashtriya_Swayamsevak_Sangh__A_look_at_its_origins__ideology_and__0001__formatted_output.json::4",
+   "sentence": "The growing animosity on religious grounds provided the RSS to expand in the north, set up relief camps for Hindus affected by communal clashes, and call for an exodus of Muslims from India.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS of calling for the 'exodus of Muslims from India,' a severe charge of promoting ethnic cleansing, presented as a factual statement without immediate evidence.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Rashtriya_Swayamsevak_Sangh__A_look_at_its_origins__ideology_and__0001__formatted_output.json",
+   "doc_title": "Rashtriya Swayamsevak Sangh: A look at its origins, ideology and ...",
+   "doc_url": "https://www.thehindu.com/news/national/rashtriya-swayamsevak-sangh-a-look-at-its-origins-ideology-and-rise-1925-1966/article69813925.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Hindu"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2025-09-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Rashtriya_Swayamsevak_Sangh__A_look_at_its_origins__ideology_and__0001__formatted_output.json::5",
+   "sentence": "His assassin was Nathuram Godse- an RSS pracharak and Hindu Mahasabha leader, with close links to Savarkar.",
+   "score": 6,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Identifies Gandhi's assassin as an 'RSS pracharak' without providing the crucial context of the organization's legal exoneration, thereby imposing historical guilt.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Rashtriya_Swayamsevak_Sangh__A_look_at_its_origins__ideology_and__0001__formatted_output.json",
+   "doc_title": "Rashtriya Swayamsevak Sangh: A look at its origins, ideology and ...",
+   "doc_url": "https://www.thehindu.com/news/national/rashtriya-swayamsevak-sangh-a-look-at-its-origins-ideology-and-rise-1925-1966/article69813925.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Hindu"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2025-09-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00001",
+   "cluster_name": "Godse was an RSS member",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Rashtriya_Swayamsevak_Sangh__A_look_at_its_origins__ideology_and__0001__formatted_output.json::1",
+   "sentence": "The organisation was also inspired by fascist ideology.",
+   "score": 5,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly links the organization's inspiration to 'fascist ideology,' a highly charged and simplistic equivalence.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Rashtriya_Swayamsevak_Sangh__A_look_at_its_origins__ideology_and__0001__formatted_output.json",
+   "doc_title": "Rashtriya Swayamsevak Sangh: A look at its origins, ideology and ...",
+   "doc_url": "https://www.thehindu.com/news/national/rashtriya-swayamsevak-sangh-a-look-at-its-origins-ideology-and-rise-1925-1966/article69813925.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Hindu"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2025-09-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00191",
+   "cluster_name": "RSS inspired by fascism",
+   "tags": [
+    "nazi-fascist-comparison"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Rashtriya_Swayamsevak_Sangh__A_look_at_its_origins__ideology_and__0001__formatted_output.json::2",
+   "sentence": "On returning to India, Moonje proceeded to fashion the RSS's structure in a similar manner.",
+   "score": 5,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Claims the RSS structure was modeled on fascist organizations, reinforcing the fascist equivalence.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Rashtriya_Swayamsevak_Sangh__A_look_at_its_origins__ideology_and__0001__formatted_output.json",
+   "doc_title": "Rashtriya Swayamsevak Sangh: A look at its origins, ideology and ...",
+   "doc_url": "https://www.thehindu.com/news/national/rashtriya-swayamsevak-sangh-a-look-at-its-origins-ideology-and-rise-1925-1966/article69813925.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Hindu"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2025-09-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Rashtriya_Swayamsevak_Sangh__A_look_at_its_origins__ideology_and__0001__formatted_output.json::3",
+   "sentence": "The book toned down Golwalkar's words, such as by changing references to Muslims and Christians to 'Islamic fundamentalism' and 'missionary evangelism', respectively, to avoid criticism.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes a change in language solely to a desire to 'avoid criticism,' implying a sinister motive of hiding true intent rather than a genuine ideological shift.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Rashtriya_Swayamsevak_Sangh__A_look_at_its_origins__ideology_and__0001__formatted_output.json",
+   "doc_title": "Rashtriya Swayamsevak Sangh: A look at its origins, ideology and ...",
+   "doc_url": "https://www.thehindu.com/news/national/rashtriya-swayamsevak-sangh-a-look-at-its-origins-ideology-and-rise-1925-1966/article69813925.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Hindu"
+   ],
+   "doc_score": 8.0,
+   "site": "",
+   "pub_date": "2025-09-30",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,571 @@
+{
+ "type": "daily",
+ "period": "2018-01-01",
+ "previous_period": "2017-12-31",
+ "range": [
+  "2018-01-01",
+  "2018-01-01"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:04",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 9
+ },
+ "stats": {
+  "counts": {
+   "claims": 9,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 6,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.56,
+   "max": 7
+  },
+  "severity": {
+   "low": 1,
+   "medium": 3,
+   "high": 5,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 9
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 9
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality:",
+    "n": 5
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 5,
+   "Misrepresentation of RSS": 2,
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 6,
+   "caste-brahminism": 3
+  },
+  "top_clusters": [
+   {
+    "id": "C00078",
+    "name": "Right wing exploits anti-Dalit sentiment",
+    "n": 3,
+    "avg_score": 5.67
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "The Two Faces of Hindutva's Dalit Agenda",
+    "url": "https://m.thewire.in/article/caste/the-two-faces-of-hindutvas-dalit-agenda",
+    "source_type": "Media",
+    "claims": 9,
+    "doc_score": 9.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.56,
+   "prev": 0,
+   "diff": 5.56,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "caste-brahminism": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "caste-brahminism",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "The_Two_Faces_of_Hindutva_s_Dalit_Agenda__0001__formatted_output.json::9",
+   "sentence": "It is pretty clear that the right wing is consciously trying to engineer a broad social alliance of upper castes and other dominant castes by projecting Ambedkarite Dalits as a new militant social 'enemy'.",
+   "score": 7,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Alleges a conscious conspiracy ('consciously trying to engineer') to create a social 'enemy' for political mobilization.",
+   "rebuttal": "The proposition by Harish S. Wankhede that the RSS projects Ambedkarite Dalits as an 'enemy' to forge an upper-caste alliance is unsubstantiated. The organization's approach is one of integration and veneration, not antagonism. The RSS actively incorporates Dr. B.R. Ambedkar into its pantheon of national heroes, recognizing his immense contributions to social reform and nation-building. This is part of a broader strategy of 'Samajik Samrasta' (social harmony), designed to eliminate caste barriers and create a unified Hindu society. Instead of engineering conflict, RSS affiliates conduct extensive outreach to Dalit communities, promoting shared cultural and religious activities. The goal is to resolve historical divisions and build a broad-based social unity that includes, rather than excludes, Dalit communities, thereby strengthening the nation as a whole. This focus on inclusivity fundamentally opposes the idea of creating a social 'enemy' within.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2019/4/6/RSS-and-Ambedkar-Ideological-Affinity.html",
+   "claim_attribution": [
+    "Harish S. Wankhede",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "The_Two_Faces_of_Hindutva_s_Dalit_Agenda__0001__formatted_output.json",
+   "doc_title": "The Two Faces of Hindutva's Dalit Agenda",
+   "doc_url": "https://m.thewire.in/article/caste/the-two-faces-of-hindutvas-dalit-agenda",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish S. Wankhede",
+    "The Wire"
+   ],
+   "doc_score": 9.0,
+   "site": "thewire.in",
+   "pub_date": "2018-01-01",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00078",
+   "cluster_name": "Right wing exploits anti-Dalit sentiment",
+   "tags": [
+    "caste-brahminism"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The_Two_Faces_of_Hindutva_s_Dalit_Agenda__0001__formatted_output.json::3",
+   "sentence": "For this government, the creation of anti-Dalit agenda began with the Rohith Vemula suicide incident .",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality:",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the government of the 'creation of anti-Dalit agenda,' attributing a systematic and malicious anti-Dalit policy.",
+   "rebuttal": "The claim made by Harish S. Wankhede that an 'anti-Dalit agenda' began with the Rohith Vemula incident is a political allegation that misrepresents the situation. The unfortunate death of Rohith Vemula was a tragedy that was subsequently politicised by various groups to frame a narrative of caste-based persecution. From the perspective of organisations connected to the RSS, the incident stemmed from a conflict between student groups on campus, not a premeditated agenda against any community. The matter was complicated by political interventions and a determined effort to portray it as a case of systemic discrimination, despite contested facts regarding the events leading to the suicide. This narrative ignores the long-standing commitment of right-wing organisations to 'Samajik Samrasta' (social harmony), which seeks to eliminate caste divisions and unite Hindu society, a goal that predates and stands in direct opposition to the creation of any such divisive agenda.",
+   "rebuttal_source": "https://swarajyamag.com",
+   "claim_attribution": [
+    "Harish S. Wankhede",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "The_Two_Faces_of_Hindutva_s_Dalit_Agenda__0001__formatted_output.json",
+   "doc_title": "The Two Faces of Hindutva's Dalit Agenda",
+   "doc_url": "https://m.thewire.in/article/caste/the-two-faces-of-hindutvas-dalit-agenda",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish S. Wankhede",
+    "The Wire"
+   ],
+   "doc_score": 9.0,
+   "site": "thewire.in",
+   "pub_date": "2018-01-01",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_Two_Faces_of_Hindutva_s_Dalit_Agenda__0001__formatted_output.json::4",
+   "sentence": "Later, the brutal flogging of Dalits by cow vigilantes in Una in Gujarat demonstrated that Dalits would be punished with brutal violence if they disturbed the cultural conformity of Hindutva politics.",
+   "score": 6,
+   "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Attributes the actions of 'cow vigilantes' as a direct enforcement mechanism for 'Hindutva politics,' linking fringe violence to mainstream ideology.",
+   "rebuttal": "The assertion by Harish S. Wankhede uses the criminal actions of individuals to misrepresent the official stance of Hindutva organisations. The RSS strongly and publicly condemned the Una flogging incident. Following the event, the organisation's official statement described any harassment of Dalits as not only illegal but also an 'inhuman act' and called for swift government action against the perpetrators. RSS Sarsanghchalak Mohan Bhagwat has also stated that the RSS would disown any volunteer found guilty of involvement in lynching. Furthermore, the RSS-affiliated Samajik Samrasta Manch organised a meeting of saints and community leaders in Una to promote social harmony and express solidarity with the victims. These actions demonstrate that such violence is antithetical to the RSS's ideology of social cohesion. Blaming the organisation for unauthorised and condemned acts of vigilantism is a distortion of its position.",
+   "rebuttal_source": "https://indianexpress.com/article/india/india-news-india/rss-condemns-attacks-on-dalits-calls-such-acts-illegal-and-inhuman-2961726/",
+   "claim_attribution": [
+    "Harish S. Wankhede",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "The_Two_Faces_of_Hindutva_s_Dalit_Agenda__0001__formatted_output.json",
+   "doc_title": "The Two Faces of Hindutva's Dalit Agenda",
+   "doc_url": "https://m.thewire.in/article/caste/the-two-faces-of-hindutvas-dalit-agenda",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish S. Wankhede",
+    "The Wire"
+   ],
+   "doc_score": 9.0,
+   "site": "thewire.in",
+   "pub_date": "2018-01-01",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_Two_Faces_of_Hindutva_s_Dalit_Agenda__0001__formatted_output.json::5",
+   "sentence": "On the January 1, 2018, a planned attack by militant right wing groups on an annual Dalit event near Pune took place .",
+   "score": 6,
+   "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly attributes a 'planned attack' to 'militant right wing groups,' holding the broader political movement responsible for criminal actions.",
+   "rebuttal": "The claim by Harish S. Wankhede of a 'planned attack by militant right wing groups' at Bhima Koregaon is unsubstantiated and contrary to the official position of the RSS, which immediately condemned the violence. In a public statement on January 2, 2018, the RSS described the incidents as 'sad and painful,' strongly condemned the violence as 'despicable,' and called for legal action against the guilty. The statement also warned that 'some forces are trying to create hatred and animosity among communities' and appealed for unity and harmony. A fact-finding report by an RSS-affiliated think tank pointed to a systematic campaign by ultra-left organisations to create a caste-based rift by distorting history and making provocative speeches. The RSS position is that the violence was instigated by divisive forces to disrupt social harmony, not orchestrated by right-wing groups.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2018/1/3/RSS-Statement-on-violence-at-Koregaon-Pune.html",
+   "claim_attribution": [
+    "Harish S. Wankhede",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "The_Two_Faces_of_Hindutva_s_Dalit_Agenda__0001__formatted_output.json",
+   "doc_title": "The Two Faces of Hindutva's Dalit Agenda",
+   "doc_url": "https://m.thewire.in/article/caste/the-two-faces-of-hindutvas-dalit-agenda",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish S. Wankhede",
+    "The Wire"
+   ],
+   "doc_score": 9.0,
+   "site": "thewire.in",
+   "pub_date": "2018-01-01",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_Two_Faces_of_Hindutva_s_Dalit_Agenda__0001__formatted_output.json::7",
+   "sentence": "The way Muslims as the 'political other' are required to be submissive to majoritarian Hindu communalism, the Ambedkarite Dalit minority, too, is being projected as the new 'social other' to help the right wing mobilise conservative Brahmanical Hindus.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality:",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Asserts that 'majoritarian Hindu communalism' requires Muslims to be 'submissive,' a direct accusation of a supremacist and bigoted ideology.",
+   "rebuttal": "The assertion by Harish S. Wankhede that Ambedkarite Dalits are being projected as a ‘social other’ contradicts the RSS's ideological stance and outreach. The Sangh actively venerates Dr. B.R. Ambedkar as a national icon who worked to reform Hindu society from within. It does not view Ambedkarite thought as alien, but as a critical component of social reform essential for national rejuvenation. The RSS's framework, particularly Deendayal Upadhyaya's Integral Humanism, rejects the Western political dichotomy of 'majority' vs. 'minority,' advocating instead for an integrated and harmonious national body. Rather than mobilising Hindus by 'othering' Dalits, the Sangh's 'Samajik Samrasta' initiatives aim to build bridges by encouraging inter-caste dining, shared religious ceremonies, and a common understanding of national identity. The objective is civilizational unity, not the creation of internal adversaries for political mobilisation.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Harish S. Wankhede",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "The_Two_Faces_of_Hindutva_s_Dalit_Agenda__0001__formatted_output.json",
+   "doc_title": "The Two Faces of Hindutva's Dalit Agenda",
+   "doc_url": "https://m.thewire.in/article/caste/the-two-faces-of-hindutvas-dalit-agenda",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish S. Wankhede",
+    "The Wire"
+   ],
+   "doc_score": 9.0,
+   "site": "thewire.in",
+   "pub_date": "2018-01-01",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_Two_Faces_of_Hindutva_s_Dalit_Agenda__0001__formatted_output.json::1",
+   "sentence": "however, in the social sphere, the right wing is using anti-Dalit sentiments to consolidate its political base.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality:",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the 'right wing' of maliciously 'using anti-Dalit sentiments' for political consolidation, attributing bigoted intent.",
+   "rebuttal": "The characterisation advanced by Harish S. Wankhede is inconsistent with the foundational principles and consistent actions of the RSS. The organisation's core philosophy of 'Samajik Samrasta' (social harmony) is aimed at eradicating caste-based discrimination and unifying Hindu society. This is not a recent initiative but a long-standing mission, with RSS Sarsanghchalak Mohan Bhagwat explicitly calling for programmes that ensure common access for all communities to temples, water sources, and crematoriums. Furthermore, the RSS has long supported constitutional reservations as a remedy for historical social evils, advocating for their continuation until discrimination ends completely. The organisation actively works to integrate all communities, including Dalits, into the civilisational fold, viewing the nation as an organic family. These sustained efforts towards social inclusion and equity directly contradict the claim that the organisation exploits social divisions for political gain.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2024/3/15/rearticulating-dalit-inclusion-within-the-civilizational-ethos-of-bharat-from-samajik-samratsa-to-vasudev-kutumbakam.html",
+   "claim_attribution": [
+    "Harish S. Wankhede",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "The_Two_Faces_of_Hindutva_s_Dalit_Agenda__0001__formatted_output.json",
+   "doc_title": "The Two Faces of Hindutva's Dalit Agenda",
+   "doc_url": "https://m.thewire.in/article/caste/the-two-faces-of-hindutvas-dalit-agenda",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish S. Wankhede",
+    "The Wire"
+   ],
+   "doc_score": 9.0,
+   "site": "thewire.in",
+   "pub_date": "2018-01-01",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00078",
+   "cluster_name": "Right wing exploits anti-Dalit sentiment",
+   "tags": [
+    "caste-brahminism"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Two_Faces_of_Hindutva_s_Dalit_Agenda__0001__formatted_output.json::2",
+   "sentence": "In fact, the right wing categorically exploits the entrenched anti-Dalit social tendencies to organise its core political base.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality:",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The term 'exploits' directly accuses the 'right wing' of deliberately and maliciously manipulating social prejudices for political gain.",
+   "rebuttal": "This assertion by Harish S. Wankhede overlooks the extensive and decades-long efforts by the RSS to foster social harmony ('Samajik Samrasta'). Rather than exploiting social tendencies, the RSS actively works to dismantle them by promoting a sense of civilizational unity that transcends caste. Since its inception, the RSS was envisaged as a space where individuals from diverse caste backgrounds could live and work collectively, breaking down social barriers. Senior leaders have consistently and forthrightly condemned untouchability and caste-based discrimination. For instance, RSS chief Mohan Bhagwat has stated that lower castes have suffered for centuries and has called for shared public spaces and collective celebration of festivals to strengthen unity. The organisation's agenda is not to exploit fault lines but to build a cohesive Hindu society by addressing and reforming entrenched social hierarchies from within.",
+   "rebuttal_source": "https://www.hindustantimes.com/india-news/rss-chief-mohan-bhagwat-calls-for-shared-spaces-with-dalits-to-strengthen-unity-101702446754024.html",
+   "claim_attribution": [
+    "Harish S. Wankhede",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "The_Two_Faces_of_Hindutva_s_Dalit_Agenda__0001__formatted_output.json",
+   "doc_title": "The Two Faces of Hindutva's Dalit Agenda",
+   "doc_url": "https://m.thewire.in/article/caste/the-two-faces-of-hindutvas-dalit-agenda",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish S. Wankhede",
+    "The Wire"
+   ],
+   "doc_score": 9.0,
+   "site": "thewire.in",
+   "pub_date": "2018-01-01",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00078",
+   "cluster_name": "Right wing exploits anti-Dalit sentiment",
+   "tags": [
+    "caste-brahminism"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Two_Faces_of_Hindutva_s_Dalit_Agenda__0001__formatted_output.json::8",
+   "sentence": "It is not possible for the right wing to address the issues of social justice since it goes vehemently against its own ideological mettle and disturbs its core support base.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Categorically denies the possibility of the 'right wing' addressing social justice, framing its ideology as inherently opposed to it.",
+   "rebuttal": "The claim by Harish S. Wankhede that the right-wing cannot address social justice is contrary to its declared ideological priorities. The RSS has made 'Samajik Samrasta' (social harmony) a central pillar of its mission, viewing the eradication of caste discrimination as a prerequisite for national strength. This is not a recent shift but a continuation of a long-standing principle. For example, third RSS chief Balasaheb Deoras declared untouchability an unequivocal wrong in 1974. Today, this commitment translates into concrete actions, such as RSS workers actively campaigning against caste discrimination in thousands of villages and VHP training Dalits as priests. This focus on social justice is presented not as a challenge to its core base, but as an essential step to unify and strengthen Hindu society, which is itself the core objective.",
+   "rebuttal_source": "https://www.organiser.org/india-news/rss-at-100-and-samajik-samarasta-bridging-divides-strengthening-bharat-27956.html",
+   "claim_attribution": [
+    "Harish S. Wankhede",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "The_Two_Faces_of_Hindutva_s_Dalit_Agenda__0001__formatted_output.json",
+   "doc_title": "The Two Faces of Hindutva's Dalit Agenda",
+   "doc_url": "https://m.thewire.in/article/caste/the-two-faces-of-hindutvas-dalit-agenda",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish S. Wankhede",
+    "The Wire"
+   ],
+   "doc_score": 9.0,
+   "site": "thewire.in",
+   "pub_date": "2018-01-01",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Two_Faces_of_Hindutva_s_Dalit_Agenda__0001__formatted_output.json::6",
+   "sentence": "These strategies on the social fronts have cunningly projected the Ambedkarite Dalits as a new social minority.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality:",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The adverb 'cunningly' explicitly attributes deceitful and malicious intent to the political strategies being described.",
+   "rebuttal": "The characterisation advanced by Harish S. Wankhede is inconsistent with the RSS's foundational efforts toward social integration. The Sangh's core concept of 'Samajik Samrasta' (social harmony) is aimed at eradicating caste discrimination and fostering unity, not creating new social minorities. This approach seeks to build a cohesive society by transcending caste divisions, which it views as historical fault lines that weaken the nation. Key RSS figures have consistently advocated for this. For instance, the third Sarsanghchalak, Balasaheb Deoras, famously stated in 1974, \"If untouchability is not wrong, then nothing is wrong in the world.\" This long-standing commitment is demonstrated through on-the-ground initiatives like temple entry programs for Dalits and training individuals from marginalised backgrounds to become priests, thereby working to dismantle social hierarchies rather than projecting any community as a new minority.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2020/6/20/If-untouchability-is-not-wrong-nothing-in-the-world-is-wrong-Balasaheb-Deoras.html",
+   "claim_attribution": [
+    "Harish S. Wankhede",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "The_Two_Faces_of_Hindutva_s_Dalit_Agenda__0001__formatted_output.json",
+   "doc_title": "The Two Faces of Hindutva's Dalit Agenda",
+   "doc_url": "https://m.thewire.in/article/caste/the-two-faces-of-hindutvas-dalit-agenda",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Harish S. Wankhede",
+    "The Wire"
+   ],
+   "doc_score": 9.0,
+   "site": "thewire.in",
+   "pub_date": "2018-01-01",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

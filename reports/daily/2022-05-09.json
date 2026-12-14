@@ -1,0 +1,940 @@
+{
+ "type": "daily",
+ "period": "2022-05-09",
+ "previous_period": "2022-05-08",
+ "range": [
+  "2022-05-09",
+  "2022-05-09"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:31:54",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 17
+ },
+ "stats": {
+  "counts": {
+   "claims": 17,
+   "documents": 1,
+   "clusters": 9,
+   "unclustered_claims": 7,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 8
+  },
+  "severity": {
+   "low": 6,
+   "medium": 3,
+   "high": 7,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 17
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 4
+   },
+   {
+    "method": "D32 Inducing Perpetrator Stigma via Decontextualized History",
+    "n": 2
+   },
+   {
+    "method": "C5 Ominous Innuendo and Suggestive Language",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "D28 Guilt by Association",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 7,
+   "Negative Stereotyping of RSS": 6,
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Dehumanization or Hate Speech": 3,
+   "Guilt by Association": 1
+  },
+  "themes": {
+   "gandhi-assassination": 8,
+   "unclustered": 7,
+   "low-value": 1,
+   "golwalkar-savarkar": 1,
+   "communal-violence": 1,
+   "nazi-fascist-comparison": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00114",
+    "name": "RSS celebrated Gandhi's death with sweets",
+    "n": 2,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00334",
+    "name": "Self-inflicted wound not healed",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00312",
+    "name": "Stigma of Gandhi's assassination",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00061",
+    "name": "Godse murder framed as 'people's wrath'",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00272",
+    "name": "Golwalkar shared stage with Savarkar",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00244",
+    "name": "RSS behind 1947 Delhi killings",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00034",
+    "name": "Gandhi: RSS communal, totalitarian like Nazis",
+    "n": 1,
+    "avg_score": 8.0
+   },
+   {
+    "id": "C00372",
+    "name": "'Rot' needing supreme sacrifice",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS and Gandhi: Sangh Parivar's belated attempts to ...",
+    "url": "https://frontline.thehindu.com/cover-story/rss-and-gandhi-sangh-parivars-belated-attempts-to-appropriate-national-heroes-in-quest-for-legitimacy/article65396953.ece",
+    "source_type": "Media",
+    "claims": 17,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 17,
+    "prev": 0,
+    "diff": 17,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "low": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 17,
+    "prev": 0,
+    "diff": 17,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "gandhi-assassination": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low-value": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "gandhi-assassination",
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "low-value",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "communal-violence",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json::11",
+   "sentence": "But don't forget,' answered Gandhiji, 'even so had Hitler's Nazis and the Fascists under Mussolini.' He characterised the RSS as a 'communal body with a totalitarian outlook'.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Uses a quote attributed to Gandhi to make a direct, unqualified comparison between the RSS and 'Hitler’s Nazis and the Fascists under Mussolini.'",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json",
+   "doc_title": "RSS and Gandhi: Sangh Parivar's belated attempts to ...",
+   "doc_url": "https://frontline.thehindu.com/cover-story/rss-and-gandhi-sangh-parivars-belated-attempts-to-appropriate-national-heroes-in-quest-for-legitimacy/article65396953.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00034",
+   "cluster_name": "Gandhi: RSS communal, totalitarian like Nazis",
+   "tags": [
+    "gandhi-assassination",
+    "nazi-fascist-comparison"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json::15",
+   "sentence": "That rot has now reappeared and is desperate to quell its stench by dousing itself with the scent that surrounds the name of Gandhi-a man against whom, as Pyarelal recalled, they had waged \"a sustained campaign of calumny ... for over a quarter of a century\".",
+   "score": 7,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Directly uses dehumanizing and vituperative language like 'rot' and 'stench' to describe the modern organization.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json",
+   "doc_title": "RSS and Gandhi: Sangh Parivar's belated attempts to ...",
+   "doc_url": "https://frontline.thehindu.com/cover-story/rss-and-gandhi-sangh-parivars-belated-attempts-to-appropriate-national-heroes-in-quest-for-legitimacy/article65396953.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00317",
+   "cluster_name": "'Rot' using Gandhi's name",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json::3",
+   "sentence": "The damage caused by this self-inflicted wound has not yet healed.",
+   "score": 6,
+   "method": "D32 Inducing Perpetrator Stigma via Decontextualized History",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Directly links the Sangh Parivar to Gandhi's assassination, framing it as a 'self-inflicted wound' to impose perpetual guilt.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json",
+   "doc_title": "RSS and Gandhi: Sangh Parivar's belated attempts to ...",
+   "doc_url": "https://frontline.thehindu.com/cover-story/rss-and-gandhi-sangh-parivars-belated-attempts-to-appropriate-national-heroes-in-quest-for-legitimacy/article65396953.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00334",
+   "cluster_name": "Self-inflicted wound not healed",
+   "tags": [
+    "low-value"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json::4",
+   "sentence": "Stigmas can never be wiped out, least of all one that is earned by the assassination of a national hero.",
+   "score": 6,
+   "method": "D32 Inducing Perpetrator Stigma via Decontextualized History",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Reinforces the permanent stigma of Gandhi's assassination on the organization, treating it as an un-erasable 'earned' guilt.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json",
+   "doc_title": "RSS and Gandhi: Sangh Parivar's belated attempts to ...",
+   "doc_url": "https://frontline.thehindu.com/cover-story/rss-and-gandhi-sangh-parivars-belated-attempts-to-appropriate-national-heroes-in-quest-for-legitimacy/article65396953.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00312",
+   "cluster_name": "Stigma of Gandhi's assassination",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json::6",
+   "sentence": "In a remarkable coincidence, irrefutable evidence of the RSS' connection with Gandhi's assassination surfaced in recent years-just as it was about to claim the Gandhian heritage.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents a contested claim (Gopal Godse's interview) as 'irrefutable evidence,' ignoring the legal exoneration of the RSS.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json",
+   "doc_title": "RSS and Gandhi: Sangh Parivar's belated attempts to ...",
+   "doc_url": "https://frontline.thehindu.com/cover-story/rss-and-gandhi-sangh-parivars-belated-attempts-to-appropriate-national-heroes-in-quest-for-legitimacy/article65396953.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json::10",
+   "sentence": "It was common knowledge that the RSS ... had been behind the bulk of the killings in the city [Delhi] as also in various other parts of India\" (page 439).",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents a quote based on 'common knowledge' as evidence that the RSS was behind 'the bulk of the killings,' a serious accusation presented without verifiable proof.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json",
+   "doc_title": "RSS and Gandhi: Sangh Parivar's belated attempts to ...",
+   "doc_url": "https://frontline.thehindu.com/cover-story/rss-and-gandhi-sangh-parivars-belated-attempts-to-appropriate-national-heroes-in-quest-for-legitimacy/article65396953.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00244",
+   "cluster_name": "RSS behind 1947 Delhi killings",
+   "tags": [
+    "communal-violence"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json::12",
+   "sentence": "A letter which Sardar Patel received after the assassination from a young man, who according to his own statement had been gulled into joining the RSS organisation but was later disillusioned, described how members of the RSS at some places had been instructed beforehand to tune in their radio sets on the fateful Friday for the 'good news'.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Uses an anonymous letter ('from a young man') as evidence of a conspiracy, treating an unverified, second-hand account as fact.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json",
+   "doc_title": "RSS and Gandhi: Sangh Parivar's belated attempts to ...",
+   "doc_url": "https://frontline.thehindu.com/cover-story/rss-and-gandhi-sangh-parivars-belated-attempts-to-appropriate-national-heroes-in-quest-for-legitimacy/article65396953.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00114",
+   "cluster_name": "RSS celebrated Gandhi's death with sweets",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json::13",
+   "sentence": "After the news, sweets were distributed in RSS circles at several places including Delhi.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Continues to present an unverified account from an anonymous letter as a factual claim that RSS members celebrated Gandhi's assassination.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json",
+   "doc_title": "RSS and Gandhi: Sangh Parivar's belated attempts to ...",
+   "doc_url": "https://frontline.thehindu.com/cover-story/rss-and-gandhi-sangh-parivars-belated-attempts-to-appropriate-national-heroes-in-quest-for-legitimacy/article65396953.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00114",
+   "cluster_name": "RSS celebrated Gandhi's death with sweets",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json::7",
+   "sentence": "So, Nathuram Godse represented \"the people\", and the murder he perpetrated was an expression of \"the people's wrath\".",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author presents their own extreme interpretation of a 1970 editorial as the definitive meaning, claiming the RSS endorsed the murder.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json",
+   "doc_title": "RSS and Gandhi: Sangh Parivar's belated attempts to ...",
+   "doc_url": "https://frontline.thehindu.com/cover-story/rss-and-gandhi-sangh-parivars-belated-attempts-to-appropriate-national-heroes-in-quest-for-legitimacy/article65396953.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00061",
+   "cluster_name": "Godse murder framed as 'people's wrath'",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json::14",
+   "sentence": "The rot, was so insidious and widespread that only the supreme sacrifice could arrest or remove it.",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The author endorses a quote that uses the vituperative term 'rot' to describe the organization and its influence, pathologizing it as a disease.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json",
+   "doc_title": "RSS and Gandhi: Sangh Parivar's belated attempts to ...",
+   "doc_url": "https://frontline.thehindu.com/cover-story/rss-and-gandhi-sangh-parivars-belated-attempts-to-appropriate-national-heroes-in-quest-for-legitimacy/article65396953.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00372",
+   "cluster_name": "'Rot' needing supreme sacrifice",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json::16",
+   "sentence": "If Hindu Raj does become a fact, it will, no doubt, be the greatest calamity for this country. No matter what the Hindus say, Hinduism is a menace to liberty, equality and fraternity. On that account it is incompatible with liberty. Hindu Raj must be prevented at all cost.",
+   "score": 5,
+   "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+   "topic": "11.3 RSS wants a Hindu first state.",
+   "categories": [
+    "Misrepresentation of RSS",
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Uses Ambedkar's critique of 'Hinduism' as a 'menace' to condemn the RSS, thereby conflating the specific political organization with the entire religion.",
+   "rebuttal": "The concept of 'Hindu Rashtra' is often misinterpreted as a theocratic or 'Hindu-first' political state. Savarkar and Upadhyaya clarified that it refers to a 'cultural-civilizational matrix'—a nation rooted in the ethos of this land—rather than a state governed by religious laws. It implies a polity where the civilizational identity is honored, but where citizenship and rights are not determined by religious affiliation, aiming for a 'cultural nation' rather than a theocracy.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json",
+   "doc_title": "RSS and Gandhi: Sangh Parivar's belated attempts to ...",
+   "doc_url": "https://frontline.thehindu.com/cover-story/rss-and-gandhi-sangh-parivars-belated-attempts-to-appropriate-national-heroes-in-quest-for-legitimacy/article65396953.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json::2",
+   "sentence": "There is nothing genuine or spontaneous about this recent and sudden conversion.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Automatically dismisses any positive interpretation of the RSS's engagement with Gandhi, attributing it solely to insincere motives.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json",
+   "doc_title": "RSS and Gandhi: Sangh Parivar's belated attempts to ...",
+   "doc_url": "https://frontline.thehindu.com/cover-story/rss-and-gandhi-sangh-parivars-belated-attempts-to-appropriate-national-heroes-in-quest-for-legitimacy/article65396953.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json::8",
+   "sentence": "None should be surprised at a photograph showing the RSS supremo, M.S. Golwalkar, sharing, at Pune in 1952, a platform with V.D. Savarkar, who narrowly escaped conviction in the Gandhi murder case.",
+   "score": 4,
+   "method": "D28 Guilt by Association",
+   "topic": "13.1 Conflations: RSS founders, present day leaders, RSS, sangh Parivar, Hindutva ideology – any flaws identified with one of these is automatically projected on all of them.",
+   "categories": [
+    "Guilt by Association"
+   ],
+   "reasoning": "Condemns an RSS leader by associating him with someone who was accused but not convicted in the Gandhi murder case.",
+   "rebuttal": "Western academic categories often impose 'alien molds' on Indian reality, distorting fluid social structures like 'varna' and 'jati' into rigid hierarchies. Challenging these narratives is an act of intellectual decolonization, aiming to present a truthful picture of India's organic social order.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json",
+   "doc_title": "RSS and Gandhi: Sangh Parivar's belated attempts to ...",
+   "doc_url": "https://frontline.thehindu.com/cover-story/rss-and-gandhi-sangh-parivars-belated-attempts-to-appropriate-national-heroes-in-quest-for-legitimacy/article65396953.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00272",
+   "cluster_name": "Golwalkar shared stage with Savarkar",
+   "tags": [
+    "gandhi-assassination",
+    "golwalkar-savarkar"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json::1",
+   "sentence": "The same is very true of the Sangh Parivar's belated attempts to appropriate Gandhi, Ambedkar and, lately Subhas Chandra Bose as their idols.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Frames the Sangh Parivar's actions using the preceding pejorative analogy of 'upstarts and social climbers,' substituting argument with character attack.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json",
+   "doc_title": "RSS and Gandhi: Sangh Parivar's belated attempts to ...",
+   "doc_url": "https://frontline.thehindu.com/cover-story/rss-and-gandhi-sangh-parivars-belated-attempts-to-appropriate-national-heroes-in-quest-for-legitimacy/article65396953.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json::5",
+   "sentence": "Organiser is hardly likely to accept advertisements for books critical of the RSS.",
+   "score": 3,
+   "method": "C5 Ominous Innuendo and Suggestive Language",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [],
+   "reasoning": "Uses suggestive language to imply that the RSS's mouthpiece supports Gandhi's assassin by advertising his books.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json",
+   "doc_title": "RSS and Gandhi: Sangh Parivar's belated attempts to ...",
+   "doc_url": "https://frontline.thehindu.com/cover-story/rss-and-gandhi-sangh-parivars-belated-attempts-to-appropriate-national-heroes-in-quest-for-legitimacy/article65396953.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json::17",
+   "sentence": "Never in all his life did Bose share even the faintest taint of communalism.",
+   "score": 3,
+   "method": "C5 Ominous Innuendo and Suggestive Language",
+   "topic": "12.12 communalist",
+   "categories": [],
+   "reasoning": "Implies that the Sangh Parivar carries a 'taint of communalism' by contrasting it with Bose's alleged purity from it.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json",
+   "doc_title": "RSS and Gandhi: Sangh Parivar's belated attempts to ...",
+   "doc_url": "https://frontline.thehindu.com/cover-story/rss-and-gandhi-sangh-parivars-belated-attempts-to-appropriate-national-heroes-in-quest-for-legitimacy/article65396953.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json::9",
+   "sentence": "He added in an insidious passage (page 153): \"Here we had leaders who were, as if, pledged to sap all manliness from their own people.",
+   "score": 2,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The author frames a historical quote with the word 'insidious,' using suggestive language to imply a sinister meaning beyond the text itself.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_and_Gandhi__Sangh_Parivar_s_belated_attempts_to__0001__formatted_output.json",
+   "doc_title": "RSS and Gandhi: Sangh Parivar's belated attempts to ...",
+   "doc_url": "https://frontline.thehindu.com/cover-story/rss-and-gandhi-sangh-parivars-belated-attempts-to-appropriate-national-heroes-in-quest-for-legitimacy/article65396953.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Frontline - The Hindu"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2022-05-09",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

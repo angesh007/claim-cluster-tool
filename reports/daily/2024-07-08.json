@@ -1,0 +1,310 @@
+{
+ "type": "daily",
+ "period": "2024-07-08",
+ "previous_period": "2024-07-07",
+ "range": [
+  "2024-07-08",
+  "2024-07-08"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:33:11",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.67,
+   "max": 6
+  },
+  "severity": {
+   "low": 1,
+   "medium": 1,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "unclustered": 2,
+   "gandhi-assassination": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00088",
+    "name": "RSS 'poison' led to Gandhi's death",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Busting the RSS myth: It is a political organisation",
+    "url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-9438251/",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.67,
+   "prev": 0,
+   "diff": 4.67,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "gandhi-assassination",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Busting_the_RSS_myth__It_is_a_political_organisation__0001__formatted_output.json::2",
+   "sentence": "As a final result of the poison the country had to sacrifice the invaluable life of Gandhiji.",
+   "score": 6,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The author selectively quotes Sardar Patel to directly link the RSS's alleged 'poison' to Gandhi's assassination, thereby imposing historical guilt despite legal exoneration.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Busting_the_RSS_myth__It_is_a_political_organisation__0001__formatted_output.json",
+   "doc_title": "Busting the RSS myth: It is a political organisation",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-9438251/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ashutosh - indianexpress.com"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2024-07-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00088",
+   "cluster_name": "RSS 'poison' led to Gandhi's death",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Busting_the_RSS_myth__It_is_a_political_organisation__0001__formatted_output.json::1",
+   "sentence": "Its endeavour had always been to fight Islam and Christianity, politically.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement reduces the organization's entire purpose to a singular, negative goal ('to fight Islam and Christianity'), rejecting any other stated or actual motives.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Busting_the_RSS_myth__It_is_a_political_organisation__0001__formatted_output.json",
+   "doc_title": "Busting the RSS myth: It is a political organisation",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-9438251/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ashutosh - indianexpress.com"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2024-07-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Busting_the_RSS_myth__It_is_a_political_organisation__0001__formatted_output.json::3",
+   "sentence": "Sinha should know that the RSS has enough skeletons in its cupboard.",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This phrase uses innuendo to imply sinister, secret crimes without making a specific, falsifiable claim, creating an atmosphere of suspicion.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Busting_the_RSS_myth__It_is_a_political_organisation__0001__formatted_output.json",
+   "doc_title": "Busting the RSS myth: It is a political organisation",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/rss-political-organisation-9438251/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ashutosh - indianexpress.com"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2024-07-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

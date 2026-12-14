@@ -1,0 +1,437 @@
+{
+ "type": "daily",
+ "period": "2022-10-20",
+ "previous_period": "2022-10-19",
+ "range": [
+  "2022-10-20",
+  "2022-10-20"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:13",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 5
+ },
+ "stats": {
+  "counts": {
+   "claims": 5,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.2,
+   "max": 5
+  },
+  "severity": {
+   "low": 4,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 5
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 3,
+   "Fear-Mongering (\"hindutva\")": 2
+  },
+  "themes": {
+   "unclustered": 5
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Outrage as RSS leader says population balance disturbed ...",
+    "url": "https://www.indiatoday.in/india/story/outrage-as-rss-leader-dattatreya-hosabale-says-population-balance-disturbed-by-one-community-2287825-2022-10-20",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 6.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 5,
+    "prev": 12,
+    "diff": -7,
+    "pct": -58.3
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 8,
+    "diff": -3,
+    "pct": -37.5
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.2,
+   "prev": 6.17,
+   "diff": -1.97,
+   "pct": -31.9
+  },
+  "severity": {
+   "low": {
+    "cur": 4,
+    "prev": 1,
+    "diff": 3,
+    "pct": 300.0
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "high": {
+    "cur": 0,
+    "prev": 7,
+    "diff": -7,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 12,
+    "diff": -12,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 9,
+    "diff": -6,
+    "pct": -66.7
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 8,
+    "diff": -3,
+    "pct": -37.5
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "diaspora-abroad": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "golwalkar-savarkar": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "majoritarianism-ethnic-democracy": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "majoritarianism-ethnic-democracy",
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "diaspora-abroad",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json::4",
+   "sentence": "Saying that a community disturbs the population balance in view of elections is a failed attempt to create social frenzy",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Rejects any legitimate basis for the statement and attributes the sinister motive of creating 'social frenzy'.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json",
+   "doc_title": "Outrage as RSS leader says population balance disturbed ...",
+   "doc_url": "https://www.indiatoday.in/india/story/outrage-as-rss-leader-dattatreya-hosabale-says-population-balance-disturbed-by-one-community-2287825-2022-10-20",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 6.0,
+   "site": "",
+   "pub_date": "2022-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json::1",
+   "sentence": "in the name of a rising population, the RSS and the BJP are increasing communalism in the state.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of the malicious act of 'increasing communalism' without providing evidence in the immediate context.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json",
+   "doc_title": "Outrage as RSS leader says population balance disturbed ...",
+   "doc_url": "https://www.indiatoday.in/india/story/outrage-as-rss-leader-dattatreya-hosabale-says-population-balance-disturbed-by-one-community-2287825-2022-10-20",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 6.0,
+   "site": "",
+   "pub_date": "2022-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json::2",
+   "sentence": "Such statements are being made with the intention of doing politics of votes and to polarize.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Dismisses the stated concern about population and instead attributes the sinister motive of polarization for political gain.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json",
+   "doc_title": "Outrage as RSS leader says population balance disturbed ...",
+   "doc_url": "https://www.indiatoday.in/india/story/outrage-as-rss-leader-dattatreya-hosabale-says-population-balance-disturbed-by-one-community-2287825-2022-10-20",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 6.0,
+   "site": "",
+   "pub_date": "2022-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json::3",
+   "sentence": "Dattatreya Hosabole's statement is an attack on social harmony.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Frames a statement on population as a malicious 'attack on social harmony,' a serious charge of bigotry.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json",
+   "doc_title": "Outrage as RSS leader says population balance disturbed ...",
+   "doc_url": "https://www.indiatoday.in/india/story/outrage-as-rss-leader-dattatreya-hosabale-says-population-balance-disturbed-by-one-community-2287825-2022-10-20",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 6.0,
+   "site": "",
+   "pub_date": "2022-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json::5",
+   "sentence": "There is an attempt to spoil the atmosphere of the country with such things",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of maliciously attempting to 'spoil the atmosphere of the country'.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Outrage_as_RSS_leader_says_population_balance_disturbed__0001__formatted_output.json",
+   "doc_title": "Outrage as RSS leader says population balance disturbed ...",
+   "doc_url": "https://www.indiatoday.in/india/story/outrage-as-rss-leader-dattatreya-hosabale-says-population-balance-disturbed-by-one-community-2287825-2022-10-20",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 6.0,
+   "site": "",
+   "pub_date": "2022-10-20",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,592 @@
+{
+ "type": "daily",
+ "period": "2019-07-13",
+ "previous_period": "2019-07-12",
+ "range": [
+  "2019-07-13",
+  "2019-07-13"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:49",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 8
+ },
+ "stats": {
+  "counts": {
+   "claims": 8,
+   "documents": 1,
+   "clusters": 3,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.25,
+   "max": 8
+  },
+  "severity": {
+   "low": 0,
+   "medium": 2,
+   "high": 5,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 8
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "D31 Attribution of All Societal Ills",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "D27 Refusal to Acknowledge Nuance, Evolution, or Internal Debate",
+    "n": 1
+   },
+   {
+    "method": "D33 Dismissal of Democratic Legitimacy",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 3,
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Blaming RSS for Societal Problems": 2,
+   "Misrepresentation of RSS": 2,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 5,
+   "caste-brahminism": 1,
+   "hindu-supremacy": 1,
+   "anti-muslim-minorities": 1,
+   "hindu-rashtra": 1,
+   "gandhi-assassination": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00065",
+    "name": "Hindutva perverts Hindu identity",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00227",
+    "name": "No place for minorities in this Rashtra",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00001",
+    "name": "Godse was an RSS member",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Ananya Vajpeyi reviews The RSS — A Menace to India ...",
+    "url": "https://www.thehindu.com/books/books-reviews/the-rss-a-menace-to-india-review-the-enemy-within/article28404354.ece",
+    "source_type": "Media",
+    "claims": 8,
+    "doc_score": 9.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.25,
+   "prev": 0,
+   "diff": 6.25,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "caste-brahminism": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "hindu-supremacy",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "hindu-rashtra",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "gandhi-assassination",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "caste-brahminism",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Ananya_Vajpeyi_reviews_The_RSS___A_Menace_to_India__0001__formatted_output.json::3",
+   "sentence": "In fact it has always had a political agenda, which is of constructing a Hindu Rashtra, where 'Rashtra' should be understood less as 'Nation' and more as 'Reich', with all of the attendant connotations of Fascism, and Nazism that inspired the founders of the RSS.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This sentence makes a direct, unqualified comparison of 'Rashtra' to the Nazi 'Reich' and explicitly links the RSS founders to Fascism and Nazism.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Ananya_Vajpeyi_reviews_The_RSS___A_Menace_to_India__0001__formatted_output.json",
+   "doc_title": "Ananya Vajpeyi reviews The RSS — A Menace to India ...",
+   "doc_url": "https://www.thehindu.com/books/books-reviews/the-rss-a-menace-to-india-review-the-enemy-within/article28404354.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ananya Vajpeyi - thehindu.com"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2019-07-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "Ananya_Vajpeyi_reviews_The_RSS___A_Menace_to_India__0001__formatted_output.json::4",
+   "sentence": "In this Rashtra, there is no place for Muslims, or indeed any religious minorities.",
+   "score": 7,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This is an unsubstantiated, apocalyptic claim that the RSS's goal is the complete exclusion of all religious minorities, designed to provoke fear.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Ananya_Vajpeyi_reviews_The_RSS___A_Menace_to_India__0001__formatted_output.json",
+   "doc_title": "Ananya Vajpeyi reviews The RSS — A Menace to India ...",
+   "doc_url": "https://www.thehindu.com/books/books-reviews/the-rss-a-menace-to-india-review-the-enemy-within/article28404354.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ananya Vajpeyi - thehindu.com"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2019-07-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00227",
+   "cluster_name": "No place for minorities in this Rashtra",
+   "tags": [
+    "anti-muslim-minorities",
+    "hindu-rashtra"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Ananya_Vajpeyi_reviews_The_RSS___A_Menace_to_India__0001__formatted_output.json::8",
+   "sentence": "As electoral democracy, counter-intuitively, legitimises a regime based on archaisms and atrocities like ghar wapsi, beef bans and lynching, the one ray of hope lies in the paucity of both historical knowledge and political imagination among the so-called thought-leaders of Hindutva.",
+   "score": 7,
+   "method": "D33 Dismissal of Democratic Legitimacy",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement dismisses the legitimacy of an elected government and directly attributes 'atrocities like... lynching' to the regime as a defining characteristic.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Ananya_Vajpeyi_reviews_The_RSS___A_Menace_to_India__0001__formatted_output.json",
+   "doc_title": "Ananya Vajpeyi reviews The RSS — A Menace to India ...",
+   "doc_url": "https://www.thehindu.com/books/books-reviews/the-rss-a-menace-to-india-review-the-enemy-within/article28404354.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ananya Vajpeyi - thehindu.com"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2019-07-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Ananya_Vajpeyi_reviews_The_RSS___A_Menace_to_India__0001__formatted_output.json::1",
+   "sentence": "And all along, stoking the fire of communalism in both colonial and postcolonial India, and keeping it at a slow burn until the conflagration of Modi's first election in 2014, there has been the menacing hand of the RSS.",
+   "score": 6,
+   "method": "D31 Attribution of All Societal Ills",
+   "topic": "16.3 Framing the RSS/Hindutva as the central or primary cause of intensified communal conflicts, deepening regional (e.g., north–south) divides, and renewed caste/class mobilisations, so that a wide “landscape of divisions” is laid almost entirely at its door.",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "This statement attributes the entirety of communal conflict ('stoking the fire') over decades to the singular 'menacing hand of the RSS,' presenting it as a universal scapegoat for societal ills.",
+   "rebuttal": "The RSS advocates for social harmony and legal processes. The suggestion that policy is dictated by 'street power' ignores that these changes are legislative achievements supported by a democratic mandate. Legitimate democracy functions through parliament, not street vetoes.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Ananya_Vajpeyi_reviews_The_RSS___A_Menace_to_India__0001__formatted_output.json",
+   "doc_title": "Ananya Vajpeyi reviews The RSS — A Menace to India ...",
+   "doc_url": "https://www.thehindu.com/books/books-reviews/the-rss-a-menace-to-india-review-the-enemy-within/article28404354.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ananya Vajpeyi - thehindu.com"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2019-07-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Ananya_Vajpeyi_reviews_The_RSS___A_Menace_to_India__0001__formatted_output.json::5",
+   "sentence": "RSS ideologues like Savarkar, Golwalkar and Hedgewar, by contrast, were unequivocally anti-Muslim and majoritarian from the 1920s onwards, drawing sustenance from totalitarianism in Italy and Germany and supporting the colonial antagonism to Muslim power in India and elsewhere in the British Empire.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "1.2 Golwalkar provided the RSS with racist, ethno nationalistic, casteist ideology.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses RSS founders of being 'unequivocally anti-Muslim' and drawing inspiration from European totalitarianism, presenting this as established fact without evidence.",
+   "rebuttal": "Labeling Hindutva as 'ethno-nationalism' misapplies Western categories to an Indian reality. There is no 'ethnos' in the Western biological sense; the unity is based on sanskriti (culture) and dharma (ethical code), not blood or race. The accusation of racism ignores that the framework is spiritual and integrative, where even diverse communities are bound by shared sacred geography and moral culture, not ethnic exclusion.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Ananya_Vajpeyi_reviews_The_RSS___A_Menace_to_India__0001__formatted_output.json",
+   "doc_title": "Ananya Vajpeyi reviews The RSS — A Menace to India ...",
+   "doc_url": "https://www.thehindu.com/books/books-reviews/the-rss-a-menace-to-india-review-the-enemy-within/article28404354.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ananya Vajpeyi - thehindu.com"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2019-07-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Ananya_Vajpeyi_reviews_The_RSS___A_Menace_to_India__0001__formatted_output.json::6",
+   "sentence": "Nathuram Godse, a votary of the RSS and follower of Savarkar, murdered Mahatma Gandhi in January 1948.",
+   "score": 6,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement imposes guilt by association by identifying Gandhi's assassin as a 'votary of the RSS' while omitting the crucial context that the organization was legally exonerated.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Ananya_Vajpeyi_reviews_The_RSS___A_Menace_to_India__0001__formatted_output.json",
+   "doc_title": "Ananya Vajpeyi reviews The RSS — A Menace to India ...",
+   "doc_url": "https://www.thehindu.com/books/books-reviews/the-rss-a-menace-to-india-review-the-enemy-within/article28404354.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ananya Vajpeyi - thehindu.com"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2019-07-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00001",
+   "cluster_name": "Godse was an RSS member",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "Ananya_Vajpeyi_reviews_The_RSS___A_Menace_to_India__0001__formatted_output.json::2",
+   "sentence": "It has sought to pervert Hindu identity so as to dismiss the inherently multi-faceted and decentralised character of Hinduism and to supplant it with an exclusivist and fundamentalist new ideology, i.e., Hindutva.",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The use of the word 'pervert' is extreme, emotionally charged invective that frames the ideology as a malicious corruption of religion.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Ananya_Vajpeyi_reviews_The_RSS___A_Menace_to_India__0001__formatted_output.json",
+   "doc_title": "Ananya Vajpeyi reviews The RSS — A Menace to India ...",
+   "doc_url": "https://www.thehindu.com/books/books-reviews/the-rss-a-menace-to-india-review-the-enemy-within/article28404354.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ananya Vajpeyi - thehindu.com"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2019-07-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00065",
+   "cluster_name": "Hindutva perverts Hindu identity",
+   "tags": [
+    "caste-brahminism",
+    "hindu-supremacy"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Ananya_Vajpeyi_reviews_The_RSS___A_Menace_to_India__0001__formatted_output.json::7",
+   "sentence": "Supposed differences between the BJP and the RSS; between economic nationalism and cultural majoritarianism; between soft saffron Hindutva and outright Islamophobia are cosmetic at best.",
+   "score": 5,
+   "method": "D27 Refusal to Acknowledge Nuance, Evolution, or Internal Debate",
+   "topic": "13.1 Conflations: RSS founders, present day leaders, RSS, sangh Parivar, Hindutva ideology – any flaws identified with one of these is automatically projected on all of them.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement dismisses any possibility of nuance or internal debate within the Sangh Parivar, presenting it as a monolithic entity defined by its most extreme interpretation ('outright Islamophobia').",
+   "rebuttal": "Western academic categories often impose 'alien molds' on Indian reality, distorting fluid social structures like 'varna' and 'jati' into rigid hierarchies. Challenging these narratives is an act of intellectual decolonization, aiming to present a truthful picture of India's organic social order.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Ananya_Vajpeyi_reviews_The_RSS___A_Menace_to_India__0001__formatted_output.json",
+   "doc_title": "Ananya Vajpeyi reviews The RSS — A Menace to India ...",
+   "doc_url": "https://www.thehindu.com/books/books-reviews/the-rss-a-menace-to-india-review-the-enemy-within/article28404354.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ananya Vajpeyi - thehindu.com"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2019-07-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

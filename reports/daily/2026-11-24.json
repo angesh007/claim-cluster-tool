@@ -1,0 +1,298 @@
+{
+ "type": "daily",
+ "period": "2026-11-24",
+ "previous_period": "2026-11-23",
+ "range": [
+  "2026-11-24",
+  "2026-11-24"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:34:38",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 2
+ },
+ "stats": {
+  "counts": {
+   "claims": 2,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 2,
+   "red_flags": 2,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 4.5,
+   "max": 5
+  },
+  "severity": {
+   "low": 1,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 2
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 2
+   }
+  ],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Dehumanization or Hate Speech": 2
+  },
+  "themes": {
+   "unclustered": 2
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Expelled for Writing on an ABVP Poster, Two Presidency ...",
+    "url": "https://www.google.com/goto?url=CAESsgEBxCJF13MS_eW_0XY1xm3RugM_HAsem2jKo9nppRPV9g0afOqARVz2FgU6-DEUsB8IZ_c77ItZ1qMNt5ZVG1SCmbQPfN47LaubhPqzY93ma4WFHXjfenxAIplY_T8Q41Sv8b6roZrWfKB3edjzzzjIIlZsVczeds5lv-OrCUOTnO92inkVcEuoIngPPI2lhCfytOjXjpKF3otyDYM3yRDXSry5WQJ6tRrDY2GmYB3NXaYU&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 2,
+    "prev": 3,
+    "diff": -1,
+    "pct": -33.3
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "red_flags": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "avg_score": {
+   "cur": 4.5,
+   "prev": 3.33,
+   "diff": 1.17,
+   "pct": 35.1
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 2,
+    "prev": 3,
+    "diff": -1,
+    "pct": -33.3
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 2,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "caste-brahminism": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "political-attack": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "caste-brahminism",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "political-attack",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "Expelled_for_Writing_on_an_ABVP_Poster__Two_Presidency__0001__formatted_output.json::1",
+   "sentence": "On the ABVP banner, I wrote, \"Rapist, casteist,\" and beside that, I wrote, \"F*ck RSS.",
+   "score": 5,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Direct use of derogatory slurs ('casteist'), unsubstantiated criminal accusations ('Rapist'), and abusive profanity ('F*ck RSS') targeting the RSS and ABVP.",
+   "rebuttal": "The characterisation advanced by Olivia Banerjee, in which vulgar epithets and unsubstantiated allegations of being \"casteist\" and \"rapist\" were scrawled onto an ABVP banner, substitutes abusive hostility for factual engagement. Far from promoting caste discrimination, both the Rashtriya Swayamsevak Sangh (RSS) and the Akhil Bharatiya Vidyarthi Parishad (ABVP) have consistently campaigned for social harmony (Samajik Samrasta) and the eradication of caste hierarchy. Former RSS Sarsanghchalak Balasaheb Deoras famously articulated the movement's stance by declaring, \"If untouchability is not wrong, then nothing is wrong\". The ABVP actively advocates for the welfare, representation, and educational rights of Scheduled Caste and Scheduled Tribe students, coordinating campus welfare programs and social inclusion initiatives nationwide. Furthermore, labeling the student body with defamatory sexual allegations contradicts its demonstrated institutional work on women's empowerment and safety, including large-scale nationwide initiatives like \"Mission Sahasi\" which train thousands of young women in self-defense. Reducing established civic organizations to profane slurs reflects ideological prejudice rather than credible evidence.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Olivia Banerjee"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "Expelled_for_Writing_on_an_ABVP_Poster__Two_Presidency__0001__formatted_output.json",
+   "doc_title": "Expelled for Writing on an ABVP Poster, Two Presidency ...",
+   "doc_url": "https://www.google.com/goto?url=CAESsgEBxCJF13MS_eW_0XY1xm3RugM_HAsem2jKo9nppRPV9g0afOqARVz2FgU6-DEUsB8IZ_c77ItZ1qMNt5ZVG1SCmbQPfN47LaubhPqzY93ma4WFHXjfenxAIplY_T8Q41Sv8b6roZrWfKB3edjzzzjIIlZsVczeds5lv-OrCUOTnO92inkVcEuoIngPPI2lhCfytOjXjpKF3otyDYM3yRDXSry5WQJ6tRrDY2GmYB3NXaYU&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Olivia Banerjee"
+   ],
+   "doc_score": 5.25,
+   "site": "thewire.in",
+   "pub_date": "2026-11-24",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Expelled_for_Writing_on_an_ABVP_Poster__Two_Presidency__0001__formatted_output.json::2",
+   "sentence": "Annie drew an arrow from the poster and I wrote, \"Throw garbage here\",\" Olivia says.",
+   "score": 4,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Dehumanizes the student wing of the organisation by labeling its poster and members as 'garbage'.",
+   "rebuttal": "The act recounted by Olivia Banerjee—defacing an organization's public poster and scrawling \"Throw garbage here\"—demonstrates a reliance on juvenile vandalism rather than reasoned debate or intellectual critique. In a university environment founded on freedom of expression, student movements like the Akhil Bharatiya Vidyarthi Parishad (ABVP) and the broader Rashtriya Swayamsevak Sangh (RSS) ecosystem function as recognized civic bodies engaged in student representation, academic reform, and public welfare. Beyond campus activism, these organizations are known for grassroots community initiatives, nationwide disaster relief drives during calamities, and social welfare programs run through wings such as Students for Seva (SFS) and Students for Development (SFD). Reducing an ideological opponent's civic presence to literal \"garbage\" directly degrades democratic campus culture and academic pluralism. Legitimate disagreement in a democratic society is expressed through constructive debate and substantive counter-arguments, whereas resorting to vulgar defacement highlights an inability to engage with the movement's actual work and civilizational philosophy.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Olivia Banerjee"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Expelled_for_Writing_on_an_ABVP_Poster__Two_Presidency__0001__formatted_output.json",
+   "doc_title": "Expelled for Writing on an ABVP Poster, Two Presidency ...",
+   "doc_url": "https://www.google.com/goto?url=CAESsgEBxCJF13MS_eW_0XY1xm3RugM_HAsem2jKo9nppRPV9g0afOqARVz2FgU6-DEUsB8IZ_c77ItZ1qMNt5ZVG1SCmbQPfN47LaubhPqzY93ma4WFHXjfenxAIplY_T8Q41Sv8b6roZrWfKB3edjzzzjIIlZsVczeds5lv-OrCUOTnO92inkVcEuoIngPPI2lhCfytOjXjpKF3otyDYM3yRDXSry5WQJ6tRrDY2GmYB3NXaYU&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Olivia Banerjee"
+   ],
+   "doc_score": 5.25,
+   "site": "thewire.in",
+   "pub_date": "2026-11-24",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

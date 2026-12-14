@@ -1,0 +1,741 @@
+{
+ "type": "daily",
+ "period": "2025-10-02",
+ "previous_period": "2025-10-01",
+ "range": [
+  "2025-10-02",
+  "2025-10-02"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:33:52",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 11
+ },
+ "stats": {
+  "counts": {
+   "claims": 11,
+   "documents": 1,
+   "clusters": 5,
+   "unclustered_claims": 6,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.36,
+   "max": 8
+  },
+  "severity": {
+   "low": 4,
+   "medium": 2,
+   "high": 3,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 11
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "D28 Guilt by Association",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "D32 Inducing Perpetrator Stigma via Decontextualized History",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 5,
+   "Misrepresentation of RSS": 3,
+   "Fear-Mongering (\"hindutva\")": 3,
+   "Dehumanization or Hate Speech": 3,
+   "Guilt by Association": 1
+  },
+  "themes": {
+   "unclustered": 6,
+   "freedom-struggle-british": 2,
+   "anti-muslim-minorities": 1,
+   "hindu-supremacy": 1,
+   "nazi-fascist-comparison": 1,
+   "low-value": 1,
+   "gandhi-assassination": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00451",
+    "name": "RSS consolidates Hindus against Muslim threat",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00153",
+    "name": "Moonje admired Mussolini's fascism",
+    "n": 1,
+    "avg_score": 7.0
+   },
+   {
+    "id": "C00340",
+    "name": "Hindu nationalists split colonial struggle",
+    "n": 1,
+    "avg_score": 3.0
+   },
+   {
+    "id": "C00168",
+    "name": "'The real battle they were waiting for'",
+    "n": 1,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00273",
+    "name": "No remorse over freedom struggle or Gandhi",
+    "n": 1,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "The RSS and Hindu Mahasabha Played No role in the Struggle for ...",
+    "url": "https://m.thewire.in/article/communalism/the-rss-and-hindu-mahasabha-played-no-role-in-the-struggle-for-freedom",
+    "source_type": "Media",
+    "claims": 11,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 11,
+    "prev": 17,
+    "diff": -6,
+    "pct": -35.3
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 5,
+    "prev": 3,
+    "diff": 2,
+    "pct": 66.7
+   },
+   "unclustered_claims": {
+    "cur": 6,
+    "prev": 14,
+    "diff": -8,
+    "pct": -57.1
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 5.36,
+   "prev": 5.24,
+   "diff": 0.12,
+   "pct": 2.3
+  },
+  "severity": {
+   "low": {
+    "cur": 4,
+    "prev": 4,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "high": {
+    "cur": 3,
+    "prev": 5,
+    "diff": -2,
+    "pct": -40.0
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 7,
+    "diff": -5,
+    "pct": -71.4
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 11,
+    "prev": 17,
+    "diff": -6,
+    "pct": -35.3
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 8,
+    "diff": -3,
+    "pct": -37.5
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 6,
+    "diff": -3,
+    "pct": -50.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 7,
+    "diff": -4,
+    "pct": -57.1
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 6,
+    "prev": 14,
+    "diff": -8,
+    "pct": -57.1
+   },
+   "freedom-struggle-british": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "hindu-supremacy": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low-value": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "extremist-label": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "parallel-deep-state": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "low-value",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "extremist-label",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "parallel-deep-state",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json::6",
+   "sentence": "(Syama Prasad Mookerjee had been described by Giuseppe Tucci, the Italian professor who taught at Shantiniketan and Dacca university, and was the major conduit for spreading fascist ideas among Bengali students and teachers as \"our most important collaborator\" in Calcutta.",
+   "score": 8,
+   "method": "D28 Guilt by Association",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Guilt by Association"
+   ],
+   "reasoning": "Explicitly condemns a key figure by associating him with a 'major conduit for spreading fascist ideas,' a severe form of guilt by association.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json",
+   "doc_title": "The RSS and Hindu Mahasabha Played No role in the Struggle for ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-rss-and-hindu-mahasabha-played-no-role-in-the-struggle-for-freedom",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json::8",
+   "sentence": "It was perhaps this total political marginalisation, this rejection by the Indian people, including Hindus that led to acts of desperation and cowardice such as the one embodied in the assassination of the Mahatma.",
+   "score": 8,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly links the organization's political status to the 'cowardice' of Gandhi's assassination, imposing collective guilt and falsifying the cause.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json",
+   "doc_title": "The RSS and Hindu Mahasabha Played No role in the Struggle for ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-rss-and-hindu-mahasabha-played-no-role-in-the-struggle-for-freedom",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json::3",
+   "sentence": "But he was a staunch follower of Dr. B.S. Moonje, a Hindu Mahasabha leader who visited Italy, met Mussolini and studied Italian fascist institutions and was greatly impressed by them.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct, unqualified comparison by linking an RSS-associated figure to Mussolini and fascism to assign guilt by association.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json",
+   "doc_title": "The RSS and Hindu Mahasabha Played No role in the Struggle for ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-rss-and-hindu-mahasabha-played-no-role-in-the-struggle-for-freedom",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00153",
+   "cluster_name": "Moonje admired Mussolini's fascism",
+   "tags": [
+    "nazi-fascist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json::11",
+   "sentence": "Nor is there any soul-searching, admission of past mistakes of staying away from the freedom struggle, and remorse for and /or condemnation of actions promoting a communal atmosphere which ultimately led to the assassination of the Mahatma, or of refusal of the RSS to fly the Tricolour for 55 years after independence, till it became too embarrassing once the BJP came to power at the Centre in 1998.",
+   "score": 7,
+   "method": "D32 Inducing Perpetrator Stigma via Decontextualized History",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Induces perpetrator stigma by demanding remorse for the Mahatma's assassination and dismisses any subsequent change as being due to 'embarrassment' rather than principle.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json",
+   "doc_title": "The RSS and Hindu Mahasabha Played No role in the Struggle for ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-rss-and-hindu-mahasabha-played-no-role-in-the-struggle-for-freedom",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00273",
+   "cluster_name": "No remorse over freedom struggle or Gandhi",
+   "tags": [
+    "freedom-struggle-british",
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json::9",
+   "sentence": "Clearly, this was the real battle they were waiting for.",
+   "score": 6,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes a sinister motive (waiting for communal violence) to the organization's actions, rejecting any other possible explanation.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json",
+   "doc_title": "The RSS and Hindu Mahasabha Played No role in the Struggle for ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-rss-and-hindu-mahasabha-played-no-role-in-the-struggle-for-freedom",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00168",
+   "cluster_name": "'The real battle they were waiting for'",
+   "tags": [
+    "low-value"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json::1",
+   "sentence": "The mystery is solved very easily, however, if we realise that its creed is a sectarian religious nationalism, which our freedom struggle termed as communalism, but not Indian nationalism.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly re-labels the organization's ideology as 'sectarian' and equates it with 'communalism,' a pejorative term, to misrepresent its core tenets.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json",
+   "doc_title": "The RSS and Hindu Mahasabha Played No role in the Struggle for ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-rss-and-hindu-mahasabha-played-no-role-in-the-struggle-for-freedom",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json::4",
+   "sentence": "His presidential addresses to the Hindu Mahasabha were virulent in their anti-Muslim, anti-Congress and anti- Gandhi rhetoric.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the subject of harboring 'virulent' anti-Muslim bigotry without providing specific evidence in the immediate context.",
+   "rebuttal": "The RSS ideology is rooted in 'Integral Humanism' and 'cultural nationalism,' which emphasize social harmony and 'mutual respect.' Charges of intolerance are projections of Western exclusionary histories onto a Dharmic framework that accepts pluralism ('Sarva Dharma Sambhava'). Furthermore, the organization actively promotes the role of women through parallel structures like the Rashtra Sevika Samiti.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json",
+   "doc_title": "The RSS and Hindu Mahasabha Played No role in the Struggle for ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-rss-and-hindu-mahasabha-played-no-role-in-the-struggle-for-freedom",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json::2",
+   "sentence": "Its primary purpose therefore was to consolidate Hindu society against the perceived threat of Muslim domination.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Asserts a singular, negative primary purpose (anti-Muslim consolidation), rejecting any other stated or positive intentions.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json",
+   "doc_title": "The RSS and Hindu Mahasabha Played No role in the Struggle for ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-rss-and-hindu-mahasabha-played-no-role-in-the-struggle-for-freedom",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00451",
+   "cluster_name": "RSS consolidates Hindus against Muslim threat",
+   "tags": [
+    "anti-muslim-minorities",
+    "hindu-supremacy"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json::5",
+   "sentence": "Immediately, communal forces jumped in to fill the gap.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the derogatory slur 'communal forces' as a substitute for a neutral descriptor for the Hindu Mahasabha.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json",
+   "doc_title": "The RSS and Hindu Mahasabha Played No role in the Struggle for ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-rss-and-hindu-mahasabha-played-no-role-in-the-struggle-for-freedom",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json::7",
+   "sentence": "The fact remains, however, that despite their claims, in the specific context of colonial India, when the main nationalist struggle was of all Indians against the British, they can only be described as communalists and loyalists.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Applies the derogatory slurs 'communalists' and 'loyalists' as definitive labels to dismiss any nationalist claims.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json",
+   "doc_title": "The RSS and Hindu Mahasabha Played No role in the Struggle for ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-rss-and-hindu-mahasabha-played-no-role-in-the-struggle-for-freedom",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00340",
+   "cluster_name": "Hindu nationalists split colonial struggle",
+   "tags": [
+    "freedom-struggle-british"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json::10",
+   "sentence": "Despite this glaring absence, there is not the slightest inclination on the part of the Hindu communalists to acknowledge that the independence whose 75th anniversary was celebrated with 'ghar ghar mein tiranga' was the achievement of millions of people who were inspired by a vision very different from the one espoused by the current regime.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the derogatory slur 'Hindu communalists' to frame the subjects as acting in bad faith.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_and_Hindu_Mahasabha_Played_No_role_in_the_Struggle_for__0001__formatted_output.json",
+   "doc_title": "The RSS and Hindu Mahasabha Played No role in the Struggle for ...",
+   "doc_url": "https://m.thewire.in/article/communalism/the-rss-and-hindu-mahasabha-played-no-role-in-the-struggle-for-freedom",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mridula Mukherjee - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-02",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

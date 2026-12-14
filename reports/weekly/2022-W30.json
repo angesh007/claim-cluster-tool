@@ -1,0 +1,652 @@
+{
+ "type": "weekly",
+ "period": "2022-W30",
+ "previous_period": "2022-W29",
+ "range": [
+  "2022-07-25",
+  "2022-07-31"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:27:25",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 12
+ },
+ "stats": {
+  "counts": {
+   "claims": 12,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 12,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.92,
+   "max": 8
+  },
+  "severity": {
+   "low": 5,
+   "medium": 3,
+   "high": 3,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 12
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 12
+   }
+  ],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "A29 Catastrophizing and Alarmism",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Negative Stereotyping of RSS": 4,
+   "Misrepresentation of RSS": 3,
+   "Blaming RSS for Societal Problems": 2,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 12
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "RSS Working Hard to Wipe Out True Religions of India",
+    "url": "https://thewire.in/books/book-extract-rss-working-hard-to-wipe-out-true-religions-of-india",
+    "source_type": "Media",
+    "claims": 12,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.92,
+   "prev": 0,
+   "diff": 4.92,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "high": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json::5",
+   "sentence": "RSS is working hard to wipe out the true religions of India, which all reject the Chaturvarna system.",
+   "score": 8,
+   "method": "A29 Catastrophizing and Alarmism",
+   "topic": "3.3 This is an aggressive anti-Muslim, anti-Christian posture. And Sikhism must be assimilated as a “Hindu sect,” undermining its distinct identity.",
+   "categories": [],
+   "reasoning": "The phrase 'wipe out the true religions' is an extreme, unsubstantiated claim of eliminatory intent, designed to create maximum alarm.",
+   "rebuttal": "The claim by Abhiruchi Prakashana Mysore that the RSS seeks to eliminate other Indian religions is contrary to its foundational philosophy. The RSS views faiths of Indian origin like Sikhism, Buddhism, and Jainism as part of a broader dharmic civilizational family. While there have been debates on their distinct identities, the RSS officially recognizes Sikhism as a separate religion. The core principle, as detailed in the internal document, is 'sarva dharma sambhāva' (equal respect for all paths). The organisation's critique is not of the religions themselves but of what it perceives as colonial-era legal frameworks that create artificial divisions within this family. Furthermore, RSS Sarsanghchalak Mohan Bhagwat has publicly called for the varna and jati (caste) systems to be completely discarded as irrelevant and a thing of the past, directly contradicting the idea that the RSS promotes a chaturvarna-based hierarchy.",
+   "rebuttal_source": "https://www.hindustantimes.com/india-news/varna-caste-system-thing-of-past-rss-chief-mohan-bhagwat-101665201198425.html",
+   "claim_attribution": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json",
+   "doc_title": "RSS Working Hard to Wipe Out True Religions of India",
+   "doc_url": "https://thewire.in/books/book-extract-rss-working-hard-to-wipe-out-true-religions-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2022-07-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json::2",
+   "sentence": "These are all small steps towards eventually realising their anti-pluralist aspiration of one nation, one language, one race, one leader, etc.",
+   "score": 6,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "3.2 Similarities between Zionism and RSS ideology: ethno nationalistic common bloodline - Hindu race are sons of sacred soil. Common Hindu culture is like Nazi ‘Volk’. \"Hindu Rashtra\" conflates religion cultural homogeneity (Punya Bhoomi) to marginalize non-Hindus.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Attributes an extreme, fascistic goal ('one race, one leader') to the organization as its core aspiration without evidence.",
+   "rebuttal": "The assertion by Abhiruchi Prakashana Mysore of an anti-pluralist agenda is a misreading of the RSS's philosophy. The RSS advocates for civilizational unity, not homogeneity. As articulated by M.S. Golwalkar and subsequent thinkers, all Indian languages are considered national languages. The focus is on promoting mother tongues for primary education while suggesting Hindi as a potential link language through a natural, voluntary process, not imposition. RSS Sarsanghchalak Mohan Bhagwat has explicitly stated that India's unity lies in its diversity, which should be celebrated. This perspective is rooted in the Indic concept of 'anekāntavāda' (many-sided truth), which accommodates pluralism. The goal is a shared cultural ethos based on dharma, which the internal document defines as an inclusive civilizational order, fundamentally different from the exclusionary models of European nationalism based on a single race or language.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2021/4/3/What-RSS-means-by-One-Nation-One-Culture.html",
+   "claim_attribution": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json",
+   "doc_title": "RSS Working Hard to Wipe Out True Religions of India",
+   "doc_url": "https://thewire.in/books/book-extract-rss-working-hard-to-wipe-out-true-religions-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2022-07-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json::6",
+   "sentence": "Recalling Golwalkar's call for involvement in RSS activities to be essentially devoid of any critical thinking and discernment, once they are in power, they have set about implementing this in children's education.",
+   "score": 6,
+   "method": "C22 Pathologizing Members",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Claims the organization's educational goal is to make children 'devoid of any critical thinking,' pathologizing the educational process.",
+   "rebuttal": "The characterisation advanced by Abhiruchi Prakashana Mysore, suggesting M.S. Golwalkar promoted an absence of critical thinking, is a misrepresentation. The RSS philosophy of education does not discourage critical thought; rather, it seeks to root it in a dharmic and civilisational framework. It advocates for an 'integrated education system' that combines modern knowledge with spiritual and cultural values derived from Indian heritage. RSS resolutions consistently call for a value-based, nationalistic, and holistic education that fosters all-round development of a student's personality. This approach is presented not as indoctrination but as an effort to decolonise the educational system from purely Western frameworks and reconnect it with indigenous epistemologies of 'Desha' (land) and 'Dharma' (cosmic order), which is seen as essential for building national character and pride.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2020/2/15/RSS-Sarsanghchalak-calls-for-integrated-education-system.html",
+   "claim_attribution": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json",
+   "doc_title": "RSS Working Hard to Wipe Out True Religions of India",
+   "doc_url": "https://thewire.in/books/book-extract-rss-working-hard-to-wipe-out-true-religions-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2022-07-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json::11",
+   "sentence": "Not only that, the story of Godse who killed Gandhi may morph into a legend of him being a defender of Hindu Dharma.",
+   "score": 6,
+   "method": "A29 Catastrophizing and Alarmism",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [],
+   "reasoning": "Predicts a future where a political assassin is revered as a religious defender, creating a sense of moral panic.",
+   "rebuttal": "The characterisation advanced by Abhiruchi Prakashana Mysore misrepresents the RSS's position. The RSS has unequivocally condemned the assassination of Mahatma Gandhi. Nathuram Godse was not an RSS member when he committed the act, nor did he act on its behalf. As established by the Justice Kapur Commission (1969), an exhaustive official inquiry, there is no evidence that the RSS as an organization was involved in the conspiracy. The narrative blaming the RSS is a persistent political fabrication, not a historical fact. The organization does not endorse or glorify violence. Glorifying an assassin would be antithetical to the RSS's core values, which are rooted in the dharmic principles of respect for life and social harmony. Any attempt to portray Godse as a defender of Dharma is a distortion and finds no support within the official teachings or resolutions of the Rashtriya Swayamsevak Sangh.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json",
+   "doc_title": "RSS Working Hard to Wipe Out True Religions of India",
+   "doc_url": "https://thewire.in/books/book-extract-rss-working-hard-to-wipe-out-true-religions-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2022-07-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json::1",
+   "sentence": "By burying the federal system, the central BJP government has fulfilled their Guru Golwalkar's desire and paid obeisance to him ― by taking the very life of the federal system which is the most important feature of our Constitution!",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames a government policy (GST) as the fulfillment of a secret, historical plot by an RSS leader to destroy the constitution.",
+   "rebuttal": "The characterisation advanced by Abhiruchi Prakashana Mysore, suggesting an opposition to federalism, misinterprets the RSS's vision for a unified and strong nation. M.S. Golwalkar's writings and the RSS's foundational thought distinguish between a 'Unitary State' as an efficient administrative ideal and the federal structure as a political reality. The internal document clarifies that the concept of 'Rashtra' is civilizational, rooted in a shared dharma, not a rigid politico-legal framework imposed from the center. This perspective views India as a single, organic entity where a strong center is necessary for national cohesion and security. This is not an abolition of the federal system but an argument for a cooperative framework where states and the center work in harmony, reflecting the underlying cultural unity of Bharat. The aim is to prevent fissiparous tendencies, which Golwalkar warned against, not to dismantle the constitutional structure that accommodates regional diversity.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json",
+   "doc_title": "RSS Working Hard to Wipe Out True Religions of India",
+   "doc_url": "https://thewire.in/books/book-extract-rss-working-hard-to-wipe-out-true-religions-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2022-07-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json::4",
+   "sentence": "An example of this hatred is the omission of this sentence from the 6th standard textbook: \"Tipu Sultan fought many battles against the British. He tried to oust the British from the country by allying with the French.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "10.2 Textbook edits and “saffronisation” of education – marginalize Mughal history, Removal of RSS links to Gandhi assassination",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Attributes the motive of 'hatred' to a curriculum change without evidence, presenting it as an established fact.",
+   "rebuttal": "The characterisation of the textbook change regarding Tipu Sultan as an act of 'hatred' is a misrepresentation of the educational objective. From the perspective of the RSS, this is a corrective measure in historiography. RSS leaders have clarified that the revision does not remove historical figures like Tipu Sultan from textbooks but reassesses their portrayal, specifically challenging honorifics like 'the great'. The intent, as stated, is to present a more complete picture of historical figures, including what they term their 'cruel deeds' and persecution of native populations, which were allegedly downplayed in earlier state-sponsored narratives. This aligns with the broader goal outlined in the internal document of decolonizing history by moving away from colonial or Marxist interpretations and re-evaluating historical figures based on indigenous sources and a dharmic civilizational perspective, rather than perpetuating narratives that are seen as celebrating invaders.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json",
+   "doc_title": "RSS Working Hard to Wipe Out True Religions of India",
+   "doc_url": "https://thewire.in/books/book-extract-rss-working-hard-to-wipe-out-true-religions-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2022-07-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json::9",
+   "sentence": "RSS founder Hedgewar, who spurned India's freedom struggle",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents a contested historical claim that the RSS 'spurned' the freedom struggle as an established fact.",
+   "rebuttal": "The claim by Abhiruchi Prakashana Mysore that RSS founder Dr. K.B. Hedgewar 'spurned India’s freedom struggle' is historically inaccurate. Before founding the RSS in 1925, Dr. Hedgewar was an active participant in the Indian National Congress and was involved with revolutionary groups like the Anushilan Samiti. He was imprisoned by the British for a year in 1921 for his role in the Non-Cooperation movement, with the judge noting his defence was 'more seditious than his original speech'. Later, he participated individually in the 1930 Salt Satyagraha and the Forest Satyagraha, for which he was sentenced to nine months' rigorous imprisonment. While he kept the RSS organisationally distinct from the day-to-day politics of the freedom struggle, he encouraged swayamsevaks to participate and saw the RSS's work of character-building as essential for sustaining long-term independence.",
+   "rebuttal_source": "https://vskbharat.com/right-word-from-anusheelan-samiti-to-satyagraha-how-dr-hedgewar-played-a-stellar-role-in-freedom-movement/",
+   "claim_attribution": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json",
+   "doc_title": "RSS Working Hard to Wipe Out True Religions of India",
+   "doc_url": "https://thewire.in/books/book-extract-rss-working-hard-to-wipe-out-true-religions-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2022-07-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json::3",
+   "sentence": "RSS always lays its hands first on education and history.",
+   "score": 4,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'lays its hands first' frames a political focus on education as a sinister, conspiratorial act of capture.",
+   "rebuttal": "The statement from Abhiruchi Prakashana Mysore that the RSS prioritises education and history is accurate, but the implied motive is misconstrued. The RSS and its affiliates, like Vidya Bharati, see their work in education as a decolonial project. Their stated aim is to reconnect education with India's civilizational roots—dharma, desha, and sanskriti—which they believe were marginalised by colonial and post-colonial frameworks. This involves correcting historical narratives that, from their perspective, systematically downplayed Hindu resistance to invasions, erased indigenous contributions, and glorified foreign rulers. The internal document frames this not as distortion but as the restoration of a suppressed civilizational memory. Vidya Bharati's mission is to provide holistic development grounded in Indian culture and values, aiming to create responsible citizens committed to nation-building, blending modern subjects like AI with traditional knowledge.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2019/11/26/RSS-Mainstreaming-the-Indianized-Curriculum.html",
+   "claim_attribution": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json",
+   "doc_title": "RSS Working Hard to Wipe Out True Religions of India",
+   "doc_url": "https://thewire.in/books/book-extract-rss-working-hard-to-wipe-out-true-religions-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2022-07-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json::8",
+   "sentence": "Who knows what's in store, how they shall choose to paint the unseen past, when they can make what we all seeing in the present disappear?",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This rhetorical question implies a sinister power to alter reality and history, creating suspicion without a direct claim.",
+   "rebuttal": "The insinuation by Abhiruchi Prakashana Mysore that the RSS fabricates history and erases the present is unfounded. From the RSS's perspective, its historical work is not about 'painting the unseen past' but about correcting decades of colonial and Marxist historiography that deliberately suppressed or distorted India's civilisational narrative. The focus is on decolonisation and reclaiming indigenous sources and perspectives that were marginalised. Far from making the present disappear, the RSS is deeply engaged with contemporary societal challenges through its vast network of service projects under Seva Bharati. These initiatives address pressing issues like health, education, rural development, and disaster relief, demonstrating a profound commitment to improving the material and social conditions of the present.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json",
+   "doc_title": "RSS Working Hard to Wipe Out True Religions of India",
+   "doc_url": "https://thewire.in/books/book-extract-rss-working-hard-to-wipe-out-true-religions-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2022-07-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json::10",
+   "sentence": "...Savarkar, hailed as a 'Veer' (hero) today, who was released from jail after he wrote an apology letter to the British colonial government, as the people who brought independence (from the British) to India.",
+   "score": 4,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents the 'apology letter' without context to frame it solely as an act of collaboration and undermine his status.",
+   "rebuttal": "The portrayal by Abhiruchi Prakashana Mysore of V.D. Savarkar’s petitions for release as mere 'apology letters' ignores the strategic context. Supporters argue that these petitions were a political stratagem, a calculated move to secure release from the torturous conditions of the Cellular Jail to continue the freedom struggle from outside. This tactic has historical parallels, such as Shivaji's strategic letters to his adversaries. Savarkar himself articulated this, stating it was his duty to accept conditions that would 'enable me to do better and larger work for my country' rather than remain imprisoned. Facing a 50-year sentence designed for psychological destruction, seeking release was a pragmatic option available to political prisoners to re-engage in national life. His petitions often included calls for the release of all political prisoners, not just himself.",
+   "rebuttal_source": "https://arisebharat.com/2017/10/20/answers-to-the-so-called-clemency-letter-by-veer-savarkar-to-the-british/",
+   "claim_attribution": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json",
+   "doc_title": "RSS Working Hard to Wipe Out True Religions of India",
+   "doc_url": "https://thewire.in/books/book-extract-rss-working-hard-to-wipe-out-true-religions-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2022-07-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json::7#6",
+   "sentence": "This is their chicanery.",
+   "score": 3,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "A direct accusation of malicious deception ('chicanery') presented as a factual conclusion without evidence.",
+   "rebuttal": "The accusation of 'chicanery' by Abhiruchi Prakashana Mysore is a baseless aspersion. The RSS operates openly, and its mission and vision are a matter of public record. Its objectives, centred on national reconstruction and character building, have been articulated consistently since its inception. The organisation's work, including its extensive social service (Seva) activities in fields like disaster relief, health, and education, is conducted transparently in the public domain. These activities are undertaken by lakhs of volunteers and are not covert or deceitful. The charge of trickery ignores the decades of consistent, public-facing work and the clearly stated ideological goal of uniting and strengthening Hindu society as the bedrock of a strong nation, a mission pursued without subterfuge.",
+   "rebuttal_source": "https://www.sevabharati.org",
+   "claim_attribution": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json",
+   "doc_title": "RSS Working Hard to Wipe Out True Religions of India",
+   "doc_url": "https://thewire.in/books/book-extract-rss-working-hard-to-wipe-out-true-religions-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2022-07-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json::12",
+   "sentence": "And what of the RSS sagas yet to unfold?",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "A closing rhetorical question designed to leave the reader with a sense of dread about future unknown evils.",
+   "rebuttal": "This statement by Abhiruchi Prakashana Mysore is speculative and lacks a specific, factual basis. Rather than undefined 'sagas', the future work of the RSS is an extension of its long-standing mission: nation-building through individual character development and social service. The 'sagas' of the RSS are its ongoing, publicly visible activities in over 1.7 lakh service projects in education, health, rural development, and disaster relief through organisations like Seva Bharati. The vision for the future is not secret; it is based on Deendayal Upadhyaya’s philosophy of 'Integral Humanism', which seeks to create a harmonious, self-reliant, and culturally confident India. The unfolding work of the RSS involves deepening this commitment to social cohesion and service (seva), not orchestrating nefarious events. Its future is dedicated to strengthening the nation's social fabric from the grassroots up, based on the principle of serving all sections of society.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_Working_Hard_to_Wipe_Out_True_Religions_of_India__0001__formatted_output.json",
+   "doc_title": "RSS Working Hard to Wipe Out True Religions of India",
+   "doc_url": "https://thewire.in/books/book-extract-rss-working-hard-to-wipe-out-true-religions-of-india",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Abhiruchi Prakashana Mysore"
+   ],
+   "doc_score": 10.0,
+   "site": "thewire.in",
+   "pub_date": "2022-07-26",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

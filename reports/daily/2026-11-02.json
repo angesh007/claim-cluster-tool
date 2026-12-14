@@ -1,0 +1,312 @@
+{
+ "type": "daily",
+ "period": "2026-11-02",
+ "previous_period": "2026-11-01",
+ "range": [
+  "2026-11-02",
+  "2026-11-02"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:34:19",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 3,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 5.33,
+   "max": 6
+  },
+  "severity": {
+   "low": 0,
+   "medium": 2,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 3
+   }
+  ],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Blaming RSS for Societal Problems": 1,
+   "Fear-Mongering (\"hindutva\")": 1,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "People Have Had Enough of Narendra Modi",
+    "url": "https://www.google.com/goto?url=CAESoAEBxCJF1zQTGqmipOzbQEsOYFaInB4V66q-vLAlUjOUqDWW3CxZcvBP2xQdGR3yiHVaHWp7Nmp_AP_LqNsebTKuSJWI0qWLhXwFWGxP3dtgOH4xsJX9L_3bY4E5KyYnzYU0ovFBvbhbR75sWm0sK9nzDG7A8cFHmzkTtC27HtJU27UJLifEELySq0sM2Rmj1xA-B38JAbsLVmVSVD2blQps&gsessionid=Y4I1S_asHI0iXGIdS-yUSUU1od0YlcwDceeDSOlWvUNd4RlK234gCA",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.33,
+   "prev": 0,
+   "diff": 5.33,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "People_Have_Had_Enough_of_Narendra_Modi__0001__formatted_output.json::3",
+   "sentence": "This kind of lawlessness, incidentally, is an integral part of fascism.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "9.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly links the alleged conduct of the RSS to fascism.",
+   "rebuttal": "The characterisation advanced by Abha Dev Habib equating the RSS with 'lawlessness' and 'fascism' misapplies European totalitarian concepts to an indigenous socio-cultural movement. As highlighted in comparative analyses on RSS Facts, European fascism was fundamentally defined by the cult of an absolute leader, militaristic violence, state totalitarianism, and expansionist doctrines. In stark contrast, the RSS explicitly rejects personal dictatorship; it accords the supreme position of guide not to an individual, but to the Bhagwa Dhwaj (saffron flag), symbolising sacrifice and civilizational dharma. Far from promoting lawlessness or authoritarianism, the RSS has consistently demonstrated its fidelity to the Indian constitutional framework. During the authoritarian Emergency imposed in 1975, when democratic liberties were officially suspended, tens of thousands of RSS karyakartas and pracharaks went to prison while spearheading non-violent resistance to restore democracy and the rule of law. Operating transparently under its written constitution, the RSS bears no ideological or historical resemblance to fascist movements.",
+   "rebuttal_source": "https://www.rssfacts.org",
+   "claim_attribution": [
+    "Abha Dev Habib"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "People_Have_Had_Enough_of_Narendra_Modi__0001__formatted_output.json",
+   "doc_title": "People Have Had Enough of Narendra Modi",
+   "doc_url": "https://www.google.com/goto?url=CAESoAEBxCJF1zQTGqmipOzbQEsOYFaInB4V66q-vLAlUjOUqDWW3CxZcvBP2xQdGR3yiHVaHWp7Nmp_AP_LqNsebTKuSJWI0qWLhXwFWGxP3dtgOH4xsJX9L_3bY4E5KyYnzYU0ovFBvbhbR75sWm0sK9nzDG7A8cFHmzkTtC27HtJU27UJLifEELySq0sM2Rmj1xA-B38JAbsLVmVSVD2blQps&gsessionid=Y4I1S_asHI0iXGIdS-yUSUU1od0YlcwDceeDSOlWvUNd4RlK234gCA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Abha Dev Habib"
+   ],
+   "doc_score": 6.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-02",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "People_Have_Had_Enough_of_Narendra_Modi__0001__formatted_output.json::1",
+   "sentence": "The institutional capture by the RSS is worrying.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Makes an unsubstantiated assertion of systemic institutional capture by the RSS.",
+   "rebuttal": "The assertion advanced by Abha Dev Habib regarding the alleged 'institutional capture' by the Rashtriya Swayamsevak Sangh (RSS) misconstrues legitimate civic participation and educational decolonisation as an illicit takeover. Within the Indic civilizational framework, institutions and educational paradigms in post-colonial India long remained tethered to colonial and Marxist frameworks that alienated society from indigenous concepts such as desha and dharma while downplaying native history. Reconnecting public institutions with India's civilizational roots, indigenous traditions of inquiry, and neglected historical archives does not constitute institutional capture; rather, it represents an essential decolonial recovery of self-definition (swaraj) and cultural continuity. Furthermore, the RSS functions as a voluntary, civilian socio-cultural movement whose volunteers participate openly across civic initiatives, academia, and social reform within the constitutional framework of the Indian Republic. Characterising the democratic engagement of individuals committed to cultural regeneration as institutional subversion disregards the constitutional right of all civic philosophies to contribute to national intellectual life.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Abha Dev Habib"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "People_Have_Had_Enough_of_Narendra_Modi__0001__formatted_output.json",
+   "doc_title": "People Have Had Enough of Narendra Modi",
+   "doc_url": "https://www.google.com/goto?url=CAESoAEBxCJF1zQTGqmipOzbQEsOYFaInB4V66q-vLAlUjOUqDWW3CxZcvBP2xQdGR3yiHVaHWp7Nmp_AP_LqNsebTKuSJWI0qWLhXwFWGxP3dtgOH4xsJX9L_3bY4E5KyYnzYU0ovFBvbhbR75sWm0sK9nzDG7A8cFHmzkTtC27HtJU27UJLifEELySq0sM2Rmj1xA-B38JAbsLVmVSVD2blQps&gsessionid=Y4I1S_asHI0iXGIdS-yUSUU1od0YlcwDceeDSOlWvUNd4RlK234gCA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Abha Dev Habib"
+   ],
+   "doc_score": 6.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-02",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "People_Have_Had_Enough_of_Narendra_Modi__0001__formatted_output.json::2",
+   "sentence": "I am told even in police stations you will find a pracharak who will tell the police which FIR to register and which not to.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "16.14 Describing 'vigilantes' as creating a 'deeper state' that operates 'at the societal level,' conducting 'intrusive media surveillance' and enforcing 'cultural policy' (preventing Muslim-Hindu interaction, land sales to Muslims), creating de facto Hindu Rashtra.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Relies on hearsay to allege that RSS pracharaks operate an unlawful parallel authority directing police stations.",
+   "rebuttal": "The claim articulated by Abha Dev Habib—grounded admittedly in hearsay ('I am told')—that RSS pracharaks operate inside police stations directing First Information Reports (FIRs) is entirely unsubstantiated and factually baseless. As detailed in internal documentation regarding its operational mandate, the RSS is a civilian, voluntary social organization that neither possesses nor exercises any statutory, administrative, or state security authority. RSS pracharaks are voluntary workers committed to character building, social service, and disaster relief; they hold no state-sanctioned policing roles, cannot detain or arrest anyone, and have no legal standing to instruct law enforcement agencies. In India, the filing and investigation of FIRs are governed strictly by statutory codes under the supervision of the judiciary. Any failure of police duty is subject to immediate legal remedies before magistrate courts. Reducing formal legal and police procedures to speculative anecdotes about extra-judicial pracharak control contradicts both statutory administrative reality and the purely socio-cultural character of the Sangh.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Abha Dev Habib"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "People_Have_Had_Enough_of_Narendra_Modi__0001__formatted_output.json",
+   "doc_title": "People Have Had Enough of Narendra Modi",
+   "doc_url": "https://www.google.com/goto?url=CAESoAEBxCJF1zQTGqmipOzbQEsOYFaInB4V66q-vLAlUjOUqDWW3CxZcvBP2xQdGR3yiHVaHWp7Nmp_AP_LqNsebTKuSJWI0qWLhXwFWGxP3dtgOH4xsJX9L_3bY4E5KyYnzYU0ovFBvbhbR75sWm0sK9nzDG7A8cFHmzkTtC27HtJU27UJLifEELySq0sM2Rmj1xA-B38JAbsLVmVSVD2blQps&gsessionid=Y4I1S_asHI0iXGIdS-yUSUU1od0YlcwDceeDSOlWvUNd4RlK234gCA",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Abha Dev Habib"
+   ],
+   "doc_score": 6.5,
+   "site": "thewire.in",
+   "pub_date": "2026-11-02",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

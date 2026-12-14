@@ -1,0 +1,459 @@
+{
+ "type": "daily",
+ "period": "2026-11-12",
+ "previous_period": "2026-11-11",
+ "range": [
+  "2026-11-12",
+  "2026-11-12"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:34:26",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 6
+ },
+ "stats": {
+  "counts": {
+   "claims": 6,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 6,
+   "red_flags": 3,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 5.17,
+   "max": 6
+  },
+  "severity": {
+   "low": 1,
+   "medium": 3,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 6
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 6
+   }
+  ],
+  "methods": [
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 3
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 5,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 6
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Former CBI chief Nageswara Rao: 'RSS-BJP use Hindutva ...",
+    "url": "https://www.google.com/goto?url=CAESvwEBxCJF133oTQaw3AhpLNJ9VenQyY9rwSH5nzOVehnaw1psH4uD8C_IwrjYhTOu-ybkmVkTQpQNhHYwmbc9qP12DAHh_E2c2xDwyWtgcTXSuLPVbCG55uyZyVVnOqytVgRolue4kDco8apUxRhPbP4YeJZuugAmD9JNpw69Ba9wmPeAtd3WDQVmF1qaaPFxvBCqD9BpxOIK6I-EyOMXRYO6hELI0iMRLbn-BMqpY1nwoJ5327hJl5IHH4Jv7n22DQ&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+    "source_type": "Media",
+    "claims": 6,
+    "doc_score": 7.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 6,
+    "prev": 6,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 2,
+    "diff": -2,
+    "pct": -100.0
+   },
+   "unclustered_claims": {
+    "cur": 6,
+    "prev": 4,
+    "diff": 2,
+    "pct": 50.0
+   },
+   "red_flags": {
+    "cur": 3,
+    "prev": 4,
+    "diff": -1,
+    "pct": -25.0
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.17,
+   "prev": 4.5,
+   "diff": 0.67,
+   "pct": 14.9
+  },
+  "severity": {
+   "medium": {
+    "cur": 3,
+    "prev": 2,
+    "diff": 1,
+    "pct": 50.0
+   },
+   "high": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "low": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 6,
+    "prev": 6,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 3,
+    "diff": 2,
+    "pct": 66.7
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 6,
+    "prev": 4,
+    "diff": 2,
+    "pct": 50.0
+   },
+   "hindu-rashtra": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "hindu-supremacy": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "media-trolls": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": [
+   {
+    "theme": "hindu-rashtra",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "media-trolls",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json::3",
+   "sentence": "Pseudo-secularism and pseudo-Hindutva are two sides of the same anti-India and anti-Hindu coin.",
+   "score": 6,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly labels the RSS and BJP as 'anti-India' and 'anti-Hindu' without factual substantiation.",
+   "rebuttal": "The claim by M Nageswara Rao equating 'pseudo-Hindutva' with 'pseudo-secularism' as two sides of an anti-India and anti-Hindu coin constructs a false equivalence. Pseudo-secularism in post-independence India was characterised by the imposition of European political frameworks that fostered communal vote-bank politics and fragmented the organic unity of society. In contrast, Hindutva is rooted in an Indic civilizational framework centered on dharma, mutual respect, and pluralism (anekāntavāda). As Deendayal Upadhyaya outlined in Integral Humanism, the Indic nation is an organic living whole rather than a mechanistic competition between majority and minority blocs. Hindutva seeks the decolonial reclamation of shared ancestry and cultural integrity for all Indians, explicitly rejecting majoritarian dominance and theological exclusivism. Conflating this civilizational renaissance with divisive politics misrecognizes its core objective of fostering national unity and safeguarding India's dharmic heritage.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "M Nageswara Rao"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json",
+   "doc_title": "Former CBI chief Nageswara Rao: 'RSS-BJP use Hindutva ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvwEBxCJF133oTQaw3AhpLNJ9VenQyY9rwSH5nzOVehnaw1psH4uD8C_IwrjYhTOu-ybkmVkTQpQNhHYwmbc9qP12DAHh_E2c2xDwyWtgcTXSuLPVbCG55uyZyVVnOqytVgRolue4kDco8apUxRhPbP4YeJZuugAmD9JNpw69Ba9wmPeAtd3WDQVmF1qaaPFxvBCqD9BpxOIK6I-EyOMXRYO6hELI0iMRLbn-BMqpY1nwoJ5327hJl5IHH4Jv7n22DQ&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M Nageswara Rao"
+   ],
+   "doc_score": 7.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json::6",
+   "sentence": "I call them Hindu drohis - traitors to Hindus.",
+   "score": 6,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Applies a direct pejorative label of treason ('Hindu drohis' / traitors) to RSS leadership and affiliates.",
+   "rebuttal": "The characterisation advanced by M Nageswara Rao labeling the RSS and its affiliated organisations as 'Hindu drohis' (traitors to Hindus) is unfounded and misconstrues the foundational purpose of the Sangh movement. Far from compromising Hindu interests, the RSS operates as a civilizational and cultural movement dedicated to the consolidation, social cohesion, and revitalization of Hindu society. As articulated in Deendayal Upadhyaya’s Integral Humanism (1965), the Indic nation (rashtra) is not a transactional or competitive political construct, but an organic entity rooted in dharma, collective welfare, and civilizational continuity. Through its daily shakha system, grassroots social service, and cultural initiatives, the RSS actively works to dismantle caste fault lines, instill civic patriotism, and preserve indigenous heritage against prolonged colonial and ideological deracination. Labeling this constructive civilizational project as 'treason' reduces an enduring decolonial effort—focused on reclaiming svabhava (own-being), cultural self-respect, and civilizational memory—to narrow factional grievances. The movement's primary objective remains the sustained preservation, unity, and flourishing of dharmic society.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "M Nageswara Rao"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json",
+   "doc_title": "Former CBI chief Nageswara Rao: 'RSS-BJP use Hindutva ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvwEBxCJF133oTQaw3AhpLNJ9VenQyY9rwSH5nzOVehnaw1psH4uD8C_IwrjYhTOu-ybkmVkTQpQNhHYwmbc9qP12DAHh_E2c2xDwyWtgcTXSuLPVbCG55uyZyVVnOqytVgRolue4kDco8apUxRhPbP4YeJZuugAmD9JNpw69Ba9wmPeAtd3WDQVmF1qaaPFxvBCqD9BpxOIK6I-EyOMXRYO6hELI0iMRLbn-BMqpY1nwoJ5327hJl5IHH4Jv7n22DQ&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M Nageswara Rao"
+   ],
+   "doc_score": 7.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json::2",
+   "sentence": "They have no concern for India, Sanatana Dharma, Hindutva or Hindus.",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Alleges without evidence that the RSS-BJP has complete disloyalty and lack of concern for India and Hindus.",
+   "rebuttal": "The assertion made by M Nageswara Rao that the RSS and BJP have no genuine concern for India, Sanatana Dharma, Hindutva, or Hindus is contradicted by extensive historical and institutional evidence. The fundamental mission of the RSS has consistently focused on preserving the Indic civilizational continuum and protecting dharmic values from external erosion and internal fragmentation. On the ground, the Sangh Parivar maintains vast networks of social, educational, and developmental initiatives, including Sewa Bharati and Ekal Vidyalayas, which serve marginalized Hindu and tribal communities across the country. Politically and culturally, the movement has consistently pursued longstanding Hindu civilizational priorities, including the historic reconstruction of the Ram Janmabhoomi temple, the rejuvenation of sacred pilgrimage corridors such as Kashi Vishwanath and Ujjain Mahakal, and the constitutional integration of Jammu and Kashmir. These tangible achievements reflect a sustained, institutional commitment to the civilizational integrity of Bharat and the welfare of Hindu society.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "M Nageswara Rao"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json",
+   "doc_title": "Former CBI chief Nageswara Rao: 'RSS-BJP use Hindutva ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvwEBxCJF133oTQaw3AhpLNJ9VenQyY9rwSH5nzOVehnaw1psH4uD8C_IwrjYhTOu-ybkmVkTQpQNhHYwmbc9qP12DAHh_E2c2xDwyWtgcTXSuLPVbCG55uyZyVVnOqytVgRolue4kDco8apUxRhPbP4YeJZuugAmD9JNpw69Ba9wmPeAtd3WDQVmF1qaaPFxvBCqD9BpxOIK6I-EyOMXRYO6hELI0iMRLbn-BMqpY1nwoJ5327hJl5IHH4Jv7n22DQ&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M Nageswara Rao"
+   ],
+   "doc_score": 7.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json::4",
+   "sentence": "The RSS-BJP are actually stealing Hindu money.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS and BJP of criminal theft of Hindu money without providing verifiable evidence.",
+   "rebuttal": "The allegation by M Nageswara Rao that the RSS and BJP are 'stealing Hindu money' is factually unsubstantiated. This charge frequently arises from disputes surrounding government control of Hindu temples, which actually originated under colonial-era statutes like the Madras Hindu Religious and Charitable Endowments Act and laws enacted by early non-BJP state administrations. Far from profiting from temple wealth, the RSS and senior BJP leaders have explicitly supported the demand for temple autonomy, advocating that Hindu shrines should be managed democratically by devotees, trusts, and spiritual bodies rather than state bureaucracies. Furthermore, the RSS functions entirely on voluntary contributions (guru dakshina) from its swayamsevaks and maintains registered, audited charitable organizations dedicated to public welfare and disaster relief. Neither the RSS nor the BJP has institutional access to temple revenues or Hindu collective funds, making allegations of theft legally and factually groundless.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "M Nageswara Rao"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json",
+   "doc_title": "Former CBI chief Nageswara Rao: 'RSS-BJP use Hindutva ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvwEBxCJF133oTQaw3AhpLNJ9VenQyY9rwSH5nzOVehnaw1psH4uD8C_IwrjYhTOu-ybkmVkTQpQNhHYwmbc9qP12DAHh_E2c2xDwyWtgcTXSuLPVbCG55uyZyVVnOqytVgRolue4kDco8apUxRhPbP4YeJZuugAmD9JNpw69Ba9wmPeAtd3WDQVmF1qaaPFxvBCqD9BpxOIK6I-EyOMXRYO6hELI0iMRLbn-BMqpY1nwoJ5327hJl5IHH4Jv7n22DQ&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M Nageswara Rao"
+   ],
+   "doc_score": 7.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json::5",
+   "sentence": "Under the Adityanath regime, they have been looting the Ram Mandir.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Levels an unsubstantiated accusation of criminal looting of a religious institution against the RSS-linked government.",
+   "rebuttal": "The accusation made by M Nageswara Rao that the Ram Mandir has been looted under the Yogi Adityanath administration is entirely baseless. The construction and financial administration of the Ram Janmabhoomi temple are not handled by the Uttar Pradesh government, but by the Shri Ram Janmabhoomi Teerth Kshetra, an independent, autonomous trust constituted under the direct directives of the Supreme Court of India. The Trust's financial transactions, donations, and property acquisitions are conducted digitally, managed through advanced accounting software developed by Tata Consultancy Services (TCS), and audited by reputed chartered accountants. In instances where localized irregularities or unauthorized attempts to siphon funds have been suspected, the Adityanath administration responded with swift law-enforcement measures, constituting a Special Investigation Team (SIT) to investigate, file chargesheets, and secure accountability. The resources donated by devotees remain rigorously protected and exclusively committed to the temple complex and related public infrastructure.",
+   "rebuttal_source": "https://www.pgurus.com",
+   "claim_attribution": [
+    "M Nageswara Rao"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json",
+   "doc_title": "Former CBI chief Nageswara Rao: 'RSS-BJP use Hindutva ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvwEBxCJF133oTQaw3AhpLNJ9VenQyY9rwSH5nzOVehnaw1psH4uD8C_IwrjYhTOu-ybkmVkTQpQNhHYwmbc9qP12DAHh_E2c2xDwyWtgcTXSuLPVbCG55uyZyVVnOqytVgRolue4kDco8apUxRhPbP4YeJZuugAmD9JNpw69Ba9wmPeAtd3WDQVmF1qaaPFxvBCqD9BpxOIK6I-EyOMXRYO6hELI0iMRLbn-BMqpY1nwoJ5327hJl5IHH4Jv7n22DQ&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M Nageswara Rao"
+   ],
+   "doc_score": 7.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json::1",
+   "sentence": "Just as the Congress and Left-liberal parties use secularism as a slogan while practising pseudo-secularism, the RSS and BJP use Hindutva and Hindu identity as slogans to fool Hindus and get votes.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Accuses the RSS of using Hindutva as a deceptive slogan purely to fool people and obtain votes.",
+   "rebuttal": "The characterisation advanced by M Nageswara Rao that the RSS and BJP merely use Hindutva as an electoral slogan to deceive voters is historically and ideologically unfounded. Hindutva is not an opportunistic election strategy, but a foundational, century-old civilizational and decolonial project. As articulated by thinkers such as V. D. Savarkar in 1923 and Deendayal Upadhyaya in 1965, Hindutva represents an organic cultural nationalism that asserts India's civilizational identity (svabhava) against centuries of colonial deracination. The RSS was founded in 1925—decades prior to the establishment of post-independence electoral politics—as a voluntary, civilian movement dedicated to social cohesion, character-building, and cultural revitalization through its daily shakhas. While political misuse of rhetoric can occur in competitive democracy, Hindutva's core philosophy is anchored in dharma, civilizational continuity, and national integration, far transcending short-term electoral considerations.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "M Nageswara Rao"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Former_CBI_chief_Nageswara_Rao___RSS-BJP_use_Hindutva__0001__formatted_output.json",
+   "doc_title": "Former CBI chief Nageswara Rao: 'RSS-BJP use Hindutva ...",
+   "doc_url": "https://www.google.com/goto?url=CAESvwEBxCJF133oTQaw3AhpLNJ9VenQyY9rwSH5nzOVehnaw1psH4uD8C_IwrjYhTOu-ybkmVkTQpQNhHYwmbc9qP12DAHh_E2c2xDwyWtgcTXSuLPVbCG55uyZyVVnOqytVgRolue4kDco8apUxRhPbP4YeJZuugAmD9JNpw69Ba9wmPeAtd3WDQVmF1qaaPFxvBCqD9BpxOIK6I-EyOMXRYO6hELI0iMRLbn-BMqpY1nwoJ5327hJl5IHH4Jv7n22DQ&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+   "doc_category": "Media",
+   "doc_authors": [
+    "M Nageswara Rao"
+   ],
+   "doc_score": 7.25,
+   "site": "indianexpress.com",
+   "pub_date": "2026-11-12",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-12-14",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

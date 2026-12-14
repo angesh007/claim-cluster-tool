@@ -1,0 +1,426 @@
+{
+ "type": "daily",
+ "period": "2025-10-14",
+ "previous_period": "2025-10-13",
+ "range": [
+  "2025-10-14",
+  "2025-10-14"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:33:55",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 6
+ },
+ "stats": {
+  "counts": {
+   "claims": 6,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.17,
+   "max": 7
+  },
+  "severity": {
+   "low": 2,
+   "medium": 2,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Academia": 6
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "D29 Catastrophizing and Alarmism",
+    "n": 2
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "F49 Portraying Ubiquitous and Inescapable Influence",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 5,
+   "Blaming RSS for Societal Problems": 3,
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "unclustered": 5,
+   "gandhi-assassination": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00001",
+    "name": "Godse was an RSS member",
+    "n": 1,
+    "avg_score": 6.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "ProQuestDocuments-2025-10-20",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 6,
+    "doc_score": 8.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.17,
+   "prev": 0,
+   "diff": 5.17,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "gandhi-assassination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "gandhi-assassination",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "ProQuestDocuments-2025-10-20__formatted_output.json::5",
+   "sentence": "If you're not in the RSS or one of its affiliated organizations, and don't fit into its vision of what India ought to be, the group's rise to power and close ties to Modi are unnerving at best and potentially terrifying.",
+   "score": 7,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "17.6 Claiming that people worldwide are “unnerved” or afraid of Hindutva-aligned movements from India, framing them as globally destabilizing forces.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement uses explicit and exaggerated apocalyptic language ('unnerving,' 'terrifying') to describe the RSS's influence, designed to provoke an emotional response of fear.",
+   "rebuttal": "The diaspora's assertion of identity through Hindutva is an act of maintaining 'Sanskriti' (culture) abroad, contributing to global diversity. Framing this peaceful cultural expression as 'destabilizing' is xenophobic. It targets a minority community's pride in their heritage, branding it as a threat without evidence of violence or disruption.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "ProQuestDocuments-2025-10-20__formatted_output.json",
+   "doc_title": "ProQuestDocuments-2025-10-20",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Geraghty, Jim"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2025-10-14",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "ProQuestDocuments-2025-10-20__formatted_output.json::2",
+   "sentence": "In 1948, Mohandas Gandhi was assassinated by Nathuram Godse, who had been a member of the RSS.",
+   "score": 6,
+   "method": "F50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement imposes perpetual collective guilt by invoking Gandhi's assassination by a former member while deliberately omitting the crucial context that the organization was legally exonerated.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "ProQuestDocuments-2025-10-20__formatted_output.json",
+   "doc_title": "ProQuestDocuments-2025-10-20",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Geraghty, Jim"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2025-10-14",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00001",
+   "cluster_name": "Godse was an RSS member",
+   "tags": [
+    "gandhi-assassination"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "ProQuestDocuments-2025-10-20__formatted_output.json::1",
+   "sentence": "The RSS is a warning to all nations where populism is spiking",
+   "score": 5,
+   "method": "D29 Catastrophizing and Alarmism",
+   "topic": "17.1 Framing RSS/Hindutva as a global warning or a model of democratic decay, even if indirectly (“the world must keep a close eye on their rise”).",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement explicitly frames the RSS as a 'warning' to all nations, using exaggerated, apocalyptic language to portray its influence as a dangerous global phenomenon.",
+   "rebuttal": "The RSS influence grows because it addresses the deep need for 'cultural rootedness' and selfless service that other ideologies often neglect. Legitimizing a 'threat narrative' ignores that the RSS thrives on positive engagement ('Sangathan') and constructive work, not on the suppression of others.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "ProQuestDocuments-2025-10-20__formatted_output.json",
+   "doc_title": "ProQuestDocuments-2025-10-20",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Geraghty, Jim"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2025-10-14",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "ProQuestDocuments-2025-10-20__formatted_output.json::6",
+   "sentence": "Their influence is seemingly everywhere, and their centenary demonstrates they're built to last.",
+   "score": 5,
+   "method": "F49 Portraying Ubiquitous and Inescapable Influence",
+   "topic": "15.8 Describing RSS influence as 'seemingly everywhere' and 'built to last' in ominous tones suggesting inescapable authoritarian permanence.",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "This statement presents the RSS's influence as omnipresent ('seemingly everywhere') and permanent ('built to last'), creating an ominous atmosphere of an inescapable authoritarian force.",
+   "rebuttal": "The RSS views the nation as a 'living organism.' Its widespread presence is a testament to its success in uniting diverse sections of society under a shared ethos of service and patriotism. Describing organic social cohesion as 'ominous' reveals a bias against non-state, grassroots community organization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "ProQuestDocuments-2025-10-20__formatted_output.json",
+   "doc_title": "ProQuestDocuments-2025-10-20",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Geraghty, Jim"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2025-10-14",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "ProQuestDocuments-2025-10-20__formatted_output.json::3",
+   "sentence": "Today's RSS wants India and the world to believe it is a kinder and gentler version of its earlier incarnations, completely committed to abiding by the country's laws.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'wants... to believe' is suggestive language implying that the RSS's stated change is a deceptive facade, creating an atmosphere of suspicion about its true nature.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "ProQuestDocuments-2025-10-20__formatted_output.json",
+   "doc_title": "ProQuestDocuments-2025-10-20",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Geraghty, Jim"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2025-10-14",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "ProQuestDocuments-2025-10-20__formatted_output.json::4",
+   "sentence": "(It's probably easier to make that pledge when one of your old friends is running the government.)",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement automatically interprets a stated commitment to law as having a sinister or cynical ulterior motive, suggesting it's based on political convenience rather than principle.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "ProQuestDocuments-2025-10-20__formatted_output.json",
+   "doc_title": "ProQuestDocuments-2025-10-20",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [
+    "Geraghty, Jim"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2025-10-14",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

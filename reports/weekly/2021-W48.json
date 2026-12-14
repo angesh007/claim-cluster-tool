@@ -1,0 +1,468 @@
+{
+ "type": "weekly",
+ "period": "2021-W48",
+ "previous_period": "2021-W47",
+ "range": [
+  "2021-11-29",
+  "2021-12-05"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:27:06",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 7
+ },
+ "stats": {
+  "counts": {
+   "claims": 7,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 6,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.29,
+   "max": 8
+  },
+  "severity": {
+   "low": 0,
+   "medium": 3,
+   "high": 2,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 7
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 1
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "C18 Denial of Phobia's Existence as a Phobic Act",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 3,
+   "Misrepresentation of RSS": 2,
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 6,
+   "communal-violence": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00142",
+    "name": "Hindutva proponents murdered scholars and writers",
+    "n": 1,
+    "avg_score": 8.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation",
+    "url": "",
+    "source_type": "Media",
+    "claims": 7,
+    "doc_score": 9.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.29,
+   "prev": 0,
+   "diff": 6.29,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "communal-violence": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "communal-violence",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation__formatted_output.json::3",
+   "sentence": "In the most serious attacks, scholars and writers have been murdered by the proponents of Hindutva, as in the cases of Narendra Dabholkar (2013), M.M. Kalburgi (2015), Govind Pansare (2015), and Gauri Lankesh (2017).",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The text makes a direct, unsubstantiated claim that murders were committed by the broad, undefined group 'proponents of Hindutva,' assigning collective criminal guilt.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation__formatted_output.json",
+   "doc_title": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Vinayak Chaturvedi"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2021-12-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00142",
+   "cluster_name": "Hindutva proponents murdered scholars and writers",
+   "tags": [
+    "communal-violence"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation__formatted_output.json::7",
+   "sentence": "Is not then this Hinduphobia a mere phantom?",
+   "score": 8,
+   "method": "C18 Denial of Phobia's Existence as a Phobic Act",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The author concludes the article by quoting a rhetorical question that explicitly frames Hinduphobia as a 'mere phantom,' which constitutes a direct denial of its existence.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation__formatted_output.json",
+   "doc_title": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Vinayak Chaturvedi"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2021-12-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation__formatted_output.json::5",
+   "sentence": "A Hindutva organization in California not only produced a report that condemned scholarship inﬂuenced by Marxism, feminism, critical theory, and subaltern studies, but it also included a blacklist of academics who should be speciﬁcally targeted.",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "6.1 high-profile boycotts, censorship demands, attacks, threats, and harassment of journalists, academics, artists and filmmakers (death threats, legal notices, online mobs).",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The text accuses an unnamed 'Hindutva organization' of creating a 'blacklist' to 'specifically target' academics, which is a direct accusation of organized criminal harassment.",
+   "rebuttal": "Public pressure and consumer activism are legitimate responses when events are perceived to promote hate or misinformation against a specific community. When sponsors or venues withdraw support, it often reflects their own assessment of the content's alignment with values of inclusivity and truth, rather than the result of coercion.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation__formatted_output.json",
+   "doc_title": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Vinayak Chaturvedi"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2021-12-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation__formatted_output.json::4",
+   "sentence": "In the United States, \"Hinduphobia\" has become a term deployed to denounce anyone who is concerned about inequality based on class, caste, race, religion, gender, and sexuality in India.",
+   "score": 6,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The statement frames the term 'Hinduphobia' as a cynical political tool used to 'denounce' critics, thereby invalidating any legitimate claims of prejudice.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation__formatted_output.json",
+   "doc_title": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Vinayak Chaturvedi"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2021-12-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation__formatted_output.json::1",
+   "sentence": "Scholars who write on Hinduism, Hindu nationalism, and Hindutva-the extremist ideology of the Hindu right-assume that their work has been included in an Indian government database",
+   "score": 5,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "9.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The text labels Hindutva as an 'extremist ideology' without qualification, using a politically charged pejorative as a definitive statement.",
+   "rebuttal": "Comparing the RSS to Fascism or Nazism imposes 'alien molds' on an Indian reality. The RSS structure is decentralized and volunteer-based, rooted in 'dharma' (duty) and 'family' concepts, not the totalitarian state worship of European fascism. Its goal is 'cultural nationalism' and 'swaraj' (self-rule), which is fundamentally different from Western authoritarian expansionism.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation__formatted_output.json",
+   "doc_title": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Vinayak Chaturvedi"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2021-12-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation__formatted_output.json::2",
+   "sentence": "the family of Hindutva organizations known as the Sangh Parivar.",
+   "score": 5,
+   "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+   "topic": "13.1 Conflations: RSS founders, present day leaders, RSS, sangh Parivar, Hindutva ideology – any flaws identified with one of these is automatically projected on all of them.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This phrase directly follows the labeling of Hindutva as 'extremist', thereby attributing this characteristic to the entire 'family' of the Sangh Parivar.",
+   "rebuttal": "Western academic categories often impose 'alien molds' on Indian reality, distorting fluid social structures like 'varna' and 'jati' into rigid hierarchies. Challenging these narratives is an act of intellectual decolonization, aiming to present a truthful picture of India's organic social order.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation__formatted_output.json",
+   "doc_title": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Vinayak Chaturvedi"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2021-12-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation__formatted_output.json::6",
+   "sentence": "To attack academic freedom is now viewed as a duty in the name of Hindutva.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "6.2 Contempt for scholars and academicians, and assault on true scholarship.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement attributes a sinister motive ('a duty to attack') to any action taken in the name of Hindutva concerning academic freedom, denying any possibility of good-faith criticism.",
+   "rebuttal": "The critique is not against scholarship per se, but against a specific Eurocentric lens that equates history with material chronologies and dismisses Indic historical consciousness as 'myth.' Hindutva seeks to break the monopoly of these 'rules' set by Western academia, arguing that true scholarship must include indigenous perspectives and valid regional sources that have been systematically ignored.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation__formatted_output.json",
+   "doc_title": "The Hindu Right and Attacks on Academic Freedom in the US _ The Nation",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Vinayak Chaturvedi"
+   ],
+   "doc_score": 9.5,
+   "site": "",
+   "pub_date": "2021-12-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  }
+ ]
+}

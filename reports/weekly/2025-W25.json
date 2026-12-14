@@ -1,0 +1,505 @@
+{
+ "type": "weekly",
+ "period": "2025-W25",
+ "previous_period": "2025-W24",
+ "range": [
+  "2025-06-16",
+  "2025-06-22"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:05",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 8
+ },
+ "stats": {
+  "counts": {
+   "claims": 8,
+   "documents": 1,
+   "clusters": 2,
+   "unclustered_claims": 6,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.5,
+   "max": 6
+  },
+  "severity": {
+   "low": 3,
+   "medium": 3,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Academia": 8
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 4
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 3
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 7,
+   "Dehumanization or Hate Speech": 3,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 6,
+   "anti-muslim-minorities": 1,
+   "history-distortion": 1,
+   "electoral-polarisation": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00111",
+    "name": "BJP distorts history to demonize Muslims",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00162",
+    "name": "RSS-BJP consolidates position with communal agenda",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Rewriting the Nation -Historical Revisionism ",
+    "url": "",
+    "source_type": "Academia",
+    "claims": 8,
+    "doc_score": 7.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.5,
+   "prev": 0,
+   "diff": 4.5,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Academia": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "history-distortion": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "history-distortion",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Rewriting the Nation -Historical Revisionism __formatted_output.json::3",
+   "sentence": "This portrayal overlooks Savarkar's controversial actions during the independence movement, including his petitioning for clemency from the British and his alleged involvement in the conspiracy to assassinate Mahatma Gandhi.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Knowingly uses the 'alleged involvement' in Gandhi's assassination to build a negative narrative, while omitting the fact that Savarkar was legally exonerated.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Rewriting the Nation -Historical Revisionism __formatted_output.json",
+   "doc_title": "Rewriting the Nation -Historical Revisionism ",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2025-06-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Rewriting the Nation -Historical Revisionism __formatted_output.json::8",
+   "sentence": "This exclusionary nationalism poses a threat to the democratic values of inclusivity and tolerance.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Frames the ideology as 'exclusionary nationalism' and a 'threat to democratic values,' presenting it as inherently destructive to the nation.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Rewriting the Nation -Historical Revisionism __formatted_output.json",
+   "doc_title": "Rewriting the Nation -Historical Revisionism ",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2025-06-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Rewriting the Nation -Historical Revisionism __formatted_output.json::1",
+   "sentence": "Central to this revisionist agenda is the promotion of a patriotic nationalism that emphasises Hindu cultural supremacy while marginalising the contributions and experiences of other communities, particularly Muslims and Dalits.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the agenda linked to Hindutva/RSS of promoting 'Hindu cultural supremacy' and deliberately 'marginalising' minorities, attributing malicious intent.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Rewriting the Nation -Historical Revisionism __formatted_output.json",
+   "doc_title": "Rewriting the Nation -Historical Revisionism ",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2025-06-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Rewriting the Nation -Historical Revisionism __formatted_output.json::4",
+   "sentence": "A central aspect of the BJP's historical revisionism is the deliberate downplaying or erasure of the contributions of Muslims and Dalits to Indian society.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Attributes malicious and bigoted intent ('deliberate downplaying or erasure') to the agenda linked to Hindutva ideology.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Rewriting the Nation -Historical Revisionism __formatted_output.json",
+   "doc_title": "Rewriting the Nation -Historical Revisionism ",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2025-06-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00111",
+   "cluster_name": "BJP distorts history to demonize Muslims",
+   "tags": [
+    "anti-muslim-minorities",
+    "history-distortion"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Rewriting the Nation -Historical Revisionism __formatted_output.json::7",
+   "sentence": "By promoting a singular, Hindu-centric narrative of Indian history, the BJP seeks to consolidate its political base among Hindu voters while marginalising minority communities.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the BJP (and its associated ideology) of a deliberate political strategy of 'marginalising minority communities' for electoral gain.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Rewriting the Nation -Historical Revisionism __formatted_output.json",
+   "doc_title": "Rewriting the Nation -Historical Revisionism ",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2025-06-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00162",
+   "cluster_name": "RSS-BJP consolidates position with communal agenda",
+   "tags": [
+    "electoral-polarisation"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Rewriting the Nation -Historical Revisionism __formatted_output.json::5",
+   "sentence": "This omission serves to perpetuate a Brahminical view of history that overlooks the struggles and contributions of lower-caste communities.",
+   "score": 4,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - Baman / Brahminical Fascist",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the term 'Brahminical view' as a pejorative to frame the historical narrative as inherently casteist and oppressive.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Rewriting the Nation -Historical Revisionism __formatted_output.json",
+   "doc_title": "Rewriting the Nation -Historical Revisionism ",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2025-06-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Rewriting the Nation -Historical Revisionism __formatted_output.json::2",
+   "sentence": "Rewriting School Curricula: The Saffronisation of Education",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "10.2 Textbook edits and “saffronisation” of education – marginalize Mughal history, Removal of RSS links to Gandhi assassination",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the term 'Saffronisation,' a well-known pejorative, to frame educational changes as an illegitimate, forced imposition of a singular ideology.",
+   "rebuttal": "Removing links to Gandhi's assassination aligns with factual accuracy, as the Kapur Commission cleared the RSS of involvement. Regarding Mughal history, the focus is shifting to highlight indigenous governance and resistance, correcting a historical imbalance that glorified invaders while ignoring native empires. This is a decolonial project to assert the continuity of the Indian nation.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Rewriting the Nation -Historical Revisionism __formatted_output.json",
+   "doc_title": "Rewriting the Nation -Historical Revisionism ",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2025-06-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Rewriting the Nation -Historical Revisionism __formatted_output.json::6",
+   "sentence": "The term \"Godi Media\" has been coined to describe television channels and news outlets that are perceived to be sympathetic to the BJP and its agenda.",
+   "score": 2,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Introduces and explains the slur 'Godi Media,' thereby employing it as a rhetorical tool to delegitimize a segment of the media.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Rewriting the Nation -Historical Revisionism __formatted_output.json",
+   "doc_title": "Rewriting the Nation -Historical Revisionism ",
+   "doc_url": "",
+   "doc_category": "Academia",
+   "doc_authors": [],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2025-06-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

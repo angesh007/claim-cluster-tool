@@ -1,0 +1,419 @@
+{
+ "type": "weekly",
+ "period": "2017-W52",
+ "previous_period": "2017-W51",
+ "range": [
+  "2017-12-25",
+  "2017-12-31"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:25:50",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 5
+ },
+ "stats": {
+  "counts": {
+   "claims": 5,
+   "documents": 1,
+   "clusters": 2,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.6,
+   "max": 6
+  },
+  "severity": {
+   "low": 2,
+   "medium": 2,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 5
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C17 Strategic Mislabeling to Silence and Invert Victimhood",
+    "n": 3
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "D31 Attribution of All Societal Ills",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Dehumanization or Hate Speech": 3,
+   "Negative Stereotyping of RSS": 1,
+   "Fear-Mongering (\"hindutva\")": 1,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "political-attack": 2,
+   "unclustered": 2,
+   "anti-muslim-minorities": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C02973",
+    "name": "RSS and VHP are anti-Hindu",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00012",
+    "name": "RSS is anti-Muslim / anti-minority",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "'RSS, VHP are anti-Hindu' - The Hindu",
+    "url": "https://www.thehindu.com/news/national/karnataka/rss-vhp-are-anti-hindu/article22325709.ece",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 7.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.6,
+   "prev": 0,
+   "diff": 4.6,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "political-attack": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS__VHP_are_anti-Hindu__-_The_Hindu__0001__formatted_output.json::1",
+   "sentence": "RSS, VHP are anti-Hindu",
+   "score": 6,
+   "method": "C17 Strategic Mislabeling to Silence and Invert Victimhood",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The headline uses a direct quote to strategically mislabel the organizations as the opposite of their stated identity ('anti-Hindu') to delegitimize them.",
+   "rebuttal": "This claim inverts reality. The RSS and VHP were founded to revive and protect Hindu civilizational identity, which faced existential threats from colonial-era policies and missionary activities. Their work focuses on instilling cultural pride, promoting social cohesion, and re-establishing continuity with India’s ancient dharmic heritage. As the internal RSS vision states, the goal is to organize society and ensure the preservation of dharma against forces of fragmentation. By working to restore suppressed histories, decolonize Indian minds, and serve Hindu society through thousands of educational and service projects (seva), these organisations act to strengthen, not undermine, Hindu culture and values. Their activities are a direct expression of a pro-Hindu civilizational renaissance, aimed at ensuring the survival and vitality of a pluralistic dharmic framework for future generations. Accusing them of being 'anti-Hindu' ignores the core purpose of their existence: the consolidation and rejuvenation of Hindu society.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__VHP_are_anti-Hindu__-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "'RSS, VHP are anti-Hindu' - The Hindu",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/rss-vhp-are-anti-hindu/article22325709.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Dinesh Amin Mattu",
+    "The Hindu"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2017-12-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C02973",
+   "cluster_name": "RSS and VHP are anti-Hindu",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS__VHP_are_anti-Hindu__-_The_Hindu__0001__formatted_output.json::2",
+   "sentence": "The Rashtriya Swayamsevak Sangh, Vishwa Hindu Parishad and similar organisations with communal ideology are the real anti-Hindus.",
+   "score": 5,
+   "method": "C17 Strategic Mislabeling to Silence and Invert Victimhood",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The statement labels the organizations as 'anti-Hindus,' a strategic inversion designed to delegitimize them within their own community.",
+   "rebuttal": "This claim inverts reality. The RSS and VHP were founded to revive and protect Hindu civilizational identity, which faced existential threats from colonial-era policies and missionary activities. Their work focuses on instilling cultural pride, promoting social cohesion, and re-establishing continuity with India’s ancient dharmic heritage. As the internal RSS vision states, the goal is to organize society and ensure the preservation of dharma against forces of fragmentation. By working to restore suppressed histories, decolonize Indian minds, and serve Hindu society through thousands of educational and service projects (seva), these organisations act to strengthen, not undermine, Hindu culture and values. Their activities are a direct expression of a pro-Hindu civilizational renaissance, aimed at ensuring the survival and vitality of a pluralistic dharmic framework for future generations. Accusing them of being 'anti-Hindu' ignores the core purpose of their existence: the consolidation and rejuvenation of Hindu society.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__VHP_are_anti-Hindu__-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "'RSS, VHP are anti-Hindu' - The Hindu",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/rss-vhp-are-anti-hindu/article22325709.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Dinesh Amin Mattu",
+    "The Hindu"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2017-12-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C02973",
+   "cluster_name": "RSS and VHP are anti-Hindu",
+   "tags": [
+    "political-attack"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS__VHP_are_anti-Hindu__-_The_Hindu__0001__formatted_output.json::3",
+   "sentence": "They are the true anti-Hindus.",
+   "score": 5,
+   "method": "C17 Strategic Mislabeling to Silence and Invert Victimhood",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This is a direct and emphatic repetition of the strategic mislabeling of the organizations as 'anti-Hindus'.",
+   "rebuttal": "This claim inverts reality. The RSS and VHP were founded to revive and protect Hindu civilizational identity, which faced existential threats from colonial-era policies and missionary activities. Their work focuses on instilling cultural pride, promoting social cohesion, and re-establishing continuity with India’s ancient dharmic heritage. As the internal RSS vision states, the goal is to organize society and ensure the preservation of dharma against forces of fragmentation. By working to restore suppressed histories, decolonize Indian minds, and serve Hindu society through thousands of educational and service projects (seva), these organisations act to strengthen, not undermine, Hindu culture and values. Their activities are a direct expression of a pro-Hindu civilizational renaissance, aimed at ensuring the survival and vitality of a pluralistic dharmic framework for future generations. Accusing them of being 'anti-Hindu' ignores the core purpose of their existence: the consolidation and rejuvenation of Hindu society.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2015/3/13/Vision-and-Mission.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__VHP_are_anti-Hindu__-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "'RSS, VHP are anti-Hindu' - The Hindu",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/rss-vhp-are-anti-hindu/article22325709.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Dinesh Amin Mattu",
+    "The Hindu"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2017-12-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00012",
+   "cluster_name": "RSS is anti-Muslim / anti-minority",
+   "tags": [
+    "anti-muslim-minorities"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS__VHP_are_anti-Hindu__-_The_Hindu__0001__formatted_output.json::5",
+   "sentence": "Communalism is against the Constitution, backward classes, and Dalits and also development.",
+   "score": 4,
+   "method": "D31 Attribution of All Societal Ills",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "By pre-labeling RSS as the embodiment of 'communalism,' this statement attributes a wide range of societal problems to them.",
+   "rebuttal": "This associates the RSS with a label it rejects to level false accusations. The RSS has consistently affirmed its respect for the Indian Constitution. Far from being against backward classes and Dalits, the RSS has been a vocal proponent of 'Samajik Samarasata' (Social Harmony) for decades, working to eradicate caste discrimination. This is not just theoretical; affiliated organisations like Seva Bharati run thousands of service projects in education, health, and self-reliance, primarily focused on uplifting tribal communities, Dalits, and the economically weak. The RSS's development model, rooted in Deendayal Upadhyaya's Integral Humanism, seeks holistic progress for all sections of society, rejecting the Western conflict-based model of majority-minority politics. It envisions a nation where every community contributes to the collective good, which is the antithesis of being anti-development or anti-Dalit.",
+   "rebuttal_source": "https://www.sevabharati.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__VHP_are_anti-Hindu__-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "'RSS, VHP are anti-Hindu' - The Hindu",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/rss-vhp-are-anti-hindu/article22325709.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Dinesh Amin Mattu",
+    "The Hindu"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2017-12-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS__VHP_are_anti-Hindu__-_The_Hindu__0001__formatted_output.json::4",
+   "sentence": "While a religious person speaks about his religion, communal persons speak against other religions.",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "In the context of labeling RSS 'communal,' this statement insinuates that the RSS's primary activity is speaking against other religions, implying bigotry.",
+   "rebuttal": "This is a mischaracterization. The RSS’s philosophy does not speak against other religions but critiques exclusivist and supremacist ideologies that threaten India’s inherent pluralism. The core principle is not condemnation of other faiths but a call for mutual respect. As the internal document clarifies, the problem arises when any group’s ideology promotes the idea that “Only our religion is true” and that non-believers are inferior and must be converted or dominated. This stance is a defense of the dharmic principle of 'sarva dharma samabhava' (equal respect for all paths) against intolerant doctrines. It is a critique of political ideologies that seek to undermine India's civilizational harmony, not an attack on religious communities. The RSS distinguishes between respecting diverse communities and opposing separatist or pan-Islamist political movements that place foreign allegiance above national loyalty. This is a stand against exclusivism, not against religion.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__VHP_are_anti-Hindu__-_The_Hindu__0001__formatted_output.json",
+   "doc_title": "'RSS, VHP are anti-Hindu' - The Hindu",
+   "doc_url": "https://www.thehindu.com/news/national/karnataka/rss-vhp-are-anti-hindu/article22325709.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Dinesh Amin Mattu",
+    "The Hindu"
+   ],
+   "doc_score": 7.0,
+   "site": "",
+   "pub_date": "2017-12-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

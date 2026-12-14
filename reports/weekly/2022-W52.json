@@ -1,0 +1,218 @@
+{
+ "type": "weekly",
+ "period": "2022-W52",
+ "previous_period": "2022-W51",
+ "range": [
+  "2022-12-26",
+  "2023-01-01"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:27:58",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 1,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.0,
+   "max": 4
+  },
+  "severity": {
+   "low": 1,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Blaming RSS for Societal Problems": 1,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 1
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Ravinder Jadeja Praises Wife's Knowledge of RSS & its ...",
+    "url": "https://www.news18.com/news/politics/ravinder-jadeja-praises-wife-rivabas-knowledge-of-rss-bjp-hits-back-6707569.html",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 4.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.0,
+   "prev": 4.0,
+   "diff": 0.0,
+   "pct": 0.0
+  },
+  "severity": {
+   "low": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "harm_categories": {
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Ravinder_Jadeja_Praises_Wife_s_Knowledge_of_RSS___its__0001__formatted_output.json::1",
+   "sentence": "Jadeja came under fire for his post after some social media users asked the cricketer whether he has joined politics or if the BCCI had knelt down to the BJP and the RSS.",
+   "score": 4,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "16.8 Depicting India’s institutions—courts, media, universities—as “captured” or irreparably compromised because of Hindutva, and using terms like “democratic backsliding” as shorthand for a near-total institutional takeover by the RSS and its affiliates.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement promotes a conspiracy theory that a national sporting body (BCCI) has been captured or subjugated by the RSS.",
+   "rebuttal": "The presence of individuals with Dharmic values in institutions represents the democratization of spaces previously dominated by a specific colonial-leftist elite. This is a correction of systemic bias and 'epistemic dependency,' not institutional capture. It ensures that the institutions reflect the indigenous ethos of the country.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Ravinder_Jadeja_Praises_Wife_s_Knowledge_of_RSS___its__0001__formatted_output.json",
+   "doc_title": "Ravinder Jadeja Praises Wife's Knowledge of RSS & its ...",
+   "doc_url": "https://www.news18.com/news/politics/ravinder-jadeja-praises-wife-rivabas-knowledge-of-rss-bjp-hits-back-6707569.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "news18.com"
+   ],
+   "doc_score": 4.0,
+   "site": "",
+   "pub_date": "2022-12-27",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

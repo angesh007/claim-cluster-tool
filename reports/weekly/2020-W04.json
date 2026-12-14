@@ -1,0 +1,1982 @@
+{
+ "type": "weekly",
+ "period": "2020-W04",
+ "previous_period": "2020-W03",
+ "range": [
+  "2020-01-20",
+  "2020-01-26"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:26:33",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 45
+ },
+ "stats": {
+  "counts": {
+   "claims": 45,
+   "documents": 3,
+   "clusters": 6,
+   "unclustered_claims": 34,
+   "red_flags": 2,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.22,
+   "max": 8
+  },
+  "severity": {
+   "low": 15,
+   "medium": 12,
+   "high": 15,
+   "severe": 3
+  },
+  "source_types": {
+   "Media": 45
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 6
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 5
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 5
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 4
+   },
+   {
+    "method": "A29 Catastrophizing and Alarmism",
+    "n": 3
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 3
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 3
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 2
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 2
+   },
+   {
+    "method": "C27 Refusal to Acknowledge Nuance, Evolution, or Internal Debate",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 21,
+   "Misrepresentation of RSS": 14,
+   "Dehumanization or Hate Speech": 10,
+   "Blaming RSS for Societal Problems": 6,
+   "Fear-Mongering (\"hindutva\")": 6
+  },
+  "themes": {
+   "unclustered": 34,
+   "media-trolls": 4,
+   "cow-protection": 2,
+   "vigilantes-militias": 2,
+   "extremist-label": 2,
+   "hindu-rashtra": 2,
+   "institutions-capture": 2,
+   "nazi-fascist-comparison": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00250",
+    "name": "Jobless youths join Bajrang Dal",
+    "n": 2,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00206",
+    "name": "Hindu nationalism unchanged in 100 years",
+    "n": 2,
+    "avg_score": 4.5
+   },
+   {
+    "id": "C00092",
+    "name": "Hindu Rashtra with unequal Indians",
+    "n": 2,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00126",
+    "name": "Big business, holograms and troll armies",
+    "n": 2,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00269",
+    "name": "Media owners can't antagonise government",
+    "n": 2,
+    "avg_score": 5.5
+   },
+   {
+    "id": "C00093",
+    "name": "RSS: longest-running fascist movement",
+    "n": 1,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "'India Has The Longest Running Fascist Movement in the ...",
+    "url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+    "source_type": "Media",
+    "claims": 25,
+    "doc_score": 10.0
+   },
+   {
+    "title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+    "url": "",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 8.25
+   },
+   {
+    "title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+    "url": "",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 8.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 45,
+    "prev": 3,
+    "diff": 42,
+    "pct": 1400.0
+   },
+   "documents": {
+    "cur": 3,
+    "prev": 1,
+    "diff": 2,
+    "pct": 200.0
+   },
+   "clusters": {
+    "cur": 6,
+    "prev": 1,
+    "diff": 5,
+    "pct": 500.0
+   },
+   "unclustered_claims": {
+    "cur": 34,
+    "prev": 0,
+    "diff": 34,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.22,
+   "prev": 3.0,
+   "diff": 2.22,
+   "pct": 74.0
+  },
+  "severity": {
+   "high": {
+    "cur": 15,
+    "prev": 0,
+    "diff": 15,
+    "pct": null
+   },
+   "low": {
+    "cur": 15,
+    "prev": 3,
+    "diff": 12,
+    "pct": 400.0
+   },
+   "medium": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "severe": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 45,
+    "prev": 3,
+    "diff": 42,
+    "pct": 1400.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 21,
+    "prev": 3,
+    "diff": 18,
+    "pct": 600.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 10,
+    "prev": 3,
+    "diff": 7,
+    "pct": 233.3
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 34,
+    "prev": 0,
+    "diff": 34,
+    "pct": null
+   },
+   "media-trolls": {
+    "cur": 4,
+    "prev": 3,
+    "diff": 1,
+    "pct": 33.3
+   },
+   "cow-protection": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "vigilantes-militias": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "vigilantes-militias",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "institutions-capture",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "hindu-rashtra",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "cow-protection",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::10",
+   "sentence": "They were on the defensive after they killed Gandhi, and then they weren't defensive any more, reinventing themselves as a 'social service' organisation.",
+   "score": 8,
+   "method": "C50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [],
+   "reasoning": "States as fact that 'they killed Gandhi,' directly assigning collective guilt for an assassination despite the organization's legal exoneration.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::23",
+   "sentence": "we can't really know whether the detention camps being built will really turn into the style of death camps that we have historically known, and I hope people are not willing to wait that long.",
+   "score": 8,
+   "method": "A29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [],
+   "reasoning": "Engages in extreme fear-mongering by explicitly suggesting that current detention camps could become Nazi-style 'death camps'.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::25",
+   "sentence": "ordinary people are being lynched by Sanghis in many parts of the country.",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a direct and sweeping accusation of murder ('lynched') against a broad group identified by a slur ('Sanghis'), presenting it as a factual event.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::1",
+   "sentence": "They were convinced followers, first of the Italian Fascists, and then of the German Nazis, and they still follow that tradition, with a movement that is based on the use of paramilitary forces loyal to the party for extra-legal blackmail and violence.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly and unqualifiedly equates the Sangh Parivar with Italian Fascists and German Nazis, and accuses them of criminal violence.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::5",
+   "sentence": "The courts are no longer free, the police work at the behest of the ruling party, some armed forces personnel appear to be politically supporting the ruling party, and a parliamentary majority is being misused to pass laws that are incompatible with the constitution - but since the courts have been captured, who is to say so?",
+   "score": 7,
+   "method": "K62 Judicial Delegitimization via Capture Claims",
+   "topic": "16.8 Depicting India’s institutions—courts, media, universities—as “captured” or irreparably compromised because of Hindutva, and using terms like “democratic backsliding” as shorthand for a near-total institutional takeover by the RSS and its affiliates.",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "Directly claims that the judiciary and police have been 'captured' and are no longer independent, delegitimizing core state institutions.",
+   "rebuttal": "The presence of individuals with Dharmic values in institutions represents the democratization of spaces previously dominated by a specific colonial-leftist elite. This is a correction of systemic bias and 'epistemic dependency,' not institutional capture. It ensures that the institutions reflect the indigenous ethos of the country.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::6",
+   "sentence": "Everyone should be familiar with, or look up, the meaning of the German word ' gleichshaltung ', which would sound harmless enough in English because it means 'coordination', but was used by the Nazis to describe their control of all institutions, associations and forms of public life in the country.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Explicitly invokes a specific Nazi term ('gleichshaltung') to draw a direct parallel between Nazi Germany's institutional control and the current situation in India.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::8",
+   "sentence": "India has the longest-running continuous fascist movement in the world - the RSS was founded in 1925.",
+   "score": 7,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS fascist",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Applies the highly charged and derogatory label 'fascist movement' directly to the RSS as a statement of fact.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00093",
+   "cluster_name": "RSS: longest-running fascist movement",
+   "tags": [
+    "nazi-fascist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::9",
+   "sentence": "Their internal language hasn't changed; they're still using texts by Savarkar or Golwalkar for indoctrinating their members - and Golwalkar famously thought that the Nazi example of getting rid of Jews from Germany should be followed in India for Muslims.",
+   "score": 7,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.2 Golwalkar provided the RSS with racist, ethno nationalistic, casteist ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Uses a decontextualized and controversial interpretation of a historical text to make a direct, inflammatory comparison to Nazi policies, presenting it as a current guiding principle.",
+   "rebuttal": "Labeling Hindutva as 'ethno-nationalism' misapplies Western categories to an Indian reality. There is no 'ethnos' in the Western biological sense; the unity is based on sanskriti (culture) and dharma (ethical code), not blood or race. The accusation of racism ignores that the framework is spiritual and integrative, where even diverse communities are bound by shared sacred geography and moral culture, not ethnic exclusion.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::2",
+   "sentence": "What we must ensure though is that we don't wait till we have 'full fascism' to recognise a movement as fascist - by that time it's too late to oppose them.",
+   "score": 6,
+   "method": "A29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [],
+   "reasoning": "Uses alarmist language by framing the RSS as a 'fascist' movement that will lead to 'full fascism' if not stopped, creating a sense of imminent doom.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::3",
+   "sentence": "They have captured state power and use the full capacity of the state to further their goals.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Asserts a grand conspiracy of total state capture without providing specific, verifiable evidence.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::4",
+   "sentence": "The Sangh parivar has nearly completely captured the state, and coordinated its institutions so that they are subservient or loyal to the needs of the party and the leader.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Promotes a conspiracy theory of near-total state capture by the Sangh Parivar, presenting it as an established fact.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::11",
+   "sentence": "Fascism works with a repertoire of concepts that are clearly recognisable among the Sangh parivar.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly asserts that the Sangh Parivar's concepts are recognizably part of a 'fascism' repertoire.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::15",
+   "sentence": "The coherence of the fascist repertoire is maintained by inciting a sense of continuous crisis and alarm about the potential decay of the organic nation if discipline and purity is not preserved.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Again applies the 'fascist repertoire' framework directly to the RSS, treating the equivalence as a given fact.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::16",
+   "sentence": "The use of political violence is supposed to be purificatory.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the ideology of viewing political violence as 'purificatory,' attributing a sinister and malicious intent without evidence.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::21",
+   "sentence": "But that can change very quickly - the targeting, and occasional murders, of Christians, Indian or foreign-born, is something no one should forget.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes an unsubstantiated accusation linking the broader political context to 'targeting, and occasional murders, of Christians' without specific evidence.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::5",
+   "sentence": "the objective - a Hindu Rashtra where some Indians will be more equal than others - is the same.",
+   "score": 6,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement deliberately misrepresents the concept of 'Hindu Rashtra' as an inherently unequal state, distorting the ideology to present a sinister and discriminatory objective as fact.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00092",
+   "cluster_name": "Hindu Rashtra with unequal Indians",
+   "tags": [
+    "hindu-rashtra"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::9",
+   "sentence": "most of TV channels and newspapers belong to businessmen who cannot afford to antagonise the government to get licences - or to escape IT raids!",
+   "score": 6,
+   "method": "K61 Declaring Complete Media Capture",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "This statement asserts that the mainstream media has been effectively captured, not through argument, but through fear of government reprisal, presenting a conspiracy of institutional takeover as fact.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00269",
+   "cluster_name": "Media owners can't antagonise government",
+   "tags": [
+    "institutions-capture",
+    "media-trolls"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json::4",
+   "sentence": "the objective - a Hindu Rashtra where some Indians will be more equal than others - is the same.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses Hindutva of having the explicit objective of creating a state where 'some Indians will be more equal than others,' attributing malicious, discriminatory intent as a core goal.",
+   "rebuttal": "Christophe Jaffrelot's interpretation of Hindu Rashtra as a state where 'some Indians will be more equal than others' is a misrepresentation of the concept as articulated by its proponents. The RSS and its ideologues have consistently defined Hindu Rashtra not as a theocratic state with differential citizenship, but as a cultural-civilisational nation rooted in a shared dharmic ethos. Deendayal Upadhyaya's Integral Humanism, a core philosophy, explicitly rejects the Western majority-minority dichotomy, advocating instead for a harmonious, organic whole. This vision is based on principles like 'sarva dharma sambhāva' (equal respect for all paths). Current RSS chief Mohan Bhagwat has also publicly stated that the term 'Hindu' in this context is inclusive of all who share the culture and ancestry of India, regardless of their mode of worship.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2019/10/20/The-term-Hindu-covers-all-those-who-are-the-sons-of-Bharat-Mata-descendants-of-Indian-ancestors-and-who-live-in-accordance-with-the-great-Indian-culture-Dr-Mohan-Bhagwat.html",
+   "claim_attribution": [
+    "Christophe Jaffrelot"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Christophe Jaffrelot",
+    "Ajoy Ashirwad Mahaprashasta",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00092",
+   "cluster_name": "Hindu Rashtra with unequal Indians",
+   "tags": [
+    "hindu-rashtra"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::7",
+   "sentence": "The idea of Hindus as a 'race', and as 'Aryan', would have sounded ridiculous to many people after 1945, but it's back in a big way, and no one laughs.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "1.4 RSS views Hindu as a Race",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Misrepresents Hindutva ideology by presenting a fringe or historical racial concept as a mainstream, resurgent belief.",
+   "rebuttal": "Savarkar and RSS leadership defined Hindutva as a cultural and geographical unity ('common nation, common civilization'), explicitly distinguishing it from religious dogmatism. The term 'Hindu' in this context refers to a civilizational identity open to all who regard India as their ancestral and sacred land, regardless of their specific mode of worship. It is a civilizational category, not a biological race.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::12",
+   "sentence": "The repertoire tends to include a claim to an organic and primordial nationalism - the idea that the nation is in blood and soil, and everyone who belongs has to share that.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "3.2 Similarities between Zionism and RSS ideology: ethno nationalistic common bloodline - Hindu race are sons of sacred soil. Common Hindu culture is like Nazi ‘Volk’. \"Hindu Rashtra\" conflates religion cultural homogeneity (Punya Bhoomi) to marginalize non-Hindus.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Misrepresents the ideology by equating it with the Nazi concept of 'blood and soil' to imply a racial basis for nationalism.",
+   "rebuttal": "The concept of 'Hindu Rashtra' is not based on biological race ('ethnos') or blood, but on 'sanskriti' (culture) and 'dharma' (civilizational duty). Unlike the Nazi 'Volk' which was exclusionary and racial, the Indic framework is spiritual and integrative, defining 'Hindu' as a civilizational identity open to all who acknowledge the land as their ancestral and sacred geography, regardless of their specific mode of worship.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::19",
+   "sentence": "It's a 'loss of purity' argument that also goes in the direction of weird claims about 'love jihad' and needing to rescue Hindu 'girls' from rapacious Muslim men.",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses vituperative and dismissive language ('weird claims', 'rapacious Muslim men') to mock and demonize a stated concern of the group.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::20",
+   "sentence": "Those who don't 'naturally' belong to India-that-is-a-Hindu-Rashtra are at the moment primarily Muslims, because they are a majority among the minorities.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Misrepresents the concept of Hindu Rashtra by framing it as based on 'natural' belonging, implying an inherent, racial exclusion of minorities.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::24",
+   "sentence": "A few million people on the streets believe that it is important to stop the machinery of hatred now.",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the highly charged, vituperative phrase 'machinery of hatred' to describe the movement and its associated government.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::2",
+   "sentence": "Jobless plebeians joined Bajrang Dal and other similar lumpen organisations and started to get a sense of identity by fighting for the cow.",
+   "score": 5,
+   "method": "C22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This statement pathologizes members of an RSS-affiliated group as 'jobless plebeians' and labels the organizations 'lumpen', attributing their motives to a psychological need for identity rather than genuine belief.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00250",
+   "cluster_name": "Jobless youths join Bajrang Dal",
+   "tags": [
+    "cow-protection",
+    "vigilantes-militias"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::4",
+   "sentence": "I do not think that Hindu nationalism has fundamentally changed over time, since its creation one hundred years ago.",
+   "score": 5,
+   "method": "C27 Refusal to Acknowledge Nuance, Evolution, or Internal Debate",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "The statement explicitly denies any possibility of evolution or change within Hindu nationalism over a century, presenting it as a monolithic, unchanging entity.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00206",
+   "cluster_name": "Hindu nationalism unchanged in 100 years",
+   "tags": [
+    "extremist-label"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::8",
+   "sentence": "holograms and armies of social media trolls are requested to saturate the public space",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "8.4 RSS is close to BJP’s IT cell which produces and shares disinformation.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This promotes a conspiracy theory of a centrally controlled 'army of trolls' being deployed to 'saturate the public space,' implying a secret plot to control information.",
+   "rebuttal": "The RSS focuses on 'vyakti nirman' (man-making) and long-term social transformation, distinct from the electoral tactics of political parties. While there is ideological alignment on civilizational issues, attributing the specific operational strategies of a political party's IT cell to the RSS conflates a cultural organization with a political machine.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00126",
+   "cluster_name": "Big business, holograms and troll armies",
+   "tags": [
+    "media-trolls"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::10",
+   "sentence": "This difference of degree may become a difference of nature, and India a security state, like Israel, only if external threats intensified.",
+   "score": 5,
+   "method": "A29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [],
+   "reasoning": "This statement uses alarmist language to suggest India is on a path to becoming a 'security state,' a catastrophic outcome, and uses a simplistic equivalency with Israel to evoke a specific negative image.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json::2",
+   "sentence": "It wants to rewrite history, destroy past institutions, and pull down Indian leaders.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the Sangh Parivar of malicious intent to 'destroy past institutions' and 'pull down Indian leaders' without providing immediate evidence, presenting it as a factual goal.",
+   "rebuttal": "The assertion by Ajoy Ashirwad Mahaprashasta overlooks the core objective, which is not to 'rewrite' history but to decolonise and correct it. For decades, colonial and Marxist historiographies dominated Indian academia, often minimising Hindu resistance to invasions, downplaying the destruction of temples, and ignoring indigenous textual and archaeological evidence. The current effort seeks to restore a civilisational narrative by incorporating these suppressed sources. This is presented as an intellectual and cultural reclamation project aimed at providing a more balanced and authentic account of India’s past. Far from destroying institutions, the goal is to build national self-respect by completing a historical picture that was previously distorted by politically motivated frameworks, thereby strengthening the nation's foundations.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Christophe Jaffrelot",
+    "Ajoy Ashirwad Mahaprashasta",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json::8",
+   "sentence": "most of TV channels and newspapers belong to businessmen who cannot afford to antagonise the government to get licences - or to escape IT raids!",
+   "score": 5,
+   "method": "K61 Declaring Complete Media Capture",
+   "topic": "N/A N/A",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "The statement asserts that most media is controlled by business interests that are afraid of government retaliation, implying a systemic capture of the media.",
+   "rebuttal": "This assertion of a monolithic, state-controlled media is not supported by the reality of India's diverse and contentious media landscape. Numerous prominent digital, print, and television outlets remain highly critical of the government and its policies. From a nationalist perspective, the historical challenge has not been a lack of media freedom, but a deep-rooted ideological bias within legacy media institutions that have long been hostile to India's indigenous civilisational ethos (Internal Doc, D). The emergence and growth of a vibrant alternative media ecosystem, including platforms like Organiser and Swarajya, demonstrates a robust counter-narrative and a competitive media space. This suggests a contested public square with a plurality of voices, rather than a pliant media operating under the threat of state power.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [
+    "Christophe Jaffrelot"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Christophe Jaffrelot",
+    "Ajoy Ashirwad Mahaprashasta",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00269",
+   "cluster_name": "Media owners can't antagonise government",
+   "tags": [
+    "institutions-capture",
+    "media-trolls"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json::9",
+   "sentence": "India is not the only country indulging in majoritarianism, that defends its \"sons of the soil\" at the expense of minorities;",
+   "score": 5,
+   "method": "G52 Treating Democratic Majority Representation as Illegitimate",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames defending 'sons of the soil' as inherently being 'at the expense of minorities' and labels it pejoratively as 'indulging in majoritarianism,' delegitimizing majority concerns.",
+   "rebuttal": "The application of the 'majoritarianism' label to Hindutva reflects a misunderstanding of its core principles. Thinkers like Deendayal Upadhyaya explicitly rejected the Western political dichotomy of 'majority versus minority,' envisioning the nation (Rashtra) as a 'living organism' where diverse communities contribute harmoniously (Internal Doc, A.7). The goal is national cohesion, not the domination of one group. Hindutva asserts a civilisational identity, arguing that all communities in India, including Muslims and Christians, share common indigenous ancestry (Internal Doc, E). The framework does not advocate for ethnic exclusion but for cultural reciprocity and a shared respect for India’s civilisational heritage. This vision of a cultural-civilizational matrix is fundamentally different from ethnic majoritarianism, which seeks to confer rights based on race or creed.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Christophe Jaffrelot"
+   ],
+   "red_flag": true,
+   "slur": false,
+   "source_file": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Christophe Jaffrelot",
+    "Ajoy Ashirwad Mahaprashasta",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::13",
+   "sentence": "It is in the service of preserving this organic nation that a paramilitarist tendency towards national discipline is invoked.",
+   "score": 4,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the loaded term 'paramilitarist tendency' to cast national discipline in a sinister and violent light.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::14",
+   "sentence": "The paramilitary will ensure that the nationals of that nation behave properly as nationals, or else they can be disciplined or punished.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses suggestive language to imply that the 'paramilitary' will punish citizens, creating an atmosphere of threat without a direct claim.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::18",
+   "sentence": "Another constant theme is of demographic danger, long discredited by experts - that Muslims procreate too quickly and will become a majority.",
+   "score": 4,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Selectively frames a political talking point as a central, malicious theme and dismisses it as 'long discredited' to portray the ideology as based on falsehoods.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::22",
+   "sentence": "And anti-Dalit violence is not diminishing, for all the rhetoric of a united Hindu India against 'outsiders'.",
+   "score": 4,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Frames the rhetoric of Hindu unity as hypocritical by selectively linking it to ongoing anti-Dalit violence, implying the ideology is a cover for maintaining social hierarchies.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::1",
+   "sentence": "Modi 2.0 has gone about implementing the Rashtriya Swayamsevak Sangh's core articles of faith.",
+   "score": 4,
+   "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Misrepresentation of RSS",
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This statement directly conflates the actions of the elected Indian government with the RSS's ideology, presenting government policy as a mere implementation of the RSS agenda.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::3",
+   "sentence": "ethno-nationalists who claim that they embody the people, as well as its unity - and who do not tolerate dissent anyway.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "7.2 Swayamsevaks taught that obedience trumps autonomy, duties trump rights.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This makes a blanket accusation that 'ethno-nationalists' (a term applied to the Hindutva movement) inherently 'do not tolerate dissent,' attributing malicious intent without specific evidence.",
+   "rebuttal": "The training emphasizes 'Vṛddha Vyavasthā' (established protocols) and discipline, which are viewed not as blind obedience, but as the cultivation of self-restraint necessary for social service. In a Dharmic framework, duty (Dharma) towards the collective is the prerequisite for a sustainable society, prioritizing the health of the 'social organism' over hyper-individualism.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::6",
+   "sentence": "The terrorist attacks of the 2000s has exacerbated some latent form of Islamophobia, while was becoming pervasive in the rest of the world after 9/11.",
+   "score": 4,
+   "method": "C22 Pathologizing Members",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This statement pathologizes the Hindu response to terrorism as a 'latent form of Islamophobia,' treating a political reaction as a psychological defect or irrational hatred.",
+   "rebuttal": "The RSS ideology is rooted in 'Integral Humanism' and 'cultural nationalism,' which emphasize social harmony and 'mutual respect.' Charges of intolerance are projections of Western exclusionary histories onto a Dharmic framework that accepts pluralism ('Sarva Dharma Sambhava'). Furthermore, the organization actively promotes the role of women through parallel structures like the Rashtra Sevika Samiti.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json::3",
+   "sentence": "I do not think that Hindu nationalism has fundamentally changed over time, since its creation one hundred years ago.",
+   "score": 4,
+   "method": "C27 Refusal to Acknowledge Nuance, Evolution, or Internal Debate",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "The statement presents Hindu nationalism as a monolithic, unchanging entity over a 100-year period, ignoring potential evolution or internal debate.",
+   "rebuttal": "The claim by Christophe Jaffrelot that Hindu nationalism is a static ideology does not align with its documented philosophical evolution. While V.D. Savarkar's 'Essentials of Hindutva' (1923) provided a foundational definition based on nation, race, and civilisation, the ideology has been significantly developed by subsequent thinkers. Deendayal Upadhyaya's philosophy of 'Integral Humanism' (1965), for instance, introduced a comprehensive socio-economic and political framework rooted in dharmic principles. This work moved beyond questions of identity to propose a unique model for national development. Furthermore, the RSS's programmatic focus has continually adapted to contemporary needs, expanding its social service (seva) activities in areas like rural development, education, and health, demonstrating a dynamic and evolving response to India's challenges.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Christophe Jaffrelot"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Christophe Jaffrelot",
+    "Ajoy Ashirwad Mahaprashasta",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00206",
+   "cluster_name": "Hindu nationalism unchanged in 100 years",
+   "tags": [
+    "extremist-label"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json::5",
+   "sentence": "Even if they are not really coming from poor families, they pretend that they do, to be a conduit for expressing revenge: the revenge of \"those on the bottom\".",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes the political positioning of leaders as pretense ('they pretend that they do') with a cynical ulterior motive ('to be a conduit for expressing revenge').",
+   "rebuttal": "The assertion by Christophe Jaffrelot that Hindutva sympathisers feign a lower-class status to channel a politics of revenge is speculative and mischaracterises the movement's ideological foundation. The philosophy of Hindutva is not centered on class revenge but on civilisational rejuvenation and cultural self-respect after centuries of colonial subjugation. Its appeal is broad, attracting adherents from all socio-economic strata, including a significant and vocal intellectual and professional class. The movement's primary focus is on 'decolonisation' of the Indian mind and the correction of historical narratives that erased Hindu contributions and suffering. This project of cultural reclamation is framed as a positive assertion of identity and a corrective measure for historical imbalances, not as a politics of social retribution or revenge based on fabricated class grievances.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Christophe Jaffrelot"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Christophe Jaffrelot",
+    "Ajoy Ashirwad Mahaprashasta",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json::6",
+   "sentence": "From that standpoint, like the common people, populists readily claim to be victims - victims of \"Khan Market gang\", the English-speaking elite (and media) that they hate.",
+   "score": 4,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The statement portrays claims of victimhood as a cynical political tactic ('readily claim to be victims') rather than a potentially legitimate experience, thereby invalidating it.",
+   "rebuttal": "This characterisation misinterprets a substantive decolonial critique as mere populist grievance. The discourse against an 'English-speaking elite' is not an expression of hate, but a challenge to a post-colonial intellectual class that perpetuated Western frameworks and alienated Indians from their civilisational roots (Internal Doc, A.2). For decades, colonial and Marxist-influenced historians suppressed indigenous narratives, erasing Hindu resistance to invasions and minimising civilisational contributions (Internal Doc, D). The critique is therefore aimed at correcting this historical imbalance and reclaiming 'swaraj' (self-rule) in the intellectual and cultural spheres. It is a call for epistemic independence from a deracinated elite, not an arbitrary attack on a social group. This is a project of civilisational re-assertion, not populist victimhood.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Christophe Jaffrelot"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Christophe Jaffrelot",
+    "Ajoy Ashirwad Mahaprashasta",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json::10",
+   "sentence": "Do you see India moving towards being a more militaristic state, say on the lines of Israel. Many have also compared India with current day Turkey.",
+   "score": 4,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The question makes a direct, unqualified comparison of India to Israel and Turkey to suggest a move towards a militaristic or authoritarian state.",
+   "rebuttal": "The assertion advanced by Ajoy Ashirwad Mahaprashasta is unfounded as it conflates national self-assertion with militarism. The RSS, often cited in such comparisons, is a socio-cultural organisation, not a paramilitary force. Its shakhas focus on physical fitness, yoga, games, and character-building through voluntary, open-to-all, civilian activities (Internal Doc, C). These practices lack any armed combat training or military hierarchy. The organisation’s primary work involves extensive social service, community development, and disaster relief through affiliates like Seva Bharati. For instance, RSS Swayamsevaks have been officially lauded for their relief work during national crises, such as their efforts during the 1962 war, which led Prime Minister Nehru to invite them to the 1963 Republic Day parade. This focus on civic duty and social cohesion is contrary to the ethos of a militaristic state.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2019/10/8/Nehru-and-RSS-The-tale-of-a-troubled-relationship.html",
+   "claim_attribution": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "The Wire"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Christophe Jaffrelot",
+    "Ajoy Ashirwad Mahaprashasta",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::17",
+   "sentence": "Which of these elements of the repertoire is not present in Sanghi ideology and practice?",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 sanghi",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the derogatory slur 'Sanghi' while rhetorically asserting that all previously mentioned 'fascist' elements are present in their ideology.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json::7",
+   "sentence": "Secondly, his populist style has fostered the plebeianisation process I've just mentioned.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'plebeianisation' is used as a pejorative to frame the movement's growing mass appeal in a derogatory, classist manner, substituting analysis with a loaded term.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Ajoy Ashirwad Mahaprashasta",
+    "Christophe Jaffrelot",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-01",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json::1",
+   "sentence": "Jobless plebeians joined Bajrang Dal and other similar lumpen organisations and started to get a sense of identity by fighting for the cow.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The use of the pejorative term 'lumpen organisations' serves as a derogatory label rather than a neutral analytical term.",
+   "rebuttal": "The characterisation advanced by Christophe Jaffrelot reduces a broad-based socio-cultural movement to a caricature of 'lumpen' elements. Organisations like Bajrang Dal are part of a wider network of service (seva) and cultural activities. The VHP, its parent body, states its mission includes fostering social consciousness and providing service through activities like medical aid, education, and disaster relief. Cow protection, or 'Gau Raksha,' is framed within this context as a sacred duty rooted in dharmic tradition, not merely a tool for identity creation for the unemployed. The participation of individuals from diverse socio-economic backgrounds in these activities, including blood donation camps and awareness campaigns, contradicts the narrow depiction of them as 'jobless plebeians' seeking an identity solely through conflict.",
+   "rebuttal_source": "https://vskbharat.com/vhp-a-synopsis/",
+   "claim_attribution": [
+    "Christophe Jaffrelot"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Christophe Jaffrelot",
+    "Ajoy Ashirwad Mahaprashasta",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00250",
+   "cluster_name": "Jobless youths join Bajrang Dal",
+   "tags": [
+    "cow-protection",
+    "vigilantes-militias"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json::7",
+   "sentence": "And for the populists, big business is key because election campaigns are very costly, especially when, in addition to canvassing, holograms and armies of social media trolls are requested to saturate the public space:",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The phrase 'armies of social media trolls' is a pejorative used to delegitimize and demonize online supporters or campaigners.",
+   "rebuttal": "This view overlooks the foundational strength of Hindu nationalist movements, which lies in their extensive, ideologically-driven volunteer base rather than solely on financial capital. The Rashtriya Swayamsevak Sangh (RSS) has built a grassroots network of millions of 'swayamsevaks' (volunteers) over nearly a century, who are the primary drivers of social and political mobilization (Internal Doc, C). This people-centric model, focused on character-building and community service, is fundamentally different from a purely capital-intensive political machine. Furthermore, the economic philosophy of Integral Humanism, articulated by Deendayal Upadhyaya, critiques the concentration of power in both state socialism and crony capitalism, advocating for a more decentralised and humane economy (Internal Doc, A.6). This ideological underpinning is inconsistent with a simple reliance on 'big business' for political success.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Christophe Jaffrelot"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "thewire_in-Not_Hindu_Nationalism_But_Society_That_Has_Changed_Christophe_Jaffrel__0001__formatted_output.json",
+   "doc_title": "thewire.in-Not Hindu Nationalism But Society That Has Changed Christophe Jaffrelot",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Christophe Jaffrelot",
+    "Ajoy Ashirwad Mahaprashasta",
+    "The Wire"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2020-01-25",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-10-26",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00126",
+   "cluster_name": "Big business, holograms and troll armies",
+   "tags": [
+    "media-trolls"
+   ],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "type": "daily",
+ "period": "2021-04-14",
+ "previous_period": "2021-04-13",
+ "range": [
+  "2021-04-14",
+  "2021-04-14"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:31:25",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 1
+ },
+ "stats": {
+  "counts": {
+   "claims": 1,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 5
+  },
+  "severity": {
+   "low": 0,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 1
+  },
+  "sites": [
+   {
+    "site": "firstpost.com",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1
+  },
+  "themes": {
+   "anti-muslim-minorities": 1,
+   "electoral-polarisation": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00326",
+    "name": "BJP and RSS spread hatred",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Assembly Election 2021 Updates: Wherever BJP, RSS go ...",
+    "url": "https://www.firstpost.com/politics/assembly-election-2021-live-updates-bengal-govt-to-start-probe-into-cooch-behar-killings-says-mamata-after-meeting-kin-of-deceased-in-sitalkuchi-9526181.html",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 5.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "electoral-polarisation",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Assembly_Election_2021_Updates__Wherever_BJP__RSS_go__0001__formatted_output.json::1",
+   "sentence": "Wherever BJP, RSS go, hatred starts to intensify there",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The statement makes an unsubstantiated claim that the presence of the RSS directly causes hatred to intensify, attributing malicious intent without evidence.",
+   "rebuttal": "The characterisation advanced by Rahul Gandhi is inconsistent with the foundational principles and documented activities of the RSS. The organisation's core objective is national cohesion, not spreading hatred, a principle articulated by M.S. Golwalkar in \"Bunch of Thoughts.\" This is manifested through extensive social service (seva) activities that benefit all sections of Indian society, irrespective of caste or creed. Through its affiliate, Seva Bharati, the RSS operates tens of thousands of welfare projects in education, healthcare, and self-reliance across the country. These initiatives, such as running schools in remote areas, organising medical camps, and providing immediate, non-discriminatory disaster relief, are aimed at social upliftment and integration. This extensive, nationwide framework of community service is designed to build social harmony and empower the underprivileged, which directly contradicts the claim that the RSS's presence intensifies hatred.",
+   "rebuttal_source": "https://www.sevabharati.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Assembly_Election_2021_Updates__Wherever_BJP__RSS_go__0001__formatted_output.json",
+   "doc_title": "Assembly Election 2021 Updates: Wherever BJP, RSS go ...",
+   "doc_url": "https://www.firstpost.com/politics/assembly-election-2021-live-updates-bengal-govt-to-start-probe-into-cooch-behar-killings-says-mamata-after-meeting-kin-of-deceased-in-sitalkuchi-9526181.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 5.0,
+   "site": "firstpost.com",
+   "pub_date": "2021-04-14",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-14",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00326",
+   "cluster_name": "BJP and RSS spread hatred",
+   "tags": [
+    "anti-muslim-minorities",
+    "electoral-polarisation"
+   ],
+   "severity": "medium"
+  }
+ ]
+}

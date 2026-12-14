@@ -1,0 +1,293 @@
+{
+ "type": "weekly",
+ "period": "2024-W40",
+ "previous_period": "2024-W39",
+ "range": [
+  "2024-09-30",
+  "2024-10-06"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:28:49",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (medium)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 3.67,
+   "max": 4
+  },
+  "severity": {
+   "low": 3,
+   "medium": 0,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Misrepresentation of RSS": 1,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Historical Evidence Contradicts Modi's Claims About the RSS's Role ...",
+    "url": "https://m.thewire.in/article/history/historical-evidence-contradicts-modis-claims-about-the-rsss-role-in-the-freedom-struggle",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 4.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 3.67,
+   "prev": 0,
+   "diff": 3.67,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Historical_Evidence_Contradicts_Modi_s_Claims_About_the_RSS_s_Role__0001__formatted_output.json::1",
+   "sentence": "The Congress leadership quickly realised that several communal and divisive organisations were trying to misuse Congress workers to carry out their nefarious schemes.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The phrase 'nefarious schemes' attributes malicious intent to the organizations without providing specific evidence in the immediate context.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Historical_Evidence_Contradicts_Modi_s_Claims_About_the_RSS_s_Role__0001__formatted_output.json",
+   "doc_title": "Historical Evidence Contradicts Modi's Claims About the RSS's Role ...",
+   "doc_url": "https://m.thewire.in/article/history/historical-evidence-contradicts-modis-claims-about-the-rsss-role-in-the-freedom-struggle",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Naushin Rehman - thewire.in"
+   ],
+   "doc_score": 4.5,
+   "site": "",
+   "pub_date": "2024-10-01",
+   "pub_date_source": "gemini (medium)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Historical_Evidence_Contradicts_Modi_s_Claims_About_the_RSS_s_Role__0001__formatted_output.json::2",
+   "sentence": "...which is perceived as an effort to misrepresent historical truths.",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author frames the government's action as a deliberate 'misrepresent[ation of] historical truths,' implying intentional falsification.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Historical_Evidence_Contradicts_Modi_s_Claims_About_the_RSS_s_Role__0001__formatted_output.json",
+   "doc_title": "Historical Evidence Contradicts Modi's Claims About the RSS's Role ...",
+   "doc_url": "https://m.thewire.in/article/history/historical-evidence-contradicts-modis-claims-about-the-rsss-role-in-the-freedom-struggle",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Naushin Rehman - thewire.in"
+   ],
+   "doc_score": 4.5,
+   "site": "",
+   "pub_date": "2024-10-01",
+   "pub_date_source": "gemini (medium)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Historical_Evidence_Contradicts_Modi_s_Claims_About_the_RSS_s_Role__0001__formatted_output.json::3",
+   "sentence": "Are facts that expose the RSS's true role being concealed?",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This rhetorical question uses innuendo to suggest a sinister conspiracy of concealing facts without making a direct, falsifiable claim.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Historical_Evidence_Contradicts_Modi_s_Claims_About_the_RSS_s_Role__0001__formatted_output.json",
+   "doc_title": "Historical Evidence Contradicts Modi's Claims About the RSS's Role ...",
+   "doc_url": "https://m.thewire.in/article/history/historical-evidence-contradicts-modis-claims-about-the-rsss-role-in-the-freedom-struggle",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Naushin Rehman - thewire.in"
+   ],
+   "doc_score": 4.5,
+   "site": "",
+   "pub_date": "2024-10-01",
+   "pub_date_source": "gemini (medium)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -18,7 +18,7 @@
 
         <div v-if="periods.length" class="strip" :aria-label="`${type} report periods`">
           <div class="strip__head">
-            <span>{{ type === 'monthly' ? 'Claims per publication month' : 'Detections per ' + (type === 'weekly' ? 'week' : 'day') }}</span>
+            <span>{{ type === 'monthly' ? 'Claims per publication month' : 'Claims per publication ' + (type === 'weekly' ? 'week' : 'day') }}</span>
             <span class="strip__nav">
               <button type="button" :disabled="pos <= 0" aria-label="Previous period" @click="step(-1)">‹</button>
               <select v-model="period" aria-label="Choose period">
@@ -35,7 +35,7 @@
               class="bar"
               :class="{ on: p.period === period, 'has-narr': p.has_narrative }"
               :style="{ '--h': `${Math.max(4, (p.claims / stripMax) * 100)}%`, '--d': `${Math.min(i, 40) * 12}ms` }"
-              :title="`${label(p.period)}: ${p.claims} ${type === 'monthly' ? 'claims' : 'detections'}${p.has_narrative ? ' · narrative' : ''}`"
+              :title="`${label(p.period)}: ${p.claims} claims${p.has_narrative ? ' · narrative' : ''}`"
               @click="period = p.period"
             ><i></i></button>
           </div>
@@ -65,7 +65,7 @@
           <p class="basis">
             <strong>{{ label(report.period) }}</strong> · grouped by {{ report.date_basis }}
             <template v-if="report.type === 'monthly'"> · {{ report.coverage.claims_with_month }} of {{ report.coverage.claims_total }} claims in the corpus have a publication month</template>
-            <template v-else-if="report.detected_source?.file_mtime"> · detection date taken from file modification time</template>
+            <template v-else-if="report.coverage"> · {{ report.coverage.claims_day_precise }} of {{ report.coverage.claims_total }} claims in the corpus have an exact publication day; the rest appear only in monthly reports</template>
           </p>
 
           <!-- narrative (monthly) -->
@@ -188,9 +188,9 @@
           <!-- detections (daily / weekly) -->
           <section v-if="report.type !== 'monthly' && report.detections" class="det" aria-labelledby="det-h">
             <div class="det__bar">
-              <h2 id="det-h">{{ report.detections.length }} detections</h2>
+              <h2 id="det-h">{{ report.detections.length }} claims</h2>
               <label class="search">
-                <span class="sr-only">Filter detections</span>
+                <span class="sr-only">Filter claims</span>
                 <input v-model="q" type="search" placeholder="Filter by text, source or cluster" />
               </label>
               <div class="seg" role="group" aria-label="Severity filter">
@@ -206,7 +206,7 @@
                 <ClaimItem :claim="asClaim(d)" :index="i + 1" />
               </div>
             </div>
-            <p v-if="!filteredDetections.length" class="muted">No detections match.</p>
+            <p v-if="!filteredDetections.length" class="muted">No claims match.</p>
             <div v-if="shownDetections.length < filteredDetections.length" class="more">
               <button type="button" class="back" @click="limit += 30">Show {{ Math.min(30, filteredDetections.length - shownDetections.length) }} more</button>
             </div>
@@ -239,8 +239,8 @@ const types = [
 ]
 const ledes = {
   monthly: 'Monthly statistics and narrative trends, grouped by when each document was published, with month-on-month movement and a Gemini-written trend commentary.',
-  weekly: 'Every claim detected in the week, with severity, source and theme breakdowns and the change from the previous week.',
-  daily: 'Every claim detected on the day, instance by instance, with its score, rebuttal and source.',
+  weekly: 'Every claim published in the week, with severity, source and theme breakdowns and the change from the previous week.',
+  daily: 'Every claim published on the day, instance by instance, with its score, rebuttal and source.',
 }
 
 const index = ref(null)
@@ -329,7 +329,7 @@ const kpis = computed(() => {
   if (!r) return []
   const mv = r.movement
   return [
-    { label: type.value === 'monthly' ? 'Claims' : 'Detections', value: r.stats.counts.claims, move: mv.counts.claims },
+    { label: 'Claims', value: r.stats.counts.claims, move: mv.counts.claims },
     { label: 'Documents', value: r.stats.counts.documents, move: mv.counts.documents },
     { label: 'Avg score', value: r.stats.score.avg, move: mv.avg_score, decimals: 1 },
     { label: 'Red flags', value: r.stats.counts.red_flags, move: mv.counts.red_flags },

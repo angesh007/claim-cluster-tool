@@ -1,0 +1,798 @@
+{
+ "type": "weekly",
+ "period": "2025-W41",
+ "previous_period": "2025-W40",
+ "range": [
+  "2025-10-06",
+  "2025-10-12"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:12",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 12
+ },
+ "stats": {
+  "counts": {
+   "claims": 12,
+   "documents": 1,
+   "clusters": 2,
+   "unclustered_claims": 10,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.58,
+   "max": 8
+  },
+  "severity": {
+   "low": 3,
+   "medium": 4,
+   "high": 3,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 12
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   },
+   {
+    "method": "D32 Inducing Perpetrator Stigma via Decontextualized History",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "C31 Attribution of All Societal Ills",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "C21 Collective Guilt and Punishment",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": 5,
+   "Negative Stereotyping of RSS": 4,
+   "Misrepresentation of RSS": 2,
+   "Dehumanization or Hate Speech": 2,
+   "Blaming RSS for Societal Problems": 2,
+   "Justification of Harm/Discrimination": 1
+  },
+  "themes": {
+   "unclustered": 10,
+   "freedom-struggle-british": 1,
+   "electoral-polarisation": 1,
+   "victimhood-narrative": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00013",
+    "name": "RSS played no role in freedom struggle",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00024",
+    "name": "RSS exploits Hindu sentiments for politics",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "On its 100th Year, RSS Emerges with Extra Shine Thanks to Media's ...",
+    "url": "https://m.thewire.in/article/media/backstory-rss-extra-shine-media-polish",
+    "source_type": "Media",
+    "claims": 12,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 12,
+    "prev": 47,
+    "diff": -35,
+    "pct": -74.5
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 4,
+    "diff": -3,
+    "pct": -75.0
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 10,
+    "diff": -8,
+    "pct": -80.0
+   },
+   "unclustered_claims": {
+    "cur": 10,
+    "prev": 36,
+    "diff": -26,
+    "pct": -72.2
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "avg_score": {
+   "cur": 5.58,
+   "prev": 5.06,
+   "diff": 0.52,
+   "pct": 10.3
+  },
+  "severity": {
+   "medium": {
+    "cur": 4,
+    "prev": 16,
+    "diff": -12,
+    "pct": -75.0
+   },
+   "high": {
+    "cur": 3,
+    "prev": 12,
+    "diff": -9,
+    "pct": -75.0
+   },
+   "low": {
+    "cur": 3,
+    "prev": 16,
+    "diff": -13,
+    "pct": -81.2
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 3,
+    "diff": -1,
+    "pct": -33.3
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 12,
+    "prev": 47,
+    "diff": -35,
+    "pct": -74.5
+   }
+  },
+  "harm_categories": {
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 5,
+    "prev": 12,
+    "diff": -7,
+    "pct": -58.3
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 25,
+    "diff": -21,
+    "pct": -84.0
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 2,
+    "prev": 3,
+    "diff": -1,
+    "pct": -33.3
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 5,
+    "diff": -3,
+    "pct": -60.0
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 17,
+    "diff": -15,
+    "pct": -88.2
+   },
+   "Justification of Harm/Discrimination": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "Guilt by Association": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 10,
+    "prev": 36,
+    "diff": -26,
+    "pct": -72.2
+   },
+   "electoral-polarisation": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "freedom-struggle-british": {
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   "victimhood-narrative": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "extremist-label": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "flag-constitution": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "gandhi-assassination": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "hindu-supremacy": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "low-value": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "nazi-fascist-comparison": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "parallel-deep-state": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "victimhood-narrative",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "gandhi-assassination",
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 1,
+    "prev": 3,
+    "diff": -2,
+    "pct": -66.7
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "extremist-label",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json::10",
+   "sentence": "while the parent body wears a \"peaceable\", \"reasonable\" face of \"inclusiveness\", its progeny are allowed to go on regular hate rampages.",
+   "score": 8,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This promotes a conspiracy theory of a deceptive RSS directing its affiliates ('progeny') to commit violence ('hate rampages') while maintaining a benign facade.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json",
+   "doc_title": "On its 100th Year, RSS Emerges with Extra Shine Thanks to Media's ...",
+   "doc_url": "https://m.thewire.in/article/media/backstory-rss-extra-shine-media-polish",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire's Ombudsperson - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json::11",
+   "sentence": "When a shoe is thrown at the Chief Justice of India in his courtroom, the viewer has no clue that the mind that perpetrated that utterly vicious, casteist and condemnable act has been shaped by the ideologues of the RSS in their \"man-making\" project.",
+   "score": 8,
+   "method": "C21 Collective Guilt and Punishment",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Dehumanization or Hate Speech",
+    "Justification of Harm/Discrimination"
+   ],
+   "reasoning": "This statement assigns collective guilt by directly blaming the RSS's core ideology ('man-making' project) for a specific, violent criminal act by an individual.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json",
+   "doc_title": "On its 100th Year, RSS Emerges with Extra Shine Thanks to Media's ...",
+   "doc_url": "https://m.thewire.in/article/media/backstory-rss-extra-shine-media-polish",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire's Ombudsperson - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json::9",
+   "sentence": "The Sangh has become \"inclusive\" by ensuring the erasure of the Other, with direct assistance from the media.",
+   "score": 7,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement cynically reinterprets a positive action ('inclusiveness') as a sinister act ('erasure of the Other'), denying any possibility of good intent.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json",
+   "doc_title": "On its 100th Year, RSS Emerges with Extra Shine Thanks to Media's ...",
+   "doc_url": "https://m.thewire.in/article/media/backstory-rss-extra-shine-media-polish",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire's Ombudsperson - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json::3",
+   "sentence": "In fact, on many occasions, it actually worked against it",
+   "score": 6,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "1.10 Historically, RSS collaborated with the British, opposing key nationalist campaigns like Quit India",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a direct and unsubstantiated accusation of treason, claiming the organization actively worked against the national liberation movement.",
+   "rebuttal": "The RSS focused on consolidating Hindu society to ensure that once the British left, India would not be fragmented again. The strategy was to preserve organizational strength for the protection of society during the chaotic transition of power (Partition) rather than courting immediate arrest as an entity. This was a defensive cultural response to ensure survival and continuity against colonial forces.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json",
+   "doc_title": "On its 100th Year, RSS Emerges with Extra Shine Thanks to Media's ...",
+   "doc_url": "https://m.thewire.in/article/media/backstory-rss-extra-shine-media-polish",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire's Ombudsperson - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json::4",
+   "sentence": "Today, when every attempt is being made to transform historical facts to better conform to the narratives of power, the value of such documentation - an important function of everyday reporting - cannot be underlined emphatically enough.",
+   "score": 6,
+   "method": "D32 Inducing Perpetrator Stigma via Decontextualized History",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The author uses historical documentation about the post-assassination ban to impose a permanent perpetrator stigma, ignoring legal exonerations and context.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json",
+   "doc_title": "On its 100th Year, RSS Emerges with Extra Shine Thanks to Media's ...",
+   "doc_url": "https://m.thewire.in/article/media/backstory-rss-extra-shine-media-polish",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire's Ombudsperson - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json::2",
+   "sentence": "this was an organisation that did nothing, literally zilch, to win independence for this country",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Asserts a contested historical claim ('did nothing, literally zilch') as an absolute fact to delegitimize the organization's nationalistic credentials.",
+   "rebuttal": "The RSS was founded to address the root cause of India's weakness—lack of national unity—which was seen as essential for sustaining freedom. RSS volunteers (Swayamsevaks) participated in various movements, including the 1930 Jungle Satyagraha. The organization focused on 'man-making' to create a disciplined society capable of achieving and maintaining Swaraj (self-rule), viewing independence as a civilizational restoration beyond just the transfer of political power.",
+   "rebuttal_source": "https://www.archivesofrss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json",
+   "doc_title": "On its 100th Year, RSS Emerges with Extra Shine Thanks to Media's ...",
+   "doc_url": "https://m.thewire.in/article/media/backstory-rss-extra-shine-media-polish",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire's Ombudsperson - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00013",
+   "cluster_name": "RSS played no role in freedom struggle",
+   "tags": [
+    "freedom-struggle-british"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json::5",
+   "sentence": "Graphic accounts of the manner the RSS was deeply embedded in the mobs that took part in that savage destruction, attacked journalists and set fire to Muslim homes, did make it to newspapers.",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'savage destruction' is extreme, emotionally charged invective used to describe the actions of mobs linked to the RSS.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json",
+   "doc_title": "On its 100th Year, RSS Emerges with Extra Shine Thanks to Media's ...",
+   "doc_url": "https://m.thewire.in/article/media/backstory-rss-extra-shine-media-polish",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire's Ombudsperson - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json::8",
+   "sentence": "The year 2025 appears to mark the fruition of the RSS's silent project... of merging Hindutva with nationalism and erasing the boundaries between Nation, Religion, and Itself.",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.5 RSS is a long-term, expansionist social project spanning decades, if not centuries to achieve their goal.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'silent project' frames the RSS's ideological goals as a secret, long-term conspiracy.",
+   "rebuttal": "The RSS is a long-term project aimed at the restoration of Swaraj (self-rule) at the level of consciousness and the preservation of a civilizational continuum. This is not 'expansionist' in an imperial sense but restorative. It aims to reconnect society with deep civilizational roots like desha and dharma that were eroded by colonization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json",
+   "doc_title": "On its 100th Year, RSS Emerges with Extra Shine Thanks to Media's ...",
+   "doc_url": "https://m.thewire.in/article/media/backstory-rss-extra-shine-media-polish",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire's Ombudsperson - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json::12",
+   "sentence": "That, after all, has been and will always be the RSS's ultimate design.",
+   "score": 5,
+   "method": "D27 Refusal to Acknowledge Nuance, Evolution, or Internal Debate",
+   "topic": "2.5 RSS is a long-term, expansionist social project spanning decades, if not centuries to achieve their goal.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The phrase 'has been and will always be' presents the RSS as a monolithic, unchanging entity with a singular, sinister 'ultimate design,' denying any possibility of evolution.",
+   "rebuttal": "The RSS is a long-term project aimed at the restoration of Swaraj (self-rule) at the level of consciousness and the preservation of a civilizational continuum. This is not 'expansionist' in an imperial sense but restorative. It aims to reconnect society with deep civilizational roots like desha and dharma that were eroded by colonization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json",
+   "doc_title": "On its 100th Year, RSS Emerges with Extra Shine Thanks to Media's ...",
+   "doc_url": "https://m.thewire.in/article/media/backstory-rss-extra-shine-media-polish",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire's Ombudsperson - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json::1",
+   "sentence": "Not once did they ask what really constitutes such \"nation building\" when the Constitution of the country is simultaneously being eroded.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The sentence uses innuendo to link the RSS's 'nation building' project directly with the erosion of the Constitution without providing evidence.",
+   "rebuttal": "The critique of the Constitution during its inception was not a rejection of law or justice, but a debate regarding its reliance on Western political frameworks over indigenous Dharmic principles. However, the RSS accepts the Constitution and views its core values through the lens of Indian civilization. The objection to 'secularism' is specifically against the Western model that enforces a separation of church and state alien to India, whereas the RSS advocates for the Indic concept of 'Sarva Dharma Sambhava' (equal respect for all paths), which ensures genuine pluralism without erasing cultural identity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json",
+   "doc_title": "On its 100th Year, RSS Emerges with Extra Shine Thanks to Media's ...",
+   "doc_url": "https://m.thewire.in/article/media/backstory-rss-extra-shine-media-polish",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire's Ombudsperson - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json::6",
+   "sentence": "To achieve its political ends, the Sangh parivar has wantonly exploited religious sentiments.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "3.3 This is an aggressive anti-Muslim, anti-Christian posture. And Sikhism must be assimilated as a “Hindu sect,” undermining its distinct identity.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Attributes malicious intent ('wantonly exploited') to the organization's actions, presenting it as an established fact without providing specific evidence.",
+   "rebuttal": "Hindutva operates as a civilizational umbrella that respects the 'anekāntavāda' (many-sided truth) of Indic traditions, viewing Sikhism as an integral part of the Dharmic family rather than erasing its distinctness. Regarding Muslims and Christians, the stance is based on mutual respect and loyalty to the nation's integrity, opposing only separatist or supremacist ideologies that place foreign allegiance above the civilizational continuity of India.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json",
+   "doc_title": "On its 100th Year, RSS Emerges with Extra Shine Thanks to Media's ...",
+   "doc_url": "https://m.thewire.in/article/media/backstory-rss-extra-shine-media-polish",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire's Ombudsperson - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00024",
+   "cluster_name": "RSS exploits Hindu sentiments for politics",
+   "tags": [
+    "electoral-polarisation",
+    "victimhood-narrative"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json::7",
+   "sentence": "Its brand of nationalism...has sown seeds of distrust and divisiveness.",
+   "score": 4,
+   "method": "C31 Attribution of All Societal Ills",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [],
+   "reasoning": "This statement blames the RSS's ideology for broad, negative societal outcomes like 'distrust and divisiveness,' treating it as a universal scapegoat.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "On_its_100th_Year__RSS_Emerges_with_Extra_Shine_Thanks_to_Media_s__0001__formatted_output.json",
+   "doc_title": "On its 100th Year, RSS Emerges with Extra Shine Thanks to Media's ...",
+   "doc_url": "https://m.thewire.in/article/media/backstory-rss-extra-shine-media-polish",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire's Ombudsperson - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2025-10-11",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

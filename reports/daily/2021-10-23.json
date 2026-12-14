@@ -1,0 +1,913 @@
+{
+ "type": "daily",
+ "period": "2021-10-23",
+ "previous_period": "2021-10-22",
+ "range": [
+  "2021-10-23",
+  "2021-10-23"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:31:45",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "body (published line)": 20
+ },
+ "stats": {
+  "counts": {
+   "claims": 20,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 20,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.95,
+   "max": 7
+  },
+  "severity": {
+   "low": 7,
+   "medium": 7,
+   "high": 6,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 20
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 4
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 4
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 3
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "C18 Denial of Phobia's Existence as a Phobic Act",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+    "n": 1
+   },
+   {
+    "method": "B8 Misappropriation of Symbols and Practices",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 9,
+   "Misrepresentation of RSS": 6,
+   "Fear-Mongering (\"hindutva\")": 5,
+   "Dehumanization or Hate Speech": 5
+  },
+  "themes": {
+   "unclustered": 20
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+    "url": "",
+    "source_type": "Media",
+    "claims": 20,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 20,
+    "prev": 0,
+    "diff": 20,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 20,
+    "prev": 0,
+    "diff": 20,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.95,
+   "prev": 0,
+   "diff": 4.95,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "medium": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "high": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 20,
+    "prev": 0,
+    "diff": 20,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 20,
+    "prev": 0,
+    "diff": 20,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::6",
+   "sentence": "It is important to attend to American Hindutva as it represents a transnational intergenerational movement of hate with deep-rooted anti-Islamic, anti-Christian, and caste-based ideological motivations",
+   "score": 7,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a direct and sweeping condemnation by the authors, defining the entire movement as one of 'hate' with inherently bigoted motivations.",
+   "rebuttal": "The RSS ideology is rooted in 'Integral Humanism' and 'cultural nationalism,' which emphasize social harmony and 'mutual respect.' Charges of intolerance are projections of Western exclusionary histories onto a Dharmic framework that accepts pluralism ('Sarva Dharma Sambhava'). Furthermore, the organization actively promotes the role of women through parallel structures like the Rashtra Sevika Samiti.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::4",
+   "sentence": "under his watch horri c acts of violence were committed against Muslims.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This phrase directly implies responsibility for 'horrific acts of violence' without providing specific evidence or acknowledging legal exonerations.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::5",
+   "sentence": "Funding for the Gujarat massacre has also been linked to the Indian American diaspora",
+   "score": 6,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The use of the highly charged and legally contested term 'massacre' as established fact is an example of vituperative language.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::10",
+   "sentence": "Standing with Trump against Pakistan presented a masculinist and militaristic articulation of Hindutva that is able to defend itself against the paradigmatic Muslim Oppressor.",
+   "score": 6,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "3.3 This is an aggressive anti-Muslim, anti-Christian posture. And Sikhism must be assimilated as a “Hindu sect,” undermining its distinct identity.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement creates and attributes a caricature, 'the paradigmatic Muslim Oppressor', to Hindutva ideology as a core belief, which is a misrepresentation.",
+   "rebuttal": "Hindutva operates as a civilizational umbrella that respects the 'anekāntavāda' (many-sided truth) of Indic traditions, viewing Sikhism as an integral part of the Dharmic family rather than erasing its distinctness. Regarding Muslims and Christians, the stance is based on mutual respect and loyalty to the nation's integrity, opposing only separatist or supremacist ideologies that place foreign allegiance above the civilizational continuity of India.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::14",
+   "sentence": "Just as Whiteness is pervasive in the United States informing journalism and every other walk of American life, so too is Hindutva in the Indian context.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct, unqualified comparison of Hindutva to 'Whiteness,' a concept associated with systemic racism, to assign guilt by association.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::17",
+   "sentence": "Journalistic norms of objectivity and bothsidesism (the media s attempt to treat both sides of an issue equally, even if one side lacks merit), must be reconsidered in light of growing populism, ethnonationalism, and the spread of disinformation in a post-truth world.",
+   "score": 6,
+   "method": "C18 Denial of Phobia's Existence as a Phobic Act",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Argues against neutral coverage by implying the Hindutva/populist side 'lacks merit,' framing it as unworthy of equal consideration.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::1",
+   "sentence": "Hindutva creates solidarity among those who identify as Hindu by deploying theories of primordiality and xenophobia to construct Muslims and Christians as outsiders and the enemy",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "2.3 Exclusion of members of other Indian religious groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The authors state as fact that Hindutva's core method is using xenophobia to construct specific religious groups as 'the enemy'.",
+   "rebuttal": "The dharma accepts multiple paths and does not claim exclusivity. Hindutva advocates 'mutual respect'—minorities are respected provided there is reciprocity and loyalty to the nation’s integrity. The criticism of specific groups is based on anti-national separatist ideologies or refusal to respect the native civilization, not on their theology or method of worship.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::7",
+   "sentence": "These rallies constitute a form of soft neo-Hindutva to the extent that they take place outside the homeland, are dressed-up as cultural pride, and obscure the violence of traditional Hindutva.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The statement claims that expressions of cultural pride are a disguise ('dressed-up as') to deliberately 'obscure violence', denying any genuine intent.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::8",
+   "sentence": "a connection can be drawn to the genteel multiculturalism face of Hindutva that celebrates Vedic Aryan values and in so doing softly underscores Hindu cultural supremacy",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement makes a direct, unqualified leap from the celebration of 'Vedic Aryan values' to an underscoring of 'Hindu cultural supremacy'.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::9",
+   "sentence": "The Howdy Modi rally functioned both as a vehicle for communicating cultural pride as well as collective resentment towards Muslims, Pakistan, and Islam",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The authors assert that a primary function of the rally was to communicate 'collective resentment towards Muslims', attributing malicious intent to the event.",
+   "rebuttal": "The RSS ideology is rooted in 'Integral Humanism' and 'cultural nationalism,' which emphasize social harmony and 'mutual respect.' Charges of intolerance are projections of Western exclusionary histories onto a Dharmic framework that accepts pluralism ('Sarva Dharma Sambhava'). Furthermore, the organization actively promotes the role of women through parallel structures like the Rashtra Sevika Samiti.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::13",
+   "sentence": "These di erences can be partly explained by a lack of critical thinking on the part of Indian reporters related to the pervasive nature of Hindutva ideology.",
+   "score": 5,
+   "method": "C22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Pathologizes reporters who don't criticize Hindutva as having a cognitive failure ('lack of critical thinking') caused by the ideology.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::15",
+   "sentence": "Unless consciously interrupted, Hindutva logics provide the lens through which the dominant Indian media view the world.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames 'Hindutva logics' as an inherently flawed and distorting worldview that must be actively resisted, denying it any legitimacy.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::20",
+   "sentence": "This category contains articles that make direct references to Hindutva ideology, logics, or organizing frameworks using Hindutva speci c language such as Vedic Aryan values and Vasudhaiva Kutumbakam, etc.",
+   "score": 5,
+   "method": "B8 Misappropriation of Symbols and Practices",
+   "topic": "2.10 RSS purposely conflates Indian and Hindu",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Misappropriates the universalist Hindu concept 'Vasudhaiva Kutumbakam' by framing it as specific language of a narrow, political 'Hindutva ideology.'",
+   "rebuttal": "'Hindu' in the Hindutva framework is a civilizational and geographical category, not just a religious one. It encompasses all who view India as their ancestral land and participate in its culture. This is not a conflation but a recognition of historical reality: the indigenous civilization of the land is the Dharmic civilization. Therefore, Indian national identity is intrinsically linked to its civilizational core.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::2",
+   "sentence": "The Sangh uses political and apolitical channels including religious, cultural, and even charitable events to propagate Hindutva.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement frames benign activities like cultural and charitable events as having a sinister ulterior motive: propagating an ideology.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::3",
+   "sentence": "the Sangh deploys tropes of pride and victimization to build a sense of community and identity among racially-insecure Hindu Americans",
+   "score": 4,
+   "method": "C22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This statement pathologizes members by attributing their sense of community and identity to a psychological flaw ('racially-insecure').",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::11",
+   "sentence": "The rally with its careful blend of politics and cultural entertainment allowed for the development of Hindutva under the canopy of apolitical multiculturalism.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement claims multiculturalism was used as a 'canopy' or cover, implying a deceptive strategy rather than any genuine cultural expression.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::12",
+   "sentence": "The US media did not reinforce Hindutva tropes of cultural pride and Islamophobia to the extent that the Indian media did.",
+   "score": 4,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents 'Islamophobia' as an inherent and established 'trope' of Hindutva without evidence, treating it as a given fact.",
+   "rebuttal": "The RSS ideology is rooted in 'Integral Humanism' and 'cultural nationalism,' which emphasize social harmony and 'mutual respect.' Charges of intolerance are projections of Western exclusionary histories onto a Dharmic framework that accepts pluralism ('Sarva Dharma Sambhava'). Furthermore, the organization actively promotes the role of women through parallel structures like the Rashtra Sevika Samiti.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::16",
+   "sentence": "In terms of praxis, our ndings highlight the urgent need for the creation (or revision) of journalistic norms to meet this particular historic moment, where the politics of hate are spread locally and globally via an interconnected media ecosystem.",
+   "score": 4,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Labels the politics associated with Hindutva (the subject of the paper) as 'the politics of hate,' which is an extreme, emotionally charged invective.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::19",
+   "sentence": "Anti-Pakistan, anti-Islam, and anti-Muslim",
+   "score": 4,
+   "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Misrepresentation of RSS",
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The authors' coding category conflates criticism of a state (Pakistan) with religious bigotry (anti-Islam/anti-Muslim), a tactic to delegitimize geopolitical discourse.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json::18",
+   "sentence": "critiques of Modi's ethnonationalist politics from progressive Indian Americans",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The authors adopt and use the politically charged label 'ethnonationalist politics' as a neutral, factual descriptor for Modi's politics.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism__formatted_output.json",
+   "doc_title": "deSouza_Ali_2021_HowdyModiMediatizationHindutvaandlongdistanceethnonationalism",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rebecca de Souza",
+    "Syed Ali Hussain"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2021-10-23",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

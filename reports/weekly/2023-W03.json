@@ -1,0 +1,367 @@
+{
+ "type": "weekly",
+ "period": "2023-W03",
+ "previous_period": "2023-W02",
+ "range": [
+  "2023-01-16",
+  "2023-01-22"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:27:59",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 5
+ },
+ "stats": {
+  "counts": {
+   "claims": 5,
+   "documents": 2,
+   "clusters": 0,
+   "unclustered_claims": 5,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.8,
+   "max": 6
+  },
+  "severity": {
+   "low": 2,
+   "medium": 2,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 5
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 4,
+   "Dehumanization or Hate Speech": 2,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 5
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "BBC Film Unveils Unseen UK Govt Gujarat Riots Inquiry ...",
+    "url": "https://livewire.thewire.in/livewire/bbc-film-unveils-unseen-uk-govt-gujarat-riots-inquiry-report-which-holds-modi-directly-responsible/",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   },
+   {
+    "title": "Why RSS-backed outfit will celebrate Vaikom Satyagraha ...",
+    "url": "https://www.indiatoday.in/india-today-insight/story/why-rss-backed-outfit-will-celebrate-vaikom-satyagraha-centenary-in-kerala-2324644-2023-01-21",
+    "source_type": "Media",
+    "claims": 2,
+    "doc_score": 5.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.8,
+   "prev": 0,
+   "diff": 4.8,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "BBC_Film_Unveils_Unseen_UK_Govt_Gujarat_Riots_Inquiry__0001__formatted_output.json::1",
+   "sentence": "We described it as a pogrom - a deliberate, and politically driven effort targeted at the Muslim community.",
+   "score": 6,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 pogrom",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the highly-charged term 'pogrom,' a listed slur, to describe the violence, which constitutes severe demonization.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BBC_Film_Unveils_Unseen_UK_Govt_Gujarat_Riots_Inquiry__0001__formatted_output.json",
+   "doc_title": "BBC Film Unveils Unseen UK Govt Gujarat Riots Inquiry ...",
+   "doc_url": "https://livewire.thewire.in/livewire/bbc-film-unveils-unseen-uk-govt-gujarat-riots-inquiry-report-which-holds-modi-directly-responsible/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2023-01-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "BBC_Film_Unveils_Unseen_UK_Govt_Gujarat_Riots_Inquiry__0001__formatted_output.json::2",
+   "sentence": "The violence was widely reported to have been organised by an extremist Hindu nationalist group - the VHP.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Labels an RSS affiliate (VHP) as an 'extremist' group and accuses it of organizing violence without providing evidence in the text.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BBC_Film_Unveils_Unseen_UK_Govt_Gujarat_Riots_Inquiry__0001__formatted_output.json",
+   "doc_title": "BBC Film Unveils Unseen UK Govt Gujarat Riots Inquiry ...",
+   "doc_url": "https://livewire.thewire.in/livewire/bbc-film-unveils-unseen-uk-govt-gujarat-riots-inquiry-report-which-holds-modi-directly-responsible/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2023-01-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_RSS-backed_outfit_will_celebrate_Vaikom_Satyagraha__0001__formatted_output.json::1",
+   "sentence": "RSS leaders, with their superiority of Brahminical leniency based on the caste system, were against lower-caste people accessing public roads.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "1.2 Golwalkar provided the RSS with racist, ethno nationalistic, casteist ideology.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses RSS leaders of harboring bigoted, caste-supremacist views and opposing social reform, a claim presented without evidence.",
+   "rebuttal": "Labeling Hindutva as 'ethno-nationalism' misapplies Western categories to an Indian reality. There is no 'ethnos' in the Western biological sense; the unity is based on sanskriti (culture) and dharma (ethical code), not blood or race. The accusation of racism ignores that the framework is spiritual and integrative, where even diverse communities are bound by shared sacred geography and moral culture, not ethnic exclusion.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS-backed_outfit_will_celebrate_Vaikom_Satyagraha__0001__formatted_output.json",
+   "doc_title": "Why RSS-backed outfit will celebrate Vaikom Satyagraha ...",
+   "doc_url": "https://www.indiatoday.in/india-today-insight/story/why-rss-backed-outfit-will-celebrate-vaikom-satyagraha-centenary-in-kerala-2324644-2023-01-21",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2023-01-21",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "BBC_Film_Unveils_Unseen_UK_Govt_Gujarat_Riots_Inquiry__0001__formatted_output.json::3",
+   "sentence": "These were very serious claims - that Chief Minister Modi played a pretty active part in pulling back the police and in tacitly encouraging the Hindu extremists,",
+   "score": 4,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "9.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the broad, pejorative generalization 'Hindu extremists' to label perpetrators linked contextually to an RSS affiliate.",
+   "rebuttal": "Comparing the RSS to Fascism or Nazism imposes 'alien molds' on an Indian reality. The RSS structure is decentralized and volunteer-based, rooted in 'dharma' (duty) and 'family' concepts, not the totalitarian state worship of European fascism. Its goal is 'cultural nationalism' and 'swaraj' (self-rule), which is fundamentally different from Western authoritarian expansionism.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "BBC_Film_Unveils_Unseen_UK_Govt_Gujarat_Riots_Inquiry__0001__formatted_output.json",
+   "doc_title": "BBC Film Unveils Unseen UK Govt Gujarat Riots Inquiry ...",
+   "doc_url": "https://livewire.thewire.in/livewire/bbc-film-unveils-unseen-uk-govt-gujarat-riots-inquiry-report-which-holds-modi-directly-responsible/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2023-01-17",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Why_RSS-backed_outfit_will_celebrate_Vaikom_Satyagraha__0001__formatted_output.json::2",
+   "sentence": "But now they want to use the centenary of Vaikom Satyagraha for political advantage and to attract intellectuals.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Automatically interprets a commemorative action as having a sinister and purely cynical political motive, denying any possibility of genuine intent.",
+   "rebuttal": "Attributing sinister motives to humanitarian aid ('Seva') is a cynical attempt to delegitimize genuine social service. Swayamsevaks are trained to serve society selflessly as a part of their dharma. Disaster relief and community service are expressions of national solidarity and social responsibility, not covert intelligence operations or 'infiltration' tactics.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Why_RSS-backed_outfit_will_celebrate_Vaikom_Satyagraha__0001__formatted_output.json",
+   "doc_title": "Why RSS-backed outfit will celebrate Vaikom Satyagraha ...",
+   "doc_url": "https://www.indiatoday.in/india-today-insight/story/why-rss-backed-outfit-will-celebrate-vaikom-satyagraha-centenary-in-kerala-2324644-2023-01-21",
+   "doc_category": "Media",
+   "doc_authors": [
+    "indiatoday.in"
+   ],
+   "doc_score": 5.25,
+   "site": "",
+   "pub_date": "2023-01-21",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

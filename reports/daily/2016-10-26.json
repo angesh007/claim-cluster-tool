@@ -1,0 +1,586 @@
+{
+ "type": "daily",
+ "period": "2016-10-26",
+ "previous_period": "2016-10-25",
+ "range": [
+  "2016-10-26",
+  "2016-10-26"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:48",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 10
+ },
+ "stats": {
+  "counts": {
+   "claims": 10,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 9,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.8,
+   "max": 8
+  },
+  "severity": {
+   "low": 1,
+   "medium": 4,
+   "high": 4,
+   "severe": 1
+  },
+  "source_types": {
+   "Media": 10
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "C16 Gaslighting and Invalidation of Lived Experience",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 1
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 4,
+   "Misrepresentation of RSS": 3,
+   "Dehumanization or Hate Speech": 2,
+   "Fear-Mongering (\"hindutva\")": 2
+  },
+  "themes": {
+   "unclustered": 9,
+   "diaspora-abroad": 1,
+   "media-trolls": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00286",
+    "name": "Hindu right-wingers attack academics",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "dnaindia.com-The Rights problem with history",
+    "url": "",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.8,
+   "prev": 0,
+   "diff": 5.8,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "medium": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "diaspora-abroad": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "media-trolls": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "media-trolls",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "diaspora-abroad",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "dnaindia.com-The Rights problem with history__formatted_output.json::9",
+   "sentence": "the few Hindutva ideologues who have attempted to produce scholarship are typically tripped up by rookie mistakes-such as misusing evidence, plagiarism, and overly broad arguments",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "6.2 Contempt for scholars and academicians, and assault on true scholarship.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a severe, unsubstantiated accusation of academic criminality ('plagiarism') and incompetence against ideologues to discredit the entire movement.",
+   "rebuttal": "The critique is not against scholarship per se, but against a specific Eurocentric lens that equates history with material chronologies and dismisses Indic historical consciousness as 'myth.' Hindutva seeks to break the monopoly of these 'rules' set by Western academia, arguing that true scholarship must include indigenous perspectives and valid regional sources that have been systematically ignored.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "dnaindia.com-The Rights problem with history__formatted_output.json",
+   "doc_title": "dnaindia.com-The Rights problem with history",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-10-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "dnaindia.com-The Rights problem with history__formatted_output.json::4",
+   "sentence": "Neither is the issue alleged Hinduphobia - a strawman stand-in for any idea that undercuts Hindutva ideology.",
+   "score": 7,
+   "method": "C16 Gaslighting and Invalidation of Lived Experience",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Actively dismisses the concept of Hinduphobia as a fabricated 'strawman' used cynically, thus invalidating the group's concerns about prejudice.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "dnaindia.com-The Rights problem with history__formatted_output.json",
+   "doc_title": "dnaindia.com-The Rights problem with history",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-10-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "dnaindia.com-The Rights problem with history__formatted_output.json::10",
+   "sentence": "Unable to defend a fabricated history of India on scholarly grounds, many foot soldiers of the Hindu Right have turned to another response: bullying.",
+   "score": 7,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "6.1 high-profile boycotts, censorship demands, attacks, threats, and harassment of journalists, academics, artists and filmmakers (death threats, legal notices, online mobs).",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Frames alleged 'bullying' not as a misguided defense of beliefs, but as a malicious response stemming from an inability to defend a 'fabricated history,' thus rejecting any possibility of good intent.",
+   "rebuttal": "Public pressure and consumer activism are legitimate responses when events are perceived to promote hate or misinformation against a specific community. When sponsors or venues withdraw support, it often reflects their own assessment of the content's alignment with values of inclusivity and truth, rather than the result of coercion.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "dnaindia.com-The Rights problem with history__formatted_output.json",
+   "doc_title": "dnaindia.com-The Rights problem with history",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-10-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "dnaindia.com-The Rights problem with history__formatted_output.json::2",
+   "sentence": "Other Indologists have endured far worse, such as physical attacks and defamatory lawsuits and petitions.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "6.1 high-profile boycotts, censorship demands, attacks, threats, and harassment of journalists, academics, artists and filmmakers (death threats, legal notices, online mobs).",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes unsubstantiated accusations of serious criminal behavior ('physical attacks') against a broad group.",
+   "rebuttal": "Public pressure and consumer activism are legitimate responses when events are perceived to promote hate or misinformation against a specific community. When sponsors or venues withdraw support, it often reflects their own assessment of the content's alignment with values of inclusivity and truth, rather than the result of coercion.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "dnaindia.com-The Rights problem with history__formatted_output.json",
+   "doc_title": "dnaindia.com-The Rights problem with history",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-10-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "dnaindia.com-The Rights problem with history__formatted_output.json::5",
+   "sentence": "that version of history is transparently false.",
+   "score": 6,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Accuses the entire Hindu nationalist movement of basing its ideology on a 'transparently false' history, a sweeping claim of deliberate falsification.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "dnaindia.com-The Rights problem with history__formatted_output.json",
+   "doc_title": "dnaindia.com-The Rights problem with history",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-10-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "dnaindia.com-The Rights problem with history__formatted_output.json::1",
+   "sentence": "I am regularly the target of vicious personal attacks from members of the Hindu Right on the basis of my perceived religion, gender, and race.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "6.1 high-profile boycotts, censorship demands, attacks, threats, and harassment of journalists, academics, artists and filmmakers (death threats, legal notices, online mobs).",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the 'Hindu Right' of bigoted attacks based on religion, gender, and race without specific evidence in the immediate context.",
+   "rebuttal": "Public pressure and consumer activism are legitimate responses when events are perceived to promote hate or misinformation against a specific community. When sponsors or venues withdraw support, it often reflects their own assessment of the content's alignment with values of inclusivity and truth, rather than the result of coercion.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "dnaindia.com-The Rights problem with history__formatted_output.json",
+   "doc_title": "dnaindia.com-The Rights problem with history",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-10-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "dnaindia.com-The Rights problem with history__formatted_output.json::3",
+   "sentence": "Hindu Right-wingers usually give disingenuous reasons for their noxious attacks on academics.",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "6.1 high-profile boycotts, censorship demands, attacks, threats, and harassment of journalists, academics, artists and filmmakers (death threats, legal notices, online mobs).",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses vituperative language ('noxious attacks') and attributes malicious intent ('disingenuous reasons') to an entire group.",
+   "rebuttal": "Public pressure and consumer activism are legitimate responses when events are perceived to promote hate or misinformation against a specific community. When sponsors or venues withdraw support, it often reflects their own assessment of the content's alignment with values of inclusivity and truth, rather than the result of coercion.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "dnaindia.com-The Rights problem with history__formatted_output.json",
+   "doc_title": "dnaindia.com-The Rights problem with history",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-10-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00286",
+   "cluster_name": "Hindu right-wingers attack academics",
+   "tags": [
+    "diaspora-abroad",
+    "media-trolls"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "dnaindia.com-The Rights problem with history__formatted_output.json::7",
+   "sentence": "the Hindu Right sees only an inconvenient challenge to their monolithic narrative of Hindu civilisation under Islamic siege.",
+   "score": 5,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Frames the group's entire perspective as a simplistic and negative 'monolithic narrative' of being under siege, rejecting any nuance or good intent.",
+   "rebuttal": "Hindutva is a defensive cultural response meant to reclaim self-respect and continuity after colonial subjugation ('survival, not superiority'). Deendayal Upadhyaya articulated that the nation is a living organism rooted in dharma, rejecting the Western dichotomy of majority vs. minority domination. It asserts the harmony of diversity rather than the supremacy of one group over another.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "dnaindia.com-The Rights problem with history__formatted_output.json",
+   "doc_title": "dnaindia.com-The Rights problem with history",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-10-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "dnaindia.com-The Rights problem with history__formatted_output.json::8",
+   "sentence": "they erupt with fury to historical work that undermines their imagined golden age of Hindu civilisation.",
+   "score": 5,
+   "method": "C22 Pathologizing Members",
+   "topic": "6.2 Contempt for scholars and academicians, and assault on true scholarship.",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Pathologizes the group's reaction as irrational anger ('erupt with fury') and dismisses their historical view as an 'imagined golden age'.",
+   "rebuttal": "The critique is not against scholarship per se, but against a specific Eurocentric lens that equates history with material chronologies and dismisses Indic historical consciousness as 'myth.' Hindutva seeks to break the monopoly of these 'rules' set by Western academia, arguing that true scholarship must include indigenous perspectives and valid regional sources that have been systematically ignored.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "dnaindia.com-The Rights problem with history__formatted_output.json",
+   "doc_title": "dnaindia.com-The Rights problem with history",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-10-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "dnaindia.com-The Rights problem with history__formatted_output.json::6",
+   "sentence": "the diversity and syncretism that the Hindu Right wants to wash away.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Attributes a sinister motive ('wants to wash away' diversity) to the group's historical perspective without considering alternative interpretations.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "dnaindia.com-The Rights problem with history__formatted_output.json",
+   "doc_title": "dnaindia.com-The Rights problem with history",
+   "doc_url": "",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Audrey Truschke"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2016-10-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-03-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

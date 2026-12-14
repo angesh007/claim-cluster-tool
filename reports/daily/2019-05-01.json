@@ -1,0 +1,667 @@
+{
+ "type": "daily",
+ "period": "2019-05-01",
+ "previous_period": "2019-04-30",
+ "range": [
+  "2019-05-01",
+  "2019-05-01"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:41",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 12
+ },
+ "stats": {
+  "counts": {
+   "claims": 12,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 11,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.67,
+   "max": 8
+  },
+  "severity": {
+   "low": 2,
+   "medium": 3,
+   "high": 5,
+   "severe": 2
+  },
+  "source_types": {
+   "Media": 12
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "A29 Catastrophizing and Alarmism",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "A22 Pathologizing Members",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 8,
+   "Dehumanization or Hate Speech": 4,
+   "Misrepresentation of RSS": 2,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 11,
+   "hindu-rashtra": 1,
+   "institutions-capture": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00029",
+    "name": "RSS wants to destroy secular state and institutions",
+    "n": 1,
+    "avg_score": 8.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "The RSS is at war with India's past",
+    "url": "https://www.thehindu.com/opinion/op-ed/the-rss-is-at-war-with-indias-past/article26995457.ece",
+    "source_type": "Media",
+    "claims": 12,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.67,
+   "prev": 0,
+   "diff": 5.67,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "medium": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "institutions-capture",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "hindu-rashtra",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json::4",
+   "sentence": "The RSS and its creature the BJP want to wipe out and demolish the secular state and erect a Hindutva state based on the fascist 'Leader' principle.",
+   "score": 8,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement makes a direct and unqualified comparison of the RSS/BJP's ideology to a 'fascist ‘Leader’ principle,' which is a simplistic and ahistorical equivalency.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json",
+   "doc_title": "The RSS is at war with India's past",
+   "doc_url": "https://www.thehindu.com/opinion/op-ed/the-rss-is-at-war-with-indias-past/article26995457.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-05-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00029",
+   "cluster_name": "RSS wants to destroy secular state and institutions",
+   "tags": [
+    "hindu-rashtra",
+    "institutions-capture"
+   ],
+   "severity": "severe"
+  },
+  {
+   "key": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json::11",
+   "sentence": "Lastly, the RSS wants to eliminate the minorities, chiefly Muslims and Christians as minorities, and reduce them politically to being nonentities.",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accusing the RSS of wanting to 'eliminate the minorities' is an unsubstantiated and extreme accusation of genocidal or eliminationist intent.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json",
+   "doc_title": "The RSS is at war with India's past",
+   "doc_url": "https://www.thehindu.com/opinion/op-ed/the-rss-is-at-war-with-indias-past/article26995457.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-05-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json::5",
+   "sentence": "It would be sustained by a society from which religious tolerance is banished as was done, one hopes momentarily, in Gujarat before and after the 2002 pogrom.",
+   "score": 7,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The use of the word 'pogrom' is a highly charged term intended to invoke historical massacres, thereby demonizing the subject by association.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json",
+   "doc_title": "The RSS is at war with India's past",
+   "doc_url": "https://www.thehindu.com/opinion/op-ed/the-rss-is-at-war-with-indias-past/article26995457.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-05-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json::1",
+   "sentence": "The poison\" of Hindu right-wing communalism \"has spread alarmingly,",
+   "score": 6,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The word 'poison' is vituperative, framing an ideology as a toxic, corrupting substance rather than a political viewpoint.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json",
+   "doc_title": "The RSS is at war with India's past",
+   "doc_url": "https://www.thehindu.com/opinion/op-ed/the-rss-is-at-war-with-indias-past/article26995457.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-05-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json::6",
+   "sentence": "This is the 'Gujarat model' which the RSS and its pracharak Modi seek to replicate at the Centre.",
+   "score": 6,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "18.9 Describing \"dozens of lynchings\" by vigilantes \"all shown on social media for impacting the Muslim minority even more\" as systematic Hindutva campaign.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement uses innuendo to suggest that the 'Gujarat model' refers to the 2002 violence and that there is a sinister plan to replicate it nationally.",
+   "rebuttal": "While individual acts of violence are condemnable, attributing them to a systematic Hindutva campaign ignores the RSS's repeated calls for 'national cohesion' and the rule of law. Focusing exclusively on these incidents while ignoring violence against Hindus creates a skewed narrative that demonizes the entire community.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json",
+   "doc_title": "The RSS is at war with India's past",
+   "doc_url": "https://www.thehindu.com/opinion/op-ed/the-rss-is-at-war-with-indias-past/article26995457.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-05-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json::7",
+   "sentence": "Not only will India's democracy and secularism suffer, the India which the nation loves and the world admires will perish.",
+   "score": 6,
+   "method": "A29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [],
+   "reasoning": "The claim that India 'will perish' is an example of extreme, apocalyptic language designed to create fear and alarm.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json",
+   "doc_title": "The RSS is at war with India's past",
+   "doc_url": "https://www.thehindu.com/opinion/op-ed/the-rss-is-at-war-with-indias-past/article26995457.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-05-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json::9",
+   "sentence": "The RSS has set before itself this second task - the destruction of the Gandhi-Nehru state after brainwashing the nation into acceptance of Hindutva.",
+   "score": 6,
+   "method": "A22 Pathologizing Members",
+   "topic": "9.1 RSS shakhas brainwash against minorities",
+   "categories": [],
+   "reasoning": "The term 'brainwashing' pathologizes supporters by denying them agency and portraying their political beliefs as the result of mental coercion.",
+   "rebuttal": "Shakhas focus on 'Vṛddha Vyavasthā'—traditional protocols of discipline, patriotism, and character building. The goal is 'national cohesion,' not hatred. Calling the transmission of indigenous cultural values 'brainwashing' reveals a bias where only Western-approved education is seen as neutral, while Dharmic education is stigmatized as indoctrination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json",
+   "doc_title": "The RSS is at war with India's past",
+   "doc_url": "https://www.thehindu.com/opinion/op-ed/the-rss-is-at-war-with-indias-past/article26995457.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-05-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json::2",
+   "sentence": "what is at stake is the soul of India.",
+   "score": 5,
+   "method": "A29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [],
+   "reasoning": "This statement uses apocalyptic language ('soul of India') to frame the political situation as an existential crisis, which is a form of alarmism.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json",
+   "doc_title": "The RSS is at war with India's past",
+   "doc_url": "https://www.thehindu.com/opinion/op-ed/the-rss-is-at-war-with-indias-past/article26995457.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-05-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json::8",
+   "sentence": "The RSS is a menace to India; and not only to its minorities.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a sweeping, unsubstantiated accusation that frames the entire organization as a malicious threat to the nation, presented as an established fact.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json",
+   "doc_title": "The RSS is at war with India's past",
+   "doc_url": "https://www.thehindu.com/opinion/op-ed/the-rss-is-at-war-with-indias-past/article26995457.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-05-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json::12",
+   "sentence": "eliminate all opposition parties (\"Congress Mukt\", Modi's ideal) or absorb them;",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement deliberately misrepresents the political slogan 'Congress Mukt' (Congress-free) as a plan to physically 'eliminate' all opposition parties.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json",
+   "doc_title": "The RSS is at war with India's past",
+   "doc_url": "https://www.thehindu.com/opinion/op-ed/the-rss-is-at-war-with-indias-past/article26995457.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-05-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json::3",
+   "sentence": "the Indian Council of Historical Research became the first of the learned institutions to be 'reconstituted' to suit the tastes of the saffron rulers.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'saffron rulers' is a politically charged pejorative used to delegitimize the ruling government by associating it with a specific ideology in a derogatory manner.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json",
+   "doc_title": "The RSS is at war with India's past",
+   "doc_url": "https://www.thehindu.com/opinion/op-ed/the-rss-is-at-war-with-indias-past/article26995457.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-05-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json::10",
+   "sentence": "Modi is at work on this ignoble venture.",
+   "score": 3,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The phrase 'ignoble venture' is vituperative, attacking the character and motives of the subject rather than arguing a point.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_RSS_is_at_war_with_India_s_past__0001__formatted_output.json",
+   "doc_title": "The RSS is at war with India's past",
+   "doc_url": "https://www.thehindu.com/opinion/op-ed/the-rss-is-at-war-with-indias-past/article26995457.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "A.G. Noorani",
+    "thehindu.com"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2019-05-01",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

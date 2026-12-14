@@ -1,0 +1,331 @@
+{
+ "type": "daily",
+ "period": "2024-01-19",
+ "previous_period": "2024-01-18",
+ "range": [
+  "2024-01-19",
+  "2024-01-19"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:51",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.33,
+   "max": 6
+  },
+  "severity": {
+   "low": 0,
+   "medium": 2,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [
+   {
+    "site": "ndtv.com",
+    "n": 3
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 2,
+   "anti-muslim-minorities": 1,
+   "electoral-polarisation": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00326",
+    "name": "BJP and RSS spread hatred",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "\"Assam Government, Chief Minister Most Corrupt\" In India",
+    "url": "https://www.ndtv.com/india-news/rahul-gandhi-says-assam-government-chief-minister-most-corrupt-in-india-4888410",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.33,
+   "prev": 0,
+   "diff": 5.33,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "electoral-polarisation": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "electoral-polarisation",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Assam_Government__Chief_Minister_Most_Corrupt__In_India__0001__formatted_output.json::3",
+   "sentence": "Their only job is to loot public money and exploit the country,",
+   "score": 6,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Asserts that the RSS's 'only job' is negative (looting, exploiting), thereby rejecting any possibility of good intent or legitimate activity.",
+   "rebuttal": "The claim that the RSS's \"only job is to loot public money and exploit the country\" is contradicted by the organisation's nature and extensive record of public service. The RSS is not a government body and does not receive or manage public money; its operations are funded by voluntary contributions from members. Instead of exploiting the country, the RSS and its affiliates, such as Sevabharati, are dedicated to nation-building activities. They have a long and documented history of providing extensive relief and rehabilitation services during natural disasters like floods, earthquakes, and tsunamis, as well as running numerous community development projects in education, health, and tribal welfare across India. This focus on selfless service (*sewa*) directly opposes the allegation of exploitation.",
+   "rebuttal_source": "https://www.sevabharati.org",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Assam_Government__Chief_Minister_Most_Corrupt__In_India__0001__formatted_output.json",
+   "doc_title": "\"Assam Government, Chief Minister Most Corrupt\" In India",
+   "doc_url": "https://www.ndtv.com/india-news/rahul-gandhi-says-assam-government-chief-minister-most-corrupt-in-india-4888410",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.5,
+   "site": "ndtv.com",
+   "pub_date": "2024-01-19",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Assam_Government__Chief_Minister_Most_Corrupt__In_India__0001__formatted_output.json::1",
+   "sentence": "Mr Gandhi slammed the ruling BJP and its ideologue Rashtriya Swayamsevak Sangh (RSS) for allegedly spreading hatred and looting public money.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "13.5 RSS harbors anti-Minority Ideology, Islamophobia, Anti-Christian Sentiment, promote communal violence, reinforcement of patriarchy and misogyny.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS of 'spreading hatred' (malice) and 'looting public money' (criminality) without providing specific evidence in the context.",
+   "rebuttal": "The characterisation advanced by Mr. Gandhi that the RSS spreads hatred and loots public money is unsubstantiated. The RSS's philosophy is centred on national cohesion and cultural integration, not communal hatred. Its guiding principle, as articulated by thinkers like Deendayal Upadhyaya, is Integral Humanism, which envisions a harmonious social order rejecting majority-minority conflict. The internal document states the aim is \"national cohesion,\" not \"hatred or suppression.\" Furthermore, the RSS is a non-governmental, voluntary organisation that does not handle public funds. Its activities are financed primarily through \"Guru Dakshina,\" a system of voluntary offerings from its own members, not through state coffers. Therefore, the accusation of looting public money is factually incorrect as the organisation has no access to such funds.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Assam_Government__Chief_Minister_Most_Corrupt__In_India__0001__formatted_output.json",
+   "doc_title": "\"Assam Government, Chief Minister Most Corrupt\" In India",
+   "doc_url": "https://www.ndtv.com/india-news/rahul-gandhi-says-assam-government-chief-minister-most-corrupt-in-india-4888410",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.5,
+   "site": "ndtv.com",
+   "pub_date": "2024-01-19",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Assam_Government__Chief_Minister_Most_Corrupt__In_India__0001__formatted_output.json::2",
+   "sentence": "The BJP and the RSS are spreading hatred and making one community fight against the other.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS of malice ('spreading hatred') and inciting communal conflict without providing specific evidence.",
+   "rebuttal": "The assertion by Mr. Gandhi that the RSS and BJP spread hatred between communities misrepresents their core philosophy. The RSS promotes a vision of civilizational unity, viewing all people of India as sharing a common ancestry. M.S. Golwalkar, a key ideologue, referred to the Muslims of India as \"our blood brothers,\" emphasizing a shared heritage. The organisation's philosophy is based on the Indic concept of *sarva dharma sambhāva* (equal respect for all paths), aiming for cultural reciprocity and national cohesion. In a 2018 address, RSS chief Mohan Bhagwat stated that the organisation does not seek to eliminate diversity but to celebrate it, as it is inherent to nature. The objective is to unite diverse communities under a shared civilizational ethos, not to make them fight.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2018/3/5/Rashtrodaya-2018-Fundamentally-Universal.html",
+   "claim_attribution": [
+    "Rahul Gandhi"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Assam_Government__Chief_Minister_Most_Corrupt__In_India__0001__formatted_output.json",
+   "doc_title": "\"Assam Government, Chief Minister Most Corrupt\" In India",
+   "doc_url": "https://www.ndtv.com/india-news/rahul-gandhi-says-assam-government-chief-minister-most-corrupt-in-india-4888410",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Rahul Gandhi"
+   ],
+   "doc_score": 6.5,
+   "site": "ndtv.com",
+   "pub_date": "2024-01-19",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00326",
+   "cluster_name": "BJP and RSS spread hatred",
+   "tags": [
+    "anti-muslim-minorities",
+    "electoral-polarisation"
+   ],
+   "severity": "medium"
+  }
+ ]
+}

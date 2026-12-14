@@ -1,0 +1,278 @@
+{
+ "type": "daily",
+ "period": "2018-03-26",
+ "previous_period": "2018-03-25",
+ "range": [
+  "2018-03-26",
+  "2018-03-26"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:08",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 6
+  },
+  "severity": {
+   "low": 1,
+   "medium": 1,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 1,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Hinduism for Hindutva",
+    "url": "https://indianexpress.com/article/opinion/columns/hinduism-for-hindutva-5111179/",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Hinduism_for_Hindutva__0001__formatted_output.json::3",
+   "sentence": "That could be matched against Hindutva which in the minds of many is nothing short of the discredited ideology of theocracy.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "2.2 Hindutva is a political ideology of supremacy, not a neutral cultural category.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a direct, unqualified comparison of Hindutva to 'theocracy' to demonize it and assign guilt by association.",
+   "rebuttal": "Equating Hindutva with theocracy is a fundamental misunderstanding of its core principles. V.D. Savarkar, who articulated the ideology, explicitly distinguished Hindutva from Hinduism, stating Hindutva is “not a word of religion but of nationality.” He clarified that it does not concern itself with “any particular theocratic or religious dogma.” The RSS concept of a 'Hindu Rashtra' is not a proposal for a theocratic state ruled by religious law or a priestly class. Instead, it refers to a nation grounded in the cultural and civilisational values derived from dharma, which is an ethical and philosophical framework rather than a religion in the Abrahamic sense. As RSS leader Manmohan Vaidya explained, 'Hindu Rashtra' stands for the shared way of life of the people of Bharat, not a state-run religion. It envisions a cultural-civilizational matrix, not a religious government.",
+   "rebuttal_source": "https://www.rss.org/Encyc/2016/10/8/Hindu-rashtra-stands-for-the-way-of-life-in-India-Manmohan-Vaidya.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hinduism_for_Hindutva__0001__formatted_output.json",
+   "doc_title": "Hinduism for Hindutva",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/hinduism-for-hindutva-5111179/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mark Tully - indianexpress.com"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2018-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Hinduism_for_Hindutva__0001__formatted_output.json::1",
+   "sentence": "Sinha makes very little mention of Muslims but fear of outsiders, fear of those who are different, provokes fundamentalism and for the RSS, Muslims and Christian are those outsiders.",
+   "score": 5,
+   "method": "A19 Rejection of Any Possibility of Good Intent",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [],
+   "reasoning": "Attributes the RSS's ideology to an irrational 'fear of outsiders,' dismissing any legitimate basis for their views and presenting a sinister motive.",
+   "rebuttal": "This claim misrepresents the RSS's foundational stance on national identity. The RSS framework defines belonging based on shared civilisation and ancestry, not religious labels. It holds that Indian Muslims and Christians are indigenous to India, sharing common ancestors with Hindus. M.S. Golwalkar stated, \"The Muslims of this land are our blood brothers.\" The distinction made by the RSS is not about who is an \"outsider\" by birth, but about who identifies with the nation's civilisational ethos and gives primary allegiance to India over foreign nexuses. RSS Sarsanghchalak Mohan Bhagwat has reiterated that all people in India, including Muslims and Christians, are descendants of the same ancestors. The core idea is civilisational unity and cultural loyalty, which includes all who consider India their motherland and holy land, irrespective of their mode of worship.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hinduism_for_Hindutva__0001__formatted_output.json",
+   "doc_title": "Hinduism for Hindutva",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/hinduism-for-hindutva-5111179/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mark Tully - indianexpress.com"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2018-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Hinduism_for_Hindutva__0001__formatted_output.json::2",
+   "sentence": "This secularism heightens the fear and arouses the anger of religious fundamentalists , giving succour to those who, like the RSS, recruit them to support their politics.",
+   "score": 4,
+   "method": "A19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [],
+   "reasoning": "Frames the RSS's engagement with religious sentiment as a cynical political recruitment tool rather than a genuine ideological stance.",
+   "rebuttal": "This argument conflates the RSS's critique of a specific model of secularism with a rejection of pluralism itself. The RSS opposes what it terms \"pseudo-secularism,\" where state policies are seen as pandering to communal vote banks rather than ensuring genuine equality. The organisation does not advocate for a fundamentalist reaction but proposes a different framework for religious harmony rooted in the indigenous concept of 'Sarva Dharma Samabhava' (equal respect for all paths). This principle, unlike the Western model of separating state and religion, is based on mutual respect and acceptance inherent in India's dharmic traditions. Thinkers like Deendayal Upadhyaya envisioned a plural dharmic order promoting harmony, not competition. Therefore, the RSS's position is not an angry reaction to secularism, but a call to replace a foreign, divisive model with an authentic, culturally-rooted one.",
+   "rebuttal_source": "https://www.rss.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hinduism_for_Hindutva__0001__formatted_output.json",
+   "doc_title": "Hinduism for Hindutva",
+   "doc_url": "https://indianexpress.com/article/opinion/columns/hinduism-for-hindutva-5111179/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mark Tully - indianexpress.com"
+   ],
+   "doc_score": 6.5,
+   "site": "",
+   "pub_date": "2018-03-26",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "type": "weekly",
+ "period": "2018-W37",
+ "previous_period": "2018-W36",
+ "range": [
+  "2018-09-10",
+  "2018-09-16"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:26:02",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 4
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 4,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.0,
+   "max": 6
+  },
+  "severity": {
+   "low": 1,
+   "medium": 2,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 4
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 2,
+   "Dehumanization or Hate Speech": 2
+  },
+  "themes": {
+   "unclustered": 4
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "The Plight of Mohan Bhagwat's Lonesome Lion",
+    "url": "https://thewire.in/politics/the-plight-of-mohan-bhagwats-lonesome-lion",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 6.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.0,
+   "prev": 0,
+   "diff": 5.0,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "The_Plight_of_Mohan_Bhagwat_s_Lonesome_Lion__0001__formatted_output.json::3",
+   "sentence": "Alas, it seems that the lonely Chitpawan Brahmin lion has a tough task to handle, and primarily owing to its own pride (pun intended).",
+   "score": 6,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "4.1 Upper castes support Sangh Parivar.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "This is a direct ad hominem attack that reduces the RSS leader to a specific caste identity ('Chitpawan Brahmin') to mock and dismiss him.",
+   "rebuttal": "This ad hominem attack, focusing on caste, fundamentally misrepresents the RSS's organisational principles. The RSS operates on the basis of merit and dedication, not caste or lineage. Leadership and responsibilities are assigned based on capability and commitment to the organisation's mission, not birth. Mohan Bhagwat has stated unequivocally that caste is not a factor in choosing the RSS chief: “Being from the Scheduled Caste or Scheduled Tribe is not a disqualification, and being a Brahmin is not a qualification.” The history of the RSS includes leaders from various backgrounds, such as Rajendra Singh ('Rajju Bhaiya'), the fourth Sarsanghchalak, who was not a Brahmin. To reduce the RSS to a single caste's enterprise is a deliberate attempt to sow division and ignores its extensive work through affiliates like Seva Bharati and Vanvasi Kalyan Ashram, which serve tribal and Dalit communities across India, embodying its commitment to social integration over caste-based identity.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Plight_of_Mohan_Bhagwat_s_Lonesome_Lion__0001__formatted_output.json",
+   "doc_title": "The Plight of Mohan Bhagwat's Lonesome Lion",
+   "doc_url": "https://thewire.in/politics/the-plight-of-mohan-bhagwats-lonesome-lion",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Badri Raina - thewire.in"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2018-09-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "The_Plight_of_Mohan_Bhagwat_s_Lonesome_Lion__0001__formatted_output.json::1",
+   "sentence": "But more tragically, from Bhagwat's point of view, the 'wild dogs' may not only be exogenous but endogenous as well - those Hindus-by-sufferance who insist on parities and dignities which Brahminical Hinduism may not allow them - all, of course, for the great glory of Hinduism.",
+   "score": 5,
+   "method": "A19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [],
+   "reasoning": "The sentence attributes malicious intent to \"Brahminical Hinduism\" (equated with RSS ideology), claiming it structurally denies dignity and parity to certain groups.",
+   "rebuttal": "This claim misrepresents a metaphor and RSS's foundational stance on social equality. The \"wild dogs\" analogy, used by Mohan Bhagwat, was a general call for Hindu unity, cautioning that even a lion can be overcome by organised forces if it stands alone; it was not directed at any specific Hindu group. The RSS rejects the notion of a discriminatory \"Brahminical Hinduism.\" For decades, its core objective has been fostering *samajik samarasata* (social harmony) to eliminate caste-based divisions. As its constitution states, the RSS aims to eradicate \"fissiparous tendencies arising from diversities of sect, faith, caste and creed.\" Mr. Bhagwat has consistently advocated for all Hindus to have common access to temples, water sources, and cremation grounds, affirming that one's deeds, not birth, determine greatness. The RSS actively works to build a cohesive Hindu society based on equality and mutual respect, which is the direct opposite of the exclusionary practices alleged.",
+   "rebuttal_source": "https://www.organiser.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Plight_of_Mohan_Bhagwat_s_Lonesome_Lion__0001__formatted_output.json",
+   "doc_title": "The Plight of Mohan Bhagwat's Lonesome Lion",
+   "doc_url": "https://thewire.in/politics/the-plight-of-mohan-bhagwats-lonesome-lion",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Badri Raina - thewire.in"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2018-09-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Plight_of_Mohan_Bhagwat_s_Lonesome_Lion__0001__formatted_output.json::4",
+   "sentence": "And the RSS lion is hard put to remedy the damage except through time-tested calls to 'Hindu unity' and invocation of the great alleged peril in which the Hindu lion finds itself.",
+   "score": 5,
+   "method": "A19 Rejection of Any Possibility of Good Intent",
+   "topic": "4.3 RSS’s positive or neutral actions (e.g., disaster relief, community service) have a sinister ulterior motive, such as infiltration or propaganda. Example: Relief work during floods is a recruitment drive to infiltrate villages.",
+   "categories": [],
+   "reasoning": "The sentence dismisses the call for 'Hindu unity' as a cynical, manipulative tactic ('time-tested calls') and frames the perceived threat as fabricated ('alleged peril').",
+   "rebuttal": "This claim dismisses the RSS's call for 'Hindu unity' as mere fear-mongering, ignoring its foundational purpose as a constructive nation-building project. The goal is not a reaction to an 'alleged peril' but the proactive creation of a cohesive, strong, and harmonious society. The RSS terms this vision 'samajik samarasata' (social harmony), which aims to eliminate internal divisions of caste, sect, and language that have historically weakened the nation. This unity is not against any community but is for national rejuvenation, rooted in shared civilizational values. The call to unity is manifested through tangible action. Through its vast network of affiliated organisations like Seva Bharati, Vidya Bharati, and Vanvasi Kalyan Ashram, the RSS runs lakhs of service projects in education, health, rural development, and disaster relief, serving all communities. This selfless service (*seva*) is the practical application of Hindu unity, aimed at strengthening the nation from the grassroots up.",
+   "rebuttal_source": "https://www.sevabharati.org",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Plight_of_Mohan_Bhagwat_s_Lonesome_Lion__0001__formatted_output.json",
+   "doc_title": "The Plight of Mohan Bhagwat's Lonesome Lion",
+   "doc_url": "https://thewire.in/politics/the-plight-of-mohan-bhagwats-lonesome-lion",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Badri Raina - thewire.in"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2018-09-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "The_Plight_of_Mohan_Bhagwat_s_Lonesome_Lion__0001__formatted_output.json::2",
+   "sentence": "Not to forget the womenfolk who have 'fallen' into the quagmire of modern ways, causing wickedness and dissension and breakdown of the patriarchal family, the bedrock of social harmony and spiritual and moral purity - all to be primarily ensured by the 'good character' of our women.",
+   "score": 4,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "5.1 RSS is patriarchal with misogynistic ideology, subordinates women to traditional roles, glorifies male dominance, and resists gender equality.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The author uses heavy sarcasm and caricature as a substitute for reasoned argument to portray the RSS's views on women as inherently misogynistic.",
+   "rebuttal": "This caricature of the RSS's view on women is contrary to its ideology and actions. The RSS sees women as essential nation-builders, not merely as guardians of tradition confined to the home. In 1936, with the encouragement of founder Dr. Hedgewar, the Rashtra Sevika Samiti was established as an independent, parallel organisation for women. Today, it is one of the world's largest women's organisations, with thousands of branches promoting leadership (*netrutva*), self-reliance (*kartrutva*), and social activism. RSS chief Mohan Bhagwat has explicitly called for women's empowerment, stating they must be freed from regressive customs and that men should remove barriers of outdated traditions. The Sangh’s vision is of *sahabhagita* (joint participation) and complementarity between men and women, supporting their integration into all aspects of national life, from professional careers to social reform, which fundamentally refutes the claim of wanting to trap them in a 'quagmire'.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2021/3/8/The-Feminine-Vision-of-the-Nation-Rashtra-Sevika-Samiti-and-its-role-in-empowering-women.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "The_Plight_of_Mohan_Bhagwat_s_Lonesome_Lion__0001__formatted_output.json",
+   "doc_title": "The Plight of Mohan Bhagwat's Lonesome Lion",
+   "doc_url": "https://thewire.in/politics/the-plight-of-mohan-bhagwats-lonesome-lion",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Badri Raina - thewire.in"
+   ],
+   "doc_score": 6.75,
+   "site": "",
+   "pub_date": "2018-09-16",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

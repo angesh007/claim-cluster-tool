@@ -1,0 +1,729 @@
+{
+ "type": "daily",
+ "period": "2025-10-05",
+ "previous_period": "2025-10-04",
+ "range": [
+  "2025-10-05",
+  "2025-10-05"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:33:53",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 14
+ },
+ "stats": {
+  "counts": {
+   "claims": 14,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 13,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.5,
+   "max": 6
+  },
+  "severity": {
+   "low": 7,
+   "medium": 5,
+   "high": 2,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 14
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7 Appeal to Inappropriate Authority or Consensus",
+    "n": 3
+   },
+   {
+    "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+    "n": 3
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 2
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 9,
+   "Misrepresentation of RSS": 5,
+   "Contextual Tone": 3,
+   "Fear-Mongering (\"hindutva\")": 1,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 13,
+   "flag-constitution": 1,
+   "freedom-struggle-british": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00007",
+    "name": "RSS rejected national flag and Constitution",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Politic | Even the RSS Is Not Happy With the Modi Model - The Wire",
+    "url": "https://m.thewire.in/article/politics/politic-even-the-rss-is-not-happy-with-the-modi-model",
+    "source_type": "Media",
+    "claims": 14,
+    "doc_score": 9.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 13,
+    "prev": 0,
+    "diff": 13,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.5,
+   "prev": 0,
+   "diff": 4.5,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "medium": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "high": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 14,
+    "prev": 0,
+    "diff": 14,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 9,
+    "prev": 0,
+    "diff": 9,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Contextual Tone": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 13,
+    "prev": 0,
+    "diff": 13,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "freedom-struggle-british": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json::12",
+   "sentence": "Bhagwat says the RSS seeks unity in society, not antagonism towards any religion or community, while BJP governments continue to deal with Muslims through threats, discrimination and coercive action.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses BJP governments (conflated with RSS) of systematically targeting Muslims with threats, discrimination, and coercion.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json",
+   "doc_title": "Politic | Even the RSS Is Not Happy With the Modi Model - The Wire",
+   "doc_url": "https://m.thewire.in/article/politics/politic-even-the-rss-is-not-happy-with-the-modi-model",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha - The Wire"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2025-10-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json::13",
+   "sentence": "If thugs and rioters are nurtured by the Sangh parivar, lofty words on peace and harmony will invite contempt and ridicule.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a serious, unsubstantiated accusation that the Sangh Parivar nurtures 'thugs and rioters,' implying criminality.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json",
+   "doc_title": "Politic | Even the RSS Is Not Happy With the Modi Model - The Wire",
+   "doc_url": "https://m.thewire.in/article/politics/politic-even-the-rss-is-not-happy-with-the-modi-model",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha - The Wire"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2025-10-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json::1",
+   "sentence": "The world knows the RSS not only kept away from the freedom movement, they opposed the Tricolour and the Constitution of India.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents a contested historical narrative as an established and universally known fact to discredit the organization.",
+   "rebuttal": "The RSS was founded to address the root cause of India's weakness—lack of national unity—which was seen as essential for sustaining freedom. RSS volunteers (Swayamsevaks) participated in various movements, including the 1930 Jungle Satyagraha. The organization focused on 'man-making' to create a disciplined society capable of achieving and maintaining Swaraj (self-rule), viewing independence as a civilizational restoration beyond just the transfer of political power.",
+   "rebuttal_source": "https://www.archivesofrss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json",
+   "doc_title": "Politic | Even the RSS Is Not Happy With the Modi Model - The Wire",
+   "doc_url": "https://m.thewire.in/article/politics/politic-even-the-rss-is-not-happy-with-the-modi-model",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha - The Wire"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2025-10-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00007",
+   "cluster_name": "RSS rejected national flag and Constitution",
+   "tags": [
+    "flag-constitution",
+    "freedom-struggle-british"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json::3",
+   "sentence": "It is a tragedy that the prime minister of India is resorting to falsehood to legitimise the RSS.",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the Prime Minister of using 'falsehood,' implying the RSS is inherently illegitimate and requires lies for validation.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json",
+   "doc_title": "Politic | Even the RSS Is Not Happy With the Modi Model - The Wire",
+   "doc_url": "https://m.thewire.in/article/politics/politic-even-the-rss-is-not-happy-with-the-modi-model",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha - The Wire"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2025-10-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json::5",
+   "sentence": "Mahatma Gandhi, Jawaharlal Nehru, Rabindranath Tagore, Sardar Patel, B.R. Ambedka - all of them rejected the communal RSS ideology.",
+   "score": 5,
+   "method": "A7 Appeal to Inappropriate Authority or Consensus",
+   "topic": "1.8 Gandhi rejected RSS a a communal body with a totalitarian outlook",
+   "categories": [
+    "Contextual Tone"
+   ],
+   "reasoning": "Appeals to the authority of historical figures while simultaneously labeling RSS ideology with the slur 'communal'.",
+   "rebuttal": "Charges of totalitarianism often conflate cultural integration with coercion. The RSS emphasizes 'national cohesion' and character building through discipline. While critics label this 'indoctrination,' the RSS views it as transmitting tried and true cultural values. Historical records indicate Gandhi visited RSS camps and observed the absence of caste divisiveness, acknowledging the discipline even if political differences existed.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json",
+   "doc_title": "Politic | Even the RSS Is Not Happy With the Modi Model - The Wire",
+   "doc_url": "https://m.thewire.in/article/politics/politic-even-the-rss-is-not-happy-with-the-modi-model",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha - The Wire"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2025-10-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json::11",
+   "sentence": "When people hear BJP chief ministers' toxic rhetoric against Muslims, what will they think of Bhagwat's sermons on peace and harmony?",
+   "score": 5,
+   "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Misrepresentation of RSS",
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Labels statements by BJP leaders as 'toxic rhetoric against Muslims' and conflates this with the RSS to imply organizational hypocrisy.",
+   "rebuttal": "Hindutva is about 'survival, not superiority'—preserving a civilizational continuum against colonial erasure. The RSS rejects the Western majority-minority dichotomy in favor of an organic 'Rashtra' where all parts contribute to the whole. It actively works against caste discrimination through social integration (Samrasta) and accepts minorities who align with the national interest over foreign allegiances.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json",
+   "doc_title": "Politic | Even the RSS Is Not Happy With the Modi Model - The Wire",
+   "doc_url": "https://m.thewire.in/article/politics/politic-even-the-rss-is-not-happy-with-the-modi-model",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha - The Wire"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2025-10-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json::14",
+   "sentence": "It is truly ironic that a government blessed by those who lay emphasis on character-building is accused of vote-chori and manipulation of democratic processes.",
+   "score": 5,
+   "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS",
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Links the RSS to unsubstantiated accusations of criminal election manipulation ('vote-chori') against the BJP government.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json",
+   "doc_title": "Politic | Even the RSS Is Not Happy With the Modi Model - The Wire",
+   "doc_url": "https://m.thewire.in/article/politics/politic-even-the-rss-is-not-happy-with-the-modi-model",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha - The Wire"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2025-10-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json::2",
+   "sentence": "Ordinary citizens delivered their verdict in the first election, giving their strongest disapproval of RSS's reluctance to fight colonial rule and its communal Hindutva agenda.",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.9 RSS played no role in freedom struggle.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Frames an electoral outcome as a definitive public rejection of the RSS's 'communal agenda' and alleged historical inaction.",
+   "rebuttal": "The RSS was founded to address the root cause of India's weakness—lack of national unity—which was seen as essential for sustaining freedom. RSS volunteers (Swayamsevaks) participated in various movements, including the 1930 Jungle Satyagraha. The organization focused on 'man-making' to create a disciplined society capable of achieving and maintaining Swaraj (self-rule), viewing independence as a civilizational restoration beyond just the transfer of political power.",
+   "rebuttal_source": "https://www.archivesofrss.org/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json",
+   "doc_title": "Politic | Even the RSS Is Not Happy With the Modi Model - The Wire",
+   "doc_url": "https://m.thewire.in/article/politics/politic-even-the-rss-is-not-happy-with-the-modi-model",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha - The Wire"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2025-10-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json::4",
+   "sentence": "It needs to introspect why almost all illustrious personalities of international fame that modern India has seen, have found the RSS philosophy deeply problematic.",
+   "score": 4,
+   "method": "A7 Appeal to Inappropriate Authority or Consensus",
+   "topic": "N/A N/A",
+   "categories": [
+    "Contextual Tone"
+   ],
+   "reasoning": "Uses a claimed consensus among 'illustrious personalities' as a substitute for direct evidence to delegitimize RSS philosophy.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json",
+   "doc_title": "Politic | Even the RSS Is Not Happy With the Modi Model - The Wire",
+   "doc_url": "https://m.thewire.in/article/politics/politic-even-the-rss-is-not-happy-with-the-modi-model",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha - The Wire"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2025-10-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json::6",
+   "sentence": "The contemporary intellectuals - Amartya Sen, Romila Thapar, Ashis Nandy, Pratap Bhanu Mehta, Arundhati Roy, Raghuram Rajan, Partha Chatterjee, Purushottam Agrawal, Yogendra Yadav, among others - too believe that the Sangh parivar's worldview is antithetical to constitutional principles that gave substance to the idea of India.",
+   "score": 4,
+   "method": "A7 Appeal to Inappropriate Authority or Consensus",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Contextual Tone"
+   ],
+   "reasoning": "Uses a list of contemporary intellectuals to create a perceived consensus that the Sangh Parivar's worldview is anti-constitutional.",
+   "rebuttal": "The critique of the Constitution during its inception was not a rejection of law or justice, but a debate regarding its reliance on Western political frameworks over indigenous Dharmic principles. However, the RSS accepts the Constitution and views its core values through the lens of Indian civilization. The objection to 'secularism' is specifically against the Western model that enforces a separation of church and state alien to India, whereas the RSS advocates for the Indic concept of 'Sarva Dharma Sambhava' (equal respect for all paths), which ensures genuine pluralism without erasing cultural identity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json",
+   "doc_title": "Politic | Even the RSS Is Not Happy With the Modi Model - The Wire",
+   "doc_url": "https://m.thewire.in/article/politics/politic-even-the-rss-is-not-happy-with-the-modi-model",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha - The Wire"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2025-10-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json::9",
+   "sentence": "Do the governments have moral authority, or are they are seen as brutal systems with scant regard for constitutional principles?",
+   "score": 4,
+   "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+   "topic": "N/A N/A",
+   "categories": [
+    "Misrepresentation of RSS",
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Uses a rhetorical question to imply BJP governments are 'brutal systems,' directly conflating the party's actions with the RSS's ideology.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json",
+   "doc_title": "Politic | Even the RSS Is Not Happy With the Modi Model - The Wire",
+   "doc_url": "https://m.thewire.in/article/politics/politic-even-the-rss-is-not-happy-with-the-modi-model",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha - The Wire"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2025-10-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json::10",
+   "sentence": "Is the RSS happy that \"characters\" built by it symbolise coercion, not compassion?",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Uses a rhetorical question to directly accuse individuals influenced by the RSS of embodying 'coercion' as a core trait.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json",
+   "doc_title": "Politic | Even the RSS Is Not Happy With the Modi Model - The Wire",
+   "doc_url": "https://m.thewire.in/article/politics/politic-even-the-rss-is-not-happy-with-the-modi-model",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha - The Wire"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2025-10-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json::7",
+   "sentence": "Can the Sangh parivar present one globally-acclaimed political scientist, philosopher, artist, poet, historian, economist who believes India can realise its true potential only under the RSS's hegemonic control?",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses a rhetorical question with the loaded term 'hegemonic control' to imply the RSS lacks credible intellectual support and has sinister motives.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json",
+   "doc_title": "Politic | Even the RSS Is Not Happy With the Modi Model - The Wire",
+   "doc_url": "https://m.thewire.in/article/politics/politic-even-the-rss-is-not-happy-with-the-modi-model",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha - The Wire"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2025-10-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json::8",
+   "sentence": "Can India's intelligentsia ever endorse the \"character\" developed in the RSS cradle as the true representative of Indian-hood?",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses scare quotes around 'character' to mock and dismiss the values instilled by the RSS, substituting sarcasm for argument.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Politic___Even_the_RSS_Is_Not_Happy_With_the_Modi_Model_-_The_Wire__0001__formatted_output.json",
+   "doc_title": "Politic | Even the RSS Is Not Happy With the Modi Model - The Wire",
+   "doc_url": "https://m.thewire.in/article/politics/politic-even-the-rss-is-not-happy-with-the-modi-model",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Sanjay K. Jha - The Wire"
+   ],
+   "doc_score": 9.25,
+   "site": "",
+   "pub_date": "2025-10-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-30",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

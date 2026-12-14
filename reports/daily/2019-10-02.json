@@ -1,0 +1,409 @@
+{
+ "type": "daily",
+ "period": "2019-10-02",
+ "previous_period": "2019-10-01",
+ "range": [
+  "2019-10-02",
+  "2019-10-02"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:56",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "body (published line)": 6
+ },
+ "stats": {
+  "counts": {
+   "claims": 6,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 6,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.5,
+   "max": 7
+  },
+  "severity": {
+   "low": 4,
+   "medium": 1,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 6
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 5,
+   "Dehumanization or Hate Speech": 2,
+   "Misrepresentation of RSS": 1,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 6
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Hindutva Leaders Revile Gandhi and His Message, But ...",
+    "url": "https://m.thewire.in/article/politics/gandhi-hindtuva-bjp-rss",
+    "source_type": "Media",
+    "claims": 6,
+    "doc_score": 8.25
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.5,
+   "prev": 0,
+   "diff": 4.5,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Hindutva_Leaders_Revile_Gandhi_and_His_Message__But__0001__formatted_output.json::6",
+   "sentence": "In the end, the forces of darkness will dissipate, forgotten and unmourned, but Gandhi will go on forever.",
+   "score": 7,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses extreme, emotionally charged invective by labeling the political opposition discussed in the article as 'forces of darkness,' which serves to demonize them.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindutva_Leaders_Revile_Gandhi_and_His_Message__But__0001__formatted_output.json",
+   "doc_title": "Hindutva Leaders Revile Gandhi and His Message, But ...",
+   "doc_url": "https://m.thewire.in/article/politics/gandhi-hindtuva-bjp-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "thewire.in"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2019-10-02",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Hindutva_Leaders_Revile_Gandhi_and_His_Message__But__0001__formatted_output.json::1",
+   "sentence": "The pointed exclusion of Muslims in Shah's statement is hardly surprising, since that has been the objective of his ideology and organisation.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Asserts that the 'objective' of the organization is the 'pointed exclusion of Muslims,' presenting a malicious motive as established fact without evidence.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindutva_Leaders_Revile_Gandhi_and_His_Message__But__0001__formatted_output.json",
+   "doc_title": "Hindutva Leaders Revile Gandhi and His Message, But ...",
+   "doc_url": "https://m.thewire.in/article/politics/gandhi-hindtuva-bjp-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "thewire.in"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2019-10-02",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Hindutva_Leaders_Revile_Gandhi_and_His_Message__But__0001__formatted_output.json::2",
+   "sentence": "the RSS, where he received his formative training, blamed Gandhi for Partition",
+   "score": 4,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Presents a contested historical claim (that the RSS as an entity blamed Gandhi for Partition) as a simple, established fact to build a negative narrative.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindutva_Leaders_Revile_Gandhi_and_His_Message__But__0001__formatted_output.json",
+   "doc_title": "Hindutva Leaders Revile Gandhi and His Message, But ...",
+   "doc_url": "https://m.thewire.in/article/politics/gandhi-hindtuva-bjp-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "thewire.in"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2019-10-02",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Hindutva_Leaders_Revile_Gandhi_and_His_Message__But__0001__formatted_output.json::4",
+   "sentence": "In private, the Sanghis make their antipathy to Gandhi known quite vigorously, but even they have to maintain some public decorum.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses the slur 'Sanghis' while making an unsubstantiated claim about their private behavior to imply sinister hypocrisy.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindutva_Leaders_Revile_Gandhi_and_His_Message__But__0001__formatted_output.json",
+   "doc_title": "Hindutva Leaders Revile Gandhi and His Message, But ...",
+   "doc_url": "https://m.thewire.in/article/politics/gandhi-hindtuva-bjp-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "thewire.in"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2019-10-02",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Hindutva_Leaders_Revile_Gandhi_and_His_Message__But__0001__formatted_output.json::5",
+   "sentence": "Even today, with all the power and resources at its command , the Sangh parivar finds it difficult to scrub his legacy from the Indian mind.",
+   "score": 4,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "10.1 Controlling Indian History to promote communalism and triumphalism of Hindu rashtra. History made to fit its hindutva ideology.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Attributes a malicious intent ('to scrub his legacy') to the Sangh Parivar without providing evidence, framing their actions negatively.",
+   "rebuttal": "Mainstream historiography has long suffered from 'colonial distortions' that minimized Hindu resistance and contributions. The so-called 'saffronization' is a necessary correction to restore the 'civilizational memory' (Itihasa). It is not about communalism, but about recovering the indigenous narrative and self-respect that was erased by Marxist and colonial historians.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindutva_Leaders_Revile_Gandhi_and_His_Message__But__0001__formatted_output.json",
+   "doc_title": "Hindutva Leaders Revile Gandhi and His Message, But ...",
+   "doc_url": "https://m.thewire.in/article/politics/gandhi-hindtuva-bjp-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "thewire.in"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2019-10-02",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Hindutva_Leaders_Revile_Gandhi_and_His_Message__But__0001__formatted_output.json::3",
+   "sentence": "Modi may admire V.D. Savarkar, who too was accused in Gandhi's assassination, but knows that while the Sanghis may worship him, the world remains ignorant and unimpressed by 'Veer's' alleged achievements.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the derogatory slur 'Sanghis' as a substitute for reasoned argument.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Hindutva_Leaders_Revile_Gandhi_and_His_Message__But__0001__formatted_output.json",
+   "doc_title": "Hindutva Leaders Revile Gandhi and His Message, But ...",
+   "doc_url": "https://m.thewire.in/article/politics/gandhi-hindtuva-bjp-rss",
+   "doc_category": "Media",
+   "doc_authors": [
+    "thewire.in"
+   ],
+   "doc_score": 8.25,
+   "site": "",
+   "pub_date": "2019-10-02",
+   "pub_date_source": "body (published line)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

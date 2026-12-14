@@ -1,0 +1,298 @@
+{
+ "type": "weekly",
+ "period": "2020-W07",
+ "previous_period": "2020-W06",
+ "range": [
+  "2020-02-10",
+  "2020-02-16"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:26:35",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.67,
+   "max": 5
+  },
+  "severity": {
+   "low": 1,
+   "medium": 2,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+    "n": 2
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Misrepresentation of RSS": 2,
+   "Negative Stereotyping of RSS": 2,
+   "Blaming RSS for Societal Problems": 1,
+   "Fear-Mongering (\"hindutva\")": 1
+  },
+  "themes": {
+   "unclustered": 3
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Maharashtra minister Balasaheb Thorat accuses RSS, BJP ...",
+    "url": "https://www.firstpost.com/politics/maharashtra-minister-balasaheb-thorat-accuses-rss-bjp-of-opposing-reservation-for-backward-sections-blames-them-of-trying-to-do-away-with-st-sc-obc-quota-8037141.html",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 5.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.67,
+   "prev": 0,
+   "diff": 4.67,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "low": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Maharashtra_minister_Balasaheb_Thorat_accuses_RSS__BJP__0001__formatted_output.json::1",
+   "sentence": "Maharashtra Congress chief and state Revenue Minister Balasaheb Thorat on Wednesday accused the RSS and the BJP of being anti-reservation, and said they are trying to do away with quota for STs, SCs and OBCs given by the Constitution.",
+   "score": 5,
+   "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Misrepresentation of RSS",
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The statement directly conflates the RSS with a political party (BJP) and accuses them of a joint conspiracy to dismantle constitutional provisions for specific communities.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Maharashtra_minister_Balasaheb_Thorat_accuses_RSS__BJP__0001__formatted_output.json",
+   "doc_title": "Maharashtra minister Balasaheb Thorat accuses RSS, BJP ...",
+   "doc_url": "https://www.firstpost.com/politics/maharashtra-minister-balasaheb-thorat-accuses-rss-bjp-of-opposing-reservation-for-backward-sections-blames-them-of-trying-to-do-away-with-st-sc-obc-quota-8037141.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2020-02-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Maharashtra_minister_Balasaheb_Thorat_accuses_RSS__BJP__0001__formatted_output.json::3",
+   "sentence": "The BJP government in Uttarakhand and the Modi government at the Centre are trying to do away with the reservation for SCs, STs and OBCs given by the Constitution,",
+   "score": 5,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "16.5 Claiming that “Hindu Rashtra is definitely the goal” in a way that assumes an inevitable transition toward formal second-class citizenship for Muslims and other minorities, both de facto and eventually de jure.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "In the context of the preceding sentence blaming the RSS, this statement frames specific government actions as part of a broader, unproven conspiracy to dismantle constitutional rights.",
+   "rebuttal": "Savarkar explicitly stated that Hindutva is 'not a word of religion but of nationality,' rejecting theocratic statehood. A Hindu Rashtra represents a cultural-civilizational matrix inclusive of all who respect the land. It aims for a national culture inspired by traditional values, not a theocracy that creates second-class citizens based on faith.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Maharashtra_minister_Balasaheb_Thorat_accuses_RSS__BJP__0001__formatted_output.json",
+   "doc_title": "Maharashtra minister Balasaheb Thorat accuses RSS, BJP ...",
+   "doc_url": "https://www.firstpost.com/politics/maharashtra-minister-balasaheb-thorat-accuses-rss-bjp-of-opposing-reservation-for-backward-sections-blames-them-of-trying-to-do-away-with-st-sc-obc-quota-8037141.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2020-02-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Maharashtra_minister_Balasaheb_Thorat_accuses_RSS__BJP__0001__formatted_output.json::2",
+   "sentence": "The RSS and BJP are anti-reservation.",
+   "score": 4,
+   "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Misrepresentation of RSS",
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a direct and unqualified accusation that holds the RSS, a social organization, equally responsible for the alleged political stance of the BJP.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Maharashtra_minister_Balasaheb_Thorat_accuses_RSS__BJP__0001__formatted_output.json",
+   "doc_title": "Maharashtra minister Balasaheb Thorat accuses RSS, BJP ...",
+   "doc_url": "https://www.firstpost.com/politics/maharashtra-minister-balasaheb-thorat-accuses-rss-bjp-of-opposing-reservation-for-backward-sections-blames-them-of-trying-to-do-away-with-st-sc-obc-quota-8037141.html",
+   "doc_category": "Media",
+   "doc_authors": [
+    "firstpost.com"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2020-02-13",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

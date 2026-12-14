@@ -1,0 +1,651 @@
+{
+ "type": "daily",
+ "period": "2023-10-08",
+ "previous_period": "2023-10-07",
+ "range": [
+  "2023-10-08",
+  "2023-10-08"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:43",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 12
+ },
+ "stats": {
+  "counts": {
+   "claims": 12,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 11,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.42,
+   "max": 7
+  },
+  "severity": {
+   "low": 2,
+   "medium": 4,
+   "high": 6,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 12
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 2
+   },
+   {
+    "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+    "n": 2
+   },
+   {
+    "method": "C31 Attribution of All Societal Ills",
+    "n": 1
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 1
+   },
+   {
+    "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+    "n": 1
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 1
+   },
+   {
+    "method": "C27 Refusal to Acknowledge Nuance, Evolution, or Internal Debate",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 5,
+   "Misrepresentation of RSS": 4,
+   "Dehumanization or Hate Speech": 2,
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Blaming RSS for Societal Problems": 1
+  },
+  "themes": {
+   "unclustered": 11,
+   "low-value": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00395",
+    "name": "RSS has not moved from its core agenda",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS: 100 Years and the Dark Shadow of Golwalkar's Legacy",
+    "url": "https://m.thewire.in/article/caste/rss-100-years-and-the-dark-shadow-of-golwalkars-legacy",
+    "source_type": "Media",
+    "claims": 12,
+    "doc_score": 9.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.42,
+   "prev": 0,
+   "diff": 5.42,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 6,
+    "prev": 0,
+    "diff": 6,
+    "pct": null
+   },
+   "medium": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 11,
+    "prev": 0,
+    "diff": 11,
+    "pct": null
+   },
+   "low-value": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "low-value",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json::7",
+   "sentence": "It is this which gets approval from the highest echelons of RSS combine when those accused of violence are garlanded by their MP, when the murderers and rapist of Bilkis Bano are released prematurely and feted in the public.",
+   "score": 7,
+   "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This statement directly holds the 'highest echelons of RSS' responsible for the actions of an individual MP and a state government decision, presenting it as organizational approval of violence.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json",
+   "doc_title": "RSS: 100 Years and the Dark Shadow of Golwalkar's Legacy",
+   "doc_url": "https://m.thewire.in/article/caste/rss-100-years-and-the-dark-shadow-of-golwalkars-legacy",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json::2",
+   "sentence": "It is pure 'hate other' ideology which dominates its teachings.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.1 RSS shakhas brainwash against minorities",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This is a direct and unsubstantiated accusation that the organization's core teaching is based on malice ('hate other').",
+   "rebuttal": "Shakhas focus on 'Vṛddha Vyavasthā'—traditional protocols of discipline, patriotism, and character building. The goal is 'national cohesion,' not hatred. Calling the transmission of indigenous cultural values 'brainwashing' reveals a bias where only Western-approved education is seen as neutral, while Dharmic education is stigmatized as indoctrination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json",
+   "doc_title": "RSS: 100 Years and the Dark Shadow of Golwalkar's Legacy",
+   "doc_url": "https://m.thewire.in/article/caste/rss-100-years-and-the-dark-shadow-of-golwalkars-legacy",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json::3",
+   "sentence": "One after the other, incidents tell the religious minorities that their place in this system is secondary, they can live here only as a marginalised community without asking for citizens rights.",
+   "score": 6,
+   "method": "C31 Attribution of All Societal Ills",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [],
+   "reasoning": "This statement attributes the systemic marginalization of minorities entirely to the RSS agenda, presenting it as a universal scapegoat for this societal ill.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json",
+   "doc_title": "RSS: 100 Years and the Dark Shadow of Golwalkar's Legacy",
+   "doc_url": "https://m.thewire.in/article/caste/rss-100-years-and-the-dark-shadow-of-golwalkars-legacy",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json::5",
+   "sentence": "The clever 'division of labour' between different wings of this multi-headed hydra protects the parent organisation from the happenings on the ground.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "13.1 Conflations: RSS founders, present day leaders, RSS, sangh Parivar, Hindutva ideology – any flaws identified with one of these is automatically projected on all of them.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This promotes a conspiracy theory of a 'clever division of labour' designed to provide plausible deniability for on-the-ground actions, combined with vituperative language ('hydra').",
+   "rebuttal": "Western academic categories often impose 'alien molds' on Indian reality, distorting fluid social structures like 'varna' and 'jati' into rigid hierarchies. Challenging these narratives is an act of intellectual decolonization, aiming to present a truthful picture of India's organic social order.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json",
+   "doc_title": "RSS: 100 Years and the Dark Shadow of Golwalkar's Legacy",
+   "doc_url": "https://m.thewire.in/article/caste/rss-100-years-and-the-dark-shadow-of-golwalkars-legacy",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json::6",
+   "sentence": "Through training in shakhas, and 'dog whistles' from none other than the former RSS pracharak and the current prime minister himself... are just few signals which rule the social thinking leading to hate, violence and polarisation in the society.",
+   "score": 6,
+   "method": "B14 Misattribution of Fringe Actions to the Mainstream",
+   "topic": "9.1 RSS shakhas brainwash against minorities",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "This directly attributes political statements by a politician to the formal RSS organization's training, claiming it leads to societal hate and violence.",
+   "rebuttal": "Shakhas focus on 'Vṛddha Vyavasthā'—traditional protocols of discipline, patriotism, and character building. The goal is 'national cohesion,' not hatred. Calling the transmission of indigenous cultural values 'brainwashing' reveals a bias where only Western-approved education is seen as neutral, while Dharmic education is stigmatized as indoctrination.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json",
+   "doc_title": "RSS: 100 Years and the Dark Shadow of Golwalkar's Legacy",
+   "doc_url": "https://m.thewire.in/article/caste/rss-100-years-and-the-dark-shadow-of-golwalkars-legacy",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json::8",
+   "sentence": "Attempts are made to disenfranchise a large section of Muslims through NRC-CAA, where the call for boycott of Muslim traders is a regular phenomenon, where many Muslims are threatened to leave their home and hearth.",
+   "score": 6,
+   "method": "B11 Conflation of RSS with All Hindus or the Indian State",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Misrepresentation of RSS",
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "This conflates a government policy (NRC-CAA) and societal actions (boycotts) with the RSS's direct agenda, holding the organization responsible for state actions.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json",
+   "doc_title": "RSS: 100 Years and the Dark Shadow of Golwalkar's Legacy",
+   "doc_url": "https://m.thewire.in/article/caste/rss-100-years-and-the-dark-shadow-of-golwalkars-legacy",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json::1",
+   "sentence": "what is propagated through the right-wing IT cell and the social media controlled by this hydra headed organisation?",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'hydra headed organisation' is vituperative language that portrays the RSS as a monstrous entity.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json",
+   "doc_title": "RSS: 100 Years and the Dark Shadow of Golwalkar's Legacy",
+   "doc_url": "https://m.thewire.in/article/caste/rss-100-years-and-the-dark-shadow-of-golwalkars-legacy",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json::4",
+   "sentence": "When lynchings were going on with gay abandon, Bhagwat and his cabal's lips were sealed.",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The word 'cabal' is vituperative, implying a secret and sinister political clique rather than a leadership group.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json",
+   "doc_title": "RSS: 100 Years and the Dark Shadow of Golwalkar's Legacy",
+   "doc_url": "https://m.thewire.in/article/caste/rss-100-years-and-the-dark-shadow-of-golwalkars-legacy",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json::9",
+   "sentence": "But in a true dichotomy between words and deeds and use of forked tongue, the democratic, secular and socialist nature of our constitution is under severe attack from the ideologues of the Hindu nationalist stable.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "The phrase 'use of forked tongue' is a direct accusation of malicious deception and bad faith against 'Hindu nationalist' ideologues.",
+   "rebuttal": "The critique of the Constitution during its inception was not a rejection of law or justice, but a debate regarding its reliance on Western political frameworks over indigenous Dharmic principles. However, the RSS accepts the Constitution and views its core values through the lens of Indian civilization. The objection to 'secularism' is specifically against the Western model that enforces a separation of church and state alien to India, whereas the RSS advocates for the Indic concept of 'Sarva Dharma Sambhava' (equal respect for all paths), which ensures genuine pluralism without erasing cultural identity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json",
+   "doc_title": "RSS: 100 Years and the Dark Shadow of Golwalkar's Legacy",
+   "doc_url": "https://m.thewire.in/article/caste/rss-100-years-and-the-dark-shadow-of-golwalkars-legacy",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json::10",
+   "sentence": "But the truth is, that this is what Golwalkar wanted and this is what the ideology of the RSS is.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The author presents the views of several disparate individuals as the definitive and sole 'ideology of the RSS'.",
+   "rebuttal": "The critique of the Constitution during its inception was not a rejection of law or justice, but a debate regarding its reliance on Western political frameworks over indigenous Dharmic principles. However, the RSS accepts the Constitution and views its core values through the lens of Indian civilization. The objection to 'secularism' is specifically against the Western model that enforces a separation of church and state alien to India, whereas the RSS advocates for the Indic concept of 'Sarva Dharma Sambhava' (equal respect for all paths), which ensures genuine pluralism without erasing cultural identity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json",
+   "doc_title": "RSS: 100 Years and the Dark Shadow of Golwalkar's Legacy",
+   "doc_url": "https://m.thewire.in/article/caste/rss-100-years-and-the-dark-shadow-of-golwalkars-legacy",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json::11",
+   "sentence": "There is no change in its core agenda.",
+   "score": 4,
+   "method": "C27 Refusal to Acknowledge Nuance, Evolution, or Internal Debate",
+   "topic": "N/A N/A",
+   "categories": [],
+   "reasoning": "This is a definitive statement presenting the RSS as a monolithic, unchanging entity, ignoring any possibility of evolution.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json",
+   "doc_title": "RSS: 100 Years and the Dark Shadow of Golwalkar's Legacy",
+   "doc_url": "https://m.thewire.in/article/caste/rss-100-years-and-the-dark-shadow-of-golwalkars-legacy",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00395",
+   "cluster_name": "RSS has not moved from its core agenda",
+   "tags": [
+    "low-value"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json::12",
+   "sentence": "The attempt is on to make it look more palatable to all and sundry.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.7 Hypocritical – acting like it’s a social organization while it is a cover for political power-building.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "This statement interprets any change in rhetoric not as genuine but as a sinister ploy for public relations, rejecting any possibility of good intent.",
+   "rebuttal": "The RSS has consistently maintained its character as a cultural organization committed to 'man-making' (vyakti nirman). While political entities may be ideologically inspired by Hindutva, the RSS focuses on social transformation, disaster relief, and cultural preservation. Labeling cultural revitalization as a 'cover' for politics reflects a failure to understand non-Western models where culture and polity are interconnected but distinct.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS__100_Years_and_the_Dark_Shadow_of_Golwalkar_s_Legacy__0001__formatted_output.json",
+   "doc_title": "RSS: 100 Years and the Dark Shadow of Golwalkar's Legacy",
+   "doc_url": "https://m.thewire.in/article/caste/rss-100-years-and-the-dark-shadow-of-golwalkars-legacy",
+   "doc_category": "Media",
+   "doc_authors": [
+    "The Wire"
+   ],
+   "doc_score": 9.75,
+   "site": "",
+   "pub_date": "2023-10-08",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-09",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

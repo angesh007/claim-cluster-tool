@@ -1,0 +1,370 @@
+{
+ "type": "daily",
+ "period": "2017-03-29",
+ "previous_period": "2017-03-28",
+ "range": [
+  "2017-03-29",
+  "2017-03-29"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:49",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 4
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 4.75,
+   "max": 7
+  },
+  "severity": {
+   "low": 2,
+   "medium": 1,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 4
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 1
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 1
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 4,
+   "Misrepresentation of RSS": 1,
+   "Dehumanization or Hate Speech": 1
+  },
+  "themes": {
+   "unclustered": 3,
+   "anti-muslim-minorities": 1,
+   "golwalkar-savarkar": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00102",
+    "name": "Golwalkar: Muslims, Christians, communists as threats",
+    "n": 1,
+    "avg_score": 3.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS must discard its anti-democratic-secular India agenda",
+    "url": "https://indianexpress.com/article/blogs/rss-rashtriya-swayamsevak-sangh-need-to-be-indianised-4590377/",
+    "source_type": "Media",
+    "claims": 4,
+    "doc_score": 7.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.75,
+   "prev": 0,
+   "diff": 4.75,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "high": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS_must_discard_its_anti-democratic-secular_India_agenda__0001__formatted_output.json::1",
+   "sentence": "This slogan borrowed from 20th century Nazi and Fascist parties of Europe RSS always believed in hegemony and exposes latter's claim that it does not want 'excessive uniformity'.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly and unqualifiedly equates an RSS slogan with those of European Nazi and Fascist parties.",
+   "rebuttal": "Equating the RSS's vision with European fascism is a category error based on imposing Western political concepts onto an indigenous Indian framework. Unlike Nazism or Fascism, which are based on race, state supremacy, and monolithic uniformity, the RSS's concept of 'Hindu Rashtra' is civilisational and cultural. Researcher Christopher Jaffrelot notes the RSS ideology did not create a theory of state and race, which were key to European fascisms, and that cultural unity is more important than racial uniformity. The internal document clarifies that Hindutva is a decolonial project asserting a pre-existing cultural nationhood rooted in dharma, not a mimicry of 20th-century European ideologies. RSS chief Mohan Bhagwat has explicitly stated, \"The Sangh believes that to be united we do not need uniformity. We have a culture of living together in harmony.\" This vision is for a pluralistic society unified by shared civilisational values, not a hegemonic, racially pure state.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2021/10/27/rss-at-100-treacherous-adversaries-apprehensive-of-losing-their-support-base-assault-sangh-with-fabricated-narratives.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_must_discard_its_anti-democratic-secular_India_agenda__0001__formatted_output.json",
+   "doc_title": "RSS must discard its anti-democratic-secular India agenda",
+   "doc_url": "https://indianexpress.com/article/blogs/rss-rashtriya-swayamsevak-sangh-need-to-be-indianised-4590377/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shamsul Islam - indianexpress.com"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2017-03-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_must_discard_its_anti-democratic-secular_India_agenda__0001__formatted_output.json::2",
+   "sentence": "RSS hatred for minorities specially Muslims and Christians can be measured by Golwalkar's writings.",
+   "score": 5,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Presents 'RSS hatred for minorities' as an established fact, using historical texts to define the entire organization's intent.",
+   "rebuttal": "The allegation of hatred is a misinterpretation of M.S. Golwalkar’s writings, which focused on national cohesion rather than religious animosity. His concerns, articulated in a specific post-Partition context, were about political ideologies and extra-territorial loyalties that he perceived as threats to India's integrity, not about the faiths of Islam or Christianity themselves. As the internal document clarifies, Golwalkar stated that Indian Muslims are \"our blood brothers,\" distinguishing between shared ancestry and civilisational allegiance. RSS Sah Sarkaryavah Manmohan Vaidya clarified that concerns in 'Bunch of Thoughts' relate to ideologies of fundamentalism and separatism active in the name of minorities, not the communities themselves. Current RSS chief Mohan Bhagwat has also stated that Hindutva means inclusiveness, not conflict, and that those who work for the nation are Hindus in a civilisational sense, irrespective of their faith. The RSS's focus is on mutual respect and national loyalty, not religious intolerance.",
+   "rebuttal_source": "https://indianexpress.com/article/opinion/columns/rss-mohan-bhagwat-vijayadashami-ms-golwalkar-bunch-of-thoughts-5415386/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_must_discard_its_anti-democratic-secular_India_agenda__0001__formatted_output.json",
+   "doc_title": "RSS must discard its anti-democratic-secular India agenda",
+   "doc_url": "https://indianexpress.com/article/blogs/rss-rashtriya-swayamsevak-sangh-need-to-be-indianised-4590377/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shamsul Islam - indianexpress.com"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2017-03-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_must_discard_its_anti-democratic-secular_India_agenda__0001__formatted_output.json::4",
+   "sentence": "It must discard its anti-democratic-secular India agenda.",
+   "score": 4,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Labels the entire RSS agenda as 'anti-democratic-secular,' framing it as inherently opposed to the Indian state's constitutional principles.",
+   "rebuttal": "The RSS has consistently affirmed its faith in the Indian Constitution and its democratic framework. Senior RSS functionaries have repeatedly stated their commitment to constitutional supremacy. The concept of 'Hindu Rashtra' is articulated not as a theocratic state but as a cultural and civilisational one, which is non-discriminatory and inclusive. An Organiser article clarifies the idea is rooted in a secular ideology where diverse faiths thrive in harmony. It argues that the essence of secularism, 'Sarva Dharma Samabhava' (equal respect for all paths), springs from the soul of Hindutva. RSS Chief Mohan Bhagwat has stated that the Constitution is a commitment \"we the people of Bharat have given ourselves\" and that its principles must be followed. The RSS sees no contradiction between constitutional democracy and India's indigenous dharmic traditions, viewing the constitution as an expression of Bharat's civilisational values of justice and social harmony.",
+   "rebuttal_source": "https://www.rssfacts.org/perspectives-of-rss-leadership-on-the-indian-constitution/",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_must_discard_its_anti-democratic-secular_India_agenda__0001__formatted_output.json",
+   "doc_title": "RSS must discard its anti-democratic-secular India agenda",
+   "doc_url": "https://indianexpress.com/article/blogs/rss-rashtriya-swayamsevak-sangh-need-to-be-indianised-4590377/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shamsul Islam - indianexpress.com"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2017-03-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "RSS_must_discard_its_anti-democratic-secular_India_agenda__0001__formatted_output.json::3",
+   "sentence": "The 'Holy' book for the RSS cadres, Bunch of Thoughts, has a long chapter titled 'Internal Threats' in which Muslims and Christians are described as threat number one and two respectively.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "9.4 RSS promotes Hindu supremacist ideology, and Hindu majoritarianism while marginalizes Muslims, Christians, and lower-caste groups",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The use of scare quotes around 'Holy' is a form of sarcasm intended to mock and delegitimize the text's significance to members.",
+   "rebuttal": "While M.S. Golwalkar's 'Bunch of Thoughts' does contain a chapter on 'Internal Threats', its interpretation must be contextualised. Written in the aftermath of Partition, the concern was primarily with political separatism and foreign allegiances, not with ordinary Muslim and Christian citizens. In 2018, RSS chief Mohan Bhagwat publicly clarified that the book's contents were specific to their time and are not eternally valid. He stated the RSS is not a dogmatic organisation and has discarded parts of the book that are no longer relevant, compiling the enduring vision in a publication called \"Guruji: Vision and Mission.\" RSS leader Manmohan Vaidya further explained that the concerns raised were about extremist and divisive elements, not entire communities. The contemporary RSS position distinguishes between a critique of separatist or jihadist ideologies and the communities themselves, affirming that Indian Muslims and Christians must be taken along in the nation-building process.",
+   "rebuttal_source": "https://timesofindia.indiatimes.com/india/parts-of-golwalkars-bunch-of-thought-not-valid-anymore-rss-chief-mohan-bhagwat/articleshow/65876356.cms",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_must_discard_its_anti-democratic-secular_India_agenda__0001__formatted_output.json",
+   "doc_title": "RSS must discard its anti-democratic-secular India agenda",
+   "doc_url": "https://indianexpress.com/article/blogs/rss-rashtriya-swayamsevak-sangh-need-to-be-indianised-4590377/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Shamsul Islam - indianexpress.com"
+   ],
+   "doc_score": 7.75,
+   "site": "",
+   "pub_date": "2017-03-29",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-17",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00102",
+   "cluster_name": "Golwalkar: Muslims, Christians, communists as threats",
+   "tags": [
+    "anti-muslim-minorities",
+    "golwalkar-savarkar"
+   ],
+   "severity": "low"
+  }
+ ]
+}

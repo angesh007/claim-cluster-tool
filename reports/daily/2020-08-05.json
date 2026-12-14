@@ -1,0 +1,480 @@
+{
+ "type": "daily",
+ "period": "2020-08-05",
+ "previous_period": "2020-08-04",
+ "range": [
+  "2020-08-05",
+  "2020-08-05"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:31:09",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 8
+ },
+ "stats": {
+  "counts": {
+   "claims": 8,
+   "documents": 1,
+   "clusters": 0,
+   "unclustered_claims": 8,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.25,
+   "max": 7
+  },
+  "severity": {
+   "low": 2,
+   "medium": 2,
+   "high": 4,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 8
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 2
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 1
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 1
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 1
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 4,
+   "Dehumanization or Hate Speech": 4,
+   "Fear-Mongering (\"hindutva\")": 2,
+   "Misrepresentation of RSS": 2
+  },
+  "themes": {
+   "unclustered": 8
+  },
+  "top_clusters": [],
+  "top_documents": [
+   {
+    "title": "Temple of the King",
+    "url": "https://m.thewire.in/article/politics/ayodhya-modi-ram-temple",
+    "source_type": "Media",
+    "claims": 8,
+    "doc_score": 8.75
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.25,
+   "prev": 0,
+   "diff": 5.25,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "low": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "medium": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Dehumanization or Hate Speech": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Negative Stereotyping of RSS": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   }
+  },
+  "rising_themes": [],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Temple_of_the_King__0001__formatted_output.json::5",
+   "sentence": "It is a bottomless hole of insecurity and violent retaliation, and after the bhoomi pujan ceremony, #KashiMathuraBakiHai were trending on Twitter.",
+   "score": 7,
+   "method": "C22 Pathologizing Members",
+   "topic": "N/A N/A",
+   "categories": [
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Pathologizes the entire ideology as a psychological defect ('bottomless hole of insecurity') that inherently leads to violence.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Temple_of_the_King__0001__formatted_output.json",
+   "doc_title": "Temple of the King",
+   "doc_url": "https://m.thewire.in/article/politics/ayodhya-modi-ram-temple",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mitali Saran - thewire.in"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2020-08-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Temple_of_the_King__0001__formatted_output.json::4",
+   "sentence": "It was a reminder to the Muslims of India that Hindutva is in charge, and that they should know their place in the new order.",
+   "score": 6,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses ominous language to imply a sinister, threatening message is being sent to Muslims to establish a new social hierarchy.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Temple_of_the_King__0001__formatted_output.json",
+   "doc_title": "Temple of the King",
+   "doc_url": "https://m.thewire.in/article/politics/ayodhya-modi-ram-temple",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mitali Saran - thewire.in"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2020-08-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Temple_of_the_King__0001__formatted_output.json::7",
+   "sentence": "He envisioned a Hindu theocracy in which religion is twinned with power, and veneration trumps democracy.",
+   "score": 6,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Misrepresents the concept of Hindu Rashtra as an inherently anti-democratic 'theocracy' where 'veneration trumps democracy'.",
+   "rebuttal": "The critique of the Constitution during its inception was not a rejection of law or justice, but a debate regarding its reliance on Western political frameworks over indigenous Dharmic principles. However, the RSS accepts the Constitution and views its core values through the lens of Indian civilization. The objection to 'secularism' is specifically against the Western model that enforces a separation of church and state alien to India, whereas the RSS advocates for the Indic concept of 'Sarva Dharma Sambhava' (equal respect for all paths), which ensures genuine pluralism without erasing cultural identity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Temple_of_the_King__0001__formatted_output.json",
+   "doc_title": "Temple of the King",
+   "doc_url": "https://m.thewire.in/article/politics/ayodhya-modi-ram-temple",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mitali Saran - thewire.in"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2020-08-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Temple_of_the_King__0001__formatted_output.json::8",
+   "sentence": "God is represented by a necessarily powerful clergy; government and clergy sit at the top of the pyramid; the rest know their various places and obey.",
+   "score": 6,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "7.2 Swayamsevaks taught that obedience trumps autonomy, duties trump rights.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Distorts the ideology by presenting it as a rigid, authoritarian hierarchy demanding unquestioning obedience from the populace.",
+   "rebuttal": "The training emphasizes 'Vṛddha Vyavasthā' (established protocols) and discipline, which are viewed not as blind obedience, but as the cultivation of self-restraint necessary for social service. In a Dharmic framework, duty (Dharma) towards the collective is the prerequisite for a sustainable society, prioritizing the health of the 'social organism' over hyper-individualism.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Temple_of_the_King__0001__formatted_output.json",
+   "doc_title": "Temple of the King",
+   "doc_url": "https://m.thewire.in/article/politics/ayodhya-modi-ram-temple",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mitali Saran - thewire.in"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2020-08-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "Temple_of_the_King__0001__formatted_output.json::3",
+   "sentence": "It doesn't take Sherlock Holmes to grasp that anything he treats with suspicious humility is a thing he means to hollow out and pervert in his quest for absolute power.",
+   "score": 5,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "N/A N/A",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Automatically interprets a neutral act (showing humility) as having a sinister ulterior motive ('hollow out and pervert').",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Temple_of_the_King__0001__formatted_output.json",
+   "doc_title": "Temple of the King",
+   "doc_url": "https://m.thewire.in/article/politics/ayodhya-modi-ram-temple",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mitali Saran - thewire.in"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2020-08-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Temple_of_the_King__0001__formatted_output.json::6",
+   "sentence": "M.S. Golwalkar, the venomous philosophical 'guruji' of the RSS, would have been delighted to see his ideal Hindu Rashtra coming along so nicely.",
+   "score": 5,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "1.2 Golwalkar provided the RSS with racist, ethno nationalistic, casteist ideology.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "The term 'venomous' is a highly charged pejorative used to attack the character of a key RSS figure, combined with sarcastic use of 'guruji'.",
+   "rebuttal": "Labeling Hindutva as 'ethno-nationalism' misapplies Western categories to an Indian reality. There is no 'ethnos' in the Western biological sense; the unity is based on sanskriti (culture) and dharma (ethical code), not blood or race. The accusation of racism ignores that the framework is spiritual and integrative, where even diverse communities are bound by shared sacred geography and moral culture, not ethnic exclusion.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Temple_of_the_King__0001__formatted_output.json",
+   "doc_title": "Temple of the King",
+   "doc_url": "https://m.thewire.in/article/politics/ayodhya-modi-ram-temple",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mitali Saran - thewire.in"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2020-08-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Temple_of_the_King__0001__formatted_output.json::1",
+   "sentence": "You could call it Hindutva Brutalist-big, and ugly, and large, and bullying, and did I mention big?",
+   "score": 4,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses vituperative and emotionally charged language ('ugly', 'bullying') to describe an architectural style associated with Hindutva.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Temple_of_the_King__0001__formatted_output.json",
+   "doc_title": "Temple of the King",
+   "doc_url": "https://m.thewire.in/article/politics/ayodhya-modi-ram-temple",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mitali Saran - thewire.in"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2020-08-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Temple_of_the_King__0001__formatted_output.json::2",
+   "sentence": "It reflects the RSS-BJP's political, cultural and administrative style, technically termed 'We're in charge around here, and we aren't nice about it.",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses sarcasm and a fabricated negative 'technical term' as a substitute for reasoned argument, mocking the subject.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Temple_of_the_King__0001__formatted_output.json",
+   "doc_title": "Temple of the King",
+   "doc_url": "https://m.thewire.in/article/politics/ayodhya-modi-ram-temple",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Mitali Saran - thewire.in"
+   ],
+   "doc_score": 8.75,
+   "site": "",
+   "pub_date": "2020-08-05",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

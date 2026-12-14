@@ -1,0 +1,1115 @@
+{
+ "type": "daily",
+ "period": "2020-01-22",
+ "previous_period": "2020-01-21",
+ "range": [
+  "2020-01-22",
+  "2020-01-22"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:31:05",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 25
+ },
+ "stats": {
+  "counts": {
+   "claims": 25,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 24,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 5.8,
+   "max": 8
+  },
+  "severity": {
+   "low": 5,
+   "medium": 5,
+   "high": 12,
+   "severe": 3
+  },
+  "source_types": {
+   "Media": 25
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 4
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 3
+   },
+   {
+    "method": "A1 Use of Dehumanizing or Vituperative Language",
+    "n": 3
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 3
+   },
+   {
+    "method": "A29 Catastrophizing and Alarmism",
+    "n": 2
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 2
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 2
+   },
+   {
+    "method": "B12 Selective and Biased Framing",
+    "n": 2
+   },
+   {
+    "method": "K62 Judicial Delegitimization via Capture Claims",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 13,
+   "Misrepresentation of RSS": 10,
+   "Dehumanization or Hate Speech": 5,
+   "Blaming RSS for Societal Problems": 3,
+   "Fear-Mongering (\"hindutva\")": 3
+  },
+  "themes": {
+   "unclustered": 24,
+   "nazi-fascist-comparison": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00093",
+    "name": "RSS: longest-running fascist movement",
+    "n": 1,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "'India Has The Longest Running Fascist Movement in the ...",
+    "url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+    "source_type": "Media",
+    "claims": 25,
+    "doc_score": 10.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 25,
+    "prev": 0,
+    "diff": 25,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 24,
+    "prev": 0,
+    "diff": 24,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.8,
+   "prev": 0,
+   "diff": 5.8,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "low": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "medium": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "severe": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 25,
+    "prev": 0,
+    "diff": 25,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 13,
+    "prev": 0,
+    "diff": 13,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 10,
+    "prev": 0,
+    "diff": 10,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 24,
+    "prev": 0,
+    "diff": 24,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::10",
+   "sentence": "They were on the defensive after they killed Gandhi, and then they weren't defensive any more, reinventing themselves as a 'social service' organisation.",
+   "score": 8,
+   "method": "C50 Historical Guilt by Assassination",
+   "topic": "1.7 Historical Complicity in Gandhi's Assassination",
+   "categories": [],
+   "reasoning": "States as fact that 'they killed Gandhi,' directly assigning collective guilt for an assassination despite the organization's legal exoneration.",
+   "rebuttal": "This claim is factually false and legally disproven. The Justice Kapur Commission (1966) concluded there was no evidence that the RSS as an organization was involved in the conspiracy. Nathuram Godse acted as an individual based on personal conviction, independent of the RSS or any Hindutva leadership. Attributing individual violence to an entire organization is a politically motivated distortion of history.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::23",
+   "sentence": "we can't really know whether the detention camps being built will really turn into the style of death camps that we have historically known, and I hope people are not willing to wait that long.",
+   "score": 8,
+   "method": "A29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [],
+   "reasoning": "Engages in extreme fear-mongering by explicitly suggesting that current detention camps could become Nazi-style 'death camps'.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::25",
+   "sentence": "ordinary people are being lynched by Sanghis in many parts of the country.",
+   "score": 8,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes a direct and sweeping accusation of murder ('lynched') against a broad group identified by a slur ('Sanghis'), presenting it as a factual event.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "severe"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::1",
+   "sentence": "They were convinced followers, first of the Italian Fascists, and then of the German Nazis, and they still follow that tradition, with a movement that is based on the use of paramilitary forces loyal to the party for extra-legal blackmail and violence.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly and unqualifiedly equates the Sangh Parivar with Italian Fascists and German Nazis, and accuses them of criminal violence.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::5",
+   "sentence": "The courts are no longer free, the police work at the behest of the ruling party, some armed forces personnel appear to be politically supporting the ruling party, and a parliamentary majority is being misused to pass laws that are incompatible with the constitution - but since the courts have been captured, who is to say so?",
+   "score": 7,
+   "method": "K62 Judicial Delegitimization via Capture Claims",
+   "topic": "16.8 Depicting India’s institutions—courts, media, universities—as “captured” or irreparably compromised because of Hindutva, and using terms like “democratic backsliding” as shorthand for a near-total institutional takeover by the RSS and its affiliates.",
+   "categories": [
+    "Blaming RSS for Societal Problems"
+   ],
+   "reasoning": "Directly claims that the judiciary and police have been 'captured' and are no longer independent, delegitimizing core state institutions.",
+   "rebuttal": "The presence of individuals with Dharmic values in institutions represents the democratization of spaces previously dominated by a specific colonial-leftist elite. This is a correction of systemic bias and 'epistemic dependency,' not institutional capture. It ensures that the institutions reflect the indigenous ethos of the country.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::6",
+   "sentence": "Everyone should be familiar with, or look up, the meaning of the German word ' gleichshaltung ', which would sound harmless enough in English because it means 'coordination', but was used by the Nazis to describe their control of all institutions, associations and forms of public life in the country.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Explicitly invokes a specific Nazi term ('gleichshaltung') to draw a direct parallel between Nazi Germany's institutional control and the current situation in India.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::8",
+   "sentence": "India has the longest-running continuous fascist movement in the world - the RSS was founded in 1925.",
+   "score": 7,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 RSS fascist",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Applies the highly charged and derogatory label 'fascist movement' directly to the RSS as a statement of fact.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00093",
+   "cluster_name": "RSS: longest-running fascist movement",
+   "tags": [
+    "nazi-fascist-comparison"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::9",
+   "sentence": "Their internal language hasn't changed; they're still using texts by Savarkar or Golwalkar for indoctrinating their members - and Golwalkar famously thought that the Nazi example of getting rid of Jews from Germany should be followed in India for Muslims.",
+   "score": 7,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "1.2 Golwalkar provided the RSS with racist, ethno nationalistic, casteist ideology.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Uses a decontextualized and controversial interpretation of a historical text to make a direct, inflammatory comparison to Nazi policies, presenting it as a current guiding principle.",
+   "rebuttal": "Labeling Hindutva as 'ethno-nationalism' misapplies Western categories to an Indian reality. There is no 'ethnos' in the Western biological sense; the unity is based on sanskriti (culture) and dharma (ethical code), not blood or race. The accusation of racism ignores that the framework is spiritual and integrative, where even diverse communities are bound by shared sacred geography and moral culture, not ethnic exclusion.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::2",
+   "sentence": "What we must ensure though is that we don't wait till we have 'full fascism' to recognise a movement as fascist - by that time it's too late to oppose them.",
+   "score": 6,
+   "method": "A29 Catastrophizing and Alarmism",
+   "topic": "3.6 Therefore, RSS is a threat to democracy and liberalism.",
+   "categories": [],
+   "reasoning": "Uses alarmist language by framing the RSS as a 'fascist' movement that will lead to 'full fascism' if not stopped, creating a sense of imminent doom.",
+   "rebuttal": "True democracy flourishes in a society grounded in duty and mutual respect. The RSS promotes 'Integrated Humanism' and a pluralistic framework (sarva dharma sambhāva) that inherently resists totalitarianism. By focusing on 'man-making' (character development) and social cohesion, the organization strengthens the democratic fabric by creating disciplined, civic-minded individuals committed to the national good.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::3",
+   "sentence": "They have captured state power and use the full capacity of the state to further their goals.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Asserts a grand conspiracy of total state capture without providing specific, verifiable evidence.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::4",
+   "sentence": "The Sangh parivar has nearly completely captured the state, and coordinated its institutions so that they are subservient or loyal to the needs of the party and the leader.",
+   "score": 6,
+   "method": "C20 Promotion of Grand Conspiracy Theories",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Blaming RSS for Societal Problems",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Promotes a conspiracy theory of near-total state capture by the Sangh Parivar, presenting it as an established fact.",
+   "rebuttal": "Swayamsevaks are citizens who carry their values of discipline, patriotism, and social service into their professional lives. This is not 'infiltration' but civic participation. The RSS does not function as a parallel state; it builds character in individuals who then serve the nation in various capacities. Allegations of undermining autonomy ignore that these institutions are served by individuals dedicated to the nation's integrity.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::11",
+   "sentence": "Fascism works with a repertoire of concepts that are clearly recognisable among the Sangh parivar.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly asserts that the Sangh Parivar's concepts are recognizably part of a 'fascism' repertoire.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::15",
+   "sentence": "The coherence of the fascist repertoire is maintained by inciting a sense of continuous crisis and alarm about the potential decay of the organic nation if discipline and purity is not preserved.",
+   "score": 6,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Again applies the 'fascist repertoire' framework directly to the RSS, treating the equivalence as a given fact.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::16",
+   "sentence": "The use of political violence is supposed to be purificatory.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the ideology of viewing political violence as 'purificatory,' attributing a sinister and malicious intent without evidence.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::21",
+   "sentence": "But that can change very quickly - the targeting, and occasional murders, of Christians, Indian or foreign-born, is something no one should forget.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Makes an unsubstantiated accusation linking the broader political context to 'targeting, and occasional murders, of Christians' without specific evidence.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::7",
+   "sentence": "The idea of Hindus as a 'race', and as 'Aryan', would have sounded ridiculous to many people after 1945, but it's back in a big way, and no one laughs.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "1.4 RSS views Hindu as a Race",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Misrepresents Hindutva ideology by presenting a fringe or historical racial concept as a mainstream, resurgent belief.",
+   "rebuttal": "Savarkar and RSS leadership defined Hindutva as a cultural and geographical unity ('common nation, common civilization'), explicitly distinguishing it from religious dogmatism. The term 'Hindu' in this context refers to a civilizational identity open to all who regard India as their ancestral and sacred land, regardless of their specific mode of worship. It is a civilizational category, not a biological race.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::12",
+   "sentence": "The repertoire tends to include a claim to an organic and primordial nationalism - the idea that the nation is in blood and soil, and everyone who belongs has to share that.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "3.2 Similarities between Zionism and RSS ideology: ethno nationalistic common bloodline - Hindu race are sons of sacred soil. Common Hindu culture is like Nazi ‘Volk’. \"Hindu Rashtra\" conflates religion cultural homogeneity (Punya Bhoomi) to marginalize non-Hindus.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Misrepresents the ideology by equating it with the Nazi concept of 'blood and soil' to imply a racial basis for nationalism.",
+   "rebuttal": "The concept of 'Hindu Rashtra' is not based on biological race ('ethnos') or blood, but on 'sanskriti' (culture) and 'dharma' (civilizational duty). Unlike the Nazi 'Volk' which was exclusionary and racial, the Indic framework is spiritual and integrative, defining 'Hindu' as a civilizational identity open to all who acknowledge the land as their ancestral and sacred geography, regardless of their specific mode of worship.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::19",
+   "sentence": "It's a 'loss of purity' argument that also goes in the direction of weird claims about 'love jihad' and needing to rescue Hindu 'girls' from rapacious Muslim men.",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses vituperative and dismissive language ('weird claims', 'rapacious Muslim men') to mock and demonize a stated concern of the group.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::20",
+   "sentence": "Those who don't 'naturally' belong to India-that-is-a-Hindu-Rashtra are at the moment primarily Muslims, because they are a majority among the minorities.",
+   "score": 5,
+   "method": "B9 Misrepresenting Core Ideology and Texts",
+   "topic": "9.2 RSS wants minorities to become second-class citizens",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Misrepresents the concept of Hindu Rashtra by framing it as based on 'natural' belonging, implying an inherent, racial exclusion of minorities.",
+   "rebuttal": "Hindutva envisions a 'civilizational family' where all communities participate in the nation. Savarkar and Upadhyaya explicitly rejected theocracy or domination, advocating instead for a 'cultural nation' where diversity is harmonized. The expectation is not submission, but 'mutual respect' for the nation’s civilizational core and a rejection of separatist mentalities.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::24",
+   "sentence": "A few million people on the streets believe that it is important to stop the machinery of hatred now.",
+   "score": 5,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "N/A N/A",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the highly charged, vituperative phrase 'machinery of hatred' to describe the movement and its associated government.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::13",
+   "sentence": "It is in the service of preserving this organic nation that a paramilitarist tendency towards national discipline is invoked.",
+   "score": 4,
+   "method": "A1 Use of Dehumanizing or Vituperative Language",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the loaded term 'paramilitarist tendency' to cast national discipline in a sinister and violent light.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::14",
+   "sentence": "The paramilitary will ensure that the nationals of that nation behave properly as nationals, or else they can be disciplined or punished.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "3.1 Militaristic and paramilitary training with uniforms and salutes. The daily shakhas (branches) involve physical drills, oaths of loyalty, and ideological indoctrination, seen as cultivating a vigilante culture in the guise of civic discipline. Shakha symbolism is like Nazi swastikas and Hitler Youth marches. Golwalkar praised Nazi discipline.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Uses suggestive language to imply that the 'paramilitary' will punish citizens, creating an atmosphere of threat without a direct claim.",
+   "rebuttal": "Shakhas are public, voluntary, and civilian activities held in open spaces, distinct from secretive paramilitary operations. The training involves physical fitness (yoga, games) and character building, similar to the Scouts or NCC, rather than combat drills or weapons training. The 'indoctrination' label is a subjective dismissal of non-Western educational models that promote cultural rootedness and patriotism; holding traditional values does not equate to fascist mobilization.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::18",
+   "sentence": "Another constant theme is of demographic danger, long discredited by experts - that Muslims procreate too quickly and will become a majority.",
+   "score": 4,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "9.6 RSS supports controversial policies such as ‘love jihad’ accusations stoking tensions in India, amplifying communal divides in the name of love jihad, cow vigilantism, promoting ghar wapsi",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Selectively frames a political talking point as a central, malicious theme and dismisses it as 'long discredited' to portray the ideology as based on falsehoods.",
+   "rebuttal": "These issues are viewed through the lens of resisting 'cultural coercion' and demographic engineering. 'Ghar Wapsi' is considered a reclamation of indigenous identity for those disconnected by historical colonization. The opposition is not to inter-faith relationships, but to the use of deceit or predatory tactics that undermine the civilizational integrity of the society.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::22",
+   "sentence": "And anti-Dalit violence is not diminishing, for all the rhetoric of a united Hindu India against 'outsiders'.",
+   "score": 4,
+   "method": "B12 Selective and Biased Framing",
+   "topic": "4.2 Sangh Parivar centers the concerns of Hindus, and marginalizes muslims, Christians, Dalits, feminists, and anyone seeking a pluralist society.",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Frames the rhetoric of Hindu unity as hypocritical by selectively linking it to ongoing anti-Dalit violence, implying the ideology is a cover for maintaining social hierarchies.",
+   "rebuttal": "The movement seeks to articulate a nativist identity within a plural framework, rather than imposing uniformity. Charges of marginalization often conflate the rejection of separatist politics with the rejection of people. The RSS vision includes all communities who participate in the civilizational continuum, aiming for a harmony of diversity rather than the competition of interest groups.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json::17",
+   "sentence": "Which of these elements of the repertoire is not present in Sanghi ideology and practice?",
+   "score": 3,
+   "method": "A4 Use of Derogatory Slurs and Pejoratives",
+   "topic": "12 sanghi",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Dehumanization or Hate Speech"
+   ],
+   "reasoning": "Uses the derogatory slur 'Sanghi' while rhetorically asserting that all previously mentioned 'fascist' elements are present in their ideology.",
+   "rebuttal": "The use of such vitriolic slurs serves to dehumanize a grassroots civilizational movement and pathologize indigenous identity. Terms like 'Saffron Terror' and 'Fascist' are projections of Western/Abrahamic histories of violence onto a Dharmic organization that advocates for 'national cohesion' and social service. Furthermore, mocking cultural symbols (e.g., 'go mutra', 'chaddi') reflects a colonial disdain for native practices. Using these labels attempts to silence debate by reducing a complex social organism dedicated to 'Seva' (service) and 'Samrasta' (social harmony) into a caricature.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "India_Has_The_Longest_Running_Fascist_Movement_in_the__0001__formatted_output.json",
+   "doc_title": "'India Has The Longest Running Fascist Movement in the ...",
+   "doc_url": "https://thewire.in/politics/benjamin-zachariah-fascism-sangh-parivar",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Benjamin Zachariah",
+    "Partha P. Chakrabartty - thewire.in"
+   ],
+   "doc_score": 10.0,
+   "site": "",
+   "pub_date": "2020-01-22",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "type": "daily",
+ "period": "2024-03-15",
+ "previous_period": "2024-03-14",
+ "range": [
+  "2024-03-15",
+  "2024-03-15"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:32:54",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 8
+ },
+ "stats": {
+  "counts": {
+   "claims": 8,
+   "documents": 2,
+   "clusters": 2,
+   "unclustered_claims": 3,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 3.88,
+   "max": 5
+  },
+  "severity": {
+   "low": 7,
+   "medium": 1,
+   "high": 0,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 5,
+   "Politicians": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 3
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 2
+   },
+   {
+    "method": "A5 Ominous Innuendo and Suggestive Language",
+    "n": 2
+   },
+   {
+    "method": "D28 Guilt by Association",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 5,
+   "Fear-Mongering (\"hindutva\")": 4,
+   "Guilt by Association": 1
+  },
+  "themes": {
+   "institutions-capture": 4,
+   "unclustered": 3,
+   "flag-constitution": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00036",
+    "name": "RSS takeover of JNU",
+    "n": 4,
+    "avg_score": 3.5
+   },
+   {
+    "id": "C00288",
+    "name": "RSS never sang national anthem",
+    "n": 1,
+    "avg_score": 4.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Bastar to Article 370—Bollywood propaganda movies BJP ...",
+    "url": "https://theprint.in/feature/beyond-the-reel/bastar-to-article-370-bollywood-propaganda-movies-boosting-bjp-soft-power/2013437/",
+    "source_type": "Media",
+    "claims": 5,
+    "doc_score": 5.0
+   },
+   {
+    "title": "Did Congress drop stanzas from 'Vande Mataram'?",
+    "url": "https://www.firstpost.com/explainers/did-congress-drop-stanzas-from-vande-mataram-13948765.html",
+    "source_type": "Politicians",
+    "claims": 3,
+    "doc_score": 5.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 8,
+    "prev": 0,
+    "diff": 8,
+    "pct": null
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 3.88,
+   "prev": 0,
+   "diff": 3.88,
+   "pct": null
+  },
+  "severity": {
+   "low": {
+    "cur": 7,
+    "prev": 0,
+    "diff": 7,
+    "pct": null
+   },
+   "medium": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "high": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Politicians": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "institutions-capture": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "institutions-capture",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "flag-constitution",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "Did_Congress_drop_stanzas_from__Vande_Mataram__0001__formatted_output.json::2",
+   "sentence": "Instead, they continue to sing 'Namaste Sada Vatsale', a song glorifying their organisations, not the nation.",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of dual loyalty by claiming they sing a song for their organization instead of for the nation.",
+   "rebuttal": "The RSS prayer, “Namaste Sada Vatsale Matrubhume,” is an ode to the motherland, not merely the organization. Composed in Sanskrit in 1939, its opening line translates to “O affectionate motherland, I eternally bow to you.” The prayer is a vow of lifelong service and dedication to Bharat Mata, asking for the strength and virtue needed for nation-building. It is an expression of cultural nationalism that views the nation as a sacred and living entity, a concept central to the RSS's philosophy. This devotional sentiment is meant to inspire swayamsevaks to dedicate their lives to the service of the nation and the protection of Dharma. It complements, rather than replaces, other national songs.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2020/9/25/The-RSS-Prayer-A-Vow-to-the-Motherland.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Did_Congress_drop_stanzas_from__Vande_Mataram__0001__formatted_output.json",
+   "doc_title": "Did Congress drop stanzas from 'Vande Mataram'?",
+   "doc_url": "https://www.firstpost.com/explainers/did-congress-drop-stanzas-from-vande-mataram-13948765.html",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "firstpost.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2024-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "medium"
+  },
+  {
+   "key": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json::3",
+   "sentence": "From the attack on students in January 2020 to the appointment of RSS-affiliated Shantishree Pandit as the university's Vice Chancellor, there have been many attempts to censor the alleged 'anti-national' politics of the campus.",
+   "score": 4,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The sentence links an 'RSS-affiliated' appointment with 'attempts to censor,' creating a suggestive narrative of institutional capture and suppression without direct evidence.",
+   "rebuttal": "This claim presents a biased view of the JNU situation. The January 2020 violence was a conflict between student factions, not a targeted attack by the RSS. The ABVP publicly stated that its activists were attacked by Leftist groups for attempting to uphold the academic process against a forced boycott. They reported severe injuries to their members, framing the incident as Left-wing aggression. The appointment of Prof. Shantishree Pandit as Vice-Chancellor followed institutional procedure and was based on her extensive academic background spanning over three decades. Her self-professed cultural roots in the Sangh are a matter of personal conviction, not a directive for censorship. From the RSS's perspective, the unrest at JNU stems from Leftist organizations using the campus as a last bastion for their waning political influence and to promote a narrative of division.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2020/1/13/JNU-Violence-Beyond-the-Violent-Masks.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json",
+   "doc_title": "Bastar to Article 370—Bollywood propaganda movies BJP ...",
+   "doc_url": "https://theprint.in/feature/beyond-the-reel/bastar-to-article-370-bollywood-propaganda-movies-boosting-bjp-soft-power/2013437/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 5.0,
+   "site": "",
+   "pub_date": "2024-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00036",
+   "cluster_name": "RSS takeover of JNU",
+   "tags": [
+    "institutions-capture"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json::4",
+   "sentence": "From the attack on students in January 2020 to the appointment of RSS-affiliated Shantishree Pandit as the university's Vice Chancellor , there have been many attempts to censor the alleged 'anti-national' politics of the campus.",
+   "score": 4,
+   "method": "D28 Guilt by Association",
+   "topic": "13.3 Condemnation, blacklisting and cancelling of anyone associating with or cites work by Sangh parivar organizations (e.g., VHP, Seva Bharati, Vidya Bharati, Samskrit Bharati, Vanvasi Kalyan Ashram).Example – If you learn Sanskrit through Samskrita Bharati you are considered a Sanghi, since Samasrita Bharati is a Sangh Parivar organization. (Need a comprehensive list of Sangh Parivar organizations.)",
+   "categories": [
+    "Guilt by Association"
+   ],
+   "reasoning": "The sentence links an 'RSS-affiliated' appointment directly to a broader negative narrative of censorship and campus attacks, creating guilt by association.",
+   "rebuttal": "The assertion that the JNU attack and a VC appointment are part of a censorship attempt is misleading. The violence in January 2020 involved clashes between rival student unions. The RSS-affiliated ABVP contended that it was Leftist students who initiated the violence, attacking ABVP members who were helping students with semester registrations amid a boycott. The RSS itself views such campus conflicts as evidence of the Left's desperation and use of 'Red terrorism' in its remaining strongholds. Furthermore, Prof. Shantishree Pandit was appointed VC based on a long and distinguished academic career. Her association with the Sangh is part of her personal background, not an agenda to police campus politics. Her statements emphasize the need to nurture a counter-narrative to leftist propaganda and uphold Indian culture, which is an academic and cultural objective, not institutional censorship.",
+   "rebuttal_source": "https://swarajyamag.com/news-brief/proud-hindu-sanskars-from-sangh-what-jnu-vc-santishree-pandit-said-as-she-shared-dias-with-mohan-bhagwat-at-a-book-launch",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json",
+   "doc_title": "Bastar to Article 370—Bollywood propaganda movies BJP ...",
+   "doc_url": "https://theprint.in/feature/beyond-the-reel/bastar-to-article-370-bollywood-propaganda-movies-boosting-bjp-soft-power/2013437/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 5.0,
+   "site": "",
+   "pub_date": "2024-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00036",
+   "cluster_name": "RSS takeover of JNU",
+   "tags": [
+    "institutions-capture"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json::5",
+   "sentence": "In this mass deluge of propaganda movies, historical films like Ae Watan Mere Watan , which released this weekend, go almost unnoticed.",
+   "score": 4,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "8.1 RSS magazines serve as RSS mouthpieces for RSS's cultural nationalism",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The phrase 'mass deluge of propaganda movies' is a sweeping generalization that dismisses a group of films based on their perceived political alignment, automatically interpreting them as having a sinister ulterior motive (propaganda) rather than any legitimate artistic or narrative intent.",
+   "rebuttal": "The notion that a 'deluge of propaganda movies' overshadows other historical films is a mischaracterization of a necessary cultural correction. For decades, colonial and Marxist historians have dominated Indian historiography, systematically downplaying Hindu resistance, erasing civilizational contributions, and glorifying invaders. Films that present a perspective rooted in the Hindu civilizational ethos are not 'propaganda' but a long-overdue reclamation of suppressed history. As the internal document clarifies, honoring civilizational roots is a normal, healthy practice for any society. What critics label as propaganda is often an attempt to restore balance by highlighting indigenous narratives and figures from sources that were previously ignored by mainstream academics. Such films aim to instill national pride and correct historical distortions, rather than to deliberately sideline other cinematic works. They represent a decolonizing act of reclaiming India's civilizational memory.",
+   "rebuttal_source": "internal",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json",
+   "doc_title": "Bastar to Article 370—Bollywood propaganda movies BJP ...",
+   "doc_url": "https://theprint.in/feature/beyond-the-reel/bastar-to-article-370-bollywood-propaganda-movies-boosting-bjp-soft-power/2013437/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 5.0,
+   "site": "",
+   "pub_date": "2024-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Did_Congress_drop_stanzas_from__Vande_Mataram__0001__formatted_output.json::1",
+   "sentence": "RSS and BJP, who claim to be self-proclaimed guardians of nationalism, have never sung \"Vande Mataram\" or the national anthem, \"Jana Gana Mana\", in their shakhas or offices,\" Kharge claimed.",
+   "score": 4,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS of not singing the national anthem or national song, implying their claim to nationalism is false and their loyalty is questionable.",
+   "rebuttal": "This claim is factually incorrect. The RSS holds both the National Anthem, \"Jana Gana Mana,\" and the National Song, \"Vande Mataram,\" in high esteem. RSS General Secretary Bhaiyyaji Joshi clarified that while \"Jana Gana Mana\" is the constitutionally mandated National Anthem and must be respected, \"Vande Mataram\" expresses the nation's core character and ethos. The RSS views them as complementary, with one representing the state and the other the civilizational nation. Both are revered and sung at various RSS events. For example, during a 2025 parliamentary discussion commemorating 150 years of \"Vande Mataram,\" the RSS reiterated the song's central place in its understanding of patriotism, alongside its respect for the National Anthem.",
+   "rebuttal_source": "https://www.ndtv.com/india-news/vande-mataram-is-real-national-anthem-rss-leader-1293231",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Did_Congress_drop_stanzas_from__Vande_Mataram__0001__formatted_output.json",
+   "doc_title": "Did Congress drop stanzas from 'Vande Mataram'?",
+   "doc_url": "https://www.firstpost.com/explainers/did-congress-drop-stanzas-from-vande-mataram-13948765.html",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "firstpost.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2024-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00288",
+   "cluster_name": "RSS never sang national anthem",
+   "tags": [
+    "flag-constitution"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Did_Congress_drop_stanzas_from__Vande_Mataram__0001__formatted_output.json::3",
+   "sentence": "Since its founding in 1925, the RSS has avoided 'Vande Mataram' despite its universal reverence.",
+   "score": 4,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.2 RSS’s refusal to use the tri color flag makes them anti-national.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Uses a historical claim to build a narrative that the RSS has always been disloyal to national symbols.",
+   "rebuttal": "This allegation is historically false. The RSS has consistently revered and promoted \"Vande Mataram\" since its inception in 1925. RSS leaders have described the song as the “mantra of India's freedom struggle” and a symbol of India's civilizational ethos. The organization actively participated in celebrating the song's 150th anniversary in 2025, calling on the nation to embrace its spirit. Historically, while the Indian National Congress adopted a truncated version of the song in 1938 under pressure, the RSS continued to sing the full version at its events. The RSS views \"Vande Mataram\" not as a mere song, but as a foundational expression of Indian nationalism and devotion to Bharat Mata, a 'Rashtragaan' (national hymn) that predates and spiritually defines the republic.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2023/11/8/Why-RSS-wants-to-celebrate-150-years-of-Vande-Mataram.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Did_Congress_drop_stanzas_from__Vande_Mataram__0001__formatted_output.json",
+   "doc_title": "Did Congress drop stanzas from 'Vande Mataram'?",
+   "doc_url": "https://www.firstpost.com/explainers/did-congress-drop-stanzas-from-vande-mataram-13948765.html",
+   "doc_category": "Politicians",
+   "doc_authors": [
+    "firstpost.com",
+    "Mallikarjun Kharge"
+   ],
+   "doc_score": 5.5,
+   "site": "",
+   "pub_date": "2024-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-06-24",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "low"
+  },
+  {
+   "key": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json::1",
+   "sentence": "From the attack on students in January 2020 to the appointment of RSS-affiliated Shantishree Pandit as the university's Vice Chancellor, there have been many attempts to censor the alleged 'anti-national' politics of the campus.",
+   "score": 3,
+   "method": "C19 Rejection of Any Possibility of Good Intent",
+   "topic": "2.6 Infiltrates in all areas, including judiciary, army, and business community. Places loyalists in government, educational, cultural and regulatory institutions (film bodies, museums, universities), undermining their autonomy.",
+   "categories": [
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "The appointment of an RSS-affiliated individual is framed as an 'attempt to censor,' automatically attributing a sinister motive without evidence.",
+   "rebuttal": "This claim misrepresents the events at JNU. The violence in January 2020 was not an attack by the RSS or its affiliates but a clash between student groups. ABVP, the RSS-affiliated student organization, stated that its members were brutally attacked by Left-affiliated students from SFI, AISA, and DSF for opposing a forced lockdown of the university and facilitating student registrations. Organiser reported that several ABVP leaders, including its presidential candidate Manish Jangid, were severely injured. The RSS views the campus violence as a manifestation of the Left's frustration at being electorally and ideologically marginalized, resorting to violence to maintain relevance. Prof. Santishree Pandit's appointment as VC was based on her academic credentials, including a distinguished three-decade career as a professor of Political Science, not as a political move. Her association with RSS is a matter of personal values and does not equate to a campaign of censorship on campus.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2020/1/13/JNU-Violence-Beyond-the-Violent-Masks.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json",
+   "doc_title": "Bastar to Article 370—Bollywood propaganda movies BJP ...",
+   "doc_url": "https://theprint.in/feature/beyond-the-reel/bastar-to-article-370-bollywood-propaganda-movies-boosting-bjp-soft-power/2013437/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 5.0,
+   "site": "",
+   "pub_date": "2024-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00036",
+   "cluster_name": "RSS takeover of JNU",
+   "tags": [
+    "institutions-capture"
+   ],
+   "severity": "low"
+  },
+  {
+   "key": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json::2",
+   "sentence": "From the attack on students in January 2020 to the appointment of RSS-affiliated Shantishree Pandit as the university's Vice Chancellor , there have been many attempts to censor the alleged 'anti-national' politics of the campus.",
+   "score": 3,
+   "method": "A5 Ominous Innuendo and Suggestive Language",
+   "topic": "6.1 high-profile boycotts, censorship demands, attacks, threats, and harassment of journalists, academics, artists and filmmakers (death threats, legal notices, online mobs).",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Fear-Mongering (\"hindutva\")"
+   ],
+   "reasoning": "Links an 'RSS-affiliated' appointment with a violent attack and frames both as part of a campaign of 'attempts to censor,' creating guilt by association and suggesting sinister motives.",
+   "rebuttal": "This narrative falsely implicates RSS affiliates in a one-sided attack and censorship campaign. The January 2020 incident at JNU was a violent clash for which opposing student bodies blamed each other. The ABVP asserted that its members were the victims of a brutal assault by Left-wing student groups who were forcibly preventing academic activities like semester registrations. According to ABVP, 25 of its members were injured and 11 went missing in the violence orchestrated by groups like SFI and AISA. Prof. Santishree Pandit's subsequent appointment as Vice-Chancellor was based on merit, following a long academic career, and her affiliation is not evidence of a plan to suppress dissent. Rather, the RSS perceives the campus turmoil as a symptom of the Left's ideological decline, where it uses universities to foster anti-national sentiments and mobilize against the government.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2020/1/13/JNU-Violence-Beyond-the-Violent-Masks.html",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "Bastar_to_Article_370_Bollywood_propaganda_movies_BJP__0001__formatted_output.json",
+   "doc_title": "Bastar to Article 370—Bollywood propaganda movies BJP ...",
+   "doc_url": "https://theprint.in/feature/beyond-the-reel/bastar-to-article-370-bollywood-propaganda-movies-boosting-bjp-soft-power/2013437/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "theprint.in"
+   ],
+   "doc_score": 5.0,
+   "site": "",
+   "pub_date": "2024-03-15",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-09-02",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00036",
+   "cluster_name": "RSS takeover of JNU",
+   "tags": [
+    "institutions-capture"
+   ],
+   "severity": "low"
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "type": "daily",
+ "period": "2019-07-28",
+ "previous_period": "2019-07-27",
+ "range": [
+  "2019-07-28",
+  "2019-07-28"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:30:50",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "gemini (high)": 3
+ },
+ "stats": {
+  "counts": {
+   "claims": 3,
+   "documents": 1,
+   "clusters": 1,
+   "unclustered_claims": 2,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": 6.67,
+   "max": 7
+  },
+  "severity": {
+   "low": 0,
+   "medium": 0,
+   "high": 3,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 3
+  },
+  "sites": [],
+  "methods": [
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 3,
+   "Misrepresentation of RSS": 2
+  },
+  "themes": {
+   "unclustered": 2,
+   "nazi-fascist-comparison": 1,
+   "political-attack": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00035",
+    "name": "RSS is a fascist organisation",
+    "n": 1,
+    "avg_score": 7.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "RSS ideology is divisive, fascist, says D. Raja",
+    "url": "https://www.thehindu.com/news/national/rss-ideology-is-divisive-fascist-says-d-raja/article28739643.ece",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 7.5
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "documents": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 6.67,
+   "prev": 0,
+   "diff": 6.67,
+   "pct": null
+  },
+  "severity": {
+   "high": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "low": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "medium": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "political-attack",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "detections": [
+  {
+   "key": "RSS_ideology_is_divisive__fascist__says_D__Raja__0001__formatted_output.json::1",
+   "sentence": "RSS ideology is divisive, fascist, says D. Raja.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "The term 'fascist' is used as a direct, unqualified, and ahistorical equivalence to demonize the ideology.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_ideology_is_divisive__fascist__says_D__Raja__0001__formatted_output.json",
+   "doc_title": "RSS ideology is divisive, fascist, says D. Raja",
+   "doc_url": "https://www.thehindu.com/news/national/rss-ideology-is-divisive-fascist-says-d-raja/article28739643.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "D. Raja",
+    "The Hindu"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2019-07-28",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00035",
+   "cluster_name": "RSS is a fascist organisation",
+   "tags": [
+    "nazi-fascist-comparison",
+    "political-attack"
+   ],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_ideology_is_divisive__fascist__says_D__Raja__0001__formatted_output.json::2",
+   "sentence": "The BJP is the political arm of the RSS whose ideology is divisive, communal, sectarian and fascist.",
+   "score": 7,
+   "method": "A3 Simplistic and Ahistorical Equivalencies",
+   "topic": "3.7 RSS is associated with fascism, Nazism, Proud boys, and other extremists.",
+   "categories": [
+    "Negative Stereotyping of RSS",
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Directly labels the RSS ideology as 'fascist,' making a simplistic and ahistorical equivalence to an extremist political system.",
+   "rebuttal": "No rebuttal available",
+   "rebuttal_source": null,
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_ideology_is_divisive__fascist__says_D__Raja__0001__formatted_output.json",
+   "doc_title": "RSS ideology is divisive, fascist, says D. Raja",
+   "doc_url": "https://www.thehindu.com/news/national/rss-ideology-is-divisive-fascist-says-d-raja/article28739643.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "D. Raja",
+    "The Hindu"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2019-07-28",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_ideology_is_divisive__fascist__says_D__Raja__0001__formatted_output.json::3",
+   "sentence": "Its agenda is leading to mob lynching and attacks on Dalits, Adivasis and minorities.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "9.3 RSS supports violence, riots, mob vigilantism and cow-related lynchings",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS's agenda of causing specific criminal acts ('mob lynching') without providing evidence in the immediate context.",
+   "rebuttal": "The RSS advocates for the rule of law and 'national cohesion.' Acts of mob violence are individual crimes that violate the Dharmic principle of righteousness. There is 'no call to violence' in the organization's ideology. Tensions often arise from political weaponization or reactions to 'cultural coercion,' but the organizational stance remains one of social harmony and legal recourse.",
+   "rebuttal_source": "internal doc",
+   "claim_attribution": [],
+   "red_flag": null,
+   "slur": null,
+   "source_file": "RSS_ideology_is_divisive__fascist__says_D__Raja__0001__formatted_output.json",
+   "doc_title": "RSS ideology is divisive, fascist, says D. Raja",
+   "doc_url": "https://www.thehindu.com/news/national/rss-ideology-is-divisive-fascist-says-d-raja/article28739643.ece",
+   "doc_category": "Media",
+   "doc_authors": [
+    "D. Raja",
+    "The Hindu"
+   ],
+   "doc_score": 7.5,
+   "site": "",
+   "pub_date": "2019-07-28",
+   "pub_date_source": "gemini (high)",
+   "detected_at": "2026-04-16",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  }
+ ]
+}

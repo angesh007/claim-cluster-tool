@@ -1,0 +1,425 @@
+{
+ "type": "weekly",
+ "period": "2025-W26",
+ "previous_period": "2025-W25",
+ "range": [
+  "2025-06-23",
+  "2025-06-29"
+ ],
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:29:06",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_day_precise": 1992,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "pub_date_source": {
+  "meta.published_date": 4
+ },
+ "stats": {
+  "counts": {
+   "claims": 4,
+   "documents": 2,
+   "clusters": 1,
+   "unclustered_claims": 1,
+   "red_flags": 1,
+   "slurs": 1
+  },
+  "score": {
+   "avg": 5.25,
+   "max": 6
+  },
+  "severity": {
+   "low": 0,
+   "medium": 3,
+   "high": 1,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 4
+  },
+  "sites": [
+   {
+    "site": "indianexpress.com",
+    "n": 3
+   },
+   {
+    "site": "indiatoday.in",
+    "n": 1
+   }
+  ],
+  "methods": [
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 2
+   },
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 1
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 1
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 3,
+   "Misrepresentation of RSS": 1
+  },
+  "themes": {
+   "flag-constitution": 3,
+   "unclustered": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00030",
+    "name": "RSS never accepted the Constitution",
+    "n": 3,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "'RSS never accepted Constitution': Congress slams ...",
+    "url": "https://indianexpress.com/article/india/rss-constitution-congress-dattatreya-hosabale-10092269/",
+    "source_type": "Media",
+    "claims": 3,
+    "doc_score": 6.5
+   },
+   {
+    "title": "Why debate to drop socialist, secular from Preamble is ...",
+    "url": "https://www.indiatoday.in/india/story/why-debate-to-drop-socialist-secular-from-preamble-of-indian-constitution-is-needless-noise-2747245-2025-06-27",
+    "source_type": "Media",
+    "claims": 1,
+    "doc_score": 5.0
+   }
+  ]
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 4,
+    "prev": 8,
+    "diff": -4,
+    "pct": -50.0
+   },
+   "documents": {
+    "cur": 2,
+    "prev": 1,
+    "diff": 1,
+    "pct": 100.0
+   },
+   "clusters": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "unclustered_claims": {
+    "cur": 1,
+    "prev": 6,
+    "diff": -5,
+    "pct": -83.3
+   },
+   "red_flags": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 5.25,
+   "prev": 4.5,
+   "diff": 0.75,
+   "pct": 16.7
+  },
+  "severity": {
+   "medium": {
+    "cur": 3,
+    "prev": 3,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "high": {
+    "cur": 1,
+    "prev": 2,
+    "diff": -1,
+    "pct": -50.0
+   },
+   "low": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "Academia": {
+    "cur": 0,
+    "prev": 8,
+    "diff": -8,
+    "pct": -100.0
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 3,
+    "prev": 7,
+    "diff": -4,
+    "pct": -57.1
+   },
+   "Misrepresentation of RSS": {
+    "cur": 1,
+    "prev": 1,
+    "diff": 0,
+    "pct": 0.0
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 0,
+    "prev": 3,
+    "diff": -3,
+    "pct": -100.0
+   }
+  },
+  "themes": {
+   "flag-constitution": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "unclustered": {
+    "cur": 1,
+    "prev": 6,
+    "diff": -5,
+    "pct": -83.3
+   },
+   "anti-muslim-minorities": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "electoral-polarisation": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   "history-distortion": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "flag-constitution",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   }
+  ],
+  "declining_themes": [
+   {
+    "theme": "anti-muslim-minorities",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "electoral-polarisation",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   },
+   {
+    "theme": "history-distortion",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
+   }
+  ]
+ },
+ "detections": [
+  {
+   "key": "RSS_never_accepted_Constitution___Congress_slams__0001__formatted_output.json::3",
+   "sentence": "We all know RSS stands for Manuvad and they want to spread hate.",
+   "score": 6,
+   "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+   "topic": "12 RSS is branded with slurs/memes - RSS goons, saffron, sanghi, saffron terror, communalist, 'chaddi gang' memes, RSS fascist, go mutra wala, gobar bhakt, Cow Belt Bigot, Baman / Brahminical Fascist, IT cell goon, Bindi gang, Manuvadi, casteist, pogrom, fascist, supremacist, demonize, vigilante, goons, bhakt, andh bhakt, Hindu Supremacist, etc. The presence of these terms will trigger an automatic extraction.",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Directly accuses the RSS of malicious intent ('spread hate') and uses the pejorative 'Manuvad' to label its ideology as bigoted.",
+   "rebuttal": "The claim by Manickam Tagore that the RSS stands for 'Manuvad' and spreads hate is a misrepresentation of the organization's ideology and work. The RSS has consistently and officially worked to eradicate caste-based discrimination, which it considers a distortion and a \"stigma on Hindu society.\" Third Sarsanghchalak Balasaheb Deoras famously stated, \"If untouchability is not wrong, then nothing is wrong in the world.\" The RSS's core principle of 'Samajik Samarasata' (social harmony) aims to build a cohesive society free from discrimination, based on mutual respect and equality. This is actualized through extensive service activities (Seva) by affiliates like Sevabharati, which serve marginalized communities without discrimination. RSS volunteers have actively worked to eliminate regressive social practices, such as the denial of temple entry or access to common water sources for Dalits, demonstrating a commitment to social unity, not hate.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2025/9/28/RSS-at-100-and-Samajik-Samarasta-Bridging-divides-strengthening-Bharat.html",
+   "claim_attribution": [
+    "Manickam Tagore"
+   ],
+   "red_flag": true,
+   "slur": true,
+   "source_file": "RSS_never_accepted_Constitution___Congress_slams__0001__formatted_output.json",
+   "doc_title": "'RSS never accepted Constitution': Congress slams ...",
+   "doc_url": "https://indianexpress.com/article/india/rss-constitution-congress-dattatreya-hosabale-10092269/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Jairam Ramesh",
+    "Manickam Tagore"
+   ],
+   "doc_score": 6.5,
+   "site": "indianexpress.com",
+   "pub_date": "2025-06-27",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": null,
+   "cluster_name": null,
+   "tags": [],
+   "severity": "high"
+  },
+  {
+   "key": "RSS_never_accepted_Constitution___Congress_slams__0001__formatted_output.json::1",
+   "sentence": "The RSS has NEVER accepted the Constitution of India.",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Accuses the RSS of never accepting the nation's constitution, which is a direct claim of disloyalty to the Indian state.",
+   "rebuttal": "The characterisation advanced by Jairam Ramesh is not supported by the RSS's consistent public position. The organization's leadership has repeatedly affirmed its commitment to the Constitution. Sarsanghchalak Dr. Mohan Bhagwat, addressing a gathering in December 2025, stated that the Constitution is the written testimony of how the nation must function, reflecting Bharat's collective spirit. He has also emphasized that \"We the people of Bharat have given ourselves this commitment to the Constitution,\" and stressed that its Preamble, Directive Principles, and Fundamental Rights and Duties should be widely understood. The RSS views the Constitution not as a foreign document but as an expression of India's civilizational values of Dharma, which upholds harmony and justice. Official resolutions of the RSS's highest bodies, like the Akhil Bharatiya Karyakari Mandal, also welcome the extension of the Constitution's provisions, demonstrating institutional acceptance and respect for it as the governing framework of the Republic.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2025/12/6/-Constitution-reflects-Bharat-s-collective-spirit-Dr-Mohan-Bhagwat.html",
+   "claim_attribution": [
+    "Jairam Ramesh"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_never_accepted_Constitution___Congress_slams__0001__formatted_output.json",
+   "doc_title": "'RSS never accepted Constitution': Congress slams ...",
+   "doc_url": "https://indianexpress.com/article/india/rss-constitution-congress-dattatreya-hosabale-10092269/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Jairam Ramesh",
+    "Manickam Tagore"
+   ],
+   "doc_score": 6.5,
+   "site": "indianexpress.com",
+   "pub_date": "2025-06-27",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00030",
+   "cluster_name": "RSS never accepted the Constitution",
+   "tags": [
+    "flag-constitution"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "RSS_never_accepted_Constitution___Congress_slams__0001__formatted_output.json::2",
+   "sentence": "The RSS always wanted the Constitution to be attacked, and to be removed...",
+   "score": 5,
+   "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Negative Stereotyping of RSS"
+   ],
+   "reasoning": "Claims the RSS has always intended to attack and remove the Constitution, an unsubstantiated accusation of fundamental disloyalty.",
+   "rebuttal": "The assertion by Manickam Tagore that the RSS seeks to attack or remove the Constitution contradicts the organization's public statements and actions. RSS Sarsanghchalak Dr. Mohan Bhagwat has consistently reaffirmed faith in the constitutional framework, stating, \"We the people of Bharat have given ourselves this commitment to the Constitution.\" The RSS leadership's position is that the Constitution is the supreme governing document of the Republic. Rather than seeking its removal, the organization advocates for a deeper understanding of its principles among citizens. The RSS interprets the Constitution as being organically aligned with India's civilizational ethos of Dharma, fraternity, and social harmony. Its official bodies have passed resolutions welcoming the application of constitutional provisions, which indicates a working commitment to the document, not a desire to subvert it. The organization's focus is on societal transformation through cultural and social work, operating entirely within the constitutional framework of India.",
+   "rebuttal_source": "https://www.rssfacts.org/Encyc/2026/1/25/perspectives-of-rss-leadership-on-the-indian-constitution.html",
+   "claim_attribution": [
+    "Manickam Tagore"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "RSS_never_accepted_Constitution___Congress_slams__0001__formatted_output.json",
+   "doc_title": "'RSS never accepted Constitution': Congress slams ...",
+   "doc_url": "https://indianexpress.com/article/india/rss-constitution-congress-dattatreya-hosabale-10092269/",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Jairam Ramesh",
+    "Manickam Tagore"
+   ],
+   "doc_score": 6.5,
+   "site": "indianexpress.com",
+   "pub_date": "2025-06-27",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00030",
+   "cluster_name": "RSS never accepted the Constitution",
+   "tags": [
+    "flag-constitution"
+   ],
+   "severity": "medium"
+  },
+  {
+   "key": "Why_debate_to_drop_socialist__secular_from_Preamble_is__0001__formatted_output.json::1",
+   "sentence": "The RSS has NEVER accepted the Constitution of India.",
+   "score": 5,
+   "method": "B10 Historical Falsification and Myth-Making",
+   "topic": "11.1 RSS's opposes Constitution and secularism and RSS leaders “detested the Constitution of India” historically",
+   "categories": [
+    "Misrepresentation of RSS"
+   ],
+   "reasoning": "Makes a sweeping, absolute historical claim that the RSS has 'NEVER' accepted the Constitution, presenting a contested political narrative as an established fact.",
+   "rebuttal": "The characterisation advanced by Jairam Ramesh is contradicted by the historical and ongoing official stance of the RSS. While some RSS ideologues expressed initial critiques during its drafting phase, the organisation formally accepted the Constitution upon its adoption. The RSS's own constitution was amended in 1949, requiring members to swear allegiance to the Constitution of India as a precondition for the lifting of the ban imposed in 1948. This institutional commitment has been consistently affirmed by its leadership. For example, current Sarsanghchalak Mohan Bhagwat has stated that the RSS works completely within the ambit of the Constitution, for which it has the \"utmost respect.\" He has also emphasised that while democracy allows for differing viewpoints, such expressions must not harm the Constitution or the country's social fabric. This demonstrates a clear and long-standing institutional acceptance of the Constitution as the law of the land.",
+   "rebuttal_source": "https://www.organiser.org/Encyc/2019/11/26/M-S-Golwalkar-B-R-Ambedkar-and-the-myths-around-their-views-on-the-Indian-Constitution.html",
+   "claim_attribution": [
+    "Jairam Ramesh"
+   ],
+   "red_flag": false,
+   "slur": false,
+   "source_file": "Why_debate_to_drop_socialist__secular_from_Preamble_is__0001__formatted_output.json",
+   "doc_title": "Why debate to drop socialist, secular from Preamble is ...",
+   "doc_url": "https://www.indiatoday.in/india/story/why-debate-to-drop-socialist-secular-from-preamble-of-indian-constitution-is-needless-noise-2747245-2025-06-27",
+   "doc_category": "Media",
+   "doc_authors": [
+    "Jairam Ramesh"
+   ],
+   "doc_score": 5.0,
+   "site": "indiatoday.in",
+   "pub_date": "2025-06-27",
+   "pub_date_source": "meta.published_date",
+   "detected_at": "2026-10-15",
+   "detected_source": "file_mtime",
+   "cluster_id": "C00030",
+   "cluster_name": "RSS never accepted the Constitution",
+   "tags": [
+    "flag-constitution"
+   ],
+   "severity": "medium"
+  }
+ ]
+}

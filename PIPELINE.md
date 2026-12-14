@@ -32,7 +32,7 @@ Other options:
 | 4 | `build_sentiment.py` | One tone profile per cluster: tone, tone mix, emotion, intensity, voice, summary. | `gemini-2.5-flash` | `PROMPT` | `cluster_sentiment.json` → `clusters_meta.json` |
 | 5 | `backfill_pub_dates.py` | Publication date for files with no date in their metadata, URL or text. | `gemini-2.5-flash` | `PROMPT` | `pub_dates.json` |
 | 6 | `build_claims_index.py` | Every claim in every file, with publication and detection dates and its cluster/themes. | No | — | `claims_index.json` |
-| 7 | `build_reports.py` | Monthly (by publication date) and weekly/daily (by detection date) statistics and movement. The monthly report adds a narrative adapted from `report3_t.py`. | `gemini-2.5-pro` (monthly only) | `NARRATIVE_PROMPT` | `reports/…` (narratives are cached in each monthly report by input hash) |
+| 7 | `build_reports.py` | Monthly, weekly and daily statistics and movement, all by publication date (weekly/daily only for claims dated to the day). The monthly report adds a narrative adapted from `report3_t.py`. | `gemini-2.5-pro` (monthly only) | `NARRATIVE_PROMPT` | `reports/…` (narratives are cached in each monthly report by input hash) |
 
 Shared pieces:
 
@@ -59,7 +59,7 @@ The caches don't notice a prompt change. To redo results with a new prompt:
 
 - **Cluster review**: deciding that two statements really are the same claim. The tool helps; a person decides.
 - **Theme list**: adding a theme means editing `themes.json` and `TAG_INFO` in `explorer/src/data.js`.
-- **Detection date**: comes from the file's modification time unless the source pipeline writes `detected_at`.
+- **Detection date**: comes from the file's modification time unless the source pipeline writes `detected_at`. It is recorded per claim but no report groups by it.
 
 ## UI
 
