@@ -3,16 +3,16 @@
  "period": "2026-04",
  "previous_period": "2026-03",
  "date_basis": "publication date",
- "generated_at": "2026-11-25T14:28:29",
+ "generated_at": "2026-12-15T00:05:12",
  "coverage": {
-  "claims_total": 3603,
-  "claims_with_month": 2206,
+  "claims_total": 3707,
+  "claims_with_month": 2310,
   "claims_year_only": 504,
   "claims_undated": 893,
-  "documents_total": 1123,
-  "documents_dated": 322,
+  "documents_total": 1155,
+  "documents_dated": 354,
   "documents_dated_by_gemini": 227,
-  "index_built_at": "2026-11-25T14:24:30"
+  "index_built_at": "2026-12-15T00:01:23"
  },
  "stats": {
   "counts": {
@@ -300,8 +300,23 @@
   }
  ],
  "narrative": {
-  "headline": "Narrative volume collapsed in April, but high-severity dehumanizing rhetoric from political figures persisted in media reports.",
+  "model": "gemini-2.5-pro",
+  "usage": {
+   "calls": 1,
+   "output_tokens": 811,
+   "prompt_tokens": 1886,
+   "thinking_tokens": 1302
+  },
   "summary": "Critical narratives about the RSS saw a significant contraction in April 2026, with claim volume dropping 73.7% from 19 to just 5 claims. All claims were unclustered and originated from a single media source, indianexpress.com. Despite the sharp decrease in volume, the average severity score edged slightly higher, from 4.63 to 4.8. The content shifted away from broader ideological critiques, as themes like 'Fear-Mongering (\"hindutva\")' and 'Misrepresentation of RSS' disappeared entirely, dropping from 8 and 6 claims respectively. In their place, the narrative was dominated by direct, personal attacks from political figures. The 'Dehumanization or Hate Speech' harm category remained stable with 4 claims, and new claims appeared under 'Guilt by Association' and 'Justification of Harm/Discrimination'. The month's most severe claims, attributed to Mallikarjun Kharge, included dehumanizing language, describing the RSS as a 'venomous snake', and rhetoric that was categorized as justification of harm, reportedly telling a crowd they were permitted to attack the group.",
+  "headline": "Narrative volume collapsed in April, but high-severity dehumanizing rhetoric from political figures persisted in media reports.",
+  "input_hash": "ccf5233a812d465c",
+  "watch_next": [
+   "Monitor for any repetition or amplification of rhetoric that justifies or encourages physical attacks.",
+   "Track whether the use of dehumanizing animalistic metaphors becomes a recurring rhetorical device.",
+   "Observe if narrative volume rebounds or if this low-volume, high-severity pattern continues.",
+   "Watch for follow-up claims related to the RSS's international activities, a theme raised by two separate speakers."
+  ],
+  "generated_at": "2026-11-02T14:53:44",
   "key_movements": [
    {
     "label": "Sharp Volume Contraction",
@@ -320,21 +335,6 @@
     "detail": "All 5 claims recorded in April were published by a single media outlet, indianexpress.com, indicating a significant narrowing of source distribution."
    }
   ],
-  "rhetorical_patterns": "The rhetoric in April, though sparse, was characterized by direct dehumanization and incitement. The primary framing strategy, as seen in a claim attributed to Mallikarjun Kharge, was the use of animalistic metaphors ('venomous snake') to portray the target as inherently dangerous and malevolent. This moves beyond political opposition to ontological threat. Labeling strategies included pejorative wordplay, such as 'Rashtriya Surrender Sangh' (Rahul Gandhi), to reframe the organization's identity and question its nationalist credentials. A significant escalation pattern was the shift from abstract criticism to direct justification of physical harm, exemplified by the highest-scoring claim which reportedly permitted an audience to 'attack them'. The tone was consistently vituperative, supported by the data identifying 'Use of Derogatory Slurs' as the most frequent method. This construction focuses on delegitimizing the target's humanity and right to safety, rather than debating its ideology.",
-  "watch_next": [
-   "Monitor for any repetition or amplification of rhetoric that justifies or encourages physical attacks.",
-   "Track whether the use of dehumanizing animalistic metaphors becomes a recurring rhetorical device.",
-   "Observe if narrative volume rebounds or if this low-volume, high-severity pattern continues.",
-   "Watch for follow-up claims related to the RSS's international activities, a theme raised by two separate speakers."
-  ],
-  "input_hash": "ccf5233a812d465c",
-  "model": "gemini-2.5-pro",
-  "generated_at": "2026-11-02T14:53:44",
-  "usage": {
-   "calls": 1,
-   "prompt_tokens": 1886,
-   "output_tokens": 811,
-   "thinking_tokens": 1302
-  }
+  "rhetorical_patterns": "The rhetoric in April, though sparse, was characterized by direct dehumanization and incitement. The primary framing strategy, as seen in a claim attributed to Mallikarjun Kharge, was the use of animalistic metaphors ('venomous snake') to portray the target as inherently dangerous and malevolent. This moves beyond political opposition to ontological threat. Labeling strategies included pejorative wordplay, such as 'Rashtriya Surrender Sangh' (Rahul Gandhi), to reframe the organization's identity and question its nationalist credentials. A significant escalation pattern was the shift from abstract criticism to direct justification of physical harm, exemplified by the highest-scoring claim which reportedly permitted an audience to 'attack them'. The tone was consistently vituperative, supported by the data identifying 'Use of Derogatory Slurs' as the most frequent method. This construction focuses on delegitimizing the target's humanity and right to safety, rather than debating its ideology."
  }
 }

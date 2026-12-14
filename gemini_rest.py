@@ -27,7 +27,8 @@ PRICES = {
 
 
 def load_dotenv(path: str = os.path.join(HERE, ".env")) -> None:
-    """KEY=VALUE lines into os.environ; a non-empty env var wins."""
+    """KEY=VALUE lines into os.environ; a non-empty env var wins; strips inline # comments
+    (same rules as storage._load_env, so whichever loads first sets the same values)."""
     if not os.path.exists(path):
         return
     with open(path, encoding="utf-8") as fh:
@@ -38,7 +39,10 @@ def load_dotenv(path: str = os.path.join(HERE, ".env")) -> None:
             if line.startswith("export "):
                 line = line[7:].lstrip()
             key, _, val = line.partition("=")
-            key, val = key.strip(), val.strip()
+            key = key.strip()
+            val = val.split(" #")[0].split("\t#")[0].strip()
+            if val.startswith("#"):
+                val = ""
             if len(val) >= 2 and val[0] == val[-1] and val[0] in "\"'":
                 val = val[1:-1]
             if key and not os.environ.get(key):

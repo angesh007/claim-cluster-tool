@@ -3,16 +3,16 @@
  "period": "2025-12",
  "previous_period": "2025-11",
  "date_basis": "publication date",
- "generated_at": "2026-11-25T14:27:49",
+ "generated_at": "2026-12-15T00:05:05",
  "coverage": {
-  "claims_total": 3603,
-  "claims_with_month": 2206,
+  "claims_total": 3707,
+  "claims_with_month": 2310,
   "claims_year_only": 504,
   "claims_undated": 893,
-  "documents_total": 1123,
-  "documents_dated": 322,
+  "documents_total": 1155,
+  "documents_dated": 354,
   "documents_dated_by_gemini": 227,
-  "index_built_at": "2026-11-25T14:24:30"
+  "index_built_at": "2026-12-15T00:01:23"
  },
  "stats": {
   "counts": {
@@ -128,31 +128,31 @@
     "avg_score": 6.67
    },
    {
-    "id": "C00087",
+    "id": "C00090",
     "name": "Nazification vindicates two-nation theory",
     "n": 3,
     "avg_score": 7.67
    },
    {
-    "id": "C02884",
+    "id": "C02968",
     "name": "RSS: India belongs only to Hindus",
     "n": 3,
     "avg_score": 5.0
    },
    {
-    "id": "C00077",
+    "id": "C00079",
     "name": "Animosity fuelled by extremist Hindutva",
     "n": 3,
     "avg_score": 4.67
    },
    {
-    "id": "C00208",
+    "id": "C00214",
     "name": "RSS uses genocide and hate speech against Muslims",
     "n": 2,
     "avg_score": 8.0
    },
    {
-    "id": "C00068",
+    "id": "C00069",
     "name": "VHP, Bajrang Dal are militant organisations",
     "n": 2,
     "avg_score": 5.5
@@ -538,8 +538,23 @@
   }
  ],
  "narrative": {
-  "headline": "Academic sources drove a December surge in high-severity claims framing the RSS through Nazi and fascist comparisons.",
+  "model": "gemini-2.5-pro",
+  "usage": {
+   "calls": 1,
+   "output_tokens": 812,
+   "prompt_tokens": 3653,
+   "thinking_tokens": 1114
+  },
   "summary": "December 2025 saw a dramatic escalation in critical narratives against the RSS, with claim volume surging by over 500% to 92 claims from 15 in the previous month. The average severity score also rose sharply by 61% to 5.91, driven by a massive increase in 'high' (37, from 1) and 'severe' (15, from 0) claims. This shift was almost entirely propelled by academic sources, which accounted for 84 claims, a stark contrast to zero in November, while media-sourced claims declined. The dominant themes, all new this month, centered on direct comparisons of the RSS to Nazis and fascists (12 claims), labeling the organization as extremist (9 claims), and accusing it of Hindu supremacy (8 claims) and anti-Muslim actions (8 claims). The narrative, exemplified by high-scoring claims from a single academic publication, consistently portrayed the RSS as a supremacist organization seeking to establish a Hindu state, erase Muslim heritage, and implement policies modeled on Nazi Germany.",
+  "headline": "Academic sources drove a December surge in high-severity claims framing the RSS through Nazi and fascist comparisons.",
+  "input_hash": "b7e9c58ea347a06e",
+  "watch_next": [
+   "Monitor for amplification of the \"Nazification\" narrative by other academic or media outlets.",
+   "Track whether the high volume of Nazi/fascist comparison themes is sustained or was a single-month spike.",
+   "Observe if the \"diaspora-abroad\" theme, linking domestic activities to international funding, gains further traction.",
+   "Assess if the average severity score remains elevated or continues to climb in the next period."
+  ],
+  "generated_at": "2026-11-25T14:27:49",
   "key_movements": [
    {
     "label": "Surge in Volume and Severity",
@@ -559,20 +574,6 @@
    }
   ],
   "rhetorical_patterns": "The month's rhetoric was defined by analogical framing, primarily using \"Simplistic and Ahistorical Equivalencies\" (23 instances) to equate the RSS with Nazi Germany and Italian Fascism. This was evident in claims from Tusha Mittal and James M. Dorsey describing the \"Nazification of India.\" Labeling strategies employed terms like \"Hindu supremacists\" and \"extremist paramilitary organisation\" to frame the group's identity negatively. Escalation occurred by linking these ideological labels to accusations of extreme harm, such as \"genocide and hate speech against Muslims\" and calls for \"ethnic cleansing.\" This pattern amplifies fear by presenting RSS ideology as an immediate precursor to atrocities. The construction relies on rejecting any possibility of good intent (5 instances) and catastrophizing outcomes (4 instances), creating an alarmist tone that portrays the organization as an existential threat whose actions are part of a systematic, malicious plan.",
-  "watch_next": [
-   "Monitor for amplification of the \"Nazification\" narrative by other academic or media outlets.",
-   "Track whether the high volume of Nazi/fascist comparison themes is sustained or was a single-month spike.",
-   "Observe if the \"diaspora-abroad\" theme, linking domestic activities to international funding, gains further traction.",
-   "Assess if the average severity score remains elevated or continues to climb in the next period."
-  ],
-  "input_hash": "b7e9c58ea347a06e",
-  "model": "gemini-2.5-pro",
-  "generated_at": "2026-11-25T14:27:49",
-  "usage": {
-   "calls": 1,
-   "prompt_tokens": 3653,
-   "output_tokens": 812,
-   "thinking_tokens": 1114
-  }
+  "stale": true
  }
 }

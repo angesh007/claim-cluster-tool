@@ -7,7 +7,7 @@
   "2026-04-17"
  ],
  "date_basis": "detection date",
- "generated_at": "2026-11-25T14:28:46",
+ "generated_at": "2026-12-15T00:05:56",
  "detected_source": {
   "file_mtime": 209
  },
@@ -15,8 +15,8 @@
   "counts": {
    "claims": 209,
    "documents": 43,
-   "clusters": 33,
-   "unclustered_claims": 170,
+   "clusters": 34,
+   "unclustered_claims": 169,
    "red_flags": 0,
    "slurs": 0
   },
@@ -87,11 +87,11 @@
    "Justification of Harm/Discrimination": 3
   },
   "themes": {
-   "unclustered": 170,
+   "unclustered": 169,
    "gandhi-assassination": 12,
    "anti-muslim-minorities": 9,
+   "freedom-struggle-british": 6,
    "nazi-fascist-comparison": 6,
-   "freedom-struggle-british": 5,
    "golwalkar-savarkar": 5,
    "political-attack": 5,
    "communal-violence": 3,
@@ -107,43 +107,43 @@
   },
   "top_clusters": [
    {
-    "id": "C00143",
+    "id": "C00147",
     "name": "Hindu nationalism vs Indian nationalism",
     "n": 2,
     "avg_score": 4.0
    },
    {
-    "id": "C00099",
+    "id": "C00102",
     "name": "Golwalkar: Muslims, Christians, communists as threats",
     "n": 2,
     "avg_score": 4.5
    },
    {
-    "id": "C00085",
+    "id": "C00088",
     "name": "RSS 'poison' led to Gandhi's death",
     "n": 2,
     "avg_score": 6.5
    },
    {
-    "id": "C00252",
+    "id": "C00258",
     "name": "RSS ideology is 'poison' for Dalits",
     "n": 2,
     "avg_score": 7.0
    },
    {
-    "id": "C02889",
+    "id": "C02973",
     "name": "RSS and VHP are anti-Hindu",
     "n": 2,
     "avg_score": 5.5
    },
    {
-    "id": "C00033",
+    "id": "C00034",
     "name": "Gandhi: RSS communal, totalitarian like Nazis",
     "n": 2,
     "avg_score": 5.5
    },
    {
-    "id": "C00009",
+    "id": "C00007",
     "name": "RSS rejected national flag and Constitution",
     "n": 1,
     "avg_score": 5.0
@@ -208,16 +208,16 @@
     "pct": -43.4
    },
    "clusters": {
-    "cur": 33,
+    "cur": 34,
     "prev": 31,
-    "diff": 2,
-    "pct": 6.5
+    "diff": 3,
+    "pct": 9.7
    },
    "unclustered_claims": {
-    "cur": 170,
+    "cur": 169,
     "prev": 353,
-    "diff": -183,
-    "pct": -51.8
+    "diff": -184,
+    "pct": -52.1
    },
    "red_flags": {
     "cur": 0,
@@ -324,10 +324,10 @@
   },
   "themes": {
    "unclustered": {
-    "cur": 170,
+    "cur": 169,
     "prev": 353,
-    "diff": -183,
-    "pct": -51.8
+    "diff": -184,
+    "pct": -52.1
    },
    "gandhi-assassination": {
     "cur": 12,
@@ -341,17 +341,17 @@
     "diff": 0,
     "pct": 0.0
    },
+   "freedom-struggle-british": {
+    "cur": 6,
+    "prev": 2,
+    "diff": 4,
+    "pct": 200.0
+   },
    "nazi-fascist-comparison": {
     "cur": 6,
     "prev": 7,
     "diff": -1,
     "pct": -14.3
-   },
-   "freedom-struggle-british": {
-    "cur": 5,
-    "prev": 2,
-    "diff": 3,
-    "pct": 150.0
    },
    "golwalkar-savarkar": {
     "cur": 5,
@@ -490,10 +490,10 @@
    },
    {
     "theme": "freedom-struggle-british",
-    "cur": 5,
+    "cur": 6,
     "prev": 2,
-    "diff": 3,
-    "pct": 150.0
+    "diff": 4,
+    "pct": 200.0
    },
    {
     "theme": "low-value",
@@ -699,7 +699,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00013",
+   "cluster_id": "C00014",
    "cluster_name": "Golwalkar admired Nazi policies on Jews",
    "tags": [
     "anti-muslim-minorities",
@@ -939,7 +939,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00033",
+   "cluster_id": "C00034",
    "cluster_name": "Gandhi: RSS communal, totalitarian like Nazis",
    "tags": [
     "gandhi-assassination",
@@ -1011,7 +1011,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00098",
+   "cluster_id": "C00101",
    "cluster_name": "BJP and RSS leaders call for genocide",
    "tags": [
     "anti-muslim-minorities",
@@ -1048,7 +1048,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00116",
+   "cluster_id": "C00119",
    "cluster_name": "Citizenship law like Nuremberg Laws",
    "tags": [
     "citizenship-caa",
@@ -1421,7 +1421,7 @@
    "pub_date_source": "gemini (medium)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00085",
+   "cluster_id": "C00088",
    "cluster_name": "RSS 'poison' led to Gandhi's death",
    "tags": [
     "gandhi-assassination"
@@ -1457,7 +1457,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00252",
+   "cluster_id": "C00258",
    "cluster_name": "RSS ideology is 'poison' for Dalits",
    "tags": [
     "caste-brahminism",
@@ -1494,7 +1494,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00252",
+   "cluster_id": "C00258",
    "cluster_name": "RSS ideology is 'poison' for Dalits",
    "tags": [
     "caste-brahminism",
@@ -1632,7 +1632,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00238",
+   "cluster_id": "C00244",
    "cluster_name": "RSS behind 1947 Delhi killings",
    "tags": [
     "communal-violence"
@@ -1666,7 +1666,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00111",
+   "cluster_id": "C00114",
    "cluster_name": "RSS celebrated Gandhi's death with sweets",
    "tags": [
     "gandhi-assassination"
@@ -2068,7 +2068,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00099",
+   "cluster_id": "C00102",
    "cluster_name": "Golwalkar: Muslims, Christians, communists as threats",
    "tags": [
     "anti-muslim-minorities",
@@ -2237,7 +2237,7 @@
    "pub_date_source": "body (published line)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00085",
+   "cluster_id": "C00088",
    "cluster_name": "RSS 'poison' led to Gandhi's death",
    "tags": [
     "gandhi-assassination"
@@ -2506,7 +2506,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00019",
+   "cluster_id": "C00020",
    "cluster_name": "RSS sided with the British",
    "tags": [
     "freedom-struggle-british"
@@ -2542,7 +2542,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00185",
+   "cluster_id": "C00191",
    "cluster_name": "RSS inspired by fascism",
    "tags": [
     "nazi-fascist-comparison"
@@ -2578,7 +2578,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C02889",
+   "cluster_id": "C02973",
    "cluster_name": "RSS and VHP are anti-Hindu",
    "tags": [
     "political-attack"
@@ -2813,7 +2813,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00329",
+   "cluster_id": "C00334",
    "cluster_name": "Self-inflicted wound not healed",
    "tags": [
     "low-value"
@@ -2849,7 +2849,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00307",
+   "cluster_id": "C00312",
    "cluster_name": "Stigma of Gandhi's assassination",
    "tags": [
     "gandhi-assassination"
@@ -2886,7 +2886,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00312",
+   "cluster_id": "C00317",
    "cluster_name": "'Rot' using Gandhi's name",
    "tags": [
     "gandhi-assassination"
@@ -3157,7 +3157,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00009",
+   "cluster_id": "C00007",
    "cluster_name": "RSS rejected national flag and Constitution",
    "tags": [
     "flag-constitution",
@@ -4125,7 +4125,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00389",
+   "cluster_id": "C00395",
    "cluster_name": "RSS has not moved from its core agenda",
    "tags": [
     "low-value"
@@ -4161,7 +4161,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C02889",
+   "cluster_id": "C02973",
    "cluster_name": "RSS and VHP are anti-Hindu",
    "tags": [
     "political-attack"
@@ -4662,7 +4662,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00367",
+   "cluster_id": "C00372",
    "cluster_name": "'Rot' needing supreme sacrifice",
    "tags": [
     "gandhi-assassination"
@@ -4763,7 +4763,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00080",
+   "cluster_id": "C00082",
    "cluster_name": "Modi: Hindus embody the nation",
    "tags": [
     "hindu-supremacy",
@@ -4866,7 +4866,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00284",
+   "cluster_id": "C00289",
    "cluster_name": "RSS can raise an army in three days",
    "tags": [
     "extremist-label"
@@ -5270,7 +5270,7 @@
    "pub_date_source": "body (published line)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00143",
+   "cluster_id": "C00147",
    "cluster_name": "Hindu nationalism vs Indian nationalism",
    "tags": [
     "freedom-struggle-british"
@@ -5305,7 +5305,7 @@
    "pub_date_source": "body (published line)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00143",
+   "cluster_id": "C00147",
    "cluster_name": "Hindu nationalism vs Indian nationalism",
    "tags": [
     "freedom-struggle-british"
@@ -5702,8 +5702,8 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00020",
-   "cluster_name": "RSS had no role in freedom struggle",
+   "cluster_id": "C00013",
+   "cluster_name": "RSS played no role in freedom struggle",
    "tags": [
     "freedom-struggle-british"
    ],
@@ -5837,7 +5837,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00344",
+   "cluster_id": "C00349",
    "cluster_name": "Pranab Mukherjee at RSS HQ",
    "tags": [
     "political-attack"
@@ -6300,7 +6300,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00267",
+   "cluster_id": "C00272",
    "cluster_name": "Golwalkar shared stage with Savarkar",
    "tags": [
     "gandhi-assassination",
@@ -6467,7 +6467,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00073",
+   "cluster_id": "C00074",
    "cluster_name": "Muslims are under continuous attack",
    "tags": [
     "anti-muslim-minorities",
@@ -6805,9 +6805,11 @@
    "pub_date_source": "body (published line)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": null,
-   "cluster_name": null,
-   "tags": [],
+   "cluster_id": "C00063",
+   "cluster_name": "RSS deliberately stayed out of freedom struggle",
+   "tags": [
+    "freedom-struggle-british"
+   ],
    "severity": "low"
   },
   {
@@ -7211,7 +7213,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00099",
+   "cluster_id": "C00102",
    "cluster_name": "Golwalkar: Muslims, Christians, communists as threats",
    "tags": [
     "anti-muslim-minorities",
@@ -7283,7 +7285,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-17",
    "detected_source": "file_mtime",
-   "cluster_id": "C00033",
+   "cluster_id": "C00034",
    "cluster_name": "Gandhi: RSS communal, totalitarian like Nazis",
    "tags": [
     "gandhi-assassination",

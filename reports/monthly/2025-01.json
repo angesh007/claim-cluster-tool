@@ -3,16 +3,16 @@
  "period": "2025-01",
  "previous_period": "2024-12",
  "date_basis": "publication date",
- "generated_at": "2026-11-25T14:24:55",
+ "generated_at": "2026-12-15T00:04:46",
  "coverage": {
-  "claims_total": 3603,
-  "claims_with_month": 2206,
+  "claims_total": 3707,
+  "claims_with_month": 2310,
   "claims_year_only": 504,
   "claims_undated": 893,
-  "documents_total": 1123,
-  "documents_dated": 322,
+  "documents_total": 1155,
+  "documents_dated": 354,
   "documents_dated_by_gemini": 227,
-  "index_built_at": "2026-11-25T14:24:30"
+  "index_built_at": "2026-12-15T00:01:23"
  },
  "stats": {
   "counts": {
@@ -109,25 +109,25 @@
     "avg_score": 8.0
    },
    {
-    "id": "C00415",
+    "id": "C00421",
     "name": "Hindutva built on lies",
     "n": 2,
     "avg_score": 5.0
    },
    {
-    "id": "C00031",
+    "id": "C00032",
     "name": "Hindutva distorts history",
     "n": 2,
     "avg_score": 4.0
    },
    {
-    "id": "C00435",
+    "id": "C00442",
     "name": "Like Islamic fundamentalists and fascists",
     "n": 2,
     "avg_score": 6.0
    },
    {
-    "id": "C00007",
+    "id": "C00006",
     "name": "Golwalkar admired Hitler's treatment of minorities",
     "n": 1,
     "avg_score": 8.0
@@ -442,8 +442,23 @@
   }
  ],
  "narrative": {
-  "headline": "January saw a significant surge in high-severity claims, dominated by narratives equating RSS ideology with European fascism.",
+  "model": "gemini-2.5-pro",
+  "usage": {
+   "calls": 1,
+   "output_tokens": 870,
+   "prompt_tokens": 3313,
+   "thinking_tokens": 1437
+  },
   "summary": "January 2025 was marked by a sharp escalation in both the volume and severity of critical claims against the RSS. The total number of claims rose by over 300% to 37, a significant increase from the previous month's 9. Concurrently, the average severity score increased by 30.1%, with 16 claims rated as 'high' or 'severe', compared to none in December. Thematically, the narrative was dominated by historical analogies, with the 'nazi-fascist-comparison' theme emerging as the most prominent new cluster (5 claims). Representative claims frequently drew parallels between Hindutva ideologues like Golwalkar and Savarkar and European fascists such as Hitler and Mussolini, as well as comparisons to extremist groups like ISIS. Rhetorical methods centered on 'Simplistic and Ahistorical Equivalencies' (12 instances). All claims recorded this month originated from Media sources, representing a 517% increase for that source type, while claims from Academia dropped to zero. The outlet 'thewire.in' was a notable source, accounting for 10 of the month's claims.",
+  "headline": "January saw a significant surge in high-severity claims, dominated by narratives equating RSS ideology with European fascism.",
+  "input_hash": "39c48d30732e2ab9",
+  "watch_next": [
+   "The persistence and volume of the 'nazi-fascist-comparison' theme to see if it becomes an established narrative baseline.",
+   "Source concentration, specifically whether Media outlets continue to be the sole carriers of these claims and if 'thewire.in' remains a primary source.",
+   "The evolution of the 28 unclustered claims to determine if they coalesce into new, distinct thematic clusters.",
+   "Whether the number of 'high' and 'severe' claims is sustained, which would indicate a new, more intense level of rhetoric."
+  ],
+  "generated_at": "2026-11-25T14:24:55",
   "key_movements": [
    {
     "label": "Surge in Claim Volume and Severity",
@@ -463,20 +478,6 @@
    }
   ],
   "rhetorical_patterns": "The month's narrative construction relied heavily on historical analogy and negative association. The primary framing strategy involved drawing direct equivalencies between Hindutva ideology and 20th-century European fascism, as seen in claims from Anand Teltumbde in 'thewire.in'. This was reinforced through labeling, such as referring to proponents as 'Goebbels' Grandchildren', to frame them as agents of propaganda and falsehood. Rhetorical escalation was evident in the expansion of comparators from historical fascism to contemporary extremist groups like ISIS and Boko Haram, a pattern present in claims by Sanjay K. Jha. This technique amplifies fear by linking the subject to both historical atrocities and current global threats. The tone was consistently condemnatory, employing morally charged language like 'venomous communalism' to construct a clear antagonist. This approach serves to pathologize the ideology, framing it as an inherent societal danger rather than a political viewpoint.",
-  "watch_next": [
-   "The persistence and volume of the 'nazi-fascist-comparison' theme to see if it becomes an established narrative baseline.",
-   "Source concentration, specifically whether Media outlets continue to be the sole carriers of these claims and if 'thewire.in' remains a primary source.",
-   "The evolution of the 28 unclustered claims to determine if they coalesce into new, distinct thematic clusters.",
-   "Whether the number of 'high' and 'severe' claims is sustained, which would indicate a new, more intense level of rhetoric."
-  ],
-  "input_hash": "39c48d30732e2ab9",
-  "model": "gemini-2.5-pro",
-  "generated_at": "2026-11-25T14:24:55",
-  "usage": {
-   "calls": 1,
-   "prompt_tokens": 3313,
-   "output_tokens": 870,
-   "thinking_tokens": 1437
-  }
+  "stale": true
  }
 }

@@ -3,16 +3,16 @@
  "period": "2026-02",
  "previous_period": "2026-01",
  "date_basis": "publication date",
- "generated_at": "2026-11-25T14:28:10",
+ "generated_at": "2026-12-15T00:05:08",
  "coverage": {
-  "claims_total": 3603,
-  "claims_with_month": 2206,
+  "claims_total": 3707,
+  "claims_with_month": 2310,
   "claims_year_only": 504,
   "claims_undated": 893,
-  "documents_total": 1123,
-  "documents_dated": 322,
+  "documents_total": 1155,
+  "documents_dated": 354,
   "documents_dated_by_gemini": 227,
-  "index_built_at": "2026-11-25T14:24:30"
+  "index_built_at": "2026-12-15T00:01:23"
  },
  "stats": {
   "counts": {
@@ -71,25 +71,25 @@
   },
   "top_clusters": [
    {
-    "id": "C00245",
+    "id": "C00251",
     "name": "RSS likened to the devil",
     "n": 2,
     "avg_score": 7.5
    },
    {
-    "id": "C00441",
+    "id": "C00448",
     "name": "RSS is the devil",
     "n": 2,
     "avg_score": 7.5
    },
    {
-    "id": "C00204",
+    "id": "C00210",
     "name": "Fight the devil (RSS)",
     "n": 2,
     "avg_score": 5.5
    },
    {
-    "id": "C00199",
+    "id": "C00205",
     "name": "Alleged money laundering",
     "n": 2,
     "avg_score": 5.5
@@ -301,8 +301,23 @@
   }
  ],
  "narrative": {
-  "headline": "February saw a sharp escalation in rhetoric, with political attacks framing the RSS as a demonic entity.",
+  "model": "gemini-2.5-pro",
+  "usage": {
+   "calls": 1,
+   "output_tokens": 817,
+   "prompt_tokens": 1887,
+   "thinking_tokens": 1549
+  },
   "summary": "February 2026 was marked by a significant escalation in both the volume and severity of critical claims against the RSS. Total claims surged by 450% from 2 to 11, all originating from media sources. The average severity score increased by 56.7% to 6.27, with a notable shift from zero high or severe claims in January to a combined total of eight in February. The dominant theme was 'political-attack', which accounted for eight claims and was entirely absent the previous month. The narrative was driven by statements from Karnataka minister Priyank Kharge, who repeatedly likened the RSS to 'the devil' and accused the organization of 'money laundering'. These claims were clustered around demonizing language and unsubstantiated accusations of criminality. The primary harm categories were 'Negative Stereotyping' (9 claims) and 'Dehumanization or Hate Speech' (5 claims), reflecting the vituperative nature of the month's discourse. The small number of documents (2) and claims (11) indicates this narrative was concentrated but intense, primarily amplified by a single media outlet, indiatoday.in, which carried six of the claims.",
+  "headline": "February saw a sharp escalation in rhetoric, with political attacks framing the RSS as a demonic entity.",
+  "input_hash": "6ea2a3ae1e859658",
+  "watch_next": [
+   "Monitor for any response or counter-narratives from the RSS or its political allies to these direct attacks.",
+   "Track whether the 'devil' framing is adopted by other political actors or media outlets, or if it remains isolated.",
+   "Observe if any evidence is presented to substantiate the 'money laundering' allegations or if they remain purely rhetorical.",
+   "Assess the spread of this demonizing language into broader social media discourse."
+  ],
+  "generated_at": "2026-11-25T14:28:10",
   "key_movements": [
    {
     "label": "Surge in Claim Volume",
@@ -322,20 +337,6 @@
    }
   ],
   "rhetorical_patterns": "The month's rhetoric was constructed around a strategy of extreme negative labeling and demonization. The primary framing, articulated by Priyank Kharge, moved beyond political opposition to metaphysical condemnation by repeatedly labeling the RSS as 'the devil'. This functions as a form of dehumanization, justifying confrontation by framing the target as an absolute evil that must be 'fought'. This pattern is supported by the top method, 'Use of Dehumanizing or Vituperative Language' (5 instances). The narrative escalated by pairing this demonization with 'Unsubstantiated Accusations of Malice, Bigotry, or Criminality' (3 instances), specifically the allegations of 'money laundering'. The tone was consistently vituperative and accusatory, aiming to delegitimize the organization on moral and legal grounds simultaneously. This construction bypasses nuanced critique in favor of stark, morally absolute condemnation designed for high impact.",
-  "watch_next": [
-   "Monitor for any response or counter-narratives from the RSS or its political allies to these direct attacks.",
-   "Track whether the 'devil' framing is adopted by other political actors or media outlets, or if it remains isolated.",
-   "Observe if any evidence is presented to substantiate the 'money laundering' allegations or if they remain purely rhetorical.",
-   "Assess the spread of this demonizing language into broader social media discourse."
-  ],
-  "input_hash": "6ea2a3ae1e859658",
-  "model": "gemini-2.5-pro",
-  "generated_at": "2026-11-25T14:28:10",
-  "usage": {
-   "calls": 1,
-   "prompt_tokens": 1887,
-   "output_tokens": 817,
-   "thinking_tokens": 1549
-  }
+  "stale": true
  }
 }

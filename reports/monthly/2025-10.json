@@ -3,16 +3,16 @@
  "period": "2025-10",
  "previous_period": "2025-09",
  "date_basis": "publication date",
- "generated_at": "2026-11-25T14:26:54",
+ "generated_at": "2026-12-15T00:05:01",
  "coverage": {
-  "claims_total": 3603,
-  "claims_with_month": 2206,
+  "claims_total": 3707,
+  "claims_with_month": 2310,
   "claims_year_only": 504,
   "claims_undated": 893,
-  "documents_total": 1123,
-  "documents_dated": 322,
+  "documents_total": 1155,
+  "documents_dated": 354,
   "documents_dated_by_gemini": 227,
-  "index_built_at": "2026-11-25T14:24:30"
+  "index_built_at": "2026-12-15T00:01:23"
  },
  "stats": {
   "counts": {
@@ -119,43 +119,43 @@
     "avg_score": 5.33
    },
    {
-    "id": "C00414",
+    "id": "C00420",
     "name": "RSS rests on Brahminical supremacy",
     "n": 2,
     "avg_score": 5.0
    },
    {
-    "id": "C00413",
+    "id": "C00419",
     "name": "Non-Brahmins cannot be true nationals in Hindu nation",
     "n": 2,
     "avg_score": 5.5
    },
    {
-    "id": "C00090",
+    "id": "C00093",
     "name": "RSS: longest-running fascist movement",
     "n": 1,
     "avg_score": 8.0
    },
    {
-    "id": "C00037",
+    "id": "C00023",
     "name": "RSS is a totalitarian organisation",
     "n": 1,
     "avg_score": 5.0
    },
    {
-    "id": "C00102",
+    "id": "C00105",
     "name": "Sangh Parivar as a 'deeper state'",
     "n": 1,
     "avg_score": 7.0
    },
    {
-    "id": "C00020",
-    "name": "RSS had no role in freedom struggle",
+    "id": "C00013",
+    "name": "RSS played no role in freedom struggle",
     "n": 1,
     "avg_score": 5.0
    },
    {
-    "id": "C00023",
+    "id": "C00024",
     "name": "RSS exploits Hindu sentiments for politics",
     "n": 1,
     "avg_score": 4.0
@@ -598,8 +598,23 @@
   }
  ],
  "narrative": {
-  "headline": "Critical narratives surged in October, driven by media sources and a renewed focus on historical and fascist analogies.",
+  "model": "gemini-2.5-pro",
+  "usage": {
+   "calls": 1,
+   "output_tokens": 976,
+   "prompt_tokens": 4225,
+   "thinking_tokens": 1177
+  },
   "summary": "October 2025 saw a significant escalation in the volume of critical claims against the RSS, with total claims rising 77.6% to 87 from 49 in the previous month. This increase was overwhelmingly driven by media sources, which accounted for 75 claims, a 1150% increase from September, while academic sources declined by 72.1%. The overall average severity score of claims decreased slightly, but this masks a major shift in distribution: low-severity claims grew by 400% and medium-severity by 114.3%, while high-severity claims fell by 20%. Thematic focus shifted towards historical narratives, with notable increases in claims related to the freedom struggle, Gandhi's assassination, and comparisons to Nazism and fascism. Concurrently, themes concerning the diaspora and specific anti-minority accusations saw a marked decline. A large portion of the month's volume (69 claims) consisted of unique, unclustered allegations, suggesting a diversification of specific charges. Harm categories like 'Fear-Mongering' (+262.5%) and 'Dehumanization or Hate Speech' (+250%) saw substantial growth, reflecting a more intense rhetorical tone in the discourse.",
+  "headline": "Critical narratives surged in October, driven by media sources and a renewed focus on historical and fascist analogies.",
+  "input_hash": "72f07e3df9157acf",
+  "watch_next": [
+   "Sustainability of media volume: Monitor whether the massive spike in media-sourced claims is sustained in the next period or if it represents a short-term reaction to a specific event.",
+   "Evolution of historical themes: Track if the focus on historical analogies (fascism, freedom struggle) continues to grow and solidify as a primary narrative framework.",
+   "Potential for new clusters: Observe if the high number of unclustered claims begins to consolidate into new, recurring narrative themes in the coming months.",
+   "Severity trend: Watch whether the growth in low and medium severity claims continues, which could indicate an attempt to broaden the narrative's reach to a wider audience."
+  ],
+  "generated_at": "2026-11-25T14:26:54",
   "key_movements": [
    {
     "label": "Shift to Media-Driven Narratives",
@@ -619,20 +634,6 @@
    }
   ],
   "rhetorical_patterns": "October's rhetoric was characterized by historical framing and fear amplification. Narratives frequently employed simplistic and ahistorical equivalencies, as seen in claims by Shivasundar and Siddharth Varadarajan directly labeling the RSS as a 'fascist movement' or comparing its actions to Hitler's. This framing strategy seeks to associate the subject with universally condemned ideologies. Fear amplification was evident in the significant rise in 'Fear-Mongering' (+262.5%) and 'Dehumanization' (+250%) harm categories. Claims constructed causal links between the organization's core ideology and extreme negative outcomes, such as The Wire's Ombudsperson connecting the 'man-making' project to a 'vicious, casteist' act. The tone was often severe and accusatory, utilizing loaded language like 'hate rampages' to escalate the perceived threat. This pattern of using historical accusations and unsubstantiated claims of malice, a top method this month, serves to frame the organization as an inherent and existential danger, justifying its exclusion from the political mainstream.",
-  "watch_next": [
-   "Sustainability of media volume: Monitor whether the massive spike in media-sourced claims is sustained in the next period or if it represents a short-term reaction to a specific event.",
-   "Evolution of historical themes: Track if the focus on historical analogies (fascism, freedom struggle) continues to grow and solidify as a primary narrative framework.",
-   "Potential for new clusters: Observe if the high number of unclustered claims begins to consolidate into new, recurring narrative themes in the coming months.",
-   "Severity trend: Watch whether the growth in low and medium severity claims continues, which could indicate an attempt to broaden the narrative's reach to a wider audience."
-  ],
-  "input_hash": "72f07e3df9157acf",
-  "model": "gemini-2.5-pro",
-  "generated_at": "2026-11-25T14:26:54",
-  "usage": {
-   "calls": 1,
-   "prompt_tokens": 4225,
-   "output_tokens": 976,
-   "thinking_tokens": 1177
-  }
+  "stale": true
  }
 }

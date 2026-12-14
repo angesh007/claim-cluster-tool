@@ -3,16 +3,16 @@
  "period": "2025-06",
  "previous_period": "2025-05",
  "date_basis": "publication date",
- "generated_at": "2026-11-25T14:25:59",
+ "generated_at": "2026-12-15T00:04:53",
  "coverage": {
-  "claims_total": 3603,
-  "claims_with_month": 2206,
+  "claims_total": 3707,
+  "claims_with_month": 2310,
   "claims_year_only": 504,
   "claims_undated": 893,
-  "documents_total": 1123,
-  "documents_dated": 322,
+  "documents_total": 1155,
+  "documents_dated": 354,
   "documents_dated_by_gemini": 227,
-  "index_built_at": "2026-11-25T14:24:30"
+  "index_built_at": "2026-12-15T00:01:23"
  },
  "stats": {
   "counts": {
@@ -79,19 +79,19 @@
   },
   "top_clusters": [
    {
-    "id": "C00029",
+    "id": "C00030",
     "name": "RSS never accepted the Constitution",
     "n": 3,
     "avg_score": 5.0
    },
    {
-    "id": "C00108",
+    "id": "C00111",
     "name": "BJP distorts history to demonize Muslims",
     "n": 1,
     "avg_score": 5.0
    },
    {
-    "id": "C00158",
+    "id": "C00162",
     "name": "RSS-BJP consolidates position with communal agenda",
     "n": 1,
     "avg_score": 5.0
@@ -355,8 +355,23 @@
   }
  ],
  "narrative": {
-  "headline": "June narratives emerged linking the RSS to constitutional disloyalty and exclusionary historical revisionism, driven by academic sources.",
+  "model": "gemini-2.5-pro",
+  "usage": {
+   "calls": 1,
+   "output_tokens": 782,
+   "prompt_tokens": 2318,
+   "thinking_tokens": 1427
+  },
   "summary": "June 2025 saw the emergence of 12 new critical claims against the RSS, a significant increase from zero in the previous month. Narratives were primarily driven by academic sources, which accounted for 8 claims, with media sources contributing the remaining 4. The dominant thematic cluster, C00029, asserted that the RSS has never accepted the Indian Constitution, a theme echoed by Jairam Ramesh. Other significant claims, many of which were unclustered, focused on themes of historical revisionism, alleging a 'saffronisation of education' and the marginalization of Muslim and Dalit contributions to Indian history. The severity of claims was mixed, with 6 rated as medium and 3 as high, resulting in an average severity score of 4.75. Harm categories were led by 'Negative Stereotyping' (10 claims) and 'Dehumanization or Hate Speech' (3 claims). Rhetorical methods frequently involved unsubstantiated accusations of malice or criminality (5 instances) and treason (2 instances). The small absolute volume of claims indicates this is an emerging but notable narrative development.",
+  "headline": "June narratives emerged linking the RSS to constitutional disloyalty and exclusionary historical revisionism, driven by academic sources.",
+  "input_hash": "2f9323b25cb511fd",
+  "watch_next": [
+   "The growth and sourcing of the 'flag-constitution' narrative cluster (C00029).",
+   "Whether the high proportion of claims from academic sources continues or expands to other source types.",
+   "The potential consolidation of the 7 unclustered claims into new, distinct thematic clusters.",
+   "The frequency of accusations related to treason or constitutional disloyalty."
+  ],
+  "generated_at": "2026-11-25T14:25:59",
   "key_movements": [
    {
     "label": "New Narrative Emergence",
@@ -376,20 +391,6 @@
    }
   ],
   "rhetorical_patterns": "The month's rhetoric was constructed primarily through framing and unsubstantiated accusations. Framing strategies included labeling the RSS with terms like 'Manuvad' (Manickam Tagore) and its alleged educational agenda as 'Saffronisation of Education' to connote a partisan, exclusionary project. The most frequent rhetorical method was 'Unsubstantiated Accusations of Malice, Bigotry, or Criminality' (5 instances). A pattern of escalation was visible, moving from claims about historical revisionism to accusations of posing a 'threat to the democratic values of inclusivity and tolerance.' This amplifies fear by linking the group's alleged ideology directly to national-level harm. The use of 'Unsubstantiated Accusations of Treason / Dual Loyalty' (2 instances), particularly in the context of constitutional acceptance, represents a severe form of delegitimization. The overall tone is accusatory, framing the subject as a fundamental threat to the state's secular and democratic fabric.",
-  "watch_next": [
-   "The growth and sourcing of the 'flag-constitution' narrative cluster (C00029).",
-   "Whether the high proportion of claims from academic sources continues or expands to other source types.",
-   "The potential consolidation of the 7 unclustered claims into new, distinct thematic clusters.",
-   "The frequency of accusations related to treason or constitutional disloyalty."
-  ],
-  "input_hash": "2f9323b25cb511fd",
-  "model": "gemini-2.5-pro",
-  "generated_at": "2026-11-25T14:25:59",
-  "usage": {
-   "calls": 1,
-   "prompt_tokens": 2318,
-   "output_tokens": 782,
-   "thinking_tokens": 1427
-  }
+  "stale": true
  }
 }

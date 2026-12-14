@@ -7,7 +7,7 @@
   "2026-04-30"
  ],
  "date_basis": "detection date",
- "generated_at": "2026-11-25T14:28:46",
+ "generated_at": "2026-12-15T00:05:57",
  "detected_source": {
   "file_mtime": 394
  },
@@ -15,8 +15,8 @@
   "counts": {
    "claims": 394,
    "documents": 41,
-   "clusters": 52,
-   "unclustered_claims": 322,
+   "clusters": 53,
+   "unclustered_claims": 321,
    "red_flags": 0,
    "slurs": 0
   },
@@ -87,7 +87,7 @@
    "Guilt by Association": 2
   },
   "themes": {
-   "unclustered": 322,
+   "unclustered": 321,
    "anti-muslim-minorities": 13,
    "gandhi-assassination": 12,
    "nazi-fascist-comparison": 10,
@@ -96,9 +96,9 @@
    "hindu-rashtra": 7,
    "communal-violence": 5,
    "political-attack": 5,
+   "freedom-struggle-british": 5,
    "hindu-supremacy": 5,
    "extremist-label": 4,
-   "freedom-struggle-british": 4,
    "institutions-capture": 3,
    "parallel-deep-state": 3,
    "flag-constitution": 3,
@@ -114,19 +114,19 @@
   },
   "top_clusters": [
    {
-    "id": "C00085",
+    "id": "C00088",
     "name": "RSS 'poison' led to Gandhi's death",
     "n": 3,
     "avg_score": 6.33
    },
    {
-    "id": "C00067",
+    "id": "C00068",
     "name": "RSS compared to the Taliban",
     "n": 3,
     "avg_score": 7.33
    },
    {
-    "id": "C00006",
+    "id": "C00008",
     "name": "RSS demolished Babri Masjid in 1992",
     "n": 3,
     "avg_score": 5.67
@@ -138,25 +138,25 @@
     "avg_score": 8.0
    },
    {
-    "id": "C00415",
+    "id": "C00421",
     "name": "Hindutva built on lies",
     "n": 2,
     "avg_score": 5.0
    },
    {
-    "id": "C00031",
+    "id": "C00032",
     "name": "Hindutva distorts history",
     "n": 2,
     "avg_score": 4.0
    },
    {
-    "id": "C00007",
+    "id": "C00006",
     "name": "Golwalkar admired Hitler's treatment of minorities",
     "n": 2,
     "avg_score": 8.0
    },
    {
-    "id": "C00146",
+    "id": "C00150",
     "name": "RSS name implies non-Hindus are not Indian",
     "n": 2,
     "avg_score": 5.0
@@ -215,15 +215,15 @@
     "pct": null
    },
    "clusters": {
-    "cur": 52,
+    "cur": 53,
     "prev": 0,
-    "diff": 52,
+    "diff": 53,
     "pct": null
    },
    "unclustered_claims": {
-    "cur": 322,
+    "cur": 321,
     "prev": 0,
-    "diff": 322,
+    "diff": 321,
     "pct": null
    },
    "red_flags": {
@@ -331,9 +331,9 @@
   },
   "themes": {
    "unclustered": {
-    "cur": 322,
+    "cur": 321,
     "prev": 0,
-    "diff": 322,
+    "diff": 321,
     "pct": null
    },
    "anti-muslim-minorities": {
@@ -378,6 +378,12 @@
     "diff": 5,
     "pct": null
    },
+   "freedom-struggle-british": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
    "hindu-supremacy": {
     "cur": 5,
     "prev": 0,
@@ -391,12 +397,6 @@
     "pct": null
    },
    "extremist-label": {
-    "cur": 4,
-    "prev": 0,
-    "diff": 4,
-    "pct": null
-   },
-   "freedom-struggle-british": {
     "cur": 4,
     "prev": 0,
     "diff": 4,
@@ -625,7 +625,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00007",
+   "cluster_id": "C00006",
    "cluster_name": "Golwalkar admired Hitler's treatment of minorities",
    "tags": [
     "anti-muslim-minorities",
@@ -663,7 +663,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00090",
+   "cluster_id": "C00093",
    "cluster_name": "RSS: longest-running fascist movement",
    "tags": [
     "nazi-fascist-comparison"
@@ -769,7 +769,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00037",
+   "cluster_id": "C00023",
    "cluster_name": "RSS is a totalitarian organisation",
    "tags": [
     "extremist-label",
@@ -1011,7 +1011,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00067",
+   "cluster_id": "C00068",
    "cluster_name": "RSS compared to the Taliban",
    "tags": [
     "islamist-comparison"
@@ -1206,7 +1206,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00018",
+   "cluster_id": "C00019",
    "cluster_name": "RSS wants India to be a Hindu nation",
    "tags": [
     "anti-muslim-minorities",
@@ -1369,7 +1369,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00007",
+   "cluster_id": "C00006",
    "cluster_name": "Golwalkar admired Hitler's treatment of minorities",
    "tags": [
     "anti-muslim-minorities",
@@ -1506,7 +1506,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00315",
+   "cluster_id": "C00320",
    "cluster_name": "RSS inculcates hatred, violence, lies",
    "tags": [
     "political-attack"
@@ -1576,7 +1576,7 @@
    "pub_date_source": "gemini (medium)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00033",
+   "cluster_id": "C00034",
    "cluster_name": "Gandhi: RSS communal, totalitarian like Nazis",
    "tags": [
     "gandhi-assassination",
@@ -2194,7 +2194,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00067",
+   "cluster_id": "C00068",
    "cluster_name": "RSS compared to the Taliban",
    "tags": [
     "islamist-comparison"
@@ -2230,7 +2230,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00067",
+   "cluster_id": "C00068",
    "cluster_name": "RSS compared to the Taliban",
    "tags": [
     "islamist-comparison"
@@ -2779,7 +2779,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00115",
+   "cluster_id": "C00118",
    "cluster_name": "Hindu unity neutralises Muslim and Dalit assertion",
    "tags": [
     "anti-muslim-minorities",
@@ -2816,7 +2816,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00149",
+   "cluster_id": "C00153",
    "cluster_name": "Moonje admired Mussolini's fascism",
    "tags": [
     "nazi-fascist-comparison"
@@ -2851,7 +2851,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00268",
+   "cluster_id": "C00273",
    "cluster_name": "No remorse over freedom struggle or Gandhi",
    "tags": [
     "freedom-struggle-british",
@@ -2990,7 +2990,7 @@
    "pub_date_source": "gemini (medium)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00098",
+   "cluster_id": "C00101",
    "cluster_name": "BJP and RSS leaders call for genocide",
    "tags": [
     "anti-muslim-minorities",
@@ -3027,7 +3027,7 @@
    "pub_date_source": "gemini (medium)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00085",
+   "cluster_id": "C00088",
    "cluster_name": "RSS 'poison' led to Gandhi's death",
    "tags": [
     "gandhi-assassination"
@@ -3299,7 +3299,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00398",
+   "cluster_id": "C00404",
    "cluster_name": "RSS foments communal riots",
    "tags": [
     "communal-violence"
@@ -3335,7 +3335,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00079",
+   "cluster_id": "C00081",
    "cluster_name": "RSS unites Hindus by spreading hatred",
    "tags": [
     "anti-muslim-minorities",
@@ -3438,7 +3438,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00413",
+   "cluster_id": "C00419",
    "cluster_name": "Non-Brahmins cannot be true nationals in Hindu nation",
    "tags": [
     "caste-brahminism",
@@ -3474,7 +3474,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00085",
+   "cluster_id": "C00088",
    "cluster_name": "RSS 'poison' led to Gandhi's death",
    "tags": [
     "gandhi-assassination"
@@ -3613,7 +3613,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00117",
+   "cluster_id": "C00120",
    "cluster_name": "Gandhi's assassination tarnished Hindu nationalism",
    "tags": [
     "gandhi-assassination"
@@ -4350,7 +4350,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00086",
+   "cluster_id": "C00089",
    "cluster_name": "Xenophobia, casteism, Islamophobia",
    "tags": [
     "diaspora-abroad"
@@ -4386,7 +4386,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00006",
+   "cluster_id": "C00008",
    "cluster_name": "RSS demolished Babri Masjid in 1992",
    "tags": [
     "ayodhya-mosques",
@@ -4929,7 +4929,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00353",
+   "cluster_id": "C00358",
    "cluster_name": "Golwalkar: non-Hindus wholly subordinated",
    "tags": [
     "golwalkar-savarkar",
@@ -5031,7 +5031,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00085",
+   "cluster_id": "C00088",
    "cluster_name": "RSS 'poison' led to Gandhi's death",
    "tags": [
     "gandhi-assassination"
@@ -5066,7 +5066,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00111",
+   "cluster_id": "C00114",
    "cluster_name": "RSS celebrated Gandhi's death with sweets",
    "tags": [
     "gandhi-assassination"
@@ -5238,7 +5238,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00416",
+   "cluster_id": "C00422",
    "cluster_name": "RSS never opposed caste oppression",
    "tags": [
     "caste-brahminism"
@@ -5273,7 +5273,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00164",
+   "cluster_id": "C00168",
    "cluster_name": "'The real battle they were waiting for'",
    "tags": [
     "low-value"
@@ -5606,7 +5606,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00006",
+   "cluster_id": "C00008",
    "cluster_name": "RSS demolished Babri Masjid in 1992",
    "tags": [
     "ayodhya-mosques",
@@ -5642,7 +5642,7 @@
    "pub_date_source": "gemini (medium)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00202",
+   "cluster_id": "C00208",
    "cluster_name": "Golwalkar threatened to 'silence' Gandhi",
    "tags": [
     "gandhi-assassination",
@@ -5678,7 +5678,7 @@
    "pub_date_source": "gemini (medium)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00029",
+   "cluster_id": "C00030",
    "cluster_name": "RSS never accepted the Constitution",
    "tags": [
     "flag-constitution"
@@ -5747,7 +5747,7 @@
    "pub_date_source": "gemini (medium)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00202",
+   "cluster_id": "C00208",
    "cluster_name": "Golwalkar threatened to 'silence' Gandhi",
    "tags": [
     "gandhi-assassination",
@@ -6051,7 +6051,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00415",
+   "cluster_id": "C00421",
    "cluster_name": "Hindutva built on lies",
    "tags": [
     "extremist-label"
@@ -6152,7 +6152,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00415",
+   "cluster_id": "C00421",
    "cluster_name": "Hindutva built on lies",
    "tags": [
     "extremist-label"
@@ -6254,7 +6254,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00146",
+   "cluster_id": "C00150",
    "cluster_name": "RSS name implies non-Hindus are not Indian",
    "tags": [
     "hindu-rashtra"
@@ -6291,7 +6291,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00146",
+   "cluster_id": "C00150",
    "cluster_name": "RSS name implies non-Hindus are not Indian",
    "tags": [
     "hindu-rashtra"
@@ -6327,7 +6327,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00414",
+   "cluster_id": "C00420",
    "cluster_name": "RSS rests on Brahminical supremacy",
    "tags": [
     "caste-brahminism"
@@ -6529,7 +6529,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00414",
+   "cluster_id": "C00420",
    "cluster_name": "RSS rests on Brahminical supremacy",
    "tags": [
     "caste-brahminism"
@@ -6564,7 +6564,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00413",
+   "cluster_id": "C00419",
    "cluster_name": "Non-Brahmins cannot be true nationals in Hindu nation",
    "tags": [
     "caste-brahminism",
@@ -6803,7 +6803,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00285",
+   "cluster_id": "C00290",
    "cluster_name": "RSS record shows deceitful conduct",
    "tags": [
     "political-attack"
@@ -6838,7 +6838,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00254",
+   "cluster_id": "C00260",
    "cluster_name": "RSS generates fear of imaginary enemies",
    "tags": [
     "victimhood-narrative"
@@ -7076,7 +7076,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00105",
+   "cluster_id": "C00108",
    "cluster_name": "RSS infiltrates civil and military establishments",
    "tags": [
     "institutions-capture",
@@ -7112,8 +7112,8 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00020",
-   "cluster_name": "RSS had no role in freedom struggle",
+   "cluster_id": "C00013",
+   "cluster_name": "RSS played no role in freedom struggle",
    "tags": [
     "freedom-struggle-british"
    ],
@@ -7248,7 +7248,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00009",
+   "cluster_id": "C00007",
    "cluster_name": "RSS rejected national flag and Constitution",
    "tags": [
     "flag-constitution",
@@ -7617,7 +7617,7 @@
    "pub_date_source": "gemini (medium)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00024",
+   "cluster_id": "C00025",
    "cluster_name": "Hindu nationalists project minorities as 'others'",
    "tags": [
     "anti-muslim-minorities",
@@ -7753,7 +7753,7 @@
    "pub_date_source": "gemini (medium)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00105",
+   "cluster_id": "C00108",
    "cluster_name": "RSS infiltrates civil and military establishments",
    "tags": [
     "institutions-capture",
@@ -8191,7 +8191,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00006",
+   "cluster_id": "C00008",
    "cluster_name": "RSS demolished Babri Masjid in 1992",
    "tags": [
     "ayodhya-mosques",
@@ -8430,7 +8430,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00185",
+   "cluster_id": "C00191",
    "cluster_name": "RSS inspired by fascism",
    "tags": [
     "nazi-fascist-comparison"
@@ -8926,7 +8926,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00115",
+   "cluster_id": "C00118",
    "cluster_name": "Hindu unity neutralises Muslim and Dalit assertion",
    "tags": [
     "anti-muslim-minorities",
@@ -8961,7 +8961,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00416",
+   "cluster_id": "C00422",
    "cluster_name": "RSS never opposed caste oppression",
    "tags": [
     "caste-brahminism"
@@ -9385,7 +9385,7 @@
    "pub_date_source": "gemini (medium)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00029",
+   "cluster_id": "C00030",
    "cluster_name": "RSS never accepted the Constitution",
    "tags": [
     "flag-constitution"
@@ -9420,9 +9420,11 @@
    "pub_date_source": "gemini (medium)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": null,
-   "cluster_name": null,
-   "tags": [],
+   "cluster_id": "C00063",
+   "cluster_name": "RSS deliberately stayed out of freedom struggle",
+   "tags": [
+    "freedom-struggle-british"
+   ],
    "severity": "medium"
   },
   {
@@ -9755,7 +9757,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00031",
+   "cluster_id": "C00032",
    "cluster_name": "Hindutva distorts history",
    "tags": [
     "history-distortion"
@@ -9856,7 +9858,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00031",
+   "cluster_id": "C00032",
    "cluster_name": "Hindutva distorts history",
    "tags": [
     "history-distortion"
@@ -10286,7 +10288,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00028",
+   "cluster_id": "C00029",
    "cluster_name": "RSS wants to destroy secular state and institutions",
    "tags": [
     "hindu-rashtra",
@@ -10488,7 +10490,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00365",
+   "cluster_id": "C00370",
    "cluster_name": "RSS claim of cultural organisation is a façade",
    "tags": [
     "political-attack"
@@ -10659,7 +10661,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00023",
+   "cluster_id": "C00024",
    "cluster_name": "RSS exploits Hindu sentiments for politics",
    "tags": [
     "electoral-polarisation",
@@ -11224,7 +11226,7 @@
    "pub_date_source": "gemini (medium)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00099",
+   "cluster_id": "C00102",
    "cluster_name": "Golwalkar: Muslims, Christians, communists as threats",
    "tags": [
     "anti-muslim-minorities",
@@ -11424,7 +11426,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00370",
+   "cluster_id": "C00375",
    "cluster_name": "RSS pushes Hindutva ideals as cultural",
    "tags": [
     "hindu-rashtra",
@@ -11824,7 +11826,7 @@
    "pub_date_source": null,
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00371",
+   "cluster_id": "C00376",
    "cluster_name": "RSS maintains myth of being cultural organisation",
    "tags": [
     "political-attack"
@@ -11961,7 +11963,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00444",
+   "cluster_id": "C00451",
    "cluster_name": "RSS consolidates Hindus against Muslim threat",
    "tags": [
     "anti-muslim-minorities",
@@ -12167,7 +12169,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00096",
+   "cluster_id": "C00099",
    "cluster_name": "RSS is a secretive organisation",
    "tags": [
     "parallel-deep-state"
@@ -13275,7 +13277,7 @@
    "pub_date_source": "gemini (high)",
    "detected_at": "2026-04-30",
    "detected_source": "file_mtime",
-   "cluster_id": "C00335",
+   "cluster_id": "C00340",
    "cluster_name": "Hindu nationalists split colonial struggle",
    "tags": [
     "freedom-struggle-british"

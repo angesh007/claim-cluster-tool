@@ -3,16 +3,16 @@
  "period": "2025-11",
  "previous_period": "2025-10",
  "date_basis": "publication date",
- "generated_at": "2026-11-25T14:27:13",
+ "generated_at": "2026-12-15T00:05:03",
  "coverage": {
-  "claims_total": 3603,
-  "claims_with_month": 2206,
+  "claims_total": 3707,
+  "claims_with_month": 2310,
   "claims_year_only": 504,
   "claims_undated": 893,
-  "documents_total": 1123,
-  "documents_dated": 322,
+  "documents_total": 1155,
+  "documents_dated": 354,
   "documents_dated_by_gemini": 227,
-  "index_built_at": "2026-11-25T14:24:30"
+  "index_built_at": "2026-12-15T00:01:23"
  },
  "stats": {
   "counts": {
@@ -439,8 +439,23 @@
   }
  ],
  "narrative": {
-  "headline": "Critical narrative volume and severity collapsed in November, replaced by low-level, uncoordinated media claims.",
+  "model": "gemini-2.5-pro",
+  "usage": {
+   "calls": 1,
+   "output_tokens": 831,
+   "prompt_tokens": 3237,
+   "thinking_tokens": 1072
+  },
   "summary": "November 2025 saw a dramatic de-escalation in critical narratives about the RSS, with claim volume plummeting by 82.8% to just 15 claims, down from 87 in October. The average severity score also decreased by 28%. This decline was most pronounced in higher severity categories, with high and severe claims dropping from a combined 27 to only 1. A key feature of the month was the complete disappearance of thematic clusters, which fell from 14 to zero, indicating a shift from sustained, repeating narratives to disparate, individual assertions. All 15 claims recorded were unclustered. Prominent themes from the previous month, such as 'gandhi-assassination', 'nazi-fascist-comparison', and 'caste-brahminism', were entirely absent. All claims originated from Media sources, with academic contributions dropping to zero from 12 in the prior month. The remaining low-volume criticism, primarily from outlets like thewire.in, focused on negative stereotyping and fear-mongering, with claims from figures like Jairam Ramesh and Audrey Truschke characterizing the organization as anti-constitutional and secretive.",
+  "headline": "Critical narrative volume and severity collapsed in November, replaced by low-level, uncoordinated media claims.",
+  "input_hash": "97ffbe1750b8c39d",
+  "watch_next": [
+   "Potential for volume rebound in December after November's significant drop.",
+   "Re-emergence of thematic clusters, which would signal a return to more coordinated narratives.",
+   "Activity from academic sources, which were silent this month.",
+   "Development of the specific claim regarding RSS lobbying in the US, to see if it becomes a recurring theme."
+  ],
+  "generated_at": "2026-11-25T14:27:13",
   "key_movements": [
    {
     "label": "Collapse in Volume and Severity",
@@ -459,21 +474,6 @@
     "detail": "Academic sources vanished from the dataset (12 to 0), leaving Media as the sole carrier of all 15 claims."
    }
   ],
-  "rhetorical_patterns": "The month's rhetoric, though low in volume, relied on characterological attacks rather than event-based criticism. The dominant methods were 'Ominous Innuendo' and 'Rejection of Any Possibility of Good Intent' (4 instances each), used to frame the RSS as inherently secretive and malevolent. For example, Sayan Ganguly's narrative in indiatoday.in constructs the organization as being built on 'deliberate mystery' to be 'invisible to... oversight'. Labeling strategies included direct pejoratives like 'pseudo-nationalist outfit' (Jairam Ramesh). Fear amplification was present but less severe; a claim by Audrey Truschke about lobbying was immediately followed by the catastrophizing statement, 'It's bad news for America.' The overall tone was accusatory but lacked the coordinated, high-severity thematic focus of the previous month. The construction of claims centered on portraying the RSS's nature as fundamentally anti-constitutional and duplicitous, a framing that justifies suspicion of any of its activities.",
-  "watch_next": [
-   "Potential for volume rebound in December after November's significant drop.",
-   "Re-emergence of thematic clusters, which would signal a return to more coordinated narratives.",
-   "Activity from academic sources, which were silent this month.",
-   "Development of the specific claim regarding RSS lobbying in the US, to see if it becomes a recurring theme."
-  ],
-  "input_hash": "97ffbe1750b8c39d",
-  "model": "gemini-2.5-pro",
-  "generated_at": "2026-11-25T14:27:13",
-  "usage": {
-   "calls": 1,
-   "prompt_tokens": 3237,
-   "output_tokens": 831,
-   "thinking_tokens": 1072
-  }
+  "rhetorical_patterns": "The month's rhetoric, though low in volume, relied on characterological attacks rather than event-based criticism. The dominant methods were 'Ominous Innuendo' and 'Rejection of Any Possibility of Good Intent' (4 instances each), used to frame the RSS as inherently secretive and malevolent. For example, Sayan Ganguly's narrative in indiatoday.in constructs the organization as being built on 'deliberate mystery' to be 'invisible to... oversight'. Labeling strategies included direct pejoratives like 'pseudo-nationalist outfit' (Jairam Ramesh). Fear amplification was present but less severe; a claim by Audrey Truschke about lobbying was immediately followed by the catastrophizing statement, 'It's bad news for America.' The overall tone was accusatory but lacked the coordinated, high-severity thematic focus of the previous month. The construction of claims centered on portraying the RSS's nature as fundamentally anti-constitutional and duplicitous, a framing that justifies suspicion of any of its activities."
  }
 }

@@ -3,16 +3,16 @@
  "period": "2025-09",
  "previous_period": "2025-08",
  "date_basis": "publication date",
- "generated_at": "2026-11-25T14:26:35",
+ "generated_at": "2026-12-15T00:04:58",
  "coverage": {
-  "claims_total": 3603,
-  "claims_with_month": 2206,
+  "claims_total": 3707,
+  "claims_with_month": 2310,
   "claims_year_only": 504,
   "claims_undated": 893,
-  "documents_total": 1123,
-  "documents_dated": 322,
+  "documents_total": 1155,
+  "documents_dated": 354,
   "documents_dated_by_gemini": 227,
-  "index_built_at": "2026-11-25T14:24:30"
+  "index_built_at": "2026-12-15T00:01:23"
  },
  "stats": {
   "counts": {
@@ -111,13 +111,13 @@
   },
   "top_clusters": [
    {
-    "id": "C00366",
+    "id": "C00371",
     "name": "Hindu supremacist ideology fosters far-right alliances",
     "n": 2,
     "avg_score": 5.5
    },
    {
-    "id": "C00078",
+    "id": "C00080",
     "name": "'Hinduphobia' as false victimhood",
     "n": 2,
     "avg_score": 8.0
@@ -129,13 +129,13 @@
     "avg_score": 5.0
    },
    {
-    "id": "C00133",
+    "id": "C00137",
     "name": "Hindutva advocates spread hate in US",
     "n": 2,
     "avg_score": 6.0
    },
    {
-    "id": "C00119",
+    "id": "C00122",
     "name": "US Hindutva groups intimidate schools and scholars",
     "n": 2,
     "avg_score": 6.5
@@ -153,7 +153,7 @@
     "avg_score": 6.0
    },
    {
-    "id": "C00097",
+    "id": "C00100",
     "name": "Hindu and white supremacist alliance",
     "n": 1,
     "avg_score": 7.0
@@ -551,8 +551,23 @@
   }
  ],
  "narrative": {
-  "headline": "Academic sources drove a sharp increase in high-severity claims, focusing on RSS-linked diaspora activities and supremacist ideology.",
+  "model": "gemini-2.5-pro",
+  "usage": {
+   "calls": 1,
+   "output_tokens": 893,
+   "prompt_tokens": 3806,
+   "thinking_tokens": 961
+  },
   "summary": "September 2025 saw a significant escalation in critical narratives, with claim volume rising 81.5% to 49 claims from 27 in the previous month. The average severity score increased from 5.0 to 5.78, driven by a 177.8% surge in high-severity claims (from 9 to 25) and the appearance of 4 new 'severe' claims. A dramatic shift in sourcing occurred, with academic outlets generating 43 claims, a stark contrast to zero in August, while media-sourced claims fell by 77.8%. Thematically, the discourse was dominated by new and rising narratives. 'Diaspora-abroad' emerged as the leading theme with 12 claims, entirely new for this period. Other prominent new themes included 'anti-muslim-minorities' and 'hindu-supremacy', each with 4 claims. Harm categorization was led by 'Negative Stereotyping', which grew 233.3% to 30 instances. The primary rhetorical method employed was 'Unsubstantiated Accusations of Malice, Bigotry, or Criminality', appearing in 20 claims. A report from the Rutgers Center for Security, Race and Rights was a notable driver of this month's volume and severity.",
+  "headline": "Academic sources drove a sharp increase in high-severity claims, focusing on RSS-linked diaspora activities and supremacist ideology.",
+  "input_hash": "6b391f5aae43a099",
+  "watch_next": [
+   "Continued activity from academic sources, particularly whether the volume from the Rutgers Center report is sustained by other publications.",
+   "The evolution of the 'diaspora-abroad' narrative and whether it translates into specific policy advocacy or campaigns in the US.",
+   "The trajectory of claim severity, to see if the sharp increase in high and severe claims represents a new baseline or a temporary spike.",
+   "Responses or counter-narratives to the framing of 'Hinduphobia' as a 'false victimhood' narrative."
+  ],
+  "generated_at": "2026-11-25T14:26:35",
   "key_movements": [
    {
     "label": "Shift to Academic Sourcing",
@@ -572,20 +587,6 @@
    }
   ],
   "rhetorical_patterns": "The month's rhetoric was characterized by academic framing and threat amplification. Labeling strategies equated 'Hindutva' with 'Hindu supremacy' and 'Brahmanism', as articulated by Prachi Patankar, framing it as an inherently exclusionary ideology. Escalation was evident in claims from the Rutgers Center report, which used alarmist language to describe 'significant threats to American social and political life' and alleged 'transnational murder schemes', a pattern of catastrophizing. This framing was used to justify exclusionary recommendations, such as calls for government sanctions and the cessation of partnerships with specific groups. The construction of 'Hinduphobia' as a 'false narrative' and a 'reactionary weapon', explicitly compared to 'reverse racism' by white supremacists, employs a simplistic and ahistorical equivalency to dismiss counter-arguments. The overall tone is one of academic urgency, presenting the subject as a clear and present danger to minority groups and democratic norms in the U.S.",
-  "watch_next": [
-   "Continued activity from academic sources, particularly whether the volume from the Rutgers Center report is sustained by other publications.",
-   "The evolution of the 'diaspora-abroad' narrative and whether it translates into specific policy advocacy or campaigns in the US.",
-   "The trajectory of claim severity, to see if the sharp increase in high and severe claims represents a new baseline or a temporary spike.",
-   "Responses or counter-narratives to the framing of 'Hinduphobia' as a 'false victimhood' narrative."
-  ],
-  "input_hash": "6b391f5aae43a099",
-  "model": "gemini-2.5-pro",
-  "generated_at": "2026-11-25T14:26:35",
-  "usage": {
-   "calls": 1,
-   "prompt_tokens": 3806,
-   "output_tokens": 893,
-   "thinking_tokens": 961
-  }
+  "stale": true
  }
 }

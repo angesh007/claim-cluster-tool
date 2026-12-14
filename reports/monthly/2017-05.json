@@ -3,16 +3,16 @@
  "period": "2017-05",
  "previous_period": "2017-04",
  "date_basis": "publication date",
- "generated_at": "2026-11-25T14:24:31",
+ "generated_at": "2026-12-15T00:02:08",
  "coverage": {
-  "claims_total": 3603,
-  "claims_with_month": 2206,
+  "claims_total": 3707,
+  "claims_with_month": 2310,
   "claims_year_only": 504,
   "claims_undated": 893,
-  "documents_total": 1123,
-  "documents_dated": 322,
+  "documents_total": 1155,
+  "documents_dated": 354,
   "documents_dated_by_gemini": 227,
-  "index_built_at": "2026-11-25T14:24:30"
+  "index_built_at": "2026-12-15T00:01:23"
  },
  "stats": {
   "counts": {
@@ -98,7 +98,7 @@
   },
   "top_clusters": [
    {
-    "id": "C00013",
+    "id": "C00014",
     "name": "Golwalkar admired Nazi policies on Jews",
     "n": 1,
     "avg_score": 6.0
@@ -125,8 +125,8 @@
   "counts": {
    "claims": 33,
    "documents": 6,
-   "clusters": 4,
-   "unclustered_claims": 27,
+   "clusters": 5,
+   "unclustered_claims": 26,
    "red_flags": 1,
    "slurs": 1
   },
@@ -151,15 +151,15 @@
    },
    "clusters": {
     "cur": 1,
-    "prev": 4,
-    "diff": -3,
-    "pct": -75.0
+    "prev": 5,
+    "diff": -4,
+    "pct": -80.0
    },
    "unclustered_claims": {
     "cur": 16,
-    "prev": 27,
-    "diff": -11,
-    "pct": -40.7
+    "prev": 26,
+    "diff": -10,
+    "pct": -38.5
    },
    "red_flags": {
     "cur": 0,
@@ -267,9 +267,9 @@
   "themes": {
    "unclustered": {
     "cur": 16,
-    "prev": 27,
-    "diff": -11,
-    "pct": -40.7
+    "prev": 26,
+    "diff": -10,
+    "pct": -38.5
    },
    "anti-muslim-minorities": {
     "cur": 1,
@@ -288,6 +288,12 @@
     "prev": 0,
     "diff": 1,
     "pct": null
+   },
+   "freedom-struggle-british": {
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
+    "pct": -100.0
    },
    "gandhi-assassination": {
     "cur": 0,
@@ -344,6 +350,13 @@
     "cur": 0,
     "prev": 2,
     "diff": -2,
+    "pct": -100.0
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 0,
+    "prev": 1,
+    "diff": -1,
     "pct": -100.0
    }
   ]

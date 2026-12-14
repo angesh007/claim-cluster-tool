@@ -3,23 +3,23 @@
  "period": "2017-04",
  "previous_period": "2017-03",
  "date_basis": "publication date",
- "generated_at": "2026-11-25T14:24:31",
+ "generated_at": "2026-12-15T00:02:06",
  "coverage": {
-  "claims_total": 3603,
-  "claims_with_month": 2206,
+  "claims_total": 3707,
+  "claims_with_month": 2310,
   "claims_year_only": 504,
   "claims_undated": 893,
-  "documents_total": 1123,
-  "documents_dated": 322,
+  "documents_total": 1155,
+  "documents_dated": 354,
   "documents_dated_by_gemini": 227,
-  "index_built_at": "2026-11-25T14:24:30"
+  "index_built_at": "2026-12-15T00:01:23"
  },
  "stats": {
   "counts": {
    "claims": 33,
    "documents": 6,
-   "clusters": 4,
-   "unclustered_claims": 27,
+   "clusters": 5,
+   "unclustered_claims": 26,
    "red_flags": 1,
    "slurs": 1
   },
@@ -90,15 +90,16 @@
    "Blaming RSS for Societal Problems": 1
   },
   "themes": {
-   "unclustered": 27,
+   "unclustered": 26,
    "gandhi-assassination": 3,
    "gujarat-2002": 2,
    "modi": 2,
+   "freedom-struggle-british": 1,
    "anti-muslim-minorities": 1
   },
   "top_clusters": [
    {
-    "id": "C00030",
+    "id": "C00031",
     "name": "US visa ban on Modi over 2002",
     "n": 2,
     "avg_score": 6.0
@@ -110,7 +111,13 @@
     "avg_score": 5.5
    },
    {
-    "id": "C00085",
+    "id": "C00063",
+    "name": "RSS deliberately stayed out of freedom struggle",
+    "n": 1,
+    "avg_score": 3.0
+   },
+   {
+    "id": "C00088",
     "name": "RSS 'poison' led to Gandhi's death",
     "n": 1,
     "avg_score": 6.0
@@ -189,16 +196,16 @@
     "pct": 500.0
    },
    "clusters": {
-    "cur": 4,
+    "cur": 5,
     "prev": 1,
-    "diff": 3,
-    "pct": 300.0
+    "diff": 4,
+    "pct": 400.0
    },
    "unclustered_claims": {
-    "cur": 27,
+    "cur": 26,
     "prev": 3,
-    "diff": 24,
-    "pct": 800.0
+    "diff": 23,
+    "pct": 766.7
    },
    "red_flags": {
     "cur": 1,
@@ -305,10 +312,10 @@
   },
   "themes": {
    "unclustered": {
-    "cur": 27,
+    "cur": 26,
     "prev": 3,
-    "diff": 24,
-    "pct": 800.0
+    "diff": 23,
+    "pct": 766.7
    },
    "gandhi-assassination": {
     "cur": 3,
@@ -333,6 +340,12 @@
     "prev": 1,
     "diff": 0,
     "pct": 0.0
+   },
+   "freedom-struggle-british": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
    },
    "golwalkar-savarkar": {
     "cur": 0,
@@ -361,6 +374,13 @@
     "cur": 2,
     "prev": 0,
     "diff": 2,
+    "pct": null
+   },
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
     "pct": null
    }
   ],

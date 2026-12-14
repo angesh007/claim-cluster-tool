@@ -3,16 +3,16 @@
  "period": "2026-05",
  "previous_period": "2026-04",
  "date_basis": "publication date",
- "generated_at": "2026-11-25T14:28:46",
+ "generated_at": "2026-12-15T00:05:14",
  "coverage": {
-  "claims_total": 3603,
-  "claims_with_month": 2206,
+  "claims_total": 3707,
+  "claims_with_month": 2310,
   "claims_year_only": 504,
   "claims_undated": 893,
-  "documents_total": 1123,
-  "documents_dated": 322,
+  "documents_total": 1155,
+  "documents_dated": 354,
   "documents_dated_by_gemini": 227,
-  "index_built_at": "2026-11-25T14:24:30"
+  "index_built_at": "2026-12-15T00:01:23"
  },
  "stats": {
   "counts": {
@@ -96,7 +96,7 @@
     "avg_score": 4.0
    },
    {
-    "id": "C00230",
+    "id": "C00236",
     "name": "Hosabale US trip remarks",
     "n": 2,
     "avg_score": 3.5
@@ -359,8 +359,23 @@
   }
  ],
  "narrative": {
-  "headline": "Narratives consolidated into coordinated political attacks, doubling claim volume and introducing new high-severity themes against the RSS.",
+  "model": "gemini-2.5-pro",
+  "usage": {
+   "calls": 1,
+   "output_tokens": 821,
+   "prompt_tokens": 2271,
+   "thinking_tokens": 992
+  },
   "summary": "May 2026 saw a significant escalation in critical narratives against the RSS, with claim volume doubling from 5 to 10 and document count doubling from 2 to 4 compared to April. The dominant theme was 'political-attack,' which accounted for 7 of the 10 claims, a new development from the previous month. Key claims, primarily from political opposition figures, accused the 'BJP-RSS' of creating a system to steal elections (Rahul Gandhi) and being influenced by a foreign 'hyper power' (Manish Tewari). A recommendation from the US Commission on International Religious Freedom (USCIRF) for sanctions was also a notable claim. While the average severity score decreased slightly from 4.8 to 4.3, the composition shifted; 'severe' claims disappeared, but 'high' severity claims doubled to 2 and 'medium' severity claims emerged with 3 instances. All claims originated from Media sources. The month was characterized by a move from disparate claims to more structured narrative clusters, with 3 new clusters accounting for 70% of the volume.",
+  "headline": "Narratives consolidated into coordinated political attacks, doubling claim volume and introducing new high-severity themes against the RSS.",
+  "input_hash": "fbc408da6c1d0067",
+  "watch_next": [
+   "The development of the 'hyper power' influence narrative, which formed the largest new cluster with 4 claims.",
+   "Further use of the USCIRF report as a third-party justification for sanctions or other punitive actions.",
+   "Expansion of the 'election integrity' attack theme, which registered a high severity score of 6.0 in its single instance.",
+   "The balance between high and medium severity claims, to see if this upward trend continues despite a slight drop in the overall average score."
+  ],
+  "generated_at": "2026-11-25T14:28:46",
   "key_movements": [
    {
     "label": "Surge in Claim Volume",
@@ -380,20 +395,6 @@
    }
   ],
   "rhetorical_patterns": "The month's rhetoric was characterized by political framing and conspiratorial insinuation. The primary method involved 'Unsubstantiated Accusations of Treason / Dual Loyalty' (6 instances), exemplified by Manish Tewari's suggestion of a 'hyper power' influencing the RSS, which frames policy discourse as evidence of foreign puppetry. Another key pattern was the creation of a false dichotomy, as seen in Rahul Gandhi's 'Hatred and love' framing, which simplifies complex political landscapes into a moral binary. The consistent conflation of 'BJP-RSS' serves to attribute the actions of a political party directly to a social organization, solidifying guilt by association. Fear amplification was employed through claims of systemic election manipulation ('system to steal elections'), aiming to undermine trust in democratic institutions. The tone was consistently accusatory, leveraging external reports like USCIRF's to add a veneer of international validation to domestic political attacks.",
-  "watch_next": [
-   "The development of the 'hyper power' influence narrative, which formed the largest new cluster with 4 claims.",
-   "Further use of the USCIRF report as a third-party justification for sanctions or other punitive actions.",
-   "Expansion of the 'election integrity' attack theme, which registered a high severity score of 6.0 in its single instance.",
-   "The balance between high and medium severity claims, to see if this upward trend continues despite a slight drop in the overall average score."
-  ],
-  "input_hash": "fbc408da6c1d0067",
-  "model": "gemini-2.5-pro",
-  "generated_at": "2026-11-25T14:28:46",
-  "usage": {
-   "calls": 1,
-   "prompt_tokens": 2271,
-   "output_tokens": 821,
-   "thinking_tokens": 992
-  }
+  "stale": true
  }
 }

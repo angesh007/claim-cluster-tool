@@ -1,0 +1,554 @@
+{
+ "type": "monthly",
+ "period": "2026-11",
+ "previous_period": "2026-10",
+ "date_basis": "publication date",
+ "generated_at": "2026-12-15T00:05:26",
+ "coverage": {
+  "claims_total": 3707,
+  "claims_with_month": 2310,
+  "claims_year_only": 504,
+  "claims_undated": 893,
+  "documents_total": 1155,
+  "documents_dated": 354,
+  "documents_dated_by_gemini": 227,
+  "index_built_at": "2026-12-15T00:01:23"
+ },
+ "stats": {
+  "counts": {
+   "claims": 104,
+   "documents": 32,
+   "clusters": 12,
+   "unclustered_claims": 86,
+   "red_flags": 46,
+   "slurs": 16
+  },
+  "score": {
+   "avg": 4.6,
+   "max": 6
+  },
+  "severity": {
+   "low": 45,
+   "medium": 46,
+   "high": 13,
+   "severe": 0
+  },
+  "source_types": {
+   "Media": 104
+  },
+  "sites": [
+   {
+    "site": "thewire.in",
+    "n": 57
+   },
+   {
+    "site": "indianexpress.com",
+    "n": 30
+   },
+   {
+    "site": "news18.com",
+    "n": 12
+   },
+   {
+    "site": "indiatoday.in",
+    "n": 5
+   }
+  ],
+  "methods": [
+   {
+    "method": "A7.1 Unsubstantiated Accusations of Malice, Bigotry, or Criminality",
+    "n": 29
+   },
+   {
+    "method": "A4 Use of Derogatory Slurs and Pejoratives",
+    "n": 11
+   },
+   {
+    "method": "C20 Promotion of Grand Conspiracy Theories",
+    "n": 9
+   },
+   {
+    "method": "B10 Historical Falsification and Myth-Making",
+    "n": 8
+   },
+   {
+    "method": "A2 Unsubstantiated Accusations of Treason / Dual Loyalty",
+    "n": 8
+   },
+   {
+    "method": "C22 Pathologizing Members",
+    "n": 5
+   },
+   {
+    "method": "B9 Misrepresenting Core Ideology and Texts",
+    "n": 4
+   },
+   {
+    "method": "A3 Simplistic and Ahistorical Equivalencies",
+    "n": 4
+   },
+   {
+    "method": "C19 Rejection of Any Possibility of Good Intent",
+    "n": 4
+   },
+   {
+    "method": "F50 Historical Guilt by Assassination",
+    "n": 4
+   }
+  ],
+  "harm_categories": {
+   "Negative Stereotyping of RSS": 55,
+   "Fear-Mongering (\"hindutva\")": 26,
+   "Misrepresentation of RSS": 21,
+   "Dehumanization or Hate Speech": 18,
+   "Blaming RSS for Societal Problems": 13,
+   "Guilt by Association": 1
+  },
+  "themes": {
+   "unclustered": 86,
+   "freedom-struggle-british": 5,
+   "political-attack": 4,
+   "hindu-rashtra": 3,
+   "hindu-supremacy": 3,
+   "golwalkar-savarkar": 3,
+   "nazi-fascist-comparison": 2,
+   "media-trolls": 2,
+   "flag-constitution": 2,
+   "caste-brahminism": 2,
+   "extremist-label": 1,
+   "institutions-capture": 1,
+   "anti-muslim-minorities": 1
+  },
+  "top_clusters": [
+   {
+    "id": "C00077",
+    "name": "RSS promotes cultural and religious fundamentalism",
+    "n": 3,
+    "avg_score": 4.67
+   },
+   {
+    "id": "C00384",
+    "name": "Sangh websites spread abuse against Nehru",
+    "n": 2,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00171",
+    "name": "RSS leaders characterized as casteist and chauvinist",
+    "n": 2,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00181",
+    "name": "RSS supporters driven by fear and hatred",
+    "n": 2,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00441",
+    "name": "RSS ideologues collaborated with British colonial authorities",
+    "n": 2,
+    "avg_score": 6.0
+   },
+   {
+    "id": "C00023",
+    "name": "RSS is a totalitarian organisation",
+    "n": 1,
+    "avg_score": 4.0
+   },
+   {
+    "id": "C00063",
+    "name": "RSS deliberately stayed out of freedom struggle",
+    "n": 1,
+    "avg_score": 5.0
+   },
+   {
+    "id": "C00007",
+    "name": "RSS rejected national flag and Constitution",
+    "n": 1,
+    "avg_score": 5.0
+   }
+  ],
+  "top_documents": [
+   {
+    "title": "Politicians, Students Challenge Indresh Kumar's Invitation ...",
+    "url": "https://m.thewire.in/article/politics/politicians-students-challenge-indresh-kumars-invitation-to-university-in-jk-condemn-rss-inroads",
+    "source_type": "Media",
+    "claims": 10,
+    "doc_score": 8.25
+   },
+   {
+    "title": "Hinduising the Armed Forces is a Dangerous Pursuit",
+    "url": "https://www.google.com/goto?url=CAESlAEBxCJF1_l_cf_jQjiEPKJmhv2KAEL7h9XzDLrKWqp_Zbm0EWWv5yZcV5Iz_TNpA9mIh90dAxrlAObVQ3RjjgdRyu4dnjZPm3xVJXxWZ9zjZ7DxwiPHDEQ-ls_yMXGSpcqd4R3es-MLXaeSzdgEzxuNlMQVvPGaBst6h73363uwmFxH67UVnd3ruHQuUn2itb6FYwQ8&gsessionid=9S0NH-2O8SD6aUBc5TUqMsMAvOzeib3U0Tz5flna0a-e1SVrYbccag",
+    "source_type": "Media",
+    "claims": 9,
+    "doc_score": 8.0
+   },
+   {
+    "title": "Fascism, Disenfranchisement and the Backslide of ...",
+    "url": "https://www.google.com/goto?url=CAEStgEBxCJF18b-WDZkDs9jKHnBm3KYUk2BvdWqVSdntzfYITfPTjXAwIwoLzeh1J1_ECzn_oUEeDvpCbesKIJDgGpcZ5ObEhqDUP0zkkFjp5hWG90PuerjFup20c0Kd_ZBwO83w2YQ28lrVlJtckcpfxTiEmNV5cuROFZlCCA-Xhf222IU3QKJGtVN9XG9zFMrKVsVFWbhPa4h6LDtvE_l-kLebu3zQbFAcisClZXHZNyC7vmAVCA9ig&gsessionid=fYx_E0RVRs2H0ohs6Pkm8eLynqqp1SUfuNMHquYlqscL2xuuqlENtg",
+    "source_type": "Media",
+    "claims": 7,
+    "doc_score": 7.5
+   },
+   {
+    "title": "Rahul Gandhi's 'Satyam Shivam Sundaram' Post: BJP ...",
+    "url": "https://www.google.com/goto?url=CAESwgEBxCJF19cPVxR1-24cl21ey8nM_-JQa1fa-LwAsxq0vT3U7IG76t78AfvNxNdfA9Fxl--fmIhdd2Sn6eaQ20Y3oViQ5qhHXt2lT1RSKfDKJRyFRT7FctQ6g1MDTyKNaM1GAOAKXua_tJ47KKOljqvg8_S_iDG-XX8YyMOfTOYbKq4bTZCnFK-zVEntgPwcrUCKwBHUxs3uSkYlulvV20P8WlwqKe9LDNqoF4kiS1n9VHe3pETJhdFUHKG0MnveysGyfw&gsessionid=fiHIZ-0XoF7eY9gDXtIroImwRLJogkcXkqfN_5FxNuNZVXuaeXOisw",
+    "source_type": "Media",
+    "claims": 7,
+    "doc_score": 6.5
+   },
+   {
+    "title": "Former CBI chief Nageswara Rao: 'RSS-BJP use Hindutva ...",
+    "url": "https://www.google.com/goto?url=CAESvwEBxCJF133oTQaw3AhpLNJ9VenQyY9rwSH5nzOVehnaw1psH4uD8C_IwrjYhTOu-ybkmVkTQpQNhHYwmbc9qP12DAHh_E2c2xDwyWtgcTXSuLPVbCG55uyZyVVnOqytVgRolue4kDco8apUxRhPbP4YeJZuugAmD9JNpw69Ba9wmPeAtd3WDQVmF1qaaPFxvBCqD9BpxOIK6I-EyOMXRYO6hELI0iMRLbn-BMqpY1nwoJ5327hJl5IHH4Jv7n22DQ&gsessionid=UOK6CywljzVPFpOYdVBlofL1kY1pxlb_k2f6Iqa-hZNVOC8Z8BxmOQ",
+    "source_type": "Media",
+    "claims": 6,
+    "doc_score": 7.25
+   }
+  ]
+ },
+ "previous": {
+  "counts": {
+   "claims": 0,
+   "documents": 0,
+   "clusters": 0,
+   "unclustered_claims": 0,
+   "red_flags": 0,
+   "slurs": 0
+  },
+  "score": {
+   "avg": null,
+   "max": null
+  }
+ },
+ "movement": {
+  "counts": {
+   "claims": {
+    "cur": 104,
+    "prev": 0,
+    "diff": 104,
+    "pct": null
+   },
+   "documents": {
+    "cur": 32,
+    "prev": 0,
+    "diff": 32,
+    "pct": null
+   },
+   "clusters": {
+    "cur": 12,
+    "prev": 0,
+    "diff": 12,
+    "pct": null
+   },
+   "unclustered_claims": {
+    "cur": 86,
+    "prev": 0,
+    "diff": 86,
+    "pct": null
+   },
+   "red_flags": {
+    "cur": 46,
+    "prev": 0,
+    "diff": 46,
+    "pct": null
+   },
+   "slurs": {
+    "cur": 16,
+    "prev": 0,
+    "diff": 16,
+    "pct": null
+   }
+  },
+  "avg_score": {
+   "cur": 4.6,
+   "prev": 0,
+   "diff": 4.6,
+   "pct": null
+  },
+  "severity": {
+   "medium": {
+    "cur": 46,
+    "prev": 0,
+    "diff": 46,
+    "pct": null
+   },
+   "low": {
+    "cur": 45,
+    "prev": 0,
+    "diff": 45,
+    "pct": null
+   },
+   "high": {
+    "cur": 13,
+    "prev": 0,
+    "diff": 13,
+    "pct": null
+   },
+   "severe": {
+    "cur": 0,
+    "prev": 0,
+    "diff": 0,
+    "pct": null
+   }
+  },
+  "source_types": {
+   "Media": {
+    "cur": 104,
+    "prev": 0,
+    "diff": 104,
+    "pct": null
+   }
+  },
+  "harm_categories": {
+   "Negative Stereotyping of RSS": {
+    "cur": 55,
+    "prev": 0,
+    "diff": 55,
+    "pct": null
+   },
+   "Fear-Mongering (\"hindutva\")": {
+    "cur": 26,
+    "prev": 0,
+    "diff": 26,
+    "pct": null
+   },
+   "Misrepresentation of RSS": {
+    "cur": 21,
+    "prev": 0,
+    "diff": 21,
+    "pct": null
+   },
+   "Dehumanization or Hate Speech": {
+    "cur": 18,
+    "prev": 0,
+    "diff": 18,
+    "pct": null
+   },
+   "Blaming RSS for Societal Problems": {
+    "cur": 13,
+    "prev": 0,
+    "diff": 13,
+    "pct": null
+   },
+   "Guilt by Association": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "themes": {
+   "unclustered": {
+    "cur": 86,
+    "prev": 0,
+    "diff": 86,
+    "pct": null
+   },
+   "freedom-struggle-british": {
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   "political-attack": {
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   "golwalkar-savarkar": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "hindu-rashtra": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "hindu-supremacy": {
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   "caste-brahminism": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "flag-constitution": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "media-trolls": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "nazi-fascist-comparison": {
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   },
+   "anti-muslim-minorities": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "extremist-label": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   },
+   "institutions-capture": {
+    "cur": 1,
+    "prev": 0,
+    "diff": 1,
+    "pct": null
+   }
+  },
+  "rising_themes": [
+   {
+    "theme": "freedom-struggle-british",
+    "cur": 5,
+    "prev": 0,
+    "diff": 5,
+    "pct": null
+   },
+   {
+    "theme": "political-attack",
+    "cur": 4,
+    "prev": 0,
+    "diff": 4,
+    "pct": null
+   },
+   {
+    "theme": "hindu-supremacy",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "hindu-rashtra",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "golwalkar-savarkar",
+    "cur": 3,
+    "prev": 0,
+    "diff": 3,
+    "pct": null
+   },
+   {
+    "theme": "nazi-fascist-comparison",
+    "cur": 2,
+    "prev": 0,
+    "diff": 2,
+    "pct": null
+   }
+  ],
+  "declining_themes": []
+ },
+ "trend": [
+  {
+   "period": "2025-12",
+   "claims": 92
+  },
+  {
+   "period": "2026-01",
+   "claims": 2
+  },
+  {
+   "period": "2026-02",
+   "claims": 11
+  },
+  {
+   "period": "2026-03",
+   "claims": 19
+  },
+  {
+   "period": "2026-04",
+   "claims": 5
+  },
+  {
+   "period": "2026-05",
+   "claims": 10
+  },
+  {
+   "period": "2026-06",
+   "claims": 0
+  },
+  {
+   "period": "2026-07",
+   "claims": 0
+  },
+  {
+   "period": "2026-08",
+   "claims": 0
+  },
+  {
+   "period": "2026-09",
+   "claims": 0
+  },
+  {
+   "period": "2026-10",
+   "claims": 0
+  },
+  {
+   "period": "2026-11",
+   "claims": 104
+  }
+ ],
+ "narrative": {
+  "headline": "Media coverage in November 2026 introduced 104 critical claims centered on historical legitimacy and fascist comparisons.",
+  "summary": "According to the analyzed dataset for November 2026, critical discourse regarding the Rashtriya Swayamsevak Sangh (RSS) comprised 104 claims distributed across 32 documents, representing an increase from zero documented claims in October 2026. Because 2,310 of 3,707 claims in the wider corpus possess recorded publication months, these figures serve as a lower bound. The entirety of the recorded claims (104) originated from Media sources, predominantly hosted on outlets such as thewire.in (57 claims), indianexpress.com (30 claims), news18.com (12 claims), and indiatoday.in (5 claims). Although the majority of claims remained unclustered (86 claims), identified thematic areas were led by historical criticisms regarding the freedom struggle against the British (5 claims) and direct political attacks (4 claims), alongside critiques involving Hindu Rashtra (3 claims), Hindu supremacy (3 claims), and figures like Golwalkar and Savarkar (3 claims). Severity levels remained skewed toward medium (46 claims) and low impact (45 claims), while high-severity claims totaled 13, resulting in an average severity score of 4.6. Negative stereotyping of the RSS emerged as the foremost category of harm (55 claims), accompanied by fear-mongering rhetoric (26 claims) and misrepresentation (21 claims). Primary rhetorical methods included unsubstantiated accusations of malice, bigotry, or criminality (29 instances) alongside the use of derogatory slurs (11 instances).",
+  "key_movements": [
+   {
+    "label": "Document and Claim Influx",
+    "detail": "Identified volume rose from zero in October 2026 to 104 claims across 32 documents in November 2026."
+   },
+   {
+    "label": "Concentration in Digital Media Outlets",
+    "detail": "All 104 recorded claims were carried by Media platforms, with thewire.in hosting 57 claims and indianexpress.com carrying 30."
+   },
+   {
+    "label": "Prominence of Unsubstantiated Accusations",
+    "detail": "Unsubstantiated accusations of malice, bigotry, or criminality formed the leading rhetorical method with 29 occurrences, alongside 46 recorded red flags and 16 slurs."
+   },
+   {
+    "label": "Historical Critique Themes",
+    "detail": "The freedom struggle against the British emerged as the largest specific cluster theme with 5 claims, followed closely by political attacks with 4 claims."
+   }
+  ],
+  "rhetorical_patterns": "Analysis of the rhetorical structure indicates reliance on historical delegitimization and ideological categorization. Figures such as Sonia Gandhi in media statements construct arguments by juxtaposing the Indian independence movement against accusations of colonial collaboration, citing figures like Vinayak Damodar Savarkar. A parallel framing strategy involves analogical escalation to mid-twentieth-century European authoritarianism; commentators such as Ram Puniyani, writing for The Wire, and academic Ashish Nandy employ labels such as fascism and Nazism to categorize the movement and its figures ideologically. Harm attribution frequently operates through existential framing, wherein commentators depict the RSS as a systemic threat to constitutional democracy and minority rights. Fear amplification is reinforced through claims of institutional infiltration and complicity in communal unrest, as seen in reporting by Ghazala Wahab. Concurrently, political rhetoric reported from figures like M Nageswara Rao introduces stark dichotomies through pejoratives like Hindu drohis, while grassroots protest language documented by Olivia Banerjee deploys explicit vulgarities and slurs, exemplifying polarized and pathologizing discourse across both elite analytical and activist registers.",
+  "watch_next": [
+   "Resolution and topical distribution of the 86 currently unclustered claims into specific narrative themes.",
+   "Potential escalation of high-severity allegations linking historical ideologues to European fascist models.",
+   "Shifts in platform distribution beyond thewire.in and indianexpress.com, which presently host 87 of the 104 recorded claims."
+  ],
+  "input_hash": "a74e579dc4491f81",
+  "model": "gemini-2.5-pro",
+  "generated_at": "2026-12-15T00:05:26",
+  "usage": {
+   "calls": 1,
+   "prompt_tokens": 3540,
+   "output_tokens": 923,
+   "thinking_tokens": 0
+  }
+ }
+}

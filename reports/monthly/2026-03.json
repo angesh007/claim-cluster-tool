@@ -3,16 +3,16 @@
  "period": "2026-03",
  "previous_period": "2026-02",
  "date_basis": "publication date",
- "generated_at": "2026-11-25T14:28:29",
+ "generated_at": "2026-12-15T00:05:10",
  "coverage": {
-  "claims_total": 3603,
-  "claims_with_month": 2206,
+  "claims_total": 3707,
+  "claims_with_month": 2310,
   "claims_year_only": 504,
   "claims_undated": 893,
-  "documents_total": 1123,
-  "documents_dated": 322,
+  "documents_total": 1155,
+  "documents_dated": 354,
   "documents_dated_by_gemini": 227,
-  "index_built_at": "2026-11-25T14:24:30"
+  "index_built_at": "2026-12-15T00:01:23"
  },
  "stats": {
   "counts": {
@@ -92,7 +92,7 @@
   },
   "top_clusters": [
    {
-    "id": "C00031",
+    "id": "C00032",
     "name": "Hindutva distorts history",
     "n": 1,
     "avg_score": 5.0
@@ -337,8 +337,23 @@
   }
  ],
  "narrative": {
-  "headline": "Narratives against the RSS shifted from focused political attacks to diffuse, lower-severity claims of fear-mongering and misrepresentation.",
+  "model": "gemini-2.5-pro",
+  "usage": {
+   "calls": 1,
+   "output_tokens": 904,
+   "prompt_tokens": 2562,
+   "thinking_tokens": 1260
+  },
   "summary": "March 2026 saw a significant shift in critical narratives about the RSS, with claim volume increasing 72.7% to 19 claims across 3 media documents. Despite the rise in volume, the average severity of claims decreased by 26.2%, driven by a drop in high and severe claims and an eightfold increase in low-severity ones. Thematic focus changed dramatically: the 'political-attack' theme, prominent in February, disappeared entirely, while unclustered, disparate claims surged by 500% to constitute 18 of the 19 total claims. The dominant harm categories shifted to 'Fear-Mongering (\"hindutva\")', which grew 700% to 8 claims, and 'Misrepresentation of RSS', which emerged with 6 claims. Representative claims, primarily from outlets like The Hindu and attributed to speakers such as GN Devy, accused 'Hindutva' ideology of seeking to 'purge' populations, distorting history, and being involved in violence. All recorded claims originated from media sources, indicating this narrative movement was primarily carried by journalistic or opinion-based publications.",
+  "headline": "Narratives against the RSS shifted from focused political attacks to diffuse, lower-severity claims of fear-mongering and misrepresentation.",
+  "input_hash": "5c9eeaaf91d2d910",
+  "watch_next": [
+   "Monitor whether the high volume of unclustered claims begins to coalesce into new, distinct narrative themes in the coming month.",
+   "Track the nascent 'history-distortion' theme (currently 1 claim) to see if it gains volume and becomes a more established narrative cluster.",
+   "Observe if the average claim severity rebounds or if the trend towards higher-volume, lower-intensity criticism continues.",
+   "Watch for the potential re-emergence of the 'political-attack' theme, which was absent this month after being a significant category previously."
+  ],
+  "generated_at": "2026-11-25T14:28:29",
   "key_movements": [
    {
     "label": "Increased Volume, Decreased Severity",
@@ -358,20 +373,6 @@
    }
   ],
   "rhetorical_patterns": "The month's rhetoric was characterized by framing and fear amplification. The term 'Hindutva' was consistently used as a negative label to frame actions, associating it with 'cleansing', 'hate speech', and 'bomb attacks', as seen in claims from GN Devy and The Hindu. This pattern aligns with the surge in the 'Fear-Mongering' harm category. Narratives often escalated from specific allegations, such as historical misrepresentation, to broader, catastrophic societal outcomes, such as depriving an entire generation of a 'modern scientific perspective'. The most frequent rhetorical method was 'Rejection of Any Possibility of Good Intent' (5 instances), which presupposes malicious motives for any action taken by the organization or its affiliates. This was complemented by methods like 'Historical Falsification and Myth-Making' (3 instances) and 'Ominous Innuendo' (2 instances), creating a pervasive tone of accusation and suspicion that casts the subject as inherently deceptive and dangerous.",
-  "watch_next": [
-   "Monitor whether the high volume of unclustered claims begins to coalesce into new, distinct narrative themes in the coming month.",
-   "Track the nascent 'history-distortion' theme (currently 1 claim) to see if it gains volume and becomes a more established narrative cluster.",
-   "Observe if the average claim severity rebounds or if the trend towards higher-volume, lower-intensity criticism continues.",
-   "Watch for the potential re-emergence of the 'political-attack' theme, which was absent this month after being a significant category previously."
-  ],
-  "input_hash": "5c9eeaaf91d2d910",
-  "model": "gemini-2.5-pro",
-  "generated_at": "2026-11-25T14:28:29",
-  "usage": {
-   "calls": 1,
-   "prompt_tokens": 2562,
-   "output_tokens": 904,
-   "thinking_tokens": 1260
-  }
+  "stale": true
  }
 }
